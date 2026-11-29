@@ -2585,7 +2585,12 @@
         }
       },
       "scheduledAt": "2026-11-29T17:06:00+05:00",
-      "receipts": {}
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-11-29T06:57:04.924065+00:00"
+        }
+      }
     },
     {
       "part": 4,
