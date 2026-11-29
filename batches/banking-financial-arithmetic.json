@@ -2313,6 +2313,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        76,
+        71
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "0d9f67148fe537e683e18d302efe16e5e5e99f6adacbfa44e1939e40073fa70f",
+      "manifest": {
+        "title": "100 Banking Test Financial Arithmetic MCQs with Explanations",
+        "sourceTitle": "100 Banking Test Financial Arithmetic MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-11-29T06:51:14.109018+00:00",
+        "sourceContentHash": "7bd56d7ca21e4751d8a60ed2f931340c219def3b28f428d74f85c1532c686a05",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8141488146,
+          "sha": "01ac544d7332143bed1e602cdf8944841b0c390c",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-11-29T06:51:14.109018+00:00",
+          "url": "https://mcqs-base-r8324o2f2-as-projects-10921176.vercel.app",
+          "publisherRunId": 46234944627
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "An amount of Rs. 10,000 is compounded annually at 10% for 2 years. How much interest is earned during the second year alone?",
+            "choices": [
+              "Rs. 1,000",
+              "Rs. 1,100",
+              "Rs. 1,200",
+              "Rs. 2,100"
+            ],
+            "correctIndex": 1,
+            "key": "851c9bebf77b8ef995d8561245af74d399e3686f2283d567cd5c820269445052",
+            "sourceNumber": 76
+          },
+          {
+            "question": "How much compound interest does Rs. 2,500 earn at 10% per year for 2 years, compounded annually?",
+            "choices": [
+              "Rs. 500",
+              "Rs. 525",
+              "Rs. 550",
+              "Rs. 600"
+            ],
+            "correctIndex": 1,
+            "key": "b3b2c53f1e48e241e327752dbe1a920f2557ea93bcc1502c794028939828bcb3",
+            "sourceNumber": 71
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 25,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 28,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 33,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            76,
+            71
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/banking-financial-arithmetic-part-05-0d9f67148fe537e6.mp4",
+        "videoSha256": "0d9f67148fe537e683e18d302efe16e5e5e99f6adacbfa44e1939e40073fa70f",
+        "assetId": 807425807
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
