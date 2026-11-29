@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "banking-financial-arithmetic",
+  "createdAt": "2026-11-29T06:51:14.346544+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "banking-financial-arithmetic",
+    "title": "100 Banking Test Financial Arithmetic MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8141488146,
+      "sha": "01ac544d7332143bed1e602cdf8944841b0c390c",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-11-29T06:51:14.109018+00:00",
+      "url": "https://mcqs-base-r8324o2f2-as-projects-10921176.vercel.app",
+      "publisherRunId": 46234944627
+    },
+    "fetchedAt": "2026-11-29T06:51:14.109018+00:00",
+    "contentHash": "7bd56d7ca21e4751d8a60ed2f931340c219def3b28f428d74f85c1532c686a05",
+    "questions": [
+      {
+        "question": "What is 18% of Rs. 250?",
+        "choices": [
+          "Rs. 35",
+          "Rs. 40",
+          "Rs. 45",
+          "Rs. 50"
+        ],
+        "key": "6c2a2687758abc9fc121d3987a411b3195ba9dcb0407af118b11450f65082cfd",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "A deposit of Rs. 640 increases by 12.5%. What is the new amount?",
+        "choices": [
+          "Rs. 700",
+          "Rs. 710",
+          "Rs. 720",
+          "Rs. 740"
+        ],
+        "key": "e1a979be0479e250049ed1a6fe01c368274fb4473de722176440e8ac90d8ba6d",
+        "sourceNumber": 2,
+        "correctIndex": 2
+      },
+      {
+        "question": "A balance of Rs. 900 decreases by 20%. What is the balance afterward?",
+        "choices": [
+          "Rs. 700",
+          "Rs. 720",
+          "Rs. 740",
+          "Rs. 780"
+        ],
+        "key": "2026807df2fb333c91a4ebbdff014728677965952ed521d02e1df0cc341b6566",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "A monthly salary of Rs. 48,000 rises by 10%. What is the new salary?",
+        "choices": [
+          "Rs. 51,800",
+          "Rs. 52,000",
+          "Rs. 52,800",
+          "Rs. 53,800"
+        ],
+        "key": "94ef1c0abdc62dc44356aa4a0c10b1dba6c8f72c77d73fd21b31103da801c74e",
+        "sourceNumber": 4,
+        "correctIndex": 2
+      },
+      {
+        "question": "Thirty-five percent of an amount is Rs. 140. What is the full amount?",
+        "choices": [
+          "Rs. 350",
+          "Rs. 380",
+          "Rs. 400",
+          "Rs. 420"
+        ],
+        "key": "b288e5ac70c85da654a0d7de7fced25a83ae1048b949737d59b4836126ef155f",
+        "sourceNumber": 5,
+        "correctIndex": 2
+      },
+      {
+        "question": "Two accounts contain deposits in the ratio 3:5. If their combined deposits are Rs. 640, how much is in the smaller account?",
+        "choices": [
+          "Rs. 200",
+          "Rs. 220",
+          "Rs. 240",
+          "Rs. 400"
+        ],
+        "key": "c79cf40ccaadbbce7658c55a397fbb0102ce5bb0aa7b6c3dc7cd39123d60728a",
+        "sourceNumber": 6,
+        "correctIndex": 2
+      },
+      {
+        "question": "Two amounts are in the ratio 2:3. If the smaller amount is Rs. 180, what is the larger amount?",
+        "choices": [
+          "Rs. 240",
+          "Rs. 260",
+          "Rs. 270",
+          "Rs. 300"
+        ],
+        "key": "4b0857d9cc0dae222aefe7b343c22cc774441da2b33e602e1aa5151abbe6ac83",
+        "sourceNumber": 7,
+        "correctIndex": 2
+      },
+      {
+        "question": "If 4/7 of a value equals x/35, what is x?",
+        "choices": [
+          "15",
+          "18",
+          "20",
+          "28"
+        ],
+        "key": "eea3015d3738c63c254222160a734b72e77d44903616139cbdee3792acdce0a9",
+        "sourceNumber": 8,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the average of Rs. 12, Rs. 18, and Rs. 24?",
+        "choices": [
+          "Rs. 16",
+          "Rs. 18",
+          "Rs. 20",
+          "Rs. 22"
+        ],
+        "key": "050d9987b9691e718b50ff8c067f444bf03cc92d734fcdea090868ba8705b6c9",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "The average value of five transactions is Rs. 120. Four transactions total Rs. 430. What is the fifth transaction's value?",
+        "choices": [
+          "Rs. 150",
+          "Rs. 160",
+          "Rs. 170",
+          "Rs. 180"
+        ],
+        "key": "5817b376a1dbf1535a31efad79755783c05a1b71d84e30769d8ff2e7698b73ab",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is 3/8 of Rs. 24,000?",
+        "choices": [
+          "Rs. 8,000",
+          "Rs. 9,000",
+          "Rs. 10,000",
+          "Rs. 12,000"
+        ],
+        "key": "1066b35453cb71e0c39b17e99296dd6dae4b1ffe711c81cb389a39b27d66c1ad",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "A fee is 0.6% of a Rs. 50,000 transaction. How much is the fee?",
+        "choices": [
+          "Rs. 30",
+          "Rs. 300",
+          "Rs. 600",
+          "Rs. 3,000"
+        ],
+        "key": "7108880af450b1b3f1ef2e875e8930339efaac66a93def8f68512cd34305cb4f",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "A balance rises from Rs. 80 to Rs. 100. What is the percentage increase?",
+        "choices": [
+          "20%",
+          "25%",
+          "30%",
+          "80%"
+        ],
+        "key": "f29a9988d4c008765d309e57131e347a3704beaccc5b4834b37114feb02af62c",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "A fee falls from Rs. 240 to Rs. 204. What is the percentage decrease?",
+        "choices": [
+          "12%",
+          "15%",
+          "18%",
+          "20%"
+        ],
+        "key": "4d35e42ba73001a7702f0d2c171b37211dc77de7fb0fca4ecbd5e443b722f3a4",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two deposits are in the ratio 2:5 and total Rs. 3,500. What is the smaller deposit?",
+        "choices": [
+          "Rs. 700",
+          "Rs. 1,000",
+          "Rs. 1,400",
+          "Rs. 2,500"
+        ],
+        "key": "15f1ad32dc5c77648603a95562d22d86b134f7f860c292c2adb6e968b61c1342",
+        "sourceNumber": 15,
+        "correctIndex": 1
+      },
+      {
+        "question": "A worker earns a 2.5% commission on sales of Rs. 80,000. What is the commission?",
+        "choices": [
+          "Rs. 1,600",
+          "Rs. 2,000",
+          "Rs. 2,500",
+          "Rs. 3,200"
+        ],
+        "key": "8d626ebf6acdb006dc07a45b1e7d2f901f2c078543942c1fcfaae85e2fd61a2d",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "A transaction fee is 1.2% of Rs. 25,000. What is the fee?",
+        "choices": [
+          "Rs. 30",
+          "Rs. 250",
+          "Rs. 300",
+          "Rs. 3,000"
+        ],
+        "key": "cfb306779c53c0edb2c5ead6f57c5fbf10925ba967ea84101e74d856a94c57a3",
+        "sourceNumber": 17,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer allocates Rs. 1,200 between two accounts in the ratio 7:5. How much goes into the account with the larger share?",
+        "choices": [
+          "Rs. 500",
+          "Rs. 600",
+          "Rs. 700",
+          "Rs. 800"
+        ],
+        "key": "5f046dc242e8537cd3fe75e5d003d6e7ada6831a55a6813174a0f403ef02c66a",
+        "sourceNumber": 18,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is 60% of 40% of Rs. 800?",
+        "choices": [
+          "Rs. 160",
+          "Rs. 192",
+          "Rs. 240",
+          "Rs. 320"
+        ],
+        "key": "72ad8d7c56ba194d8d8557561046a6da1492b859ed3bd0a834390809b9d6f44a",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "A balance of Rs. 1,000 falls by 20%. What is 25% of the reduced balance?",
+        "choices": [
+          "Rs. 150",
+          "Rs. 200",
+          "Rs. 250",
+          "Rs. 300"
+        ],
+        "key": "285be87d5354f87bb91c5dd2f09ac2ea55dd08401965ddb87ccfffda29066191",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item costs Rs. 800 and sells for Rs. 920. What is the profit percentage on cost?",
+        "choices": [
+          "12%",
+          "15%",
+          "18%",
+          "20%"
+        ],
+        "key": "a43b136f4a19ef2d2db5c6bad4ab5931289c077af880ed0d9247a7718f1aa93c",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item costing Rs. 1,250 is sold at a 10% loss. What is its selling price?",
+        "choices": [
+          "Rs. 1,100",
+          "Rs. 1,125",
+          "Rs. 1,150",
+          "Rs. 1,200"
+        ],
+        "key": "95b90b8b8f0575c054cdc4a438444869f594b0e63f24d93a68789e46bc7770bc",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item sells for Rs. 1,500 at a 20% profit. What was its cost price?",
+        "choices": [
+          "Rs. 1,200",
+          "Rs. 1,250",
+          "Rs. 1,300",
+          "Rs. 1,350"
+        ],
+        "key": "9fcadb077eba8b96bb40a74cf0a8cd16e918591b87cc1fcb43b606b067dd8170",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item sells for Rs. 960 at a 20% loss. What was its cost price?",
+        "choices": [
+          "Rs. 1,152",
+          "Rs. 1,200",
+          "Rs. 1,250",
+          "Rs. 1,280"
+        ],
+        "key": "f037248be952a6462f10e6f27951bc9af3dea36a4816dbac2ce733fa8d619ef8",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "A product marked at Rs. 2,000 receives a 15% discount. What is the sale price?",
+        "choices": [
+          "Rs. 1,650",
+          "Rs. 1,700",
+          "Rs. 1,750",
+          "Rs. 1,800"
+        ],
+        "key": "b834a85cc23db7555311495dd1348fd9056da1b45edc73169b9a68a3ce4eafc5",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "A Rs. 1,000 item receives successive discounts of 10% and then 20%. What is the final price?",
+        "choices": [
+          "Rs. 700",
+          "Rs. 720",
+          "Rs. 750",
+          "Rs. 800"
+        ],
+        "key": "f79c166bed377b77fd8a7b12a4a412535c9f6c7513707993fe569bdeb3799786",
+        "sourceNumber": 26,
+        "correctIndex": 1
+      },
+      {
+        "question": "What single discount has the same effect as successive discounts of 10% and 20%?",
+        "choices": [
+          "26%",
+          "28%",
+          "30%",
+          "32%"
+        ],
+        "key": "ae508bff0b131b7425eb823d98bfd21ea5d26d2770429d820efb92b0d2a9003c",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item costing Rs. 800 is marked 25% above cost. What is its marked price?",
+        "choices": [
+          "Rs. 900",
+          "Rs. 1,000",
+          "Rs. 1,025",
+          "Rs. 1,200"
+        ],
+        "key": "16b15186e9910ed196c7b3714727832568753a2f71397f84fd3b6a994d46e325",
+        "sourceNumber": 28,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item costs Rs. 1,200, is marked at Rs. 1,500, and sells after a 10% discount on the marked price. What is the profit percentage on cost?",
+        "choices": [
+          "10%",
+          "12.5%",
+          "15%",
+          "20%"
+        ],
+        "key": "c57c7ec76ea64d20e1ced354634ec25e520d302713550e9e373fd33397c143c8",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item costing Rs. 600 is sold for Rs. 540. What is the loss percentage on cost?",
+        "choices": [
+          "8%",
+          "10%",
+          "12%",
+          "15%"
+        ],
+        "key": "0ba7df37aef61743c1d857daeeb2f3d9729d7c26a009dafc2f634a686a688aec",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "A product marked at Rs. 2,400 sells for Rs. 2,040. What discount percentage was given?",
+        "choices": [
+          "12%",
+          "15%",
+          "18%",
+          "20%"
+        ],
+        "key": "9d0a0832ce914fd72c2991d9c75eaf52dfe5d1139b9b765c3d9397ef81167de1",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item marked at Rs. 800 is sold for Rs. 680. What is the ratio of the sale price to the marked price in simplest form?",
+        "choices": [
+          "17:20",
+          "4:5",
+          "5:6",
+          "6:7"
+        ],
+        "key": "89b8e6caf2b8623ae76a7b9e55df0cda63f1c70f2b2dcf4815bc780877d3eb6b",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "A merchant buys 20 identical units for Rs. 2,400. What is the cost per unit?",
+        "choices": [
+          "Rs. 100",
+          "Rs. 110",
+          "Rs. 120",
+          "Rs. 140"
+        ],
+        "key": "c7bec6d4d02218a52b74990c8ec5c17b49476e3ca47d50dd2bba12d5a97f21ee",
+        "sourceNumber": 33,
+        "correctIndex": 2
+      },
+      {
+        "question": "A shop buys a device for Rs. 1,600 and sells it for Rs. 1,840. What is the profit amount?",
+        "choices": [
+          "Rs. 200",
+          "Rs. 220",
+          "Rs. 240",
+          "Rs. 260"
+        ],
+        "key": "551612b3382d5e78ffc58055e90c9eeb65b6226844b8e4a55e99ade242542cc6",
+        "sourceNumber": 34,
+        "correctIndex": 2
+      },
+      {
+        "question": "An item costs Rs. 750. At what price must it be sold to earn a 16% profit?",
+        "choices": [
+          "Rs. 840",
+          "Rs. 860",
+          "Rs. 870",
+          "Rs. 900"
+        ],
+        "key": "5dbbb4900205dee026ae00edce7c8293134cd2ae0e1556e4f5fa5d2fd6d23b54",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "A seller gives a 5% discount on an item marked at Rs. 3,600. What amount does the customer pay?",
+        "choices": [
+          "Rs. 3,360",
+          "Rs. 3,400",
+          "Rs. 3,420",
+          "Rs. 3,500"
+        ],
+        "key": "4badb16ff71bfb3d8234998e1817b1f17412dedb8658a410ddf39f48ed21be91",
+        "sourceNumber": 36,
+        "correctIndex": 2
+      },
+      {
+        "question": "An item costs Rs. 500 and sells for Rs. 575. What is the profit percentage?",
+        "choices": [
+          "12%",
+          "15%",
+          "17.5%",
+          "20%"
+        ],
+        "key": "7b090142e840c8bca5a964e47214997a169babb7490b50f29c46de55f4cd0426",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "A price of Rs. 1,000 is increased by 20% and then reduced by 20%. What is the final price?",
+        "choices": [
+          "Rs. 960",
+          "Rs. 980",
+          "Rs. 1,000",
+          "Rs. 1,040"
+        ],
+        "key": "9a297dd73a7ea070f8ae0a7598bd006d5cb4f2c873fd76c08f878c70a86eb1ec",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "An item is sold for Rs. 1,080 at a 10% profit. What is its cost price?",
+        "choices": [
+          "Rs. 960",
+          "Rs. 980",
+          "Rs. 1,000",
+          "Rs. 1,020"
+        ],
+        "key": "526118d0ad8fd4665a252bd6c03292bf4af94cc10a2273f9d96eb3b18a64daad",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "An item marked at Rs. 1,250 is discounted by 8%. What is the final price?",
+        "choices": [
+          "Rs. 1,100",
+          "Rs. 1,150",
+          "Rs. 1,175",
+          "Rs. 1,200"
+        ],
+        "key": "d79e87751890e3b2d645c8b95100f7a87dc98f86e59d0ab9aa8802dd9fed0939",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "A trader sells an item at a 5% loss for Rs. 1,140. What was its cost price?",
+        "choices": [
+          "Rs. 1,180",
+          "Rs. 1,200",
+          "Rs. 1,220",
+          "Rs. 1,250"
+        ],
+        "key": "133c420b1d4ab6e53e77fd58452e553c84fbb71ccbad8e262713508e6ad61bd5",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "A marked price is Rs. 2,500 and the sale price is Rs. 2,000. What is the discount percentage?",
+        "choices": [
+          "15%",
+          "18%",
+          "20%",
+          "25%"
+        ],
+        "key": "fa7baf02565cbbb30de65606d36be3c93efb0b35552ddcd46d2e4bf7e9658b4a",
+        "sourceNumber": 42,
+        "correctIndex": 2
+      },
+      {
+        "question": "What simple interest is earned on Rs. 5,000 at 8% per year for 2 years?",
+        "choices": [
+          "Rs. 400",
+          "Rs. 800",
+          "Rs. 900",
+          "Rs. 1,000"
+        ],
+        "key": "a64d78aa0b2ccee5fc2d0d2683e5f30feb58981356a9d118207a98f98329eb22",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the total amount after Rs. 12,000 earns simple interest at 5% per year for 3 years?",
+        "choices": [
+          "Rs. 13,200",
+          "Rs. 13,500",
+          "Rs. 13,800",
+          "Rs. 14,000"
+        ],
+        "key": "3f1f0f69f530cfd88a4b95f1e6f8669b0532033497f7e99577d0392c11285322",
+        "sourceNumber": 44,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 6% simple interest per year, how much interest does Rs. 10,000 earn in 9 months?",
+        "choices": [
+          "Rs. 400",
+          "Rs. 450",
+          "Rs. 500",
+          "Rs. 600"
+        ],
+        "key": "6b24eaedc6cc74762783442b17820df33468b4fd35e8448e9f561018090e0ba3",
+        "sourceNumber": 45,
+        "correctIndex": 1
+      },
+      {
+        "question": "What principal earns Rs. 600 simple interest in 2 years at 5% per year?",
+        "choices": [
+          "Rs. 5,000",
+          "Rs. 6,000",
+          "Rs. 7,000",
+          "Rs. 8,000"
+        ],
+        "key": "f0f67af3ce5d8abe94a10ed6c925ad2de5ca929fbebc09168074e6db0c202f55",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "At what annual simple-interest rate does Rs. 8,000 earn Rs. 960 in 2 years?",
+        "choices": [
+          "5%",
+          "6%",
+          "7%",
+          "8%"
+        ],
+        "key": "99ecad4125b838a94289d48ad648c040730cf411acd0af1a1bc152c630458077",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "How long does Rs. 4,000 take to earn Rs. 800 simple interest at 10% per year?",
+        "choices": [
+          "1 year",
+          "1.5 years",
+          "2 years",
+          "2.5 years"
+        ],
+        "key": "d69d0855bca834d4aa8859f2b3fbce1c9a830d82a0470e6e23e6290e600b0a1f",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the total amount on Rs. 7,500 after 4 years at 4% simple interest per year?",
+        "choices": [
+          "Rs. 8,400",
+          "Rs. 8,600",
+          "Rs. 8,700",
+          "Rs. 9,000"
+        ],
+        "key": "eccc6d34952513f7917508788735d3d30a62dd10e5de7ec16fda7611c135c9ae",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "What simple interest is earned by Rs. 15,000 at 3% per year for 4 years?",
+        "choices": [
+          "Rs. 1,500",
+          "Rs. 1,800",
+          "Rs. 2,000",
+          "Rs. 2,400"
+        ],
+        "key": "5024b61d66be26cbe06910cd9406de7e795cf09ab5fed3859c18fa680321081b",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "A principal of Rs. 9,000 earns Rs. 1,350 simple interest in 3 years. What is the annual rate?",
+        "choices": [
+          "4%",
+          "5%",
+          "6%",
+          "7.5%"
+        ],
+        "key": "03a38c97801d23278e94d03c3648864847cc6ef781726d8ccf9a80e94a779676",
+        "sourceNumber": 51,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 8% simple interest per year, how long does Rs. 2,500 take to earn Rs. 400?",
+        "choices": [
+          "1 year",
+          "1.5 years",
+          "2 years",
+          "2.5 years"
+        ],
+        "key": "e4c30bd789212a3d9fdda9eed4b12bfe6663c344ddac41a65216d2fdf8a6651b",
+        "sourceNumber": 52,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the simple interest on Rs. 20,000 at 7.5% per year for 6 months?",
+        "choices": [
+          "Rs. 500",
+          "Rs. 700",
+          "Rs. 750",
+          "Rs. 1,500"
+        ],
+        "key": "13bb6b9a99eb08b0c8b17347722c87245dd90a4d52f1cb78af6d20e237739103",
+        "sourceNumber": 53,
+        "correctIndex": 2
+      },
+      {
+        "question": "A deposit of Rs. 6,000 grows to Rs. 6,900 under simple interest in 3 years. What is the annual rate?",
+        "choices": [
+          "4%",
+          "5%",
+          "6%",
+          "7.5%"
+        ],
+        "key": "e484324aaa8b7f830b4863d741965ee95607da495c547dc8420617e58d039604",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the simple-interest amount on Rs. 3,200 at 5% per year for 18 months?",
+        "choices": [
+          "Rs. 3,360",
+          "Rs. 3,400",
+          "Rs. 3,440",
+          "Rs. 3,520"
+        ],
+        "key": "7a5cf8feaea1a6c79e483cf7e6d095ede66d7747cbe30e964b9d2b33b6f61964",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "How much simple interest does Rs. 25,000 earn at 4% per year for 5 years?",
+        "choices": [
+          "Rs. 4,000",
+          "Rs. 5,000",
+          "Rs. 6,000",
+          "Rs. 7,000"
+        ],
+        "key": "86495488a9fca711c6f49cfb089ce89d9ebcc4fad39a61f83ce1d826190d2668",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "A principal of Rs. 10,000 earns Rs. 1,500 simple interest at 5% per year. How long was it invested?",
+        "choices": [
+          "2 years",
+          "2.5 years",
+          "3 years",
+          "4 years"
+        ],
+        "key": "b4b22f7262c3313c984ecc6aa2d1f25772cdf3fc482620881e11b63e04bd1e62",
+        "sourceNumber": 57,
+        "correctIndex": 2
+      },
+      {
+        "question": "What principal earns Rs. 1,200 simple interest in 4 years at 6% per year?",
+        "choices": [
+          "Rs. 4,000",
+          "Rs. 5,000",
+          "Rs. 6,000",
+          "Rs. 8,000"
+        ],
+        "key": "de99461c6fd31e693e715c970211bdd84385791e57c706b46bc23e36abb706a9",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 9% simple interest per year, what interest does Rs. 4,000 earn in 3 months?",
+        "choices": [
+          "Rs. 60",
+          "Rs. 75",
+          "Rs. 90",
+          "Rs. 120"
+        ],
+        "key": "a0b722e8f3332c70b643235634affbef2aa8629a3f918dcfb201d1d5c5a397ca",
+        "sourceNumber": 59,
+        "correctIndex": 2
+      },
+      {
+        "question": "What total amount results when Rs. 18,000 earns simple interest at 2.5% per year for 2 years?",
+        "choices": [
+          "Rs. 18,900",
+          "Rs. 19,000",
+          "Rs. 19,800",
+          "Rs. 20,000"
+        ],
+        "key": "c2482c99c0eedaad6ceaef64c8544b9140e8d525d391b1c9e0db537bd9ae1860",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sum of Rs. 5,000 earns Rs. 1,000 simple interest in 4 years. What is the annual interest rate?",
+        "choices": [
+          "4%",
+          "5%",
+          "6%",
+          "8%"
+        ],
+        "key": "20feb5183209c97471533c7f3cf30766f3a70fa3a0059e89414dec1f3d57a8f1",
+        "sourceNumber": 61,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 6% simple interest per year, how much interest does Rs. 30,000 earn over 15 months?",
+        "choices": [
+          "Rs. 2,000",
+          "Rs. 2,250",
+          "Rs. 2,500",
+          "Rs. 2,700"
+        ],
+        "key": "1139d2e39f50ef08a64e59afc219db5b600a791e45074b6dcc356965f7f0f95f",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the amount after one year when Rs. 10,000 is compounded annually at 10%?",
+        "choices": [
+          "Rs. 10,500",
+          "Rs. 11,000",
+          "Rs. 11,100",
+          "Rs. 12,000"
+        ],
+        "key": "ec1e35e8e925689aa8f37f638e3ba44d9d891ba71d97534a0786c1fcd34ba1b5",
+        "sourceNumber": 63,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the amount after 2 years when Rs. 10,000 is compounded annually at 10%?",
+        "choices": [
+          "Rs. 12,000",
+          "Rs. 12,100",
+          "Rs. 12,200",
+          "Rs. 12,500"
+        ],
+        "key": "028a93e6dd4a43335bb23521c06e151e8067bccc7e247ec3158dada963775a43",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "What compound interest is earned on Rs. 5,000 at 20% per year, compounded annually for 2 years?",
+        "choices": [
+          "Rs. 2,000",
+          "Rs. 2,100",
+          "Rs. 2,200",
+          "Rs. 2,400"
+        ],
+        "key": "4e877a8aa86180e9191785efebf073138e471d79b6ca5fdb0cd6c0074b2af3b8",
+        "sourceNumber": 65,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the amount on Rs. 8,000 after 2 years at 5% per year, compounded annually?",
+        "choices": [
+          "Rs. 8,800",
+          "Rs. 8,820",
+          "Rs. 8,840",
+          "Rs. 9,000"
+        ],
+        "key": "9b03a93bb5d3345b63349c332ca702ca7787958bdd9a4d905fa51cba39178855",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "What compound interest is earned on Rs. 4,000 at 10% per year, compounded annually for 3 years?",
+        "choices": [
+          "Rs. 1,200",
+          "Rs. 1,240",
+          "Rs. 1,324",
+          "Rs. 1,464"
+        ],
+        "key": "474b81e5c613ac778f3e5ee614a8f6fc25c159451b717584d1e08428b048a2b4",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "Rs. 20,000 is compounded annually at 5% for 2 years. What is the compound interest?",
+        "choices": [
+          "Rs. 2,000",
+          "Rs. 2,050",
+          "Rs. 2,100",
+          "Rs. 2,500"
+        ],
+        "key": "b7af3d1d347fca65a0daaf4df38b9a7537f1b8d2e806c3342b95cb9717296c4a",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sum of Rs. 1,000 is compounded annually at 10% for 3 years. What is the final amount?",
+        "choices": [
+          "Rs. 1,300",
+          "Rs. 1,331",
+          "Rs. 1,350",
+          "Rs. 1,360"
+        ],
+        "key": "a748627ed95dc9c61a203f88c0b0fd6463ea33642ffae23131a1a7c0ff2c65e9",
+        "sourceNumber": 69,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the amount on Rs. 16,000 after 2 years at 25% per year, compounded annually?",
+        "choices": [
+          "Rs. 24,000",
+          "Rs. 25,000",
+          "Rs. 25,600",
+          "Rs. 26,000"
+        ],
+        "key": "5c3cae556eed7c97f92cc097714beac587faed6a431413762aaea3679b99fb25",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much compound interest does Rs. 2,500 earn at 10% per year for 2 years, compounded annually?",
+        "choices": [
+          "Rs. 500",
+          "Rs. 525",
+          "Rs. 550",
+          "Rs. 600"
+        ],
+        "key": "b3b2c53f1e48e241e327752dbe1a920f2557ea93bcc1502c794028939828bcb3",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "A balance of Rs. 12,000 is compounded annually at 5% for 3 years. What is the amount, rounded to the nearest rupee?",
+        "choices": [
+          "Rs. 13,800",
+          "Rs. 13,891",
+          "Rs. 13,900",
+          "Rs. 14,000"
+        ],
+        "key": "02516f732c35481fba4c736b93945ae8b6ff7b1697726ba19552533efaab64b6",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "A principal of Rs. 10,000 is compounded annually at 8% for 2 years. How much greater is the compound interest than simple interest?",
+        "choices": [
+          "Rs. 48",
+          "Rs. 64",
+          "Rs. 80",
+          "Rs. 128"
+        ],
+        "key": "27dd61d372d34ba19d683803f34d6d7a020b046cf4970f785c536450a1a7a75d",
+        "sourceNumber": 73,
+        "correctIndex": 1
+      },
+      {
+        "question": "Rs. 6,000 is compounded annually at 10% for 2 years. What is the final amount?",
+        "choices": [
+          "Rs. 7,200",
+          "Rs. 7,260",
+          "Rs. 7,320",
+          "Rs. 7,500"
+        ],
+        "key": "f1bb9ff1b6e3664ce149ad7c949ab3c3a8a26a9c7a77639c56e2ab32e737ab2f",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "What compound interest is earned on Rs. 8,000 at 10% per year for 2 years, compounded annually?",
+        "choices": [
+          "Rs. 1,600",
+          "Rs. 1,680",
+          "Rs. 1,760",
+          "Rs. 1,800"
+        ],
+        "key": "d5948d884894b04cac08d9171c4c9bd10d019b1316fdc910cbaf914319a9685b",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "An amount of Rs. 10,000 is compounded annually at 10% for 2 years. How much interest is earned during the second year alone?",
+        "choices": [
+          "Rs. 1,000",
+          "Rs. 1,100",
+          "Rs. 1,200",
+          "Rs. 2,100"
+        ],
+        "key": "851c9bebf77b8ef995d8561245af74d399e3686f2283d567cd5c820269445052",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the amount after 2 years on Rs. 5,000 at 10% per year, compounded semiannually?",
+        "choices": [
+          "Rs. 6,000",
+          "Rs. 6,050",
+          "Rs. 6,100",
+          "Rs. 6,200"
+        ],
+        "key": "f01bbcb6e9d8e0121b57edf0635df5ac1cb055c0fa7974e8ea4f384dc31180a5",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "A deposit of Rs. 10,000 earns 10% simple interest per year for 2 years. What is its final amount?",
+        "choices": [
+          "Rs. 11,000",
+          "Rs. 12,000",
+          "Rs. 12,100",
+          "Rs. 13,000"
+        ],
+        "key": "5bceb3a9bf52deff57fa37b73410a785baa0b72d84ebd660f4cf7cd0683a50c9",
+        "sourceNumber": 78,
+        "correctIndex": 1
+      },
+      {
+        "question": "A customer pays Rs. 24,000 in 12 equal monthly installments with no interest or fees. What is each installment?",
+        "choices": [
+          "Rs. 1,800",
+          "Rs. 2,000",
+          "Rs. 2,200",
+          "Rs. 2,400"
+        ],
+        "key": "7042fa202a1d3e206061aa8b80f7d634f3d7b89989ff0ee09f35427f7d60307c",
+        "sourceNumber": 79,
+        "correctIndex": 1
+      },
+      {
+        "question": "A payment plan requires a deposit of Rs. 5,000 followed by 6 monthly payments of Rs. 2,000, with no added charges. What is the total paid?",
+        "choices": [
+          "Rs. 12,000",
+          "Rs. 15,000",
+          "Rs. 17,000",
+          "Rs. 19,000"
+        ],
+        "key": "4a2923b12eb964e96c1925ea5ceb570dfc3445958c29654fa53ee1c6bcdbd3d4",
+        "sourceNumber": 80,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer owes Rs. 18,500 and pays Rs. 7,250. What balance remains, assuming no new charges?",
+        "choices": [
+          "Rs. 10,250",
+          "Rs. 11,250",
+          "Rs. 11,750",
+          "Rs. 12,250"
+        ],
+        "key": "2c6575101731117ef02694a49dcab8ef8af214a051675dce7922f89c871b8e98",
+        "sourceNumber": 81,
+        "correctIndex": 1
+      },
+      {
+        "question": "A transfer of Rs. 15,000 incurs a flat Rs. 50 fee. What total amount is debited?",
+        "choices": [
+          "Rs. 14,950",
+          "Rs. 15,000",
+          "Rs. 15,050",
+          "Rs. 15,500"
+        ],
+        "key": "4ea739a2f49ab683420c0da8700b8a5e20f23a71b62f661556fd0394c13f8367",
+        "sourceNumber": 82,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer has Rs. 20,000 and makes a Rs. 8,500 payment plus a Rs. 100 fee. What balance remains?",
+        "choices": [
+          "Rs. 11,300",
+          "Rs. 11,400",
+          "Rs. 11,500",
+          "Rs. 11,600"
+        ],
+        "key": "c93167385140e66f25c42cd1f7967d2e40880efc8e6bb6d2e0748ea734941654",
+        "sourceNumber": 83,
+        "correctIndex": 1
+      },
+      {
+        "question": "Four equal monthly payments total Rs. 14,400. What is the value of each payment?",
+        "choices": [
+          "Rs. 3,200",
+          "Rs. 3,400",
+          "Rs. 3,600",
+          "Rs. 3,800"
+        ],
+        "key": "aa4faca9c51f29c38e497ed341768a0d373f1b1e085f469016637c00bd67e468",
+        "sourceNumber": 84,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer repays Rs. 3,000 each month for 8 months. Assuming no extra charges, how much is repaid in total?",
+        "choices": [
+          "Rs. 21,000",
+          "Rs. 22,000",
+          "Rs. 24,000",
+          "Rs. 27,000"
+        ],
+        "key": "0c6b21e97124a2e25a0946d69c5e79af46d2a184c838049d7f728f18f761f0bb",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "A balance is Rs. 9,000. A payment of Rs. 2,500 is followed by a separate Rs. 300 fee. What is the resulting balance?",
+        "choices": [
+          "Rs. 6,200",
+          "Rs. 6,500",
+          "Rs. 6,800",
+          "Rs. 7,100"
+        ],
+        "key": "032a275b02eddd373c0f2c02f3e2d1d83dadee21966005900b81e8d0671ad80f",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A customer pays Rs. 4,000 each month for 5 months and then pays the remaining Rs. 2,500. What was the total paid?",
+        "choices": [
+          "Rs. 20,000",
+          "Rs. 21,500",
+          "Rs. 22,500",
+          "Rs. 24,000"
+        ],
+        "key": "3981679ab8750cc3d4166b339104b47f2ae4b55e49cdc655d1474dadf20015db",
+        "sourceNumber": 87,
+        "correctIndex": 2
+      },
+      {
+        "question": "A payment of Rs. 12,000 is divided equally between three accounts. How much goes into each account?",
+        "choices": [
+          "Rs. 3,000",
+          "Rs. 4,000",
+          "Rs. 4,500",
+          "Rs. 6,000"
+        ],
+        "key": "6c6be961855c7b44ae9f0e5add187a8854434aa438cba5ffa981f5981bcd5343",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "A customer pays Rs. 1,500 toward each of 10 monthly installments. If the original amount due was Rs. 16,000 and there are no other charges, what remains unpaid?",
+        "choices": [
+          "Rs. 500",
+          "Rs. 1,000",
+          "Rs. 1,500",
+          "Rs. 2,000"
+        ],
+        "key": "25544cef643ab2372a2f6ef8c2cf79785b4758b24cc002fb0022ecbd5112fca3",
+        "sourceNumber": 89,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bank transfer is subject to a 2% fee on the transferred amount. What fee applies to a transfer of Rs. 7,500?",
+        "choices": [
+          "Rs. 75",
+          "Rs. 125",
+          "Rs. 150",
+          "Rs. 200"
+        ],
+        "key": "a99080269c4fb8105cd8b7b66181afae383f1eb4db5f8435dcece0d6ab416345",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer deposits Rs. 3,500 and later withdraws Rs. 1,275. If the starting balance was zero and there are no fees, what is the balance?",
+        "choices": [
+          "Rs. 2,125",
+          "Rs. 2,225",
+          "Rs. 2,325",
+          "Rs. 2,775"
+        ],
+        "key": "47f7366308378935b76a64a63b344d9375b95dad387fdb0ba1e3db55ec7a77dd",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cash withdrawal of Rs. 12,000 is subject to a 1% fee. What total amount is deducted from the account?",
+        "choices": [
+          "Rs. 12,010",
+          "Rs. 12,100",
+          "Rs. 12,120",
+          "Rs. 13,200"
+        ],
+        "key": "b182ae14369d84d8868a276808da8426664e55411d1bfa96b659cc9e67c388cb",
+        "sourceNumber": 92,
+        "correctIndex": 2
+      },
+      {
+        "question": "A balance of Rs. 50,000 earns 4% simple interest for one year. A Rs. 300 service fee is then deducted. What is the resulting amount?",
+        "choices": [
+          "Rs. 51,300",
+          "Rs. 51,500",
+          "Rs. 51,700",
+          "Rs. 52,300"
+        ],
+        "key": "aa64d7bceddbc5d514bf3676c9df9459020a29491775c2e31884207c065f99d4",
+        "sourceNumber": 93,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer borrows Rs. 30,000 at 6% simple interest per year for 2 years. How much must be repaid at the end, ignoring fees?",
+        "choices": [
+          "Rs. 32,400",
+          "Rs. 33,000",
+          "Rs. 33,600",
+          "Rs. 36,000"
+        ],
+        "key": "dee11bfa84624c8249b0b3462a1a394f9f58ab0b5e112c49d14348dc1f85d8f8",
+        "sourceNumber": 94,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer withdraws Rs. 4,800 from a balance of Rs. 12,000. What percentage of the original balance was withdrawn?",
+        "choices": [
+          "30%",
+          "35%",
+          "40%",
+          "45%"
+        ],
+        "key": "190438318be85e7691a09c658ffc2de38bed89ea1583471436c2b98c3bfe664f",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "A customer pays 30% of a Rs. 25,000 bill immediately. How much remains due?",
+        "choices": [
+          "Rs. 7,500",
+          "Rs. 15,000",
+          "Rs. 17,500",
+          "Rs. 20,000"
+        ],
+        "key": "9db40773025a369458771ea85f2548109867481c4a95f9a43348bab5aedc5577",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "An amount of Rs. 40,000 is shared between two accounts in the ratio 3:7. How much goes to the account with the larger share?",
+        "choices": [
+          "Rs. 12,000",
+          "Rs. 24,000",
+          "Rs. 28,000",
+          "Rs. 30,000"
+        ],
+        "key": "e384e332a14f0d304dbc835d080202b6ef0fc16ee898ae0211fd08cb04dc5693",
+        "sourceNumber": 97,
+        "correctIndex": 2
+      },
+      {
+        "question": "A Rs. 10,000 transfer incurs a 1.5% fee. What total amount is charged if the fee is added to the transfer?",
+        "choices": [
+          "Rs. 10,015",
+          "Rs. 10,150",
+          "Rs. 10,500",
+          "Rs. 11,500"
+        ],
+        "key": "bb5a13da0ba690e8a69a7e80fe48cfbf7ebfd781e5c12a69d1e0e4f5704b0178",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "A balance of Rs. 8,000 is reduced by a 12.5% withdrawal. What amount remains?",
+        "choices": [
+          "Rs. 6,500",
+          "Rs. 7,000",
+          "Rs. 7,125",
+          "Rs. 7,500"
+        ],
+        "key": "cb8cb6c0d3158010bdfca36f41ee308bfc7d4e2392cda7e3a48c5fc94ebd5472",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      },
+      {
+        "question": "A customer makes three payments of Rs. 2,750 each toward a Rs. 10,000 amount due. How much remains?",
+        "choices": [
+          "Rs. 1,250",
+          "Rs. 1,500",
+          "Rs. 1,750",
+          "Rs. 2,250"
+        ],
+        "key": "8142025145ae098370f4090e082647f602715d9c0060fd323db39588373475a7",
+        "sourceNumber": 100,
+        "correctIndex": 2
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "626ce2efe53b8d470bf40f5d354659c08435187bf4c92037ee87c35cd215276a",
+      "sourceQuestionNumbers": [
+        27,
+        50,
+        11,
+        80,
+        97,
+        19,
+        35,
+        84,
+        41,
+        76,
+        71,
+        45,
+        92,
+        30,
+        2,
+        61,
+        3,
+        86,
+        31,
+        58,
+        26,
+        70,
+        10,
+        44,
+        88,
+        62,
+        96,
+        20,
+        22,
+        57,
+        95,
+        25,
+        64,
+        8,
+        48,
+        47,
+        87,
+        63,
+        28,
+        17,
+        14,
+        89,
+        46,
+        74,
+        21,
+        53,
+        13,
+        72,
+        23,
+        82,
+        39,
+        60,
+        12,
+        73,
+        81,
+        55,
+        4,
+        94,
+        38,
+        79,
+        33,
+        42,
+        90,
+        1,
+        68,
+        18,
+        40,
+        67,
+        52,
+        98,
+        15,
+        93,
+        66,
+        32,
+        51,
+        56,
+        65,
+        36,
+        16,
+        83,
+        7,
+        59,
+        78,
+        91,
+        37,
+        49,
+        99,
+        69,
+        6,
+        34,
+        100,
+        43,
+        24,
+        9,
+        77,
+        54,
+        5,
+        29,
+        85,
+        75
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
