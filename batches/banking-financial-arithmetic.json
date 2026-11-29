@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "banking-financial-arithmetic",
   "createdAt": "2026-11-29T06:51:14.346544+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "banking-financial-arithmetic",
     "title": "100 Banking Test Financial Arithmetic MCQs with Explanations",
@@ -2547,5 +2547,82 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "banking-financial-arithmetic",
+    "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+    "sourceTitle": "100 Banking Test Financial Arithmetic MCQs with Explanations",
+    "sourceContentHash": "7bd56d7ca21e4751d8a60ed2f931340c219def3b28f428d74f85c1532c686a05",
+    "productionDeployment": {
+      "id": 8141488146,
+      "sha": "01ac544d7332143bed1e602cdf8944841b0c390c",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-11-29T06:51:14.109018+00:00",
+      "url": "https://mcqs-base-r8324o2f2-as-projects-10921176.vercel.app",
+      "publisherRunId": 46234944627
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          27,
+          50,
+          11
+        ],
+        "count": 3,
+        "durationSeconds": 86,
+        "sha256": "73e0634454b6ceaeaa74a32d628ae1517a1454a6c052d72afb46e70937f2b544"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          80,
+          97
+        ],
+        "count": 2,
+        "durationSeconds": 71,
+        "sha256": "f9777c59182442fd94608ee477f1e291280e1e94047e9a2142597936fc5db1ba"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          19,
+          35
+        ],
+        "count": 2,
+        "durationSeconds": 62,
+        "sha256": "36ce20db7730a23b93ee1bba257312af563b66a3e175fbc3f2b3cb81e30473bc"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          84,
+          41
+        ],
+        "count": 2,
+        "durationSeconds": 70,
+        "sha256": "b62fd9f533c5728028bf8730e69072b2d7b0408c87641cdccd47da3cd6558587"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          76,
+          71
+        ],
+        "count": 2,
+        "durationSeconds": 70,
+        "sha256": "0d9f67148fe537e683e18d302efe16e5e5e99f6adacbfa44e1939e40073fa70f"
+      }
+    ]
+  }
 }
