@@ -2081,6 +2081,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        84,
+        41
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "b62fd9f533c5728028bf8730e69072b2d7b0408c87641cdccd47da3cd6558587",
+      "manifest": {
+        "title": "100 Banking Test Financial Arithmetic MCQs with Explanations",
+        "sourceTitle": "100 Banking Test Financial Arithmetic MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-11-29T06:51:14.109018+00:00",
+        "sourceContentHash": "7bd56d7ca21e4751d8a60ed2f931340c219def3b28f428d74f85c1532c686a05",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8141488146,
+          "sha": "01ac544d7332143bed1e602cdf8944841b0c390c",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-11-29T06:51:14.109018+00:00",
+          "url": "https://mcqs-base-r8324o2f2-as-projects-10921176.vercel.app",
+          "publisherRunId": 46234944627
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Four equal monthly payments total Rs. 14,400. What is the value of each payment?",
+            "choices": [
+              "Rs. 3,200",
+              "Rs. 3,400",
+              "Rs. 3,600",
+              "Rs. 3,800"
+            ],
+            "correctIndex": 2,
+            "key": "aa4faca9c51f29c38e497ed341768a0d373f1b1e085f469016637c00bd67e468",
+            "sourceNumber": 84
+          },
+          {
+            "question": "A trader sells an item at a 5% loss for Rs. 1,140. What was its cost price?",
+            "choices": [
+              "Rs. 1,180",
+              "Rs. 1,200",
+              "Rs. 1,220",
+              "Rs. 1,250"
+            ],
+            "correctIndex": 1,
+            "key": "133c420b1d4ab6e53e77fd58452e553c84fbb71ccbad8e262713508e6ad61bd5",
+            "sourceNumber": 41
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 33,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            84,
+            41
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/banking-financial-arithmetic-part-04-b62fd9f533c57280.mp4",
+        "videoSha256": "b62fd9f533c5728028bf8730e69072b2d7b0408c87641cdccd47da3cd6558587",
+        "assetId": 807423828
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
