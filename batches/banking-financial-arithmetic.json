@@ -1624,7 +1624,131 @@
       "studioMedia": {
         "id": "12ae1552-f78c-4c79-b525-b403a14728d0",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/MSqOyWFf6V.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 1/5 | Q27, 50, 11 | 100 Banking Test Financial Arithmetic MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 27, 50, 11\n100 Banking Test Financial Arithmetic MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [
+                {
+                  "id": "12ae1552-f78c-4c79-b525-b403a14728d0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/MSqOyWFf6V.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 27, 50, 11\n100 Banking Test Financial Arithmetic MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "12ae1552-f78c-4c79-b525-b403a14728d0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/MSqOyWFf6V.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 1/5 | Q27, 50, 11 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 27, 50, 11\n100 Banking Test Financial Arithmetic MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "12ae1552-f78c-4c79-b525-b403a14728d0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/MSqOyWFf6V.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 1/5 | Q27, 50, 11 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 27, 50, 11\n100 Banking Test Financial Arithmetic MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "12ae1552-f78c-4c79-b525-b403a14728d0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/MSqOyWFf6V.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-11-29T12:12:00+05:00"
     },
     {
       "part": 2,
@@ -1864,7 +1988,131 @@
       "studioMedia": {
         "id": "27590c86-7088-495b-9cd5-57b6197d487c",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/nE8GMoYuek.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 2/5 | Q80, 97 | 100 Banking Test Financial Arithmetic MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 80, 97\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [
+                {
+                  "id": "27590c86-7088-495b-9cd5-57b6197d487c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/nE8GMoYuek.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 80, 97\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "27590c86-7088-495b-9cd5-57b6197d487c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/nE8GMoYuek.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 2/5 | Q80, 97 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 80, 97\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "27590c86-7088-495b-9cd5-57b6197d487c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/nE8GMoYuek.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 2/5 | Q80, 97 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 80, 97\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "27590c86-7088-495b-9cd5-57b6197d487c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/nE8GMoYuek.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-11-29T14:39:00+05:00"
     },
     {
       "part": 3,
@@ -2104,7 +2352,131 @@
       "studioMedia": {
         "id": "224d6fba-7028-48a6-b3bb-5e34b9d9e5b6",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ul9nuhBSAm.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 3/5 | Q19, 35 | 100 Banking Test Financial Arithmetic MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 19, 35\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [
+                {
+                  "id": "224d6fba-7028-48a6-b3bb-5e34b9d9e5b6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ul9nuhBSAm.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 19, 35\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "224d6fba-7028-48a6-b3bb-5e34b9d9e5b6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ul9nuhBSAm.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 3/5 | Q19, 35 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 19, 35\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "224d6fba-7028-48a6-b3bb-5e34b9d9e5b6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ul9nuhBSAm.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 3/5 | Q19, 35 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 19, 35\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "224d6fba-7028-48a6-b3bb-5e34b9d9e5b6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ul9nuhBSAm.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-11-29T17:06:00+05:00"
     },
     {
       "part": 4,
@@ -2344,7 +2716,131 @@
       "studioMedia": {
         "id": "45bf6839-bb77-4cdc-81c8-c8fe14d3247d",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rq6YsHZuDv.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [
+                {
+                  "id": "45bf6839-bb77-4cdc-81c8-c8fe14d3247d",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rq6YsHZuDv.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "45bf6839-bb77-4cdc-81c8-c8fe14d3247d",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rq6YsHZuDv.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "45bf6839-bb77-4cdc-81c8-c8fe14d3247d",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rq6YsHZuDv.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 4/5 | Q84, 41 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 84, 41\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "45bf6839-bb77-4cdc-81c8-c8fe14d3247d",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rq6YsHZuDv.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-11-29T19:33:00+05:00"
     },
     {
       "part": 5,
@@ -2584,7 +3080,131 @@
       "studioMedia": {
         "id": "d3d8d9fe-fd56-46e1-8600-c3bb948d9cd4",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mhjzA1fo6V.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [
+                {
+                  "id": "d3d8d9fe-fd56-46e1-8600-c3bb948d9cd4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mhjzA1fo6V.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/banking-financial-arithmetic",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "d3d8d9fe-fd56-46e1-8600-c3bb948d9cd4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mhjzA1fo6V.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "d3d8d9fe-fd56-46e1-8600-c3bb948d9cd4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mhjzA1fo6V.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 5/5 | Q76, 71 | 100 Banking Test Financial Arithmetic MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 76, 71\n100 Banking Test Financial Arithmetic MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/banking-financial-arithmetic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "d3d8d9fe-fd56-46e1-8600-c3bb948d9cd4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mhjzA1fo6V.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-11-29T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2664,5 +3284,12 @@
         "sha256": "0d9f67148fe537e683e18d302efe16e5e5e99f6adacbfa44e1939e40073fa70f"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-11-29T12:12:00+05:00",
+    "2026-11-29T14:39:00+05:00",
+    "2026-11-29T17:06:00+05:00",
+    "2026-11-29T19:33:00+05:00",
+    "2026-11-29T22:00:00+05:00"
+  ]
 }
