@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "banking-financial-arithmetic": {
+    title: "100 Banking Test Financial Arithmetic MCQs with Explanations",
+    excerpt:
+      "Practise percentages, ratios, profit and discount calculations, interest, and basic payment arithmetic with 100 original multiple-choice questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-11-29",
+    readTime: "29 min",
+    content: null,
+    body: readImportedBlogBody("banking-financial-arithmetic")
+  },
   "nts-ordering-scheduling-reasoning": {
     title: "100 Ordering and Scheduling Reasoning MCQs for NTS-Style Aptitude Practice",
     excerpt:
