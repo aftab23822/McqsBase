@@ -1379,7 +1379,13 @@
       "createdAt": "2026-11-29T06:51:14.346544+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-11-29T12:12:00+05:00",
+        "2026-11-29T14:39:00+05:00",
+        "2026-11-29T17:06:00+05:00",
+        "2026-11-29T19:33:00+05:00",
+        "2026-11-29T22:00:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
