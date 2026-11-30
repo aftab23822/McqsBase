@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nat-ics-networking-cybersecurity",
+  "createdAt": "2026-11-30T07:35:16.138206+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ics-networking-cybersecurity",
+    "title": "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8159750705,
+      "sha": "0888cf97a6cda4194687466f0c01f94b8ee3b844",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-11-30T07:35:15.800811+00:00",
+      "url": "https://mcqs-base-d632zcolf-as-projects-10921176.vercel.app",
+      "publisherRunId": 46374043060
+    },
+    "fetchedAt": "2026-11-30T07:35:15.800811+00:00",
+    "contentHash": "ea71dccb73cf6f18695656c6c8b3129f783a6faa66c4ce44642aa35a330541b4",
+    "questions": [
+      {
+        "question": "A network connecting computers within one school building is most commonly classified as which type?",
+        "choices": [
+          "LAN",
+          "WAN",
+          "MAN",
+          "PAN"
+        ],
+        "key": "0f797930e3db1392b0ecb730c00adb9c51d66aff66e74affbe0a84b5f2aaa1da",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "A company connects its offices in several countries through a shared network. Which network category best describes the geographic scope?",
+        "choices": [
+          "PAN",
+          "LAN",
+          "WAN",
+          "CAN"
+        ],
+        "key": "a812b3230ca8397bce6abc91252f156d38d0db25e603e45cfc4f2ebd44af46c6",
+        "sourceNumber": 2,
+        "correctIndex": 2
+      },
+      {
+        "question": "In which topology do devices connect to a central switch, so a single failed cable usually affects only its attached device?",
+        "choices": [
+          "Ring",
+          "Star",
+          "Bus",
+          "Line"
+        ],
+        "key": "f65fa147fa29b082b3cf4743ec562ba2f45ad100a6450092f575c5fed7142582",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a traditional bus network, what is the main purpose of terminators at the cable ends?",
+        "choices": [
+          "To assign IP addresses automatically",
+          "To prevent signal reflections from the cable ends",
+          "To encrypt every transmitted frame",
+          "To route packets between networks"
+        ],
+        "key": "9aa490314df9f6fa674353193d1e43f6c4ae719d6da7735fb3e9f4452b36de84",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which device primarily forwards traffic between different IP networks?",
+        "choices": [
+          "Repeater",
+          "Router",
+          "Hub",
+          "Network interface card"
+        ],
+        "key": "97534a4a53a800d54bdf76811413623fed173e12df6555452f797462c3ae174f",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "A typical Ethernet switch learns which devices are reachable through its ports by examining which address?",
+        "choices": [
+          "MAC address",
+          "URL",
+          "Port number",
+          "Domain name"
+        ],
+        "key": "b042662d5a67ccab1bff838e3ddf57e250ac36cdb8cd51b401428374eee5d588",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a basic Ethernet hub do when it receives a signal on one port?",
+        "choices": [
+          "Sends it to the port selected by an IP route",
+          "Repeats it out the other ports",
+          "Encrypts it before forwarding",
+          "Resolves its destination domain name"
+        ],
+        "key": "7540ea33e25fa64fc800fbafcc7e82930405470067ba31b4d03bd3d1089daf85",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the traditional function of a modem in a communication link?",
+        "choices": [
+          "To convert signals between forms suitable for a transmission medium",
+          "To assign unique MAC addresses to computers",
+          "To filter all unwanted application content",
+          "To store a website's domain records"
+        ],
+        "key": "007d3f4a98adde997cf00b243dce47bb2905132e81b7a2a786f1017d9da461cd",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which component provides a computer with a physical or wireless interface for joining a network?",
+        "choices": [
+          "Network interface card",
+          "Power supply unit",
+          "CPU cache",
+          "Optical drive"
+        ],
+        "key": "5503728c1b7c0abcc5b36bc6d882d7ca86be2a3c97c5e5b5e232e5db930ce3f8",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "In networking, bandwidth most directly describes what?",
+        "choices": [
+          "The maximum data-carrying capacity of a link",
+          "The physical length of a network cable",
+          "The number of passwords stored on a server",
+          "The number of routers in a network"
+        ],
+        "key": "7e6656bcb0d064622daa65d37f9007f826af651acbf755ef754e164119ebc176",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which OSI layer is chiefly responsible for logical addressing and routing packets between networks?",
+        "choices": [
+          "Physical",
+          "Network",
+          "Presentation",
+          "Session"
+        ],
+        "key": "c88294f1da20a94ec2b24dc97959874fb3a2439fda2cf82d2e6348c323e948d5",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the OSI model, which layer is most closely associated with reliable end-to-end delivery and transport protocols?",
+        "choices": [
+          "Transport",
+          "Data Link",
+          "Physical",
+          "Application"
+        ],
+        "key": "0aea0365a0380d67e33269b5c6739f74e50755d6afebaf9b3ad2f3986a783c42",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "Ethernet frame delivery within a local network is primarily associated with which OSI layer?",
+        "choices": [
+          "Data Link",
+          "Session",
+          "Application",
+          "Transport"
+        ],
+        "key": "74c6eec70649072c58f0bc195e54f9a72ae3e26a331951743c364c16ff6d39ea",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which OSI layer is responsible for transmitting raw bits over a physical medium?",
+        "choices": [
+          "Physical",
+          "Network",
+          "Transport",
+          "Presentation"
+        ],
+        "key": "cb5ccc6242a6f4ba351c247cc456cac95f717c50673fc3e0fa1ca873ca629913",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the TCP/IP model, HTTP is generally treated as a protocol at which layer?",
+        "choices": [
+          "Application",
+          "Internet",
+          "Link",
+          "Transport"
+        ],
+        "key": "f9e85de62460a6d0ed1e7d877540b3a65d3c95be3338e735144c491b370026ef",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protocol is connection-oriented and can retransmit lost data to provide reliable delivery?",
+        "choices": [
+          "TCP",
+          "UDP",
+          "ARP",
+          "ICMP"
+        ],
+        "key": "2e4bb6581f3ca606f217c6e7aa639f3c4d75e5effa35deb97ad38a9c6f6d0027",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "A real-time application prefers low overhead and can tolerate some lost packets. Which transport protocol is often suitable?",
+        "choices": [
+          "UDP",
+          "TCP",
+          "ARP",
+          "DNS"
+        ],
+        "key": "0a81fd69ba3dfee973b6a62c9a871720968fe19a7755158ae8bb4001033c7c49",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protocol translates a human-readable domain name into an IP address?",
+        "choices": [
+          "DNS",
+          "DHCP",
+          "SMTP",
+          "SSH"
+        ],
+        "key": "8549e77691d7e5cb24a4e80efa27eae3e892bee6081b39e703f55f76c89b3627",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "A laptop joins a network and receives an IP address automatically. Which protocol commonly provides that configuration?",
+        "choices": [
+          "DHCP",
+          "HTTP",
+          "FTP",
+          "ICMP"
+        ],
+        "key": "d1fe44c3143f61958aca719914dfea32bed586b3e63f730ea6a5e42722299830",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "On a local IPv4 network, which protocol is commonly used to discover the MAC address associated with a known IPv4 address?",
+        "choices": [
+          "ARP",
+          "DNS",
+          "SMTP",
+          "TLS"
+        ],
+        "key": "e2fb758ed8cc422b7e693988d6577793a28849b72770daac7de00a5fe1d38a9f",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protocol is commonly used by the ping utility to test reachability and report network errors?",
+        "choices": [
+          "ICMP",
+          "SMTP",
+          "POP3",
+          "SFTP"
+        ],
+        "key": "215dfbcb77acfb096a53cfb4f13a10afe2dca665908ac2a6d888671b8cccb4ed",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protocol is primarily used to transfer web pages between a browser and a web server?",
+        "choices": [
+          "HTTP",
+          "DHCP",
+          "ARP",
+          "SNMP"
+        ],
+        "key": "2445dfe84fe09cc8df7e1fa8fbf16315490639a7aa1eb3dfc74c0adc32025853",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does HTTPS add to ordinary HTTP communication?",
+        "choices": [
+          "Protection of the connection using TLS",
+          "Automatic assignment of a private IP address",
+          "A replacement for domain names",
+          "A guarantee that a website's content is truthful"
+        ],
+        "key": "9aa6983817b668f557f9bce884e61cba9282bad7f32d7b36fac09c24b156b775",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protocol is commonly used to send email from a mail client or between mail servers?",
+        "choices": [
+          "SMTP",
+          "IMAP",
+          "ARP",
+          "DHCP"
+        ],
+        "key": "42646518e62a8e9e455eb00ceee47d372ebe73f7516df62689ae010e2ebc88d3",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which email protocol is designed to let a client access and synchronize messages stored on a mail server?",
+        "choices": [
+          "IMAP",
+          "SMTP",
+          "ICMP",
+          "TFTP"
+        ],
+        "key": "0494caeb6721ba4016a6ac4c27c7ea54ba123865ffd0831b95f4c89cf87bfd64",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protocol is commonly used for secure remote command-line access to a server?",
+        "choices": [
+          "SSH",
+          "Telnet",
+          "HTTP",
+          "POP3"
+        ],
+        "key": "76f4dc3e43874e1232e092d0eed1b56c5b2a1254bcd4b76b70d92392dabb6264",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main security weakness of sending login credentials using plain-text Telnet?",
+        "choices": [
+          "They may be read if the traffic is intercepted",
+          "They are automatically converted into public IP addresses",
+          "They cannot be sent across a LAN",
+          "They expire as soon as the session starts"
+        ],
+        "key": "0a44e164dc938d62599e0a9d85937eb342dc28b8c4113abfae7241e3e937dc0f",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes a MAC address in an Ethernet network?",
+        "choices": [
+          "A link-layer address used for local frame delivery",
+          "A domain name used by browsers",
+          "A transport-layer port number",
+          "An encryption key that changes for every website"
+        ],
+        "key": "d04ea30e13aa3e550e93f278ecb902a82794ae4175c149498509d5dc43afcc2b",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many bits are in an IPv4 address?",
+        "choices": [
+          "32",
+          "48",
+          "64",
+          "128"
+        ],
+        "key": "c77df5e5a74930b5435033bfb785329d982a0c686ea9dd9cda9b13ad4f3e9404",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many bits are in an IPv6 address?",
+        "choices": [
+          "32",
+          "64",
+          "96",
+          "128"
+        ],
+        "key": "4e483cd50af0fa166f40edcd0ab696622db2e8c62d30455ad01263fbfdbb3eec",
+        "sourceNumber": 30,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which address is within the IPv4 private range 192.168.0.0/16?",
+        "choices": [
+          "192.168.25.4",
+          "192.169.25.4",
+          "193.168.25.4",
+          "172.168.25.4"
+        ],
+        "key": "fa404cab97c22a4e101062f4c723895fd33905cd01845f34328118fae201eb8e",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which IPv4 address is the loopback address commonly used by a computer to refer to itself?",
+        "choices": [
+          "127.0.0.1",
+          "0.0.0.0",
+          "255.255.255.255",
+          "192.0.2.1"
+        ],
+        "key": "b398652bd71b6d1a94221477c12ff8101109bf73adc80d58de012b706b15ca7a",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "In CIDR notation, what does the /24 in 192.168.1.0/24 indicate?",
+        "choices": [
+          "The first 24 bits are the network prefix",
+          "There are exactly 24 usable hosts",
+          "The address contains 24 octets",
+          "The address is a broadcast address"
+        ],
+        "key": "c3ef7c0920a201f33a31962a254303fdb7c1c93baca0ee33df9326836cae124d",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many usable host addresses are conventionally available in an ordinary IPv4 /24 subnet?",
+        "choices": [
+          "254",
+          "255",
+          "256",
+          "252"
+        ],
+        "key": "3d77f762b40cddac30c36019e0a16db63ee9650c11977d47e47caea4e86fe030",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "For the subnet 192.168.1.128/26, what is the network address?",
+        "choices": [
+          "192.168.1.0",
+          "192.168.1.64",
+          "192.168.1.128",
+          "192.168.1.192"
+        ],
+        "key": "6bf012b6d3df114c3498ff3a27a3912dc6c73c3fe6c4ed24af588ba2fb93a90a",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "For the subnet 192.168.1.128/26, what is the broadcast address?",
+        "choices": [
+          "192.168.1.129",
+          "192.168.1.190",
+          "192.168.1.191",
+          "192.168.1.192"
+        ],
+        "key": "7162423e381a6775720f05f63503ba05058711146461ed5f377221c4141db511",
+        "sourceNumber": 36,
+        "correctIndex": 2
+      },
+      {
+        "question": "For the subnet 192.168.1.128/26, which address is a usable host address?",
+        "choices": [
+          "192.168.1.128",
+          "192.168.1.129",
+          "192.168.1.191",
+          "192.168.1.192"
+        ],
+        "key": "0c785ed163eedd20b6c85254df771ff576855f82baab3300eee9ebc5fddcd153",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which subnet mask corresponds to the IPv4 prefix /24?",
+        "choices": [
+          "255.255.255.0",
+          "255.255.0.0",
+          "255.255.255.128",
+          "255.255.255.252"
+        ],
+        "key": "24f6f4cb28ddcc74a40d878064abd746e11dc347e461faa0c7df42e5c002f5d8",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "A subnet has the prefix /30. Under conventional IPv4 subnet rules, how many usable host addresses does it have?",
+        "choices": [
+          "2",
+          "4",
+          "6",
+          "30"
+        ],
+        "key": "5f6208293982b020df4efc195dc7cc8f609a7421a5122afe38b70455a2fff0a5",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which address is an IPv4 limited broadcast address?",
+        "choices": [
+          "255.255.255.255",
+          "127.0.0.1",
+          "224.0.0.1",
+          "169.254.1.1"
+        ],
+        "key": "9ef591b73519b1dd4649781fc937666502a4df810b92efe219fd734143be3952",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which IPv4 address block is reserved for link-local addressing when a host cannot obtain an address through its usual configuration?",
+        "choices": [
+          "169.254.0.0/16",
+          "10.0.0.0/8",
+          "127.0.0.0/8",
+          "224.0.0.0/4"
+        ],
+        "key": "d3b6c232c18e1273807b64e187fd1469bd9a3933eef269a268de9db9edcf39a9",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main purpose of a default gateway on a computer?",
+        "choices": [
+          "To forward traffic destined for other networks",
+          "To convert every domain name into a username",
+          "To assign a MAC address to each web page",
+          "To encrypt files stored on the computer"
+        ],
+        "key": "628ce5cbd479963533ab825b89753764210549bbdf0d7104e397c12404a8422d",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "A host sends a packet to another device in the same IP subnet. Which device does it generally need to reach directly at the link layer?",
+        "choices": [
+          "The destination device",
+          "The public DNS server",
+          "A remote web server",
+          "The default gateway in every case"
+        ],
+        "key": "ef76643767d9db137e76187c997a2f63986184dcc3f61c6b694c464b2ec865fc",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which IPv6 address type is intended for communication with the same node and is not sent onto a network link?",
+        "choices": [
+          "Loopback address",
+          "Global unicast address",
+          "Multicast address",
+          "Link-local address"
+        ],
+        "key": "6625c2fd27910b258d856068c3c68b8c7683c19a65040463b56ea3a859e8ceda",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature is a major reason IPv6 uses 128-bit addresses?",
+        "choices": [
+          "To provide a vastly larger address space",
+          "To eliminate the need for routers",
+          "To make every transmission encrypted by default",
+          "To replace all application protocols"
+        ],
+        "key": "96de6bcd07ba579f8b018f17a7ff1abde81cc14d384298d5063fd7fc60628087",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a firewall primarily do?",
+        "choices": [
+          "Applies rules to control network traffic",
+          "Resolves domain names into IP addresses",
+          "Creates a physical backup of every file",
+          "Increases a link's bandwidth by compression"
+        ],
+        "key": "3c3d057bcca7b23fb682ac89ddf16a49207b33126a44f84fd3c303f4d5cd435b",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the primary purpose of a VPN?",
+        "choices": [
+          "To create a protected tunnel across an untrusted network",
+          "To guarantee that a device has no malware",
+          "To replace every network interface",
+          "To make websites' claims automatically trustworthy"
+        ],
+        "key": "2f54a53ddc5b85bb11788877b9777bb62c704003b2fd5dd9bb73f2c649ce73d5",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which Wi-Fi security option is generally preferable to an open, unencrypted network when available?",
+        "choices": [
+          "WPA2 or WPA3 with a strong passphrase",
+          "No password and hidden network name",
+          "WEP with a short shared key",
+          "A public web browser bookmark"
+        ],
+        "key": "0cc45f3a0cba1ba0dfe811d5bcb4425a117a2a607fafb109b1acb42c8025425c",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a key limitation of hiding a Wi-Fi network's name?",
+        "choices": [
+          "It does not provide strong encryption for the traffic",
+          "It prevents all nearby devices from detecting radio signals",
+          "It automatically changes the router's IP address",
+          "It guarantees that only authorized users can connect"
+        ],
+        "key": "6fac63bf6dd23a4c81191585f47644d2a47059e7e3a7a7413e692a9fac21bd3c",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does Wi-Fi generally use collision avoidance rather than Ethernet's traditional collision detection method?",
+        "choices": [
+          "A wireless device often cannot reliably detect a collision while transmitting",
+          "Wireless networks do not send data in frames",
+          "Wi-Fi uses domain names instead of device addresses",
+          "Radio signals cannot travel between two devices"
+        ],
+        "key": "ed68218328ac9a55499070d3f5980259698cebb176b68b20d880be690beeca52",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the CIA triad, which security property is concerned with preventing unauthorized disclosure of information?",
+        "choices": [
+          "Confidentiality",
+          "Integrity",
+          "Availability",
+          "Interoperability"
+        ],
+        "key": "55898c2f93759f1f9ce8a7886fc324ed20c3c8f62e43cf702a85953b8193f4a9",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "A file is altered without permission while being transferred. Which CIA triad property has been directly violated?",
+        "choices": [
+          "Integrity",
+          "Availability",
+          "Confidentiality",
+          "Portability"
+        ],
+        "key": "dd3df4ed647665b23ba8d9fb99018e84571b03fa2fde68e5fd621bd80e9ffecf",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "A denial-of-service attack prevents legitimate users from reaching a website. Which CIA triad property is primarily affected?",
+        "choices": [
+          "Availability",
+          "Confidentiality",
+          "Integrity",
+          "Authentication"
+        ],
+        "key": "63ed8121e614b651edc01c1688646f66e145e24b35f3f68f8157de7137e43593",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best distinguishes encryption from cryptographic hashing?",
+        "choices": [
+          "Encryption is designed to be reversible with a key; hashing is designed to produce a one-way digest",
+          "Hashing always uses two keys; encryption never uses a key",
+          "Encryption is only for passwords; hashing is only for network cables",
+          "They are identical processes with different names"
+        ],
+        "key": "9005f41d25d9d4d2daeffc282990d2fa32a4f092db3ee58556be435d15376295",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why should a system use a unique salt when storing password hashes?",
+        "choices": [
+          "It makes precomputed attacks and identical-hash comparisons harder",
+          "It allows the stored password to be recovered directly",
+          "It replaces the need for a password-hashing function",
+          "It guarantees that users will choose strong passwords"
+        ],
+        "key": "e64a2c60a12e7c72a6a2e665282b9f538d13e7158c8cbb48aba22df6af8dc8fb",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is multifactor authentication?",
+        "choices": [
+          "Using two or more different categories of proof to verify identity",
+          "Using the same password on two websites",
+          "Changing a username after every login",
+          "Encrypting a file with two file extensions"
+        ],
+        "key": "69b92b786073c47fff1a1bd9f08fbaa79c1ab1e7c6c59f82a292008e835e3c79",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which example is a possession factor in authentication?",
+        "choices": [
+          "A hardware security key",
+          "A memorized passphrase",
+          "A fingerprint",
+          "A security question based on remembered facts"
+        ],
+        "key": "de5bd4948a142a84cbaa8a4d824df4459ffb61abc61ee0c4e208be66166fd866",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does the principle of least privilege recommend?",
+        "choices": [
+          "Give each user only the access needed for their tasks",
+          "Give every user administrator rights to prevent delays",
+          "Share one account among all employees",
+          "Disable access controls for internal networks"
+        ],
+        "key": "b4dbac691b4d1b90d2866aca70ee663640b5f6cad5c8de5399ccc504dfe5ecca",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "A message impersonates a bank and asks a user to enter account credentials on a deceptive page. What kind of attack is this?",
+        "choices": [
+          "Phishing",
+          "Defragmentation",
+          "Load balancing",
+          "Packet switching"
+        ],
+        "key": "e9a84dd876472fb7b24f554dea7cf963b07b050cdf8d7c81cff5a5230c2be161",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "An attacker persuades an employee over the phone to reveal a password. Which broad attack method is being used?",
+        "choices": [
+          "Social engineering",
+          "Subnetting",
+          "Data compression",
+          "Routing"
+        ],
+        "key": "8bc862012248a70fc51961681285765ef997c9163b4ad3042a6dbe98a21dd268",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Malware encrypts a victim's files and demands payment for their recovery. What is this malware commonly called?",
+        "choices": [
+          "Ransomware",
+          "Adware",
+          "A device driver",
+          "A packet sniffer"
+        ],
+        "key": "925506bf8b3eb78f05a1eabe455db06db91fd30e1143e54ce5c06b0954631190",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which description best fits a computer worm?",
+        "choices": [
+          "Malware that can self-propagate across systems or networks",
+          "A legitimate program that translates domain names",
+          "A device that forwards frames between switch ports",
+          "An encrypted copy of a backup"
+        ],
+        "key": "f913fdb7972faec27966e01f24e3b848b45cf067edb71c22545c5026be0544d1",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a common distinguishing feature of a Trojan horse?",
+        "choices": [
+          "It disguises malicious functionality as legitimate or desirable software",
+          "It is always a physical network cable",
+          "It is a protocol that assigns IP addresses",
+          "It can only attack wireless routers"
+        ],
+        "key": "9775880f18d4c81d3acd464eb2d267a53a2c17b3dfe6b12d993fcec8d205de0e",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which backup practice best helps protect against malware that can reach files attached to a computer?",
+        "choices": [
+          "Keep a backup copy disconnected or otherwise protected from routine access",
+          "Store the only backup in the same folder as the original files",
+          "Use the same account to edit and administer all copies",
+          "Never test whether the backup can be restored"
+        ],
+        "key": "429ad7c6354d2d9436aa986f1ca2d3ab67c4d6da292bac7f2ce3ebe55b33a42a",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main purpose of a digital signature?",
+        "choices": [
+          "To help verify the sender's authenticity and detect message alteration",
+          "To hide all information from every recipient",
+          "To assign a private IPv4 address",
+          "To compress a document into fewer bits"
+        ],
+        "key": "d7a22bab079b9e15e2c31f450d31805f0c5197756a1f5eb618a9d32b245bfdd5",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "What role does a certificate authority perform in a public-key infrastructure?",
+        "choices": [
+          "It issues or validates certificates that associate identities with public keys",
+          "It assigns every device a temporary MAC address",
+          "It stores users' plaintext passwords for websites",
+          "It selects the fastest physical cable route"
+        ],
+        "key": "72cee0eadee019213b020af39bab46a3d12b44c75bff3305b6a6398201ad7d61",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "In public-key encryption, which key should a sender use to encrypt a confidential message for a recipient?",
+        "choices": [
+          "The recipient's public key",
+          "The sender's public key",
+          "The recipient's private key",
+          "A publicly known hash value"
+        ],
+        "key": "82732d179e437ace7ef163b6e40b553f5aa8b1cbe92b0df5c9d8e12861e844e7",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "In an ordinary public-key digital-signature scheme, which key does the signer use to create the signature?",
+        "choices": [
+          "The signer's private key",
+          "The recipient's private key",
+          "The recipient's public key",
+          "The network's default gateway"
+        ],
+        "key": "8d8fd129c11f8d79d31399fd04092dfea806f14f7e603c4af3414134d8c1d392",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is using a long, unique password for each account safer than reusing one password?",
+        "choices": [
+          "A breach of one service is less likely to expose other accounts",
+          "It makes a password unnecessary on every other service",
+          "It prevents a user from ever receiving phishing messages",
+          "It guarantees that the service itself cannot be breached"
+        ],
+        "key": "0492e86ec8b9730d7a623dd5a122c7eb22cdc112ae65507a335d56a7a3f37a8f",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "A server accepts a user's login but refuses access to a particular file because the user lacks permission. Which security process is deciding the file access?",
+        "choices": [
+          "Authorization",
+          "Authentication",
+          "Name resolution",
+          "Encryption"
+        ],
+        "key": "1ef513addfb4343f484aae27b4b4eb764bb302e95a6d78b7bf0b7b464f0439d2",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which process checks whether a claimed user identity is genuine?",
+        "choices": [
+          "Authentication",
+          "Authorization",
+          "Compression",
+          "Routing"
+        ],
+        "key": "b1a82f28c31f424dd5f3137d6e073384c1146c6c2b30e15883c3a218a424af83",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the purpose of updating operating-system and application software with security patches?",
+        "choices": [
+          "To correct known weaknesses that attackers might exploit",
+          "To make every file publicly accessible",
+          "To replace the need for backups",
+          "To prevent all possible human mistakes"
+        ],
+        "key": "ac453ddddf2857b6756da837146b69a131d0d56de3d6fce67c53ce89899ac984",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why can using an administrator account for ordinary daily work increase security risk?",
+        "choices": [
+          "Malicious code or mistakes may gain unnecessarily broad permissions",
+          "Administrator accounts cannot connect to the internet",
+          "It automatically disables encryption",
+          "It changes all IPv4 addresses into IPv6 addresses"
+        ],
+        "key": "c2ad80ee0980378b79bb13bcce5825013723578499ada5cef4d2c1a2cdb64d78",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "A user receives an unexpected attachment that claims urgent action is required. What is the safest first response?",
+        "choices": [
+          "Verify the request through a trusted channel before opening it",
+          "Open it immediately because urgency proves it is genuine",
+          "Forward it to every contact for advice",
+          "Disable security software before downloading it"
+        ],
+        "key": "796dd7f424057fa45a22a179d7e11432495b94640c661a75dc7e217320267921",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a distributed denial-of-service attack typically use to overwhelm a target?",
+        "choices": [
+          "Traffic or requests from many distributed systems",
+          "A single DNS lookup from the victim",
+          "A routine local backup",
+          "A valid digital signature"
+        ],
+        "key": "5b1f6c4fd06b90e804357a493eada24c4d59493c9ffef6217bde659742507a0b",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the purpose of rate limiting on a login service?",
+        "choices": [
+          "To restrict how frequently attempts or requests can be made",
+          "To change a user's password without permission",
+          "To route traffic through a different subnet",
+          "To convert HTTP into a domain name"
+        ],
+        "key": "9ad148a73b4febf339e0431f95107b1cfdecf011f787f1f1119e5c23effa83de",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "A company needs to separate guest Wi-Fi from its internal office devices. Which network design measure is most directly relevant?",
+        "choices": [
+          "Network segmentation",
+          "Password reuse",
+          "Name hiding alone",
+          "File compression"
+        ],
+        "key": "51af875b4b6bc19f1c254b8a00780b47e747c148cf21ab19edf14669517280f1",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main benefit of using a VLAN on a managed network switch?",
+        "choices": [
+          "It logically separates devices into different broadcast domains",
+          "It converts all wired devices into wireless devices",
+          "It guarantees end-to-end encryption for every application",
+          "It replaces the need for IP addresses"
+        ],
+        "key": "18630c4930da4550508f0381549000cdf6b5b8d099c32f5aa884191ef947809b",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the purpose of network address translation commonly performed by a home router?",
+        "choices": [
+          "To translate addresses between an internal network and another network",
+          "To convert a password into a digital signature",
+          "To check whether a website's statements are accurate",
+          "To replace all MAC addresses with domain names"
+        ],
+        "key": "e128bde8af4bbd988d6dce1bcc1646a10a575773848da498ef33f3e960c984f6",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is one limitation of relying on NAT as the only security control?",
+        "choices": [
+          "Address translation alone is not a complete security policy",
+          "NAT encrypts every packet and therefore prevents all attacks",
+          "NAT prevents a device from using private addresses",
+          "NAT guarantees that internal users are authorized"
+        ],
+        "key": "240ae24ee9b766048bd026bae45ef304e56b604f70828fd2cf5d71c1dad9f85f",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A network administrator sees that a workstation can reach local devices but not an external website by IP address. Which setting is especially worth checking?",
+        "choices": [
+          "The default gateway",
+          "The monitor's refresh rate",
+          "The keyboard layout",
+          "The file name extension"
+        ],
+        "key": "1abd750c72933a791900970a87270ccf9b0dcad407dd3c697511136283bf9142",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A computer can reach a website by IP address but not by its domain name. Which service should be checked first?",
+        "choices": [
+          "DNS",
+          "DHCP lease renewal only",
+          "Ethernet frame terminators",
+          "File compression"
+        ],
+        "key": "5ac48b61372017488961c890a5c22f83ccafcdb1284059ef431e6439e43b5130",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about packet switching is correct?",
+        "choices": [
+          "Data is divided into packets that can be forwarded through a network",
+          "A dedicated physical circuit must remain reserved for the entire message",
+          "Each packet must use a different domain name",
+          "Packets can travel only across wireless links"
+        ],
+        "key": "e909c0527dc88561abdd125d8bcaf1d632ab8d09a485c75d56af946c7c735acb",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is latency in a network?",
+        "choices": [
+          "The time delay for data to travel between endpoints",
+          "The total number of IP addresses in a subnet",
+          "The encryption strength of a password",
+          "The length of a computer's power cable"
+        ],
+        "key": "0999521e084e7aef579aa462a4c47ed777321d9c31defe0b444647e07c6df536",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A link has high bandwidth but a noticeable delay before each response begins. Which performance measure describes that delay?",
+        "choices": [
+          "Latency",
+          "Address space",
+          "Hash length",
+          "Subnet mask"
+        ],
+        "key": "b1cfad5b010ca9691da35c67a9ddcd8dd4dae41f59f4ce17d4b295bae7c93216",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does packet loss mean?",
+        "choices": [
+          "Some transmitted packets fail to reach their intended destination",
+          "A domain name has been changed into an IP address",
+          "A switch has learned a new MAC address",
+          "A password has been stored with a salt"
+        ],
+        "key": "67f113bfcd9f1453c8584c54bbcdc549342d89f440ea45be7f1ccf8901a32d26",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A network device forwards packets according to a table of destination networks and next hops. What is this table called?",
+        "choices": [
+          "Routing table",
+          "Password table",
+          "DNS cache",
+          "Hash table"
+        ],
+        "key": "1609f8505c5cc72f18385bd4c5ccec884593b0fc96865ed476b3b493bbb2ae7c",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main difference between a public IP address and a private IPv4 address?",
+        "choices": [
+          "A public address is globally routable, while a private address is intended for internal networks",
+          "A private address is always encrypted, while a public address is not",
+          "A public address contains 128 bits, while a private one contains 32",
+          "A private address can be used only by wireless devices"
+        ],
+        "key": "d8457a0d4d6437fe7a8b24733638d29c6a8b6def0c5383f8b93314da4cfa4dcf",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which task is most closely associated with a proxy server?",
+        "choices": [
+          "Acting as an intermediary for requests between a client and another server",
+          "Assigning every computer a unique CPU",
+          "Replacing all transport protocols",
+          "Turning a network cable into a radio signal"
+        ],
+        "key": "6bf708b056c3b326b73577467f4abffee23dda9f5a214b89797c8628b1650eb8",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is caching intended to do in a network or web system?",
+        "choices": [
+          "Store copies of data temporarily to speed up later access",
+          "Delete the original data after every request",
+          "Assign an IP address to a physical cable",
+          "Prevent all users from accessing the internet"
+        ],
+        "key": "2dd287c7ec1f711b2416bc3c23ad1a338571ecc5d6852f8178ffecbe429616e3",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which option best describes end-to-end encryption?",
+        "choices": [
+          "Data is encrypted so that only the communicating endpoints are intended to read its content",
+          "A router changes every domain name into a password",
+          "A firewall blocks all communication between endpoints",
+          "A switch repeats the same signal to every port"
+        ],
+        "key": "fc15ddd20d8f7d6fbe83b40fd758145742b32620d031e0f54b4aafda9c45c017",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why should a user be cautious when connecting to an unknown public Wi-Fi network?",
+        "choices": [
+          "The network may be controlled or monitored by an untrusted party",
+          "All public Wi-Fi networks automatically erase files",
+          "Public Wi-Fi cannot use IP addresses",
+          "A wireless connection prevents the use of HTTPS"
+        ],
+        "key": "7103db2522e39f45427f98640cbeb4ae76e76920ccd3a2b217cfd3506191e66b",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which practice best protects sensitive web traffic when using a network you do not control?",
+        "choices": [
+          "Use HTTPS and verify the site's address and certificate warnings",
+          "Turn off all updates and use plain HTTP",
+          "Share credentials only through a public message",
+          "Assume every network named Guest is trustworthy"
+        ],
+        "key": "d5825b4e51d63e19ab70f6185cfa8651e36ccdd1cac57442fcec5511559f6208",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a browser's certificate warning most directly indicate?",
+        "choices": [
+          "The browser could not establish the expected certificate trust for the connection",
+          "The website has definitely been created by an attacker",
+          "The device has no IP address",
+          "The connection has been proven safe"
+        ],
+        "key": "9a8ba24f3027f1568a5f3d35d6d2055d77a809a3f33140c0ea16a169fe4dc84b",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a brute-force password attack?",
+        "choices": [
+          "Repeatedly trying possible passwords until one works",
+          "Replacing a router's antenna with a stronger one",
+          "Compressing a password into a network packet",
+          "Changing a domain name into an IPv6 address"
+        ],
+        "key": "18aab44a70bbba69dd33fe0b3e039322ae543456abb0644e50a603e306a562ab",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which measure can help reduce the risk of successful password guessing against an online account?",
+        "choices": [
+          "Rate limiting login attempts and using multifactor authentication",
+          "Publishing the password next to the username",
+          "Using the same short password everywhere",
+          "Disabling account alerts"
+        ],
+        "key": "b2f5c5cfb2c45ea0f9be473179907a82a6a1f9a23a2e3064cd543bfe4b7990e5",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the purpose of an intrusion detection system?",
+        "choices": [
+          "To monitor activity and identify signs of suspicious or policy-violating behavior",
+          "To assign every host a public IP address",
+          "To replace all user authentication",
+          "To convert encrypted traffic into plaintext automatically"
+        ],
+        "key": "528ec969d21da0b199a3497531ae897a748401199011448892485dc5380c96a7",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the distinguishing response of an intrusion prevention system compared with a passive detection system?",
+        "choices": [
+          "It can take action to block or prevent detected malicious activity",
+          "It only translates domain names",
+          "It stores every password in plaintext",
+          "It creates a new physical network cable"
+        ],
+        "key": "842c5ea78e07d1eacb2d8ab267d52c84aadea6bec024b6416f6af9da0a367cd9",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is it useful to keep security logs on network systems?",
+        "choices": [
+          "They help investigate events and identify patterns or suspicious activity",
+          "They guarantee that no attack can occur",
+          "They replace every system backup",
+          "They allow users to bypass authorization"
+        ],
+        "key": "e6e814cfde686a8c469e756efc152bdaff7b0fd03eae4a699fcc38b1d6275042",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "15c1a99b0ed302d09cb28666dafd52f6f6c76d769b3d99dff9afd7268d0e5816",
+      "sourceQuestionNumbers": [
+        25,
+        6,
+        92,
+        72,
+        42,
+        63,
+        13,
+        33,
+        45,
+        95,
+        26,
+        59,
+        67,
+        89,
+        15,
+        61,
+        48,
+        91,
+        28,
+        3,
+        9,
+        68,
+        80,
+        32,
+        47,
+        53,
+        31,
+        69,
+        98,
+        17,
+        2,
+        39,
+        55,
+        93,
+        60,
+        81,
+        77,
+        58,
+        11,
+        22,
+        14,
+        49,
+        37,
+        65,
+        94,
+        8,
+        97,
+        40,
+        71,
+        27,
+        52,
+        70,
+        87,
+        21,
+        16,
+        54,
+        18,
+        64,
+        34,
+        88,
+        1,
+        38,
+        66,
+        90,
+        51,
+        73,
+        7,
+        83,
+        50,
+        36,
+        10,
+        78,
+        43,
+        20,
+        84,
+        24,
+        79,
+        5,
+        82,
+        57,
+        56,
+        29,
+        86,
+        74,
+        19,
+        99,
+        4,
+        30,
+        75,
+        46,
+        23,
+        41,
+        12,
+        62,
+        96,
+        85,
+        76,
+        35,
+        44
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
