@@ -1836,6 +1836,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        63,
+        13
+      ],
+      "count": 2,
+      "durationSeconds": 63,
+      "sha256": "e796abb404d4137060d482d1e927de74ae0951632e5bc6c0c7ea158c71ccf698",
+      "manifest": {
+        "title": "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+        "sourceTitle": "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-11-30T07:35:15.800811+00:00",
+        "sourceContentHash": "ea71dccb73cf6f18695656c6c8b3129f783a6faa66c4ce44642aa35a330541b4",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8159750705,
+          "sha": "0888cf97a6cda4194687466f0c01f94b8ee3b844",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-11-30T07:35:15.800811+00:00",
+          "url": "https://mcqs-base-d632zcolf-as-projects-10921176.vercel.app",
+          "publisherRunId": 46374043060
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 63,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is a common distinguishing feature of a Trojan horse?",
+            "choices": [
+              "It disguises malicious functionality as legitimate or desirable software",
+              "It is always a physical network cable",
+              "It is a protocol that assigns IP addresses",
+              "It can only attack wireless routers"
+            ],
+            "correctIndex": 0,
+            "key": "9775880f18d4c81d3acd464eb2d267a53a2c17b3dfe6b12d993fcec8d205de0e",
+            "sourceNumber": 63
+          },
+          {
+            "question": "Ethernet frame delivery within a local network is primarily associated with which OSI layer?",
+            "choices": [
+              "Data Link",
+              "Session",
+              "Application",
+              "Transport"
+            ],
+            "correctIndex": 0,
+            "key": "74c6eec70649072c58f0bc195e54f9a72ae3e26a331951743c364c16ff6d39ea",
+            "sourceNumber": 13
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 34,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 53,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 54,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 58,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            63,
+            13
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-networking-cybersecurity-part-03-e796abb404d41370.mp4",
+        "videoSha256": "e796abb404d4137060d482d1e927de74ae0951632e5bc6c0c7ea158c71ccf698",
+        "assetId": 811651149
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q63, 13 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 63, 13\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q63, 13 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 63, 13\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q63, 13 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 63, 13\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q63, 13 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 63, 13\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
