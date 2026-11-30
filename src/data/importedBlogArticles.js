@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ics-networking-cybersecurity": {
+    title: "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+    excerpt:
+      "Practise networking fundamentals, internet protocols, IP addressing, and core cybersecurity concepts with 99 original multiple-choice questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-11-30",
+    readTime: "35 min",
+    content: null,
+    body: readImportedBlogBody("nat-ics-networking-cybersecurity")
+  },
   "banking-financial-arithmetic": {
     title: "100 Banking Test Financial Arithmetic MCQs with Explanations",
     excerpt:
