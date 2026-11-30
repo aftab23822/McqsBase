@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-ordering-scheduling-reasoning",
   "createdAt": "2026-11-28T07:19:18.851310+00:00",
-  "status": "scheduled",
+  "status": "provider-published",
   "package": {
     "slug": "nts-ordering-scheduling-reasoning",
     "title": "100 Ordering and Scheduling Reasoning MCQs for NTS-Style Aptitude Practice",
@@ -1790,16 +1790,16 @@
           "integrationId": "cmvwbcule0222ro9dhocbic4w"
         },
         "youtube": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-11-28T07:24:45.856708+00:00",
           "postId": "cmx034qmm021uo0ashpdaeg6e",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "ERROR",
+          "url": "https://www.youtube.com/watch?v=G9O28Xlv9qQ",
+          "providerUrl": "https://www.youtube.com/watch?v=G9O28Xlv9qQ",
+          "providerReleaseId": "G9O28Xlv9qQ",
+          "providerStatus": "PUBLISHED",
           "providerError": "YouTube's daily upload quota is exhausted for today, please reschedule this post for a later time.",
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwb2nny021wro9d0gxp3wm4",
           "quotaRecovery": {
             "status": "scheduled",
