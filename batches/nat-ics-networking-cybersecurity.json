@@ -2068,6 +2068,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        33,
+        45
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "b218af8a89262ac5a3c759d4be0536ddac829742d0ce60dbfd6502901e45da1c",
+      "manifest": {
+        "title": "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+        "sourceTitle": "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-11-30T07:35:15.800811+00:00",
+        "sourceContentHash": "ea71dccb73cf6f18695656c6c8b3129f783a6faa66c4ce44642aa35a330541b4",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8159750705,
+          "sha": "0888cf97a6cda4194687466f0c01f94b8ee3b844",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-11-30T07:35:15.800811+00:00",
+          "url": "https://mcqs-base-d632zcolf-as-projects-10921176.vercel.app",
+          "publisherRunId": 46374043060
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "In CIDR notation, what does the /24 in 192.168.1.0/24 indicate?",
+            "choices": [
+              "The first 24 bits are the network prefix",
+              "There are exactly 24 usable hosts",
+              "The address contains 24 octets",
+              "The address is a broadcast address"
+            ],
+            "correctIndex": 0,
+            "key": "c3ef7c0920a201f33a31962a254303fdb7c1c93baca0ee33df9326836cae124d",
+            "sourceNumber": 33
+          },
+          {
+            "question": "Which feature is a major reason IPv6 uses 128-bit addresses?",
+            "choices": [
+              "To provide a vastly larger address space",
+              "To eliminate the need for routers",
+              "To make every transmission encrypted by default",
+              "To replace all application protocols"
+            ],
+            "correctIndex": 0,
+            "key": "96de6bcd07ba579f8b018f17a7ff1abde81cc14d384298d5063fd7fc60628087",
+            "sourceNumber": 45
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 33,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            33,
+            45
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-networking-cybersecurity-part-04-b218af8a89262ac5.mp4",
+        "videoSha256": "b218af8a89262ac5a3c759d4be0536ddac829742d0ce60dbfd6502901e45da1c",
+        "assetId": 811654480
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q33, 45 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 33, 45\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q33, 45 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 33, 45\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q33, 45 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 33, 45\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q33, 45 | 99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 33, 45\n99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
