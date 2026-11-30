@@ -1388,6 +1388,16 @@
       ],
       "published": 0,
       "verifiedPublications": 0
+    },
+    "nat-ics-networking-cybersecurity": {
+      "status": "rendering",
+      "ledger": "batches/nat-ics-networking-cybersecurity.json",
+      "createdAt": "2026-11-30T07:35:16.138206+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-networking-cybersecurity",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
