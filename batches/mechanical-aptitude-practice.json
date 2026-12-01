@@ -2762,7 +2762,11 @@
       },
       "uploadIntent": {
         "filename": "mechanical-aptitude-practice-part-05-9f318a0a43215e46.mp4",
-        "status": "uncertain"
+        "status": "verified"
+      },
+      "studioMedia": {
+        "id": "c8d4e403-0622-45ed-9be0-741cb3187cb0",
+        "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/UpKXKRSrdJ.mp4"
       }
     }
   ],
