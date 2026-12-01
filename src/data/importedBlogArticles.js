@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "mechanical-aptitude-practice": {
+    title: "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+    excerpt:
+      "Practise mechanical principles, simple machines, motion, gears, fluids, and basic workshop reasoning with 99 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-01",
+    readTime: "33 min",
+    content: null,
+    body: readImportedBlogBody("mechanical-aptitude-practice")
+  },
   "nat-ics-networking-cybersecurity": {
     title: "99 NAT-ICS-Style Networking and Cybersecurity MCQs with Explanations",
     excerpt:
