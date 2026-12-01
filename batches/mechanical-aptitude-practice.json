@@ -1611,7 +1611,131 @@
       "studioMedia": {
         "id": "1fc52044-75a5-4f72-8516-91cfed86d5a6",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/g1jxEIWyyd.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 1/5 | Q66, 5, 45 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice"
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 66, 5, 45\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [
+                {
+                  "id": "1fc52044-75a5-4f72-8516-91cfed86d5a6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/g1jxEIWyyd.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 66, 5, 45\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "1fc52044-75a5-4f72-8516-91cfed86d5a6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/g1jxEIWyyd.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 1/5 | Q66, 5, 45 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 66, 5, 45\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "1fc52044-75a5-4f72-8516-91cfed86d5a6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/g1jxEIWyyd.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 1/5 | Q66, 5, 45 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "EntryTest",
+                "label": "EntryTest"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 66, 5, 45\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "1fc52044-75a5-4f72-8516-91cfed86d5a6",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/g1jxEIWyyd.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-01T20:50:00+05:00"
     },
     {
       "part": 2,
@@ -1900,7 +2024,131 @@
       "studioMedia": {
         "id": "4b78fd13-e560-44b1-8c80-f449df3d43e1",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VjKclC49ZU.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 2/5 | Q31, 89, 2 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice"
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 31, 89, 2\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [
+                {
+                  "id": "4b78fd13-e560-44b1-8c80-f449df3d43e1",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VjKclC49ZU.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 31, 89, 2\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "4b78fd13-e560-44b1-8c80-f449df3d43e1",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VjKclC49ZU.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 2/5 | Q31, 89, 2 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 31, 89, 2\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "4b78fd13-e560-44b1-8c80-f449df3d43e1",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VjKclC49ZU.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 2/5 | Q31, 89, 2 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "EntryTest",
+                "label": "EntryTest"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 31, 89, 2\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "4b78fd13-e560-44b1-8c80-f449df3d43e1",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VjKclC49ZU.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-01T21:07:00+05:00"
     },
     {
       "part": 3,
@@ -2189,7 +2437,131 @@
       "studioMedia": {
         "id": "a7397000-dcf3-4961-9c13-a56ec3dea294",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/DKpwvPoRVr.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 3/5 | Q87, 49, 60 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice"
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 87, 49, 60\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [
+                {
+                  "id": "a7397000-dcf3-4961-9c13-a56ec3dea294",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/DKpwvPoRVr.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 87, 49, 60\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "a7397000-dcf3-4961-9c13-a56ec3dea294",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/DKpwvPoRVr.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 3/5 | Q87, 49, 60 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 87, 49, 60\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "a7397000-dcf3-4961-9c13-a56ec3dea294",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/DKpwvPoRVr.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 3/5 | Q87, 49, 60 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "EntryTest",
+                "label": "EntryTest"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 87, 49, 60\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "a7397000-dcf3-4961-9c13-a56ec3dea294",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/DKpwvPoRVr.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-01T21:24:00+05:00"
     },
     {
       "part": 4,
@@ -2478,7 +2850,131 @@
       "studioMedia": {
         "id": "7bb14981-41fc-4b09-a622-b04f2ea15785",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ToGkSjmCDo.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 4/5 | Q27, 1, 93 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice"
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 27, 1, 93\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [
+                {
+                  "id": "7bb14981-41fc-4b09-a622-b04f2ea15785",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ToGkSjmCDo.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 27, 1, 93\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "7bb14981-41fc-4b09-a622-b04f2ea15785",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ToGkSjmCDo.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 4/5 | Q27, 1, 93 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 27, 1, 93\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "7bb14981-41fc-4b09-a622-b04f2ea15785",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ToGkSjmCDo.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 4/5 | Q27, 1, 93 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "EntryTest",
+                "label": "EntryTest"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 27, 1, 93\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "7bb14981-41fc-4b09-a622-b04f2ea15785",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ToGkSjmCDo.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-01T21:41:00+05:00"
     },
     {
       "part": 5,
@@ -2767,7 +3263,131 @@
       "studioMedia": {
         "id": "c8d4e403-0622-45ed-9be0-741cb3187cb0",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/UpKXKRSrdJ.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice"
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [
+                {
+                  "id": "c8d4e403-0622-45ed-9be0-741cb3187cb0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/UpKXKRSrdJ.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "c8d4e403-0622-45ed-9be0-741cb3187cb0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/UpKXKRSrdJ.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "c8d4e403-0622-45ed-9be0-741cb3187cb0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/UpKXKRSrdJ.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "EntryTest",
+                "label": "EntryTest"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+              "image": [
+                {
+                  "id": "c8d4e403-0622-45ed-9be0-741cb3187cb0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/UpKXKRSrdJ.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-01T21:58:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2851,5 +3471,12 @@
         "sha256": "9f318a0a43215e461e100acc89a1c7862c525c9e071c98a3087e19d57c0748ed"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-01T20:50:00+05:00",
+    "2026-12-01T21:07:00+05:00",
+    "2026-12-01T21:24:00+05:00",
+    "2026-12-01T21:41:00+05:00",
+    "2026-12-01T21:58:00+05:00"
+  ]
 }
