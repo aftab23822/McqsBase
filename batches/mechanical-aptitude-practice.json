@@ -2447,6 +2447,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        34,
+        58,
+        69
+      ],
+      "count": 3,
+      "durationSeconds": 81,
+      "sha256": "9f318a0a43215e461e100acc89a1c7862c525c9e071c98a3087e19d57c0748ed",
+      "manifest": {
+        "title": "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+        "sourceTitle": "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-01T15:29:21.007250+00:00",
+        "sourceContentHash": "c0c96210517481833c0cd4a7215f35929679fd47762160c0a391092b4596b43a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8200097307,
+          "sha": "b192d263282a1cb6459c694b09e2d526c233280a",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-01T15:29:21.007250+00:00",
+          "url": "https://mcqs-base-8pwjhwoz0-as-projects-10921176.vercel.app",
+          "publisherRunId": 46678388521
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 81,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A single continuous belt connects three pulleys without crossing. If the first pulley rotates clockwise, what direction does the third pulley rotate?",
+            "choices": [
+              "Clockwise",
+              "Counterclockwise",
+              "It must rotate twice as fast",
+              "It cannot rotate"
+            ],
+            "correctIndex": 0,
+            "key": "7b4c017784c8f96d9ad3ec31fee536019436315534ec368932094c3c655b24cb",
+            "sourceNumber": 34
+          },
+          {
+            "question": "Heat travels along a metal spoon from its hot end to its cooler handle mainly by which process?",
+            "choices": [
+              "Conduction",
+              "Convection",
+              "Radiation",
+              "Evaporation"
+            ],
+            "correctIndex": 0,
+            "key": "eb0b04d8cc0cd4105e76b02aa552e02ce3674186871fab1203e9da40e6688514",
+            "sourceNumber": 58
+          },
+          {
+            "question": "A material fractures with little visible bending before breaking. It is best described as:",
+            "choices": [
+              "Brittle",
+              "Ductile",
+              "Highly elastic",
+              "Malleable"
+            ],
+            "correctIndex": 0,
+            "key": "72d68fae556bc4a6c2d6e89918693fa9664b20a8c4266bcb615eec52f498294f",
+            "sourceNumber": 69
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 29,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 49,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 53,
+            "duration": 16,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 72,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            34,
+            58,
+            69
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mechanical-aptitude-practice-part-05-9f318a0a43215e46.mp4",
+        "videoSha256": "9f318a0a43215e461e100acc89a1c7862c525c9e071c98a3087e19d57c0748ed",
+        "assetId": 818034433
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+          "text": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+          "text": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+          "text": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q34, 58, 69 | 99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+          "text": "Part 5/5 · Source questions 34, 58, 69\n99 Mechanical Aptitude MCQs for Technical Recruitment Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mechanical-aptitude-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
