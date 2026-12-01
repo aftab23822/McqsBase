@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "mechanical-aptitude-practice",
+  "createdAt": "2026-12-01T15:29:21.253455+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "mechanical-aptitude-practice",
+    "title": "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+    "url": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8200097307,
+      "sha": "b192d263282a1cb6459c694b09e2d526c233280a",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-01T15:29:21.007250+00:00",
+      "url": "https://mcqs-base-8pwjhwoz0-as-projects-10921176.vercel.app",
+      "publisherRunId": 46678388521
+    },
+    "fetchedAt": "2026-12-01T15:29:21.007250+00:00",
+    "contentHash": "c0c96210517481833c0cd4a7215f35929679fd47762160c0a391092b4596b43a",
+    "questions": [
+      {
+        "question": "A net force acts on an object. Which quantity must change if the net force remains nonzero?",
+        "choices": [
+          "Its velocity",
+          "Its mass",
+          "Its material",
+          "Its volume"
+        ],
+        "key": "92f78ec07f96939276c3b7c6d62a5cf8c037e91cc07ab85cb3d15e3fb58d166c",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 4 kg object accelerates at 3 m/s². What is the net force on it?",
+        "choices": [
+          "1.3 N",
+          "7 N",
+          "12 N",
+          "24 N"
+        ],
+        "key": "b7d2d6222ad671bc5f17db0a29230bfac4b3a92cdc036ce5d7473b54c57d1ed8",
+        "sourceNumber": 2,
+        "correctIndex": 2
+      },
+      {
+        "question": "A moving cart travels at constant velocity on a level track. What is the net force on it?",
+        "choices": [
+          "Zero",
+          "Equal to its weight",
+          "Always forward",
+          "Increasing with time"
+        ],
+        "key": "6badc6426f50263655dcc811240015a6301126a703de82c72a431808d9881ff8",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "A box is pushed to the right across a rough floor at constant speed. Which direction does kinetic friction act?",
+        "choices": [
+          "To the right",
+          "To the left",
+          "Upward",
+          "Downward"
+        ],
+        "key": "becb8a51ddb208715dd57d7ea7b5582597633e2627269a3a3ee0112f61a77f5d",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two equal and opposite forces act on the same rigid object along the same line. What is the net force?",
+        "choices": [
+          "Twice either force",
+          "Zero",
+          "Equal to the object's weight",
+          "The larger force"
+        ],
+        "key": "b6ca23ad614c880e5b5e0576501f7fc7dd3689bfce64d4411cb117f551e757cb",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 2 kg object moving at 5 m/s has what momentum?",
+        "choices": [
+          "2.5 kg·m/s",
+          "7 kg·m/s",
+          "10 kg·m/s",
+          "25 kg·m/s"
+        ],
+        "key": "63adbd9687a54a3b44fa764887f6cdfa581fb01e5eeaa0b86af102bbad6fb80a",
+        "sourceNumber": 6,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 10 N force moves an object 3 m in the direction of the force. How much work is done by that force?",
+        "choices": [
+          "3 J",
+          "10 J",
+          "13 J",
+          "30 J"
+        ],
+        "key": "e5d8739a2724c24c62ee2bec05fe0910c15df6150a01cff17aee608bdd2dfd72",
+        "sourceNumber": 7,
+        "correctIndex": 3
+      },
+      {
+        "question": "A machine does 600 J of work in 20 s. What is its average power?",
+        "choices": [
+          "12 W",
+          "30 W",
+          "120 W",
+          "580 W"
+        ],
+        "key": "6ce60dbd4abe19b7b85c0911e490ca1dde5398907890eeb418102aefe585ec24",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object is lifted vertically at constant speed. Which statement best describes the lifting force and its weight?",
+        "choices": [
+          "The lifting force is greater than the weight",
+          "The lifting force equals the weight",
+          "The lifting force is less than the weight",
+          "The weight becomes zero"
+        ],
+        "key": "b97e32f207049731293b99827cc1ebca9db532b04e489757bb903c996f1d8c32",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 6 kg object is on Earth, where g is taken as 10 m/s². What is its weight?",
+        "choices": [
+          "0.6 N",
+          "6 N",
+          "16 N",
+          "60 N"
+        ],
+        "key": "2435d685525f99f17bc6347f6372aac3194e144bbd82305f0f82b3ed694915fb",
+        "sourceNumber": 10,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which change increases the turning effect of a force about a pivot, when the force is perpendicular to the lever?",
+        "choices": [
+          "Applying the force closer to the pivot",
+          "Applying the force farther from the pivot",
+          "Reducing the force to zero",
+          "Moving the pivot to the force's point of application"
+        ],
+        "key": "b425f7d7ab8f3f1930b6047417b613744beb815aea2f78d22f68158ee70d3f20",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 20 N force acts perpendicular to a lever 0.5 m from its pivot. What is its moment?",
+        "choices": [
+          "10 N·m",
+          "20 N·m",
+          "40 N·m",
+          "0.025 N·m"
+        ],
+        "key": "56b382b8a4b7d7856d0413058d102152427a31a327b3f2327b34df093b567783",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 300 N load is 0.2 m from a pivot. What effort, applied 0.6 m from the pivot on the other side, balances it in an ideal lever?",
+        "choices": [
+          "50 N",
+          "100 N",
+          "300 N",
+          "900 N"
+        ],
+        "key": "cf6208fa65bf960e4598985e891910bbd4114e5f99e6083cbbaa933a0965593f",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "A seesaw is balanced when equal weights are placed at equal distances on opposite sides of its pivot. What is true of their turning effects?",
+        "choices": [
+          "They act in the same direction",
+          "They are equal in magnitude and opposite in direction",
+          "One must be zero",
+          "They depend only on the seesaw's length"
+        ],
+        "key": "3eaf10939467c8782514c234cf43da5b97fdccd9f07904baeb176badb933da89",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a simple first-class lever, where is the pivot located relative to the load and effort?",
+        "choices": [
+          "Between the load and effort",
+          "Beyond both the load and effort",
+          "At the load only",
+          "At the effort only"
+        ],
+        "key": "e92ca72512a62952747315d9985f162c840c1539ea46d5bb580017af2853105d",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "A wheelbarrow is a common example of which lever class?",
+        "choices": [
+          "First class",
+          "Second class",
+          "Third class",
+          "It is not a lever"
+        ],
+        "key": "fc252e59b16f05650066e0689225472ea0563fb2594080e19823468446b304b6",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a third-class lever, where is the effort located?",
+        "choices": [
+          "Between the fulcrum and the load",
+          "Between two loads",
+          "Beyond the load and fulcrum",
+          "At the fulcrum"
+        ],
+        "key": "49c2a33129cc3f7a0c20f45ab425f89ece794a78761c60ddd0a9ad8937e91caf",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "In an ideal fixed pulley, what is the main mechanical benefit?",
+        "choices": [
+          "It reverses the direction of the effort",
+          "It always halves the required force",
+          "It eliminates the load's weight",
+          "It produces energy"
+        ],
+        "key": "688a611d9767b1af1e41fc43b5e1331e178a6593043595d2fd37cffbfd14b8d4",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "An ideal movable pulley supports a load with two rope segments, each carrying the same tension. If the load is 200 N, what effort is needed?",
+        "choices": [
+          "50 N",
+          "100 N",
+          "200 N",
+          "400 N"
+        ],
+        "key": "392a1d8c35b132550206fe685d594178b4b6182f4b496ffe95ce57a47d47f65c",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "In an ideal pulley system, a load rises 0.2 m while the effort end of the rope is pulled 0.8 m. What is the ideal mechanical advantage?",
+        "choices": [
+          "0.25",
+          "2",
+          "4",
+          "8"
+        ],
+        "key": "87182d2721fdc719e7f4cee4ef686cbf005e718004f5182bc63183b466d0abc5",
+        "sourceNumber": 20,
+        "correctIndex": 2
+      },
+      {
+        "question": "Why does a longer ramp usually require less force to raise the same load to the same height, ignoring friction?",
+        "choices": [
+          "It reduces the load's weight",
+          "It spreads the required work over a greater distance",
+          "It increases gravity",
+          "It removes the need to do work"
+        ],
+        "key": "d264b8ff9b18dd734f4776e25b6939308281a12e7b1d44261a89bf137ec7bc81",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "A screw is most directly understood as which simple machine?",
+        "choices": [
+          "An inclined plane wrapped around a cylinder",
+          "A wheel without an axle",
+          "A first-class lever",
+          "A fixed pulley"
+        ],
+        "key": "6dcf304fd02a705d6a7e4b628f3dab445b6308bff42647d8421935907d08d120",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 100 N load is raised 2 m in 5 s. What is the useful output power, ignoring losses?",
+        "choices": [
+          "20 W",
+          "40 W",
+          "100 W",
+          "250 W"
+        ],
+        "key": "1141dc0a7ad30b9df815bdad8262ac6fb67eeed1a96b3f4b99eaa2de5d542b58",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "An ideal machine has an input force of 50 N moving 4 m. What load force can it move through 1 m?",
+        "choices": [
+          "50 N",
+          "100 N",
+          "200 N",
+          "400 N"
+        ],
+        "key": "59b10c15c9cc4625bc97973e0dc04ecc8474ec0d376ec27ca71c6c424d9a0c8e",
+        "sourceNumber": 24,
+        "correctIndex": 2
+      },
+      {
+        "question": "Two external gears mesh directly. If the driving gear turns clockwise, which way does the driven gear turn?",
+        "choices": [
+          "Clockwise",
+          "Counterclockwise",
+          "It does not rotate",
+          "Direction cannot be determined even with direct contact"
+        ],
+        "key": "8de6a36561364b9ca2afa4da51b01f1c92d099a8bfa88683f3eb99c8c24e2753",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "A small gear drives a larger gear with twice as many teeth. In an ideal gear pair, how does the larger gear's rotational speed compare?",
+        "choices": [
+          "Twice as fast",
+          "The same speed",
+          "Half as fast",
+          "Four times as fast"
+        ],
+        "key": "b1ed9fd8b225df201c36a4b923b292dbb95d079c375f78a7b5399c51c39cbdfc",
+        "sourceNumber": 26,
+        "correctIndex": 2
+      },
+      {
+        "question": "A gear with 10 teeth drives a gear with 30 teeth. What is the ideal speed ratio of driven gear to driver?",
+        "choices": [
+          "3:1",
+          "1:3",
+          "1:2",
+          "2:3"
+        ],
+        "key": "6386495d23a289f83626270faf93da620e00b0013460eb6abfc0c2a4da1fd475",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "A small gear drives a larger gear. Ignoring losses, what happens to the output torque?",
+        "choices": [
+          "It generally increases",
+          "It becomes zero",
+          "It decreases to one-third in every case",
+          "It stays unchanged regardless of gear sizes"
+        ],
+        "key": "8f9b2ef5422216d8ef90ef94b6856563a807672a8b02dc04f898143601cd633f",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "An idler gear is inserted between a driver and a driven gear. What does it do in a simple external gear train?",
+        "choices": [
+          "Changes the final direction relationship without changing the overall tooth-count speed ratio",
+          "Always doubles the output speed",
+          "Stops the driven gear",
+          "Changes the driver's number of teeth"
+        ],
+        "key": "be85a20b1f5d3e12efbeb31793980035ec08062d50aaa925e72c71dd1004d207",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two meshing gears have 20 and 40 teeth. If the 20-tooth gear makes 6 rotations, how many rotations does the 40-tooth gear make?",
+        "choices": [
+          "3",
+          "6",
+          "12",
+          "24"
+        ],
+        "key": "665c81df66fa7dfbcd65b553f478092e46f4c67d265d0bc2cfe13268379b2433",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "A belt connects two pulleys without crossing. If the driving pulley turns clockwise, what is the direction of the driven pulley?",
+        "choices": [
+          "Clockwise",
+          "Counterclockwise",
+          "It must remain stationary",
+          "It alternates direction each turn"
+        ],
+        "key": "0a6f60c09b34a88521251d9c1ec0fc2a966db834596bcaea59267fa769480f9f",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "A belt connects two pulleys and is crossed. If the driving pulley turns clockwise, in which direction does the driven pulley turn?",
+        "choices": [
+          "Clockwise",
+          "Counterclockwise",
+          "It does not turn",
+          "Direction depends only on pulley diameter"
+        ],
+        "key": "9ae777da0ac6d79a99ec351925f590716af87de54615a6c00a6c02efe32b27da",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 10 cm radius pulley drives a 20 cm radius pulley with a belt that does not slip. If the smaller pulley turns at 100 rpm, what is the larger pulley's speed?",
+        "choices": [
+          "25 rpm",
+          "50 rpm",
+          "100 rpm",
+          "200 rpm"
+        ],
+        "key": "e8f5dd647a299479b63141f8eb1f278b1470c5e75442d61857ba033094d71a0f",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "A single continuous belt connects three pulleys without crossing. If the first pulley rotates clockwise, what direction does the third pulley rotate?",
+        "choices": [
+          "Clockwise",
+          "Counterclockwise",
+          "It must rotate twice as fast",
+          "It cannot rotate"
+        ],
+        "key": "7b4c017784c8f96d9ad3ec31fee536019436315534ec368932094c3c655b24cb",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the purpose of a flywheel in many machines?",
+        "choices": [
+          "To store rotational energy and smooth speed fluctuations",
+          "To convert all heat into work",
+          "To make friction impossible",
+          "To change electrical current into pressure"
+        ],
+        "key": "2429828de6035bba55ce4e0132bf968b71f8475252cb9238e47a4782389e6125",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the primary purpose of a brake in a moving vehicle?",
+        "choices": [
+          "To increase the vehicle's mass",
+          "To oppose motion and reduce kinetic energy",
+          "To remove gravity",
+          "To increase tyre diameter"
+        ],
+        "key": "633d46d327bef01c0ec53f79ae6f244a154e674bdf620a16e89597b96e498eef",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 60 km journey takes 1.5 hours at a constant average speed. What is the average speed?",
+        "choices": [
+          "30 km/h",
+          "40 km/h",
+          "60 km/h",
+          "90 km/h"
+        ],
+        "key": "90ab93255739178079ec8350115df430bc7b3e8eebf06bd10d5ffe02bcacf84f",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vehicle's speed increases from 10 m/s to 22 m/s in 4 s. What is its average acceleration?",
+        "choices": [
+          "3 m/s²",
+          "8 m/s²",
+          "12 m/s²",
+          "32 m/s²"
+        ],
+        "key": "d0fb380dcd4c4338e1b6f497121444d37825c830ee55715821d616420b690dd9",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vehicle travels 150 m in 10 s at constant speed. How far will it travel in the next 4 s at that speed?",
+        "choices": [
+          "15 m",
+          "40 m",
+          "60 m",
+          "600 m"
+        ],
+        "key": "791773847c74b9612ed4fabf53f7ef3deaea8345a8f45868259ce855a1133e78",
+        "sourceNumber": 39,
+        "correctIndex": 2
+      },
+      {
+        "question": "A rotating wheel makes 120 revolutions in 60 seconds. What is its rotational frequency?",
+        "choices": [
+          "0.5 Hz",
+          "2 Hz",
+          "60 Hz",
+          "120 Hz"
+        ],
+        "key": "d99348e54790204fcb756620e4e5dee85a25eed28dadc5757d1c4e0291a006e9",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "A wheel completes one revolution in 0.5 s. How many revolutions per minute does it make?",
+        "choices": [
+          "30 rpm",
+          "60 rpm",
+          "120 rpm",
+          "300 rpm"
+        ],
+        "key": "30b6af0924632984e5bee9860f004192658a2550ea202da77383d6b7bd5fc3a6",
+        "sourceNumber": 41,
+        "correctIndex": 2
+      },
+      {
+        "question": "A car rounds a flat curve at steady speed. What provides the inward centripetal force needed for the turn?",
+        "choices": [
+          "The road's frictional force on the tyres",
+          "The car's engine pulling outward",
+          "The car's weight acting horizontally",
+          "Air pressure inside the tyres alone"
+        ],
+        "key": "7b32146914133068c1b376470dc88b08c25a5ad72a9d0a14e2781eb59743241c",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "A wrench is used to turn a tight bolt. Why does holding it farther from the bolt generally help?",
+        "choices": [
+          "It increases the moment for the same applied force",
+          "It reduces the bolt's mass",
+          "It eliminates the need for force",
+          "It changes the bolt's thread direction"
+        ],
+        "key": "050e5909dbc2ff5ad5b73a8b45464728e0cf23589e8cf362d4f6ebb8b30d662c",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "A force of 40 N acts perpendicular to a wrench 0.25 m long. What moment does it create about the bolt?",
+        "choices": [
+          "10 N·m",
+          "40 N·m",
+          "160 N·m",
+          "0.00625 N·m"
+        ],
+        "key": "3f1bff12041a10e5c16f31532c69ae63867113512d4f4362babfe4fbb09c6848",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "A force is applied to a spanner exactly along the spanner's length, toward the bolt axis. What turning moment does that force produce about the axis?",
+        "choices": [
+          "Zero",
+          "Equal to force multiplied by spanner length",
+          "Twice force multiplied by length",
+          "It cannot be determined without the bolt's mass"
+        ],
+        "key": "3b0f6fcb70dc5af27094c77da1a425f691bbf2ce61bdee80ea63beb619ef0d54",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "A hydraulic lift has a small piston area of 0.01 m² and a large piston area of 0.1 m². If 50 N is applied to the small piston, what ideal force acts on the large piston?",
+        "choices": [
+          "5 N",
+          "50 N",
+          "500 N",
+          "5,000 N"
+        ],
+        "key": "40b259dbf273da928361ce12596fb5564f79380c79d9dabf5f8e7997a09a4d77",
+        "sourceNumber": 46,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 100 N force acts on an area of 0.5 m². What pressure does it exert?",
+        "choices": [
+          "50 Pa",
+          "100 Pa",
+          "200 Pa",
+          "500 Pa"
+        ],
+        "key": "d3022b744da5af08c9133e6804c8a05a62f7ca5ed85eb46d3da23fece9713dcc",
+        "sourceNumber": 47,
+        "correctIndex": 2
+      },
+      {
+        "question": "The same force is applied to two surfaces, one with half the area of the other. How does the pressure on the smaller area compare?",
+        "choices": [
+          "Half as much",
+          "The same",
+          "Twice as much",
+          "Four times as much"
+        ],
+        "key": "538d938e19b7e11fae7a5848cb85d1bd9e2a60efc1a2e82d3aae08c244de9576",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a stationary liquid, how does pressure generally change as depth increases?",
+        "choices": [
+          "It decreases",
+          "It increases",
+          "It remains exactly zero",
+          "It depends only on the container's colour"
+        ],
+        "key": "e5f4d94afc90e5711dba717313bac6171220137623e8da63bfbe5dac12a4d8d5",
+        "sourceNumber": 49,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two points are at the same depth in the same connected stationary liquid. Ignoring differences in local conditions, how do their pressures compare?",
+        "choices": [
+          "The pressures are equal",
+          "The higher point has greater pressure",
+          "The pressure depends on container width",
+          "One point must have zero pressure"
+        ],
+        "key": "39af3a8fac0c6430e71bd3929dec15943f3be4fc44b35bb64a0727d6d85cd81d",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "A solid object is fully immersed in a liquid. What determines the magnitude of the buoyant force?",
+        "choices": [
+          "The weight of the displaced liquid",
+          "The object's colour",
+          "The liquid container's total mass",
+          "The object's temperature alone"
+        ],
+        "key": "1e53cb7bc4cff7e7be0b48480b5cee1ece158444e561f04a9489e285174cd466",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "An object floats at rest in a liquid. What is true of the buoyant force and the object's weight?",
+        "choices": [
+          "The buoyant force equals the object's weight",
+          "The buoyant force is zero",
+          "The object's weight is greater than the buoyant force",
+          "The buoyant force is always twice the weight"
+        ],
+        "key": "23f8070a201428e9680171f18aee4458bedc25d871d1926937103670b8c7f117",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "An object has a mass of 300 g and a volume of 100 cm³. What is its density?",
+        "choices": [
+          "0.3 g/cm³",
+          "3 g/cm³",
+          "30 g/cm³",
+          "300 g/cm³"
+        ],
+        "key": "c0bf8c55157ac72cdda734d8a39e5db337873fb8bce7197e839a49ca0a52b9d5",
+        "sourceNumber": 53,
+        "correctIndex": 1
+      },
+      {
+        "question": "A substance has density 800 kg/m³ and volume 0.02 m³. What is its mass?",
+        "choices": [
+          "0.000025 kg",
+          "16 kg",
+          "40 kg",
+          "800 kg"
+        ],
+        "key": "1f98c3991a4ccef7fea3a318bff2ab8a99b0508252fa439f5be86708cdf3c06c",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "Water flows through a pipe that narrows. For steady incompressible flow, what generally happens to the fluid's speed in the narrower section?",
+        "choices": [
+          "It increases",
+          "It decreases to zero",
+          "It stays unchanged in every case",
+          "It reverses direction"
+        ],
+        "key": "0aa97cc100347a112039dea5b27ee1956708ddec8b9baab6ec7cd0f11e29b9b2",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tank drains through a small opening near its bottom. Compared with an opening near the surface, why is the lower opening generally associated with greater liquid pressure?",
+        "choices": [
+          "There is a greater depth of liquid above it",
+          "Gravity is absent at the surface",
+          "The liquid becomes heavier near the bottom",
+          "The container is wider at the bottom"
+        ],
+        "key": "5e0e3f1a75ce88ec4d385509c8f09c21173abddd1cf4c5e08afd585bfef38b90",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which heat-transfer process can occur through empty space?",
+        "choices": [
+          "Conduction",
+          "Convection",
+          "Radiation",
+          "None of them"
+        ],
+        "key": "06ed05a6bc4873c73ab750b23360971c8ea76f3c68eb1ecc489be9c083a117cf",
+        "sourceNumber": 57,
+        "correctIndex": 2
+      },
+      {
+        "question": "Heat travels along a metal spoon from its hot end to its cooler handle mainly by which process?",
+        "choices": [
+          "Conduction",
+          "Convection",
+          "Radiation",
+          "Evaporation"
+        ],
+        "key": "eb0b04d8cc0cd4105e76b02aa552e02ce3674186871fab1203e9da40e6688514",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "Warm air rises above a heater mainly because it becomes:",
+        "choices": [
+          "Denser than the surrounding cool air",
+          "Less dense than the surrounding cool air",
+          "Heavier without changing volume",
+          "Unable to transfer heat"
+        ],
+        "key": "671def8ed4054cacef1547eec49a2e48e32b8947843c4ef7985c62f999faf407",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "A metal rod is heated while free to expand. What generally happens to its length?",
+        "choices": [
+          "It increases",
+          "It decreases to zero",
+          "It remains fixed for every metal",
+          "It changes only if it melts"
+        ],
+        "key": "2a166b1193c1098694815198324da64ec448538192508360bfc2db4925e5c626",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two identical metal bars receive equal heat inputs, but one is insulated better and loses less heat to its surroundings. Which bar is likely to have the greater temperature rise?",
+        "choices": [
+          "The better-insulated bar",
+          "The bar that loses more heat",
+          "Both must have zero temperature rise",
+          "Neither can change temperature"
+        ],
+        "key": "7220c21aab54de8dbb298cb73085d4f146c6d03f22e3768a9f9852c34b480dcc",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bimetallic strip is made of two metals that expand by different amounts when heated. What does heating usually cause?",
+        "choices": [
+          "The strip bends",
+          "Both metals vanish",
+          "The strip becomes perfectly straight in every case",
+          "Only its mass changes"
+        ],
+        "key": "2503eb155047033e849f86d50950da0ac50806644bbc832fba5d7595e73ab88d",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why are expansion gaps often provided in long metal bridges?",
+        "choices": [
+          "To allow for thermal expansion",
+          "To increase the bridge's weight",
+          "To stop all heat transfer",
+          "To make the metal contract when hot"
+        ],
+        "key": "4e8520ec03fe64aa436d52f2646a5bac01cc130c16668d839c3dfa86a232078f",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which material property describes resistance to scratching or indentation?",
+        "choices": [
+          "Hardness",
+          "Elasticity",
+          "Conductivity",
+          "Ductility"
+        ],
+        "key": "213ee48f9592e25482e608ff5b48bb7308c0c7d1ad2dc58bed08df21dae24e86",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which property describes a material's ability to undergo permanent deformation without breaking?",
+        "choices": [
+          "Brittleness",
+          "Plasticity",
+          "Transparency",
+          "Magnetism"
+        ],
+        "key": "9a351045d1b37a97f3ffbec844151be533bb2500c9d42fd5e9ab108051dd531b",
+        "sourceNumber": 65,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which property allows a material to be drawn into wire?",
+        "choices": [
+          "Ductility",
+          "Brittleness",
+          "Opacity",
+          "Thermal insulation"
+        ],
+        "key": "bb06d932ef0e2f6a427b6b8adab7bc2bae8a3865845f320d520aecd4cd1a263a",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which property allows a material to be hammered or rolled into thin sheets?",
+        "choices": [
+          "Malleability",
+          "Brittleness",
+          "Viscosity",
+          "Porosity"
+        ],
+        "key": "2a7f0274ea79e1fe7cd8cc61175dcf93586effa43879e6ee33afefbeef52da14",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rubber band returns close to its original shape after a modest load is removed. Which property does this illustrate?",
+        "choices": [
+          "Elasticity",
+          "Brittleness",
+          "Density",
+          "Corrosion"
+        ],
+        "key": "404ccd6fe00eedf9b0b5a765ce7a32847cb4bd9b58bb83f9c8f880c4e45036f6",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A material fractures with little visible bending before breaking. It is best described as:",
+        "choices": [
+          "Brittle",
+          "Ductile",
+          "Highly elastic",
+          "Malleable"
+        ],
+        "key": "72d68fae556bc4a6c2d6e89918693fa9664b20a8c4266bcb615eec52f498294f",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is a triangular arrangement commonly used in a simple rigid frame?",
+        "choices": [
+          "It resists changing shape without changing the lengths of its sides",
+          "It has no weight",
+          "It eliminates every force",
+          "It can only carry heat"
+        ],
+        "key": "1490817db0e579105941e7982c2187c5fb5a52589cb6a5b09c59e9cef65ebed4",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a simple roof truss, what is the main purpose of diagonal members?",
+        "choices": [
+          "To help distribute loads and resist deformation",
+          "To make the roof airtight",
+          "To remove the building's weight",
+          "To prevent all movement from temperature changes"
+        ],
+        "key": "381c7a5bf173ea5540819d311cf77fd2e0d95118455b2a7fb0cfb589dbcffbda",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "A long beam is supported at both ends and carries a load at its centre. In a symmetrical, static setup, how is the load shared by the supports?",
+        "choices": [
+          "Each support carries half the load",
+          "One support carries all of it",
+          "Each support carries twice the load",
+          "Neither support carries any load"
+        ],
+        "key": "09e69ee536eccd35ffbe54e4df36d1874226dbbe947f3d6f51c076809360a0d6",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "A beam has a 100 N downward load at its centre and two identical end supports. Ignoring the beam's own weight, what is the upward reaction at each support?",
+        "choices": [
+          "25 N",
+          "50 N",
+          "100 N",
+          "200 N"
+        ],
+        "key": "3a44492a30a67663f3ca427c64aeb4fb2488b9aae380ae86716a3ed7748ad0b1",
+        "sourceNumber": 73,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which loading mainly tends to make a straight beam curve?",
+        "choices": [
+          "A transverse load acting across the beam",
+          "A force acting exactly along its length only",
+          "A uniform temperature with no restraint",
+          "A force applied at its centre of mass with no support"
+        ],
+        "key": "e4090cd096a88d798ebca9ffdf13c6f4c8800785c035fc4d270a4f21b705879e",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tie rod in a simple structure is primarily designed to resist which type of force?",
+        "choices": [
+          "Tension",
+          "Compression only",
+          "Buoyancy",
+          "Radiation"
+        ],
+        "key": "e91894510348ce32a515c62b0892228a1d7d6a694494184df0499931c90356be",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "A column carrying a downward load is primarily under which type of stress?",
+        "choices": [
+          "Compression",
+          "Tension",
+          "Torsion only",
+          "Shear only"
+        ],
+        "key": "8c000e1a1953c4f82e9cde8656e05993229421719d777ec3b563b4d0ca485c47",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which simple machine is most directly used to split wood by driving a sharp edge into it?",
+        "choices": [
+          "Wedge",
+          "Fixed pulley",
+          "Wheel and axle",
+          "Third-class lever"
+        ],
+        "key": "026e65e6c3c22232b5e106383a1b2b4aad715454e0319d6ea8947e5f3db36ce8",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "A wheelbarrow carries a load closer to its wheel, while the user lifts at the handles. Why can this make lifting easier?",
+        "choices": [
+          "The load's moment about the wheel is reduced",
+          "The load's mass decreases",
+          "Gravity no longer acts on the load",
+          "The handles become a pulley"
+        ],
+        "key": "4debe34e6933da57cb9a30211b5720d159c6137a6ff6db725c7bb194f2e090b3",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which tool is designed primarily to grip and turn a nut or bolt head?",
+        "choices": [
+          "Spanner",
+          "Hacksaw",
+          "File",
+          "Chisel"
+        ],
+        "key": "f26514d2c7cf725afc1e3641486d9bb13f4f8b4d088ca04013e9b42dbb4185a0",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hand tool is primarily intended for cutting metal by hand?",
+        "choices": [
+          "Hacksaw",
+          "Screwdriver",
+          "Pliers",
+          "Wrench"
+        ],
+        "key": "925c977b8ec1b2116597cbc02ed4ef3c881388ad2460d45b2e9178dca3e8aaf1",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which tool is best suited to tightening a screw with a slotted head?",
+        "choices": [
+          "Flat-blade screwdriver",
+          "Hacksaw",
+          "Cold chisel",
+          "Ball-peen hammer"
+        ],
+        "key": "504f76a4ea75a5d6e8e61561f966f0448dc6ca43f02f1dfefad1b7ac67d2b61b",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why should a wrench of the correct size be used on a nut?",
+        "choices": [
+          "It reduces slipping and damage to the nut",
+          "It makes the nut weigh less",
+          "It removes the need to apply torque",
+          "It guarantees the bolt cannot break"
+        ],
+        "key": "a4bc7f44ea2672f2ff2198c730a2cf1bd85f8685092f8c79271190e27fae189b",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main mechanical advantage of using a long-handled bolt cutter rather than gripping the jaws directly?",
+        "choices": [
+          "The handles provide leverage that increases force at the jaws",
+          "The bolt becomes softer",
+          "The jaws produce energy",
+          "The tool removes friction from the bolt"
+        ],
+        "key": "5a1281ae1eef63720cf4b067c36c3987a30c33d9d3be8b6957b674038f09d52f",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A chain drive connects two sprockets without slipping. If the driving sprocket has 12 teeth and the driven sprocket has 36 teeth, how fast does the driven sprocket turn relative to the driver?",
+        "choices": [
+          "Three times as fast",
+          "The same speed",
+          "One-third as fast",
+          "One-ninth as fast"
+        ],
+        "key": "3b6d945d726154241ed9c7875a1fd4aea01b9047fb42f27144b38c7b530e0df4",
+        "sourceNumber": 84,
+        "correctIndex": 2
+      },
+      {
+        "question": "A bicycle's front chainring has 40 teeth and the rear sprocket has 20 teeth. For one front-chainring rotation, how many rotations does the rear sprocket make, assuming no slip?",
+        "choices": [
+          "0.5",
+          "1",
+          "2",
+          "4"
+        ],
+        "key": "aa7b9b48754f693dc7f977a7656460c50f20119416487d81c2105631c5b5d03a",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "A rigid wheel rolls without slipping. If its radius is doubled while its angular speed stays the same, what happens to the speed of its centre?",
+        "choices": [
+          "It halves",
+          "It stays the same",
+          "It doubles",
+          "It becomes zero"
+        ],
+        "key": "a9d1770d00159e6af1b4b00835d862aa7f7bde5183556dd8733c2fbd259ab3cd",
+        "sourceNumber": 86,
+        "correctIndex": 2
+      },
+      {
+        "question": "A wheel completes 5 rotations. How far does a point on its rim travel if the wheel radius is 0.2 m and it rolls without slipping?",
+        "choices": [
+          "1 m",
+          "2π m",
+          "5π m",
+          "10π m"
+        ],
+        "key": "aad05cee415db6271695c6500a38bab57a699e91c53f6e8d8d715c4ff762114f",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object moves in a circle at constant speed. Which statement about its velocity is correct?",
+        "choices": [
+          "Its velocity changes because its direction changes",
+          "Its velocity is constant because its speed is constant",
+          "Its acceleration is zero",
+          "Its direction never changes"
+        ],
+        "key": "b3e6d3948e2562a1ed469d4649d01c5cf6e6154eb24e501f700c7b58c6096913",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "A motor turns at 1,200 rpm. How many revolutions does it complete in 30 seconds?",
+        "choices": [
+          "30",
+          "300",
+          "600",
+          "1,200"
+        ],
+        "key": "7088b087410fed3d01b658bc98926e0b3993031264271c4d54616a2b00149c80",
+        "sourceNumber": 89,
+        "correctIndex": 2
+      },
+      {
+        "question": "A motor provides 2,000 J of useful output from 2,500 J of input. What is its efficiency?",
+        "choices": [
+          "20%",
+          "50%",
+          "80%",
+          "125%"
+        ],
+        "key": "3421bc372b70ee7af4d7bc1a5ece6fca9fee85195306b935d6e4ea70e7609df0",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "Why is the efficiency of a real machine generally below 100%?",
+        "choices": [
+          "Some input energy is dissipated, often as heat or sound",
+          "Energy is created inside the machine",
+          "The load always has zero mass",
+          "The machine must move in a circle"
+        ],
+        "key": "971b7abcafc6234b8fe0be8961a07ebfb91ffe08633b42fda2af841a1477936a",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "A machine has an input of 100 J and useful output of 75 J. How much energy is not delivered as useful output?",
+        "choices": [
+          "25 J",
+          "75 J",
+          "100 J",
+          "175 J"
+        ],
+        "key": "efa2383cd377d84982d8e3bab2d97e549c60e3b91559f43806cb3d6b6d821ece",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 500 W motor runs for 10 seconds. How much energy does it transfer at its stated power?",
+        "choices": [
+          "50 J",
+          "500 J",
+          "5,000 J",
+          "50,000 J"
+        ],
+        "key": "21942215ca644d7ec2121f1362fe811ab8b4342e7ffdc1bc0281b14fe9e70eab",
+        "sourceNumber": 93,
+        "correctIndex": 2
+      },
+      {
+        "question": "A small force pushes a door perpendicular to its surface at the handle, far from the hinges. Compared with pushing near the hinges with the same force, what is the usual effect?",
+        "choices": [
+          "A greater turning moment about the hinges",
+          "A smaller turning moment",
+          "No turning moment in either case",
+          "A change in the door's mass"
+        ],
+        "key": "6c54103ab7d209a0f5dad18078795ba01adca1be8c6bac50088e2524d39d792e",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 2 m bar balances a 100 N load placed 0.5 m from its pivot. What force applied perpendicularly at the opposite end, 1.5 m from the pivot, balances the load?",
+        "choices": [
+          "16.7 N",
+          "33.3 N",
+          "50 N",
+          "300 N"
+        ],
+        "key": "e9a914a074a61edff8be15851d86b834353278597934bcd46adfde2d8fd64db1",
+        "sourceNumber": 95,
+        "correctIndex": 1
+      },
+      {
+        "question": "A simple movable pulley is ideal and supports a 120 N load with three rope segments of equal tension. What effort is required?",
+        "choices": [
+          "30 N",
+          "40 N",
+          "120 N",
+          "360 N"
+        ],
+        "key": "30f66b1002a05deb5497cd73c508eec2777081ad76cdc9d7c4f9b8372a09a645",
+        "sourceNumber": 96,
+        "correctIndex": 1
+      },
+      {
+        "question": "An ideal block and tackle has four rope segments supporting its load. If the load is 400 N, what is the required effort?",
+        "choices": [
+          "50 N",
+          "100 N",
+          "200 N",
+          "1,600 N"
+        ],
+        "key": "05ec45756c42ae2b6d90d44bd4448046d17b07730c909e76778561a035faa18e",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 15 N force acts at right angles to a 0.4 m crank. What turning moment is applied?",
+        "choices": [
+          "3.75 N·m",
+          "6 N·m",
+          "15.4 N·m",
+          "37.5 N·m"
+        ],
+        "key": "3affbe60ff76fae0a8e9db2c1f2a7e6f98415366d70d24b5d1c4ae9a57e87885",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "A machine lifts a 600 N load using an effort of 150 N. What is its actual mechanical advantage?",
+        "choices": [
+          "0.25",
+          "2",
+          "4",
+          "750"
+        ],
+        "key": "b73cf9e502b93424c8dd91eaccf812d7566d2a616be51d00424dff5043174021",
+        "sourceNumber": 99,
+        "correctIndex": 2
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "27133e63483c480caa7745dca3d41f14e391b3d556f50dd50435472cc84abadd",
+      "sourceQuestionNumbers": [
+        66,
+        5,
+        45,
+        31,
+        89,
+        2,
+        87,
+        49,
+        60,
+        27,
+        1,
+        93,
+        34,
+        58,
+        69,
+        99,
+        35,
+        19,
+        54,
+        75,
+        36,
+        81,
+        61,
+        4,
+        59,
+        15,
+        53,
+        25,
+        76,
+        86,
+        46,
+        22,
+        13,
+        65,
+        98,
+        68,
+        83,
+        6,
+        41,
+        38,
+        43,
+        11,
+        20,
+        62,
+        84,
+        57,
+        67,
+        90,
+        37,
+        7,
+        88,
+        79,
+        32,
+        48,
+        10,
+        55,
+        77,
+        9,
+        24,
+        97,
+        23,
+        73,
+        42,
+        85,
+        8,
+        71,
+        3,
+        29,
+        56,
+        94,
+        28,
+        51,
+        64,
+        92,
+        18,
+        52,
+        17,
+        78,
+        95,
+        33,
+        44,
+        14,
+        39,
+        80,
+        74,
+        21,
+        70,
+        47,
+        91,
+        16,
+        63,
+        26,
+        82,
+        40,
+        12,
+        72,
+        96,
+        50,
+        30
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
