@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mechanical-aptitude-practice",
   "createdAt": "2026-12-01T15:29:21.253455+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "mechanical-aptitude-practice",
     "title": "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
@@ -2730,5 +2730,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "mechanical-aptitude-practice",
+    "sourceUrl": "https://www.mcqsbase.com/blog/mechanical-aptitude-practice",
+    "sourceTitle": "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
+    "sourceContentHash": "c0c96210517481833c0cd4a7215f35929679fd47762160c0a391092b4596b43a",
+    "productionDeployment": {
+      "id": 8200097307,
+      "sha": "b192d263282a1cb6459c694b09e2d526c233280a",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-01T15:29:21.007250+00:00",
+      "url": "https://mcqs-base-8pwjhwoz0-as-projects-10921176.vercel.app",
+      "publisherRunId": 46678388521
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          66,
+          5,
+          45
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "2f0baa27f01c57055b8217074b4b94cdaa0e32e05311e9d385090cd48c94f18f"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          31,
+          89,
+          2
+        ],
+        "count": 3,
+        "durationSeconds": 82,
+        "sha256": "12b7f598503382907f2dbfeb7f938e3dbd455e4f0d5e11d48f6bd3421d4b16ea"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          87,
+          49,
+          60
+        ],
+        "count": 3,
+        "durationSeconds": 83,
+        "sha256": "e1d6c576d4349dd85128cc1482ac540fe80970fb0b7b43273e004d699cf6671f"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          27,
+          1,
+          93
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "95af5cf443bda8c88003dc1b50fea979bde3a14b3a208195ef3475084f58267c"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          34,
+          58,
+          69
+        ],
+        "count": 3,
+        "durationSeconds": 81,
+        "sha256": "9f318a0a43215e461e100acc89a1c7862c525c9e071c98a3087e19d57c0748ed"
+      }
+    ]
+  }
 }
