@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "pakistan-movement-history",
+  "createdAt": "2026-12-02T21:10:37.902226+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "pakistan-movement-history",
+    "title": "100 Pakistan Movement History MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8238432043,
+      "sha": "e0bd372c33da0f440f1fab7d680d5d6d33c2a0ee",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-02T21:10:37.654641+00:00",
+      "url": "https://mcqs-base-6inzsvy97-as-projects-10921176.vercel.app",
+      "publisherRunId": 46969585836
+    },
+    "fetchedAt": "2026-12-02T21:10:37.654641+00:00",
+    "contentHash": "9a2f5d579e93b74b0257076b9b7a578487f39a40839c9db9cf8f9760ca19714a",
+    "questions": [
+      {
+        "question": "The uprising of 1857 began at which place?",
+        "choices": [
+          "Meerut",
+          "Delhi",
+          "Lucknow",
+          "Jhansi"
+        ],
+        "key": "51ec2c4ae1bcb318ee863c65ada07c1f5ca5c07dc2e6f5cfc97ec2062f3bfeb3",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was the last Mughal emperor?",
+        "choices": [
+          "Bahadur Shah II",
+          "Akbar II",
+          "Shah Alam II",
+          "Aurangzeb"
+        ],
+        "key": "de119c5ef2b88055b6b263a1efa26fd0d93977a3a539a1c8887106177c7fab6e",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the Indian National Congress founded?",
+        "choices": [
+          "1885",
+          "1886",
+          "1905",
+          "1906"
+        ],
+        "key": "affcb02c4320a22f98c934d33a21e448447792325938ad0ce23d01c2d8e749f8",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who chaired the first session of the Indian National Congress?",
+        "choices": [
+          "W. C. Bonnerjee",
+          "A. O. Hume",
+          "Dadabhai Naoroji",
+          "Gopal Krishna Gokhale"
+        ],
+        "key": "bc5c22a419ff43013680ae4f21cbca974757f08b4efe965c822a681466add4a0",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which British civil servant helped organize the Indian National Congress?",
+        "choices": [
+          "A. O. Hume",
+          "John Simon",
+          "Lord Curzon",
+          "Lord Minto"
+        ],
+        "key": "e1804d28a2b931c66d7b078fde14cb7dcabd5017609dea09bd5d127139d9e470",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the Muhammadan Anglo-Oriental College established?",
+        "choices": [
+          "1875",
+          "1866",
+          "1886",
+          "1920"
+        ],
+        "key": "9c32098bcbdb709b8a3913bbe1bc3e871ee75ab5ec80dfbb40cbca2ab1cef8dc",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was the Muhammadan Anglo-Oriental College established?",
+        "choices": [
+          "Aligarh",
+          "Delhi",
+          "Lahore",
+          "Dhaka"
+        ],
+        "key": "7fd8f04538d3513715ad41e9f5acd441d75d20ad75b2e7e216df2c0593e73f7f",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Darul Uloom Deoband was founded in which year?",
+        "choices": [
+          "1866",
+          "1875",
+          "1886",
+          "1894"
+        ],
+        "key": "6602e0b0839a78d391d7cf85e45e266d07d0823d1209248820f96df8352bcd88",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did Sir Syed Ahmad Khan establish the Scientific Society?",
+        "choices": [
+          "1864",
+          "1867",
+          "1870",
+          "1886"
+        ],
+        "key": "902e065723528039a1c87917e36bcf43822f024cb4f64c11d7bb78a5b2b4af45",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which journal did Sir Syed Ahmad Khan launch in 1870?",
+        "choices": [
+          "Tahzib-ul-Akhlaq",
+          "Al-Hilal",
+          "Comrade",
+          "Zamindar"
+        ],
+        "key": "cff8a2f336a7991e8557b21bda13854fbbbc30a5f556153cc63a786cf2dcc3f2",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "The partition of Bengal took place in which year?",
+        "choices": [
+          "1905",
+          "1906",
+          "1911",
+          "1919"
+        ],
+        "key": "4bdd1d31d8e93fc3de2bb861f9d395d8dd19145dd8acc33cdf71ba463557b00b",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was the viceroy of India when Bengal was partitioned in 1905?",
+        "choices": [
+          "Lord Curzon",
+          "Lord Minto",
+          "Lord Hardinge",
+          "Lord Wavell"
+        ],
+        "key": "c43ef425b72fd23f4d040a1c323d72e1580427fb97c8ff62aabd9992250a2850",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the partition of Bengal annulled?",
+        "choices": [
+          "1911",
+          "1909",
+          "1916",
+          "1919"
+        ],
+        "key": "ed1f36e4a574e6debb17f3e96b21812f11ed2ed0bc76665e6b1076682a9eb1a6",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "In 1911, the capital of British India was moved from Calcutta to which city?",
+        "choices": [
+          "Delhi",
+          "Lahore",
+          "Karachi",
+          "Simla"
+        ],
+        "key": "f166be4c4265cbe074f245a2da0398330a3a254a0648dd73c1f1591a9ee0ab42",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date did the Simla Deputation meet Lord Minto in 1906?",
+        "choices": [
+          "1 October",
+          "16 October",
+          "30 December",
+          "23 March"
+        ],
+        "key": "652b5d3ba479e00922f51982ceadc17bf3d5c4dea7c88ac0562ad057d051f6a9",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who led the Simla Deputation?",
+        "choices": [
+          "Aga Khan III",
+          "Sir Syed Ahmad Khan",
+          "Muhammad Ali Jinnah",
+          "Nawab Salimullah"
+        ],
+        "key": "a4f0250687ba231bd4ab1196810251f1d349a2ad581bb9a96350341b90ddd276",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was the All-India Muslim League founded?",
+        "choices": [
+          "Dhaka",
+          "Aligarh",
+          "Lahore",
+          "Karachi"
+        ],
+        "key": "16c15287f1a5a82405a483d86f63479457f59ff22e6d7fae7eb991940fb623d1",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the All-India Muslim League founded?",
+        "choices": [
+          "1906",
+          "1905",
+          "1909",
+          "1916"
+        ],
+        "key": "32f3e7c9c24d7644fd203871900148764dd3c7374eb8edc64125d16d136c4a04",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which viceroy received the Simla Deputation?",
+        "choices": [
+          "Lord Minto",
+          "Lord Curzon",
+          "Lord Hardinge",
+          "Lord Chelmsford"
+        ],
+        "key": "2e8503c790a53b7876e45a083d23768d9c957b19e69ddcd8fdcf8f54bbc0dba0",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "Separate electorates for Muslims were provided under which act?",
+        "choices": [
+          "Indian Councils Act 1909",
+          "Government of India Act 1919",
+          "Government of India Act 1935",
+          "Indian Councils Act 1892"
+        ],
+        "key": "e41d17e15b64f88800ba24f302aba4e5995c748e745a1afcbf4cfc1c891541bd",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "John Morley held which position in Britain during the Morley–Minto reforms?",
+        "choices": [
+          "Secretary of State for India",
+          "Viceroy of India",
+          "Prime Minister of Britain",
+          "Governor of Bengal"
+        ],
+        "key": "dffe29eee68689acf55a6e81157b43e1a246a367977a434f1944a893fbf62e47",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Lucknow Pact was concluded in which year?",
+        "choices": [
+          "1916",
+          "1906",
+          "1919",
+          "1928"
+        ],
+        "key": "7ab284643ea9e0dcdb7db464481c45c1c46e007864cb6654698f7c6839258f64",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which two political organizations were parties to the Lucknow Pact?",
+        "choices": [
+          "Indian National Congress and Muslim League",
+          "Muslim League and Unionist Party",
+          "Indian National Congress and Justice Party",
+          "Muslim League and Khilafat Committee"
+        ],
+        "key": "ceb280f42d574c4d1bfdcd0852768fcc84fd44a600a8746e126415b407ac074a",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Montagu Declaration was made in which year?",
+        "choices": [
+          "1917",
+          "1909",
+          "1919",
+          "1928"
+        ],
+        "key": "d469fd9e57d1ee0bafb5943c1958427ea59b7c92a2a0df4266f2f06fe20e723c",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which act followed the Montagu–Chelmsford reforms?",
+        "choices": [
+          "Government of India Act 1919",
+          "Indian Councils Act 1909",
+          "Government of India Act 1935",
+          "Indian Independence Act 1947"
+        ],
+        "key": "609f0edb6844bd1c73b5f92ebc194c4681e758c4e03f4fc2ea0c392a3a458ca0",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Rowlatt Act was passed in which year?",
+        "choices": [
+          "1919",
+          "1916",
+          "1920",
+          "1935"
+        ],
+        "key": "38413e2bc60dc89dbc839f7c4b0adc664c90b3040de8747d7b7a0cee34f5af83",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date did the Jallianwala Bagh massacre take place?",
+        "choices": [
+          "13 April 1919",
+          "10 May 1857",
+          "1 October 1906",
+          "22 December 1939"
+        ],
+        "key": "83612c92748cfffbef3e7dbb20be6eb573d7fd92d5af91a3bf1ce93d7d11a674",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which city is Jallianwala Bagh?",
+        "choices": [
+          "Amritsar",
+          "Lahore",
+          "Delhi",
+          "Meerut"
+        ],
+        "key": "648b090cf17e6f017b53c21fa2708c51c9a1e0661a7874aa8b41634e3cb7c894",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which British officer commanded the troops at Jallianwala Bagh?",
+        "choices": [
+          "Reginald Dyer",
+          "John Simon",
+          "Lord Curzon",
+          "Stafford Cripps"
+        ],
+        "key": "d9c612dd9eca71fbce6524cfca81478fd280004ca3a6ac2ddaf44e91931bec33",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Khilafat Movement in India emerged in response to the postwar treatment of which state?",
+        "choices": [
+          "Ottoman Empire",
+          "Persian Empire",
+          "Mughal Empire",
+          "Austro-Hungarian Empire"
+        ],
+        "key": "91ab707743f1e286bc4fc81444f70c2c1fd189fa1ab9e58b99d4079500776a99",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which brothers were prominent leaders of the Khilafat Movement?",
+        "choices": [
+          "Muhammad Ali and Shaukat Ali",
+          "Liaquat Ali and Khizr Hayat",
+          "Hasan and Husain",
+          "Abul Kalam and Abul Hasan"
+        ],
+        "key": "20cf5a648337132792f96f51377975e52e0930449ffd9222abfd49a7a3d5539b",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Hijrat Movement of 1920 mainly involved migration from India to which country?",
+        "choices": [
+          "Afghanistan",
+          "Iran",
+          "Turkey",
+          "Egypt"
+        ],
+        "key": "5c990ee8ade03f8eba6f94972b412ed57e760d62a9bd43274fe491479a5527f4",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Non-Cooperation Movement was withdrawn in 1922 after which event?",
+        "choices": [
+          "Chauri Chaura incident",
+          "Jallianwala Bagh massacre",
+          "Partition of Bengal",
+          "Simla Deputation"
+        ],
+        "key": "73dadc8ceae0e45f4030e5da5827693463c76163c827c230b2edb5505fe57a51",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Chauri Chaura incident occurred in which year?",
+        "choices": [
+          "1922",
+          "1919",
+          "1928",
+          "1930"
+        ],
+        "key": "1612235c1395986124c3f611403a2f4e8a24ad9f5ce30488af8ccafee8ba04e1",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the Nehru Report published?",
+        "choices": [
+          "1928",
+          "1927",
+          "1929",
+          "1930"
+        ],
+        "key": "d7b5bc248f64cc6d408be82828fab1873ad0824f57c1c86abe23e05689685d81",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who chaired the committee that produced the Nehru Report?",
+        "choices": [
+          "Motilal Nehru",
+          "Jawaharlal Nehru",
+          "M. K. Gandhi",
+          "Muhammad Ali Jinnah"
+        ],
+        "key": "872ae9712ded5ae2259da51584ce55ba96d983748fe7d3867911dd0be4953da9",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did Muhammad Ali Jinnah present his Fourteen Points?",
+        "choices": [
+          "1929",
+          "1928",
+          "1930",
+          "1933"
+        ],
+        "key": "2281d110d241449a44b7e1a1586f2f99730ef1e21d641fd9efb11a425140d489",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "The title of Jinnah’s constitutional proposals of 1929 refers to how many points?",
+        "choices": [
+          "Fourteen",
+          "Twelve",
+          "Sixteen",
+          "Twenty-one"
+        ],
+        "key": "7b4834a97c6d3e71c5266062e44f1ee4e752b2ec955d40248f0bed6f56c9f020",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where did Allama Iqbal deliver his presidential address at the Muslim League’s 1930 session?",
+        "choices": [
+          "Allahabad",
+          "Lahore",
+          "Aligarh",
+          "Delhi"
+        ],
+        "key": "a071a043792f82955fbc2473c5080dc0656f81b49fc9932b682bf5eda3e124cc",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did Iqbal deliver his Allahabad address?",
+        "choices": [
+          "1930",
+          "1929",
+          "1931",
+          "1933"
+        ],
+        "key": "60ca0b13874c8143c8dbf238644b3897b118fae5b51c084e4e2b00bf3d5efe0a",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "The first Round Table Conference began in which year?",
+        "choices": [
+          "1930",
+          "1928",
+          "1931",
+          "1932"
+        ],
+        "key": "a0ab7fc5495f985dee80037dc2ed30b670e7b30548ad6180d19a3a9d5a509bfb",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which city were the Round Table Conferences held?",
+        "choices": [
+          "London",
+          "Delhi",
+          "Lahore",
+          "Simla"
+        ],
+        "key": "72d181643285dd68e929e6415cbae4ba5414ec09ed253c9c126d17e508185673",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which Indian leader attended the second Round Table Conference?",
+        "choices": [
+          "M. K. Gandhi",
+          "Sir Syed Ahmad Khan",
+          "A. O. Hume",
+          "Lord Curzon"
+        ],
+        "key": "bcab7101113ac0c7ab2c5fcbc33ec577025351675c06206df8eed1bc58eba1f0",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the third Round Table Conference held?",
+        "choices": [
+          "1932",
+          "1930",
+          "1931",
+          "1933"
+        ],
+        "key": "b7e2804dff5d45f470bdcdbabc451bd83d5ba6daf0fd64441e12d060062768f1",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who wrote the 1933 pamphlet titled Now or Never?",
+        "choices": [
+          "Choudhry Rahmat Ali",
+          "Allama Iqbal",
+          "Muhammad Ali Jinnah",
+          "Liaquat Ali Khan"
+        ],
+        "key": "623f3ff8027f288bab0e5fc7fe6208fd97ab44380d7e2ed60d9c109fe58d36ff",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was Now or Never published?",
+        "choices": [
+          "1933",
+          "1930",
+          "1932",
+          "1940"
+        ],
+        "key": "3a1883dc4da4508ef5a8607dcd10dd8ca8c0f41bf7322a487a6eea353f489d3e",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which act provided for provincial autonomy in British India?",
+        "choices": [
+          "Government of India Act 1935",
+          "Government of India Act 1919",
+          "Indian Councils Act 1909",
+          "Indian Independence Act 1947"
+        ],
+        "key": "9b95684a4677cb9581d3383b3cdbae04e37ca25c44a299a5c1b83547d7d83fa9",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year were provincial elections held under the Government of India Act 1935?",
+        "choices": [
+          "1937",
+          "1935",
+          "1939",
+          "1945"
+        ],
+        "key": "6ae1a41e877877f50b7647b4eaa8f7626ab4fb2f63d8d727d48bcde4b9aa0e0e",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did the Congress ministries resign in the provinces?",
+        "choices": [
+          "1939",
+          "1937",
+          "1940",
+          "1942"
+        ],
+        "key": "8d432623864cd9f3280a2155fb1b4415c6a3794607f6f9a19f6f6db0a1473432",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Muslim League observed the Day of Deliverance on which date in 1939?",
+        "choices": [
+          "22 December",
+          "23 March",
+          "16 August",
+          "1 October"
+        ],
+        "key": "adc274e2f557dcc646eb0dde01334f63cc9502de4db0914c242208ca03ddfa35",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date was the Lahore Resolution adopted?",
+        "choices": [
+          "23 March 1940",
+          "22 December 1939",
+          "16 August 1946",
+          "14 August 1947"
+        ],
+        "key": "7b47a481fe891bb3954f1b1bca999b34923e5d3229b8fa0cfaaaf6ea4f45e9de",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who moved the Lahore Resolution at the Muslim League session?",
+        "choices": [
+          "A. K. Fazlul Huq",
+          "Muhammad Ali Jinnah",
+          "Liaquat Ali Khan",
+          "Khaliquzzaman"
+        ],
+        "key": "4bde1ef47ad11bab10bde19aa02f70a4cf76f01f49dd4a07e0a78ec62e76e8c3",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which city was the Lahore Resolution adopted?",
+        "choices": [
+          "Lahore",
+          "Delhi",
+          "Dhaka",
+          "Karachi"
+        ],
+        "key": "731d7331088d610d4b7c3586454e745f5f492e9ffad625adf661c6888b68ebda",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "The British government sent the Cripps Mission to India in which year?",
+        "choices": [
+          "1942",
+          "1940",
+          "1945",
+          "1946"
+        ],
+        "key": "2798b5cefaa2f211dd7ec2fff21d1b15e73cd2098e9b6557708bf50224b27169",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Quit India Movement was launched in which year?",
+        "choices": [
+          "1942",
+          "1939",
+          "1940",
+          "1946"
+        ],
+        "key": "99de14166ff1b22121e7ce9004624b02ff47c83862f7f6eb64638e6b6c6ccc27",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did Gandhi and Jinnah hold talks on the constitutional future of India?",
+        "choices": [
+          "1944",
+          "1942",
+          "1945",
+          "1946"
+        ],
+        "key": "409fc835eaae95e94cc7e0e6c4f64a8caf87c98bc10afa04b78d8eb86d7143d6",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Wavell Plan was announced in which year?",
+        "choices": [
+          "1945",
+          "1942",
+          "1944",
+          "1946"
+        ],
+        "key": "f7020fb2defa0a948b38f7771cbbe8a40595bcccf310ee3136c04d247384a1ad",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the Simla Conference convened under the Wavell Plan?",
+        "choices": [
+          "1945",
+          "1942",
+          "1944",
+          "1946"
+        ],
+        "key": "f2b79138e5fc4e362da3d294b1f019129fa2ec0047d02f1a2246ac2c1db86e0e",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Cabinet Mission arrived in India in which year?",
+        "choices": [
+          "1946",
+          "1945",
+          "1942",
+          "1947"
+        ],
+        "key": "4917085fc5853057274e4234478d1db1d554460cd49a1965de1a9df7bf8b4a1d",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Muslim League called for Direct Action Day on which date?",
+        "choices": [
+          "16 August 1946",
+          "23 March 1940",
+          "22 December 1939",
+          "3 June 1947"
+        ],
+        "key": "f6405982531cb8ff9c66b00afc657e4568f1d588a3650a001be5ee1e2d58091b",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "The provincial elections that preceded the Cabinet Mission were held in which period?",
+        "choices": [
+          "1945–46",
+          "1936–37",
+          "1939–40",
+          "1946–47"
+        ],
+        "key": "0eef2bbb8d831f6776037fb6a2f7034a8bb7875bfef3bdfb5862255bf0ca40ab",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date was the British plan for the partition of British India announced?",
+        "choices": [
+          "3 June 1947",
+          "16 August 1946",
+          "18 July 1947",
+          "14 August 1947"
+        ],
+        "key": "4d0b23997eb31bec79fbb0ac76679866272f3dec38b67a883a225be78df4c3b6",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the principal task of the Radcliffe Commission in 1947?",
+        "choices": [
+          "Delineating the boundaries of partition",
+          "Drafting the Lahore Resolution",
+          "Selecting the first prime minister",
+          "Preparing the Cabinet Mission Plan"
+        ],
+        "key": "cc7de68264096d40bca20a8dc8631cfd87206ab06d53343752e1a9111f6d4e2e",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did the British Parliament pass the Indian Independence Act?",
+        "choices": [
+          "1947",
+          "1946",
+          "1945",
+          "1949"
+        ],
+        "key": "d3e48ccf1b0504871cbaae96fed718bd802f53132f1c2ef4249277af9edfaadf",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date did the Indian Independence Act receive royal assent?",
+        "choices": [
+          "18 July 1947",
+          "3 June 1947",
+          "14 August 1947",
+          "15 August 1947"
+        ],
+        "key": "35d192e83ddd94769598b72bb5aebcfbe77c3c9e44f9b3de5c53178a25fec579",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was the last viceroy of British India?",
+        "choices": [
+          "Lord Mountbatten",
+          "Lord Wavell",
+          "Lord Minto",
+          "Lord Curzon"
+        ],
+        "key": "657a77a4331679dd06d145e0688398dc0f7150a245a06cfa72faaa9894fe5617",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who became Pakistan’s first Governor-General?",
+        "choices": [
+          "Muhammad Ali Jinnah",
+          "Liaquat Ali Khan",
+          "Khawaja Nazimuddin",
+          "Ghulam Muhammad"
+        ],
+        "key": "5ba9926a53329b0dc54037c9c76601f964f2b5e2780427a197d2842e296b3b70",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who became Pakistan’s first prime minister?",
+        "choices": [
+          "Liaquat Ali Khan",
+          "Muhammad Ali Jinnah",
+          "Khawaja Nazimuddin",
+          "Ibrahim Ismail Chundrigar"
+        ],
+        "key": "973d9e1e9251fbd2a3e2d3cf06d1ca6800e955cb1064efd91142604cd42a2e8b",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which city served as Pakistan’s first capital?",
+        "choices": [
+          "Karachi",
+          "Lahore",
+          "Rawalpindi",
+          "Islamabad"
+        ],
+        "key": "ad1f091e152cb324a6c3a90df6b14ef0a30e3afba43b1d88a9d846c42b161709",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date did Pakistan’s first Constituent Assembly hold its first meeting?",
+        "choices": [
+          "10 August 1947",
+          "11 August 1947",
+          "14 August 1947",
+          "23 March 1949"
+        ],
+        "key": "0fc19390bb388e72e25cf751b1810ce4ef190582fb7109481549bc9d99cd6856",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date was Muhammad Ali Jinnah elected president of the Constituent Assembly?",
+        "choices": [
+          "11 August 1947",
+          "10 August 1947",
+          "14 August 1947",
+          "12 March 1949"
+        ],
+        "key": "0836723cb465c8cbc68bbcdc00aadb482fef5309d704e28de5a809a3fc39578c",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Pakistan observes its Independence Day on which date?",
+        "choices": [
+          "14 August",
+          "15 August",
+          "23 March",
+          "18 July"
+        ],
+        "key": "8aa6cdf5803c3537ef37190898bbffa2a5ef99df7009dea356db23921678e205",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "On what date did Pakistan’s Constituent Assembly adopt the Objectives Resolution?",
+        "choices": [
+          "12 March 1949",
+          "23 March 1940",
+          "14 August 1947",
+          "10 August 1947"
+        ],
+        "key": "cf28ab2989326dd13695c99edd6ee0a723c054f8287f289f0db58c9596d1b18f",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who presented the Objectives Resolution to Pakistan’s Constituent Assembly?",
+        "choices": [
+          "Liaquat Ali Khan",
+          "Muhammad Ali Jinnah",
+          "Khawaja Nazimuddin",
+          "Iskander Mirza"
+        ],
+        "key": "f7ab0a1dfd7716988b5632cbcc3762fc96d3b9fc146496bdc7dc1d892688611e",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which city hosted the first session of the Indian National Congress in 1885?",
+        "choices": [
+          "Bombay",
+          "Calcutta",
+          "Madras",
+          "Allahabad"
+        ],
+        "key": "2cc75cfabbd19691e3eebfc0777d47d13c96cdff39ab180c1cc000913e201f27",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was the All-India Muhammadan Educational Conference founded?",
+        "choices": [
+          "1886",
+          "1875",
+          "1894",
+          "1906"
+        ],
+        "key": "4206cbc574fb987073632cb92ff60aa4df4941e51a171dffc7a7156f73efbc73",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who founded the All-India Muhammadan Educational Conference?",
+        "choices": [
+          "Sir Syed Ahmad Khan",
+          "Aga Khan III",
+          "Muhammad Ali Jinnah",
+          "Nawab Salimullah"
+        ],
+        "key": "e1534a710105788fe82b0b67536084622c4d33b2bc825798bfe6d47d618a1226",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was the first session of the Muhammadan Educational Conference held?",
+        "choices": [
+          "Aligarh",
+          "Dhaka",
+          "Lahore",
+          "Delhi"
+        ],
+        "key": "9e438acf37a3f6db6d97f903e9ffcb4ac6b7eecba808754b918509a5a1fea8a6",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was Nadwatul Ulama founded?",
+        "choices": [
+          "1894",
+          "1866",
+          "1875",
+          "1906"
+        ],
+        "key": "8ad0419ed015dcd39e6a8f866d214c5b938fe543f7cc7ac46ddb3c5b7d61ad59",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which city was Nadwatul Ulama established?",
+        "choices": [
+          "Lucknow",
+          "Deoband",
+          "Aligarh",
+          "Lahore"
+        ],
+        "key": "deabad67b732fddac0c24912c307013383cad32b51349a4c90b8258206380e46",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Swadeshi Movement grew in response to which event?",
+        "choices": [
+          "Partition of Bengal",
+          "Simla Deputation",
+          "Rowlatt Act",
+          "Cripps Mission"
+        ],
+        "key": "412f46bd987742a18de3870a423ee36bf0bc3bcceec6c35add2e594922b672f9",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "When was the Simon Commission appointed by the British government?",
+        "choices": [
+          "1927",
+          "1928",
+          "1930",
+          "1932"
+        ],
+        "key": "79ff5e960dd6c8a51a8e22cf3b6c66140e4640c1386e4c72996794b5ff7aa2e4",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year did the Simon Commission arrive in India?",
+        "choices": [
+          "1928",
+          "1927",
+          "1929",
+          "1931"
+        ],
+        "key": "2dbf1bd32e6924bd16e0f342253bfef17b0609e32cef26bae0c2859f6359541c",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who chaired the Simon Commission?",
+        "choices": [
+          "John Simon",
+          "Stafford Cripps",
+          "Lord Wavell",
+          "Motilal Nehru"
+        ],
+        "key": "7716794c432db4311bd07c1badb421ed3dfb8d0817c32220b4e24a2c29be6a74",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which description correctly identifies the membership of the Simon Commission?",
+        "choices": [
+          "It had no Indian members",
+          "It consisted only of Indian members",
+          "It had an equal number of Indian and British members",
+          "It was composed of provincial premiers"
+        ],
+        "key": "9b602c9d5876e0fbd739cf95b8d2ff20b0fa3b9b5e257d3aa80041f6f27c2311",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which proposed feature of the Government of India Act 1935 was never brought into operation?",
+        "choices": [
+          "All-India federation",
+          "Provincial autonomy",
+          "Provincial elections",
+          "Provincial legislatures"
+        ],
+        "key": "9db366463545f24f840854b9dfb90d93960c6ed2eb7c0176faddee9ca7e6e2bf",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which territory was separated from British India under the Government of India Act 1935, effective in 1937?",
+        "choices": [
+          "Burma",
+          "Ceylon",
+          "Nepal",
+          "Afghanistan"
+        ],
+        "key": "8a1eea21b98cadfb2b6a417d0743a853ab1a83373e530ed6b14ee7d3ad35af04",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which political document did Jinnah’s Fourteen Points respond to?",
+        "choices": [
+          "Nehru Report",
+          "Lahore Resolution",
+          "Cripps proposals",
+          "Cabinet Mission Plan"
+        ],
+        "key": "a5548c9dbb2a9f95ebde1f96b056da294222ba61d24e01667f9e023e9f9fd327",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which region did Iqbal discuss as a Muslim-majority unit in his 1930 Allahabad address?",
+        "choices": [
+          "North-western India",
+          "Southern India",
+          "Eastern Bengal alone",
+          "The Deccan"
+        ],
+        "key": "ba278380059be944b16746060bc8f897899c9ba54282158bb562554b5043edc2",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Lahore Resolution was adopted at which organization’s annual session?",
+        "choices": [
+          "All-India Muslim League",
+          "Indian National Congress",
+          "All-India Muhammadan Educational Conference",
+          "Khilafat Committee"
+        ],
+        "key": "4be9c299346043d271058d9f3c8a51af439081d4756d82bed5824a227a459516",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who presided over the Muslim League session at which the Lahore Resolution was adopted?",
+        "choices": [
+          "Muhammad Ali Jinnah",
+          "A. K. Fazlul Huq",
+          "Liaquat Ali Khan",
+          "Choudhry Rahmat Ali"
+        ],
+        "key": "1100df535c4b45ff772b1bdf38fcc8f92cb1f7f085a1711c8164bbe71e5dfdc6",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which British prime minister’s government sent the Cabinet Mission to India in 1946?",
+        "choices": [
+          "Clement Attlee",
+          "Winston Churchill",
+          "Ramsay MacDonald",
+          "Neville Chamberlain"
+        ],
+        "key": "dedd530c61b19caa48364f3a67d75ad8613f506cd41e3a88a5732356d0587234",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes the Cabinet Mission’s purpose?",
+        "choices": [
+          "To discuss a constitutional settlement for India",
+          "To investigate the 1857 uprising",
+          "To establish the Muslim League",
+          "To draw the final Punjab boundary"
+        ],
+        "key": "570695a49d29946592bc97a4b6d4069894bdfd82f8fa067a01140df90d2c9ad0",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Muslim League’s 1946 Direct Action Day followed a breakdown in efforts to reach agreement over what?",
+        "choices": [
+          "Constitutional arrangements for India",
+          "The 1905 partition of Bengal",
+          "The founding of Aligarh College",
+          "The 1919 Rowlatt Act"
+        ],
+        "key": "d819a5920b98333d7dd83f97be0969523755648ecf5515c17ba8afff48a14e9d",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pair correctly matches an event with its year?",
+        "choices": [
+          "Lahore Resolution — 1940",
+          "Simla Deputation — 1916",
+          "Nehru Report — 1933",
+          "Objectives Resolution — 1947"
+        ],
+        "key": "210ac24bfa23aac4e978d93e281d0806de1257066e0240733f8b60a66738465d",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which event occurred first?",
+        "choices": [
+          "Simla Deputation",
+          "Lucknow Pact",
+          "Nehru Report",
+          "Allahabad address"
+        ],
+        "key": "9a40588daaba9b1097ed24a5f99e35e62d778bbc9c92fd91449017d019961e25",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which event immediately preceded the adoption of the Indian Independence Act in the 1947 transfer-of-power process?",
+        "choices": [
+          "Announcement of the 3 June Plan",
+          "Objectives Resolution",
+          "Direct Action Day",
+          "Cripps Mission"
+        ],
+        "key": "6d75bed47725f866a44be9de656033cb3ebce4ceb350de37820ed9d31b7bdae9",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which answer correctly distinguishes the two dates in the 1947 transfer of power?",
+        "choices": [
+          "The act received assent on 18 July; Pakistan observes independence on 14 August",
+          "The act received assent on 14 August; Pakistan observes independence on 18 July",
+          "The act received assent on 3 June; Pakistan observes independence on 15 August",
+          "The act received assent on 10 August; Pakistan observes independence on 11 August"
+        ],
+        "key": "f6a0c943eaf26dff24aed29dd48b5bc8b49663d4159770a1463d7072baa96970",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which organization did Sir Syed’s educational efforts primarily seek to support?",
+        "choices": [
+          "Muslim education",
+          "The British army",
+          "The Indian National Congress",
+          "The princely states"
+        ],
+        "key": "4eee5f91996b2c0f9519b418cabe1987116ddbb478a8a3e3219c4b1b267338e0",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the central constitutional significance of the Indian Councils Act 1909 for Muslim representation?",
+        "choices": [
+          "It introduced separate electorates",
+          "It created Pakistan",
+          "It granted complete independence",
+          "It established provincial autonomy"
+        ],
+        "key": "9f4803933aca03e00a6b32aef7b0364e72dd0cdcc49b916f05f8d530f59baced",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "6a3fff235d2ea7dbd82777aba308b666f0a19f0c241d1ed71f556c107d90d191",
+      "sourceQuestionNumbers": [
+        87,
+        76,
+        56,
+        17,
+        31,
+        34,
+        1,
+        67,
+        41,
+        100,
+        6,
+        42,
+        86,
+        38,
+        66,
+        40,
+        59,
+        74,
+        8,
+        90,
+        64,
+        13,
+        25,
+        48,
+        98,
+        83,
+        33,
+        79,
+        45,
+        3,
+        93,
+        28,
+        53,
+        7,
+        61,
+        71,
+        82,
+        37,
+        20,
+        44,
+        92,
+        68,
+        15,
+        26,
+        46,
+        5,
+        95,
+        23,
+        69,
+        43,
+        77,
+        16,
+        47,
+        30,
+        89,
+        81,
+        50,
+        11,
+        22,
+        75,
+        51,
+        78,
+        19,
+        21,
+        91,
+        4,
+        73,
+        84,
+        60,
+        27,
+        62,
+        9,
+        35,
+        58,
+        94,
+        85,
+        80,
+        39,
+        18,
+        54,
+        52,
+        29,
+        14,
+        65,
+        96,
+        2,
+        57,
+        97,
+        63,
+        36,
+        99,
+        24,
+        55,
+        12,
+        70,
+        49,
+        10,
+        32,
+        72,
+        88
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
