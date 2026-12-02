@@ -1429,7 +1429,8 @@
       "blockedNetworks": [],
       "scheduledAt": [],
       "published": 0,
-      "verifiedPublications": 0
+      "verifiedPublications": 0,
+      "renderFailures": 1
     }
   },
   "socialService": {
