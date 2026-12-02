@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "pakistan-movement-history": {
+    title: "100 Pakistan Movement History MCQs with Explanations",
+    excerpt:
+      "Practise key events, organizations, reformers, and constitutional milestones connected with the Pakistan Movement, with concise explanations for every answer.",
+    category: "Subject Guide",
+    date: "2026-12-03",
+    readTime: "23 min",
+    content: null,
+    body: readImportedBlogBody("pakistan-movement-history")
+  },
   "mechanical-aptitude-practice": {
     title: "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
     excerpt:
