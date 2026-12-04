@@ -2179,6 +2179,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        100,
+        6,
+        42
+      ],
+      "count": 3,
+      "durationSeconds": 81,
+      "sha256": "dff09c89e03eb1642f25bd7313aefc288e08d61878c4d688db8463c95677165f",
+      "manifest": {
+        "title": "100 Pakistan Movement History MCQs with Explanations",
+        "sourceTitle": "100 Pakistan Movement History MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-02T21:10:37.654641+00:00",
+        "sourceContentHash": "9a2f5d579e93b74b0257076b9b7a578487f39a40839c9db9cf8f9760ca19714a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8238432043,
+          "sha": "e0bd372c33da0f440f1fab7d680d5d6d33c2a0ee",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-02T21:10:37.654641+00:00",
+          "url": "https://mcqs-base-6inzsvy97-as-projects-10921176.vercel.app",
+          "publisherRunId": 46969585836
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 81,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What was the central constitutional significance of the Indian Councils Act 1909 for Muslim representation?",
+            "choices": [
+              "It introduced separate electorates",
+              "It created Pakistan",
+              "It granted complete independence",
+              "It established provincial autonomy"
+            ],
+            "correctIndex": 0,
+            "key": "9f4803933aca03e00a6b32aef7b0364e72dd0cdcc49b916f05f8d530f59baced",
+            "sourceNumber": 100
+          },
+          {
+            "question": "In which year was the Muhammadan Anglo-Oriental College established?",
+            "choices": [
+              "1875",
+              "1866",
+              "1886",
+              "1920"
+            ],
+            "correctIndex": 0,
+            "key": "9c32098bcbdb709b8a3913bbe1bc3e871ee75ab5ec80dfbb40cbca2ab1cef8dc",
+            "sourceNumber": 6
+          },
+          {
+            "question": "In which city were the Round Table Conferences held?",
+            "choices": [
+              "London",
+              "Delhi",
+              "Lahore",
+              "Simla"
+            ],
+            "correctIndex": 0,
+            "key": "72d181643285dd68e929e6415cbae4ba5414ec09ed253c9c126d17e508185673",
+            "sourceNumber": 42
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 30,
+            "duration": 19,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 52,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 58,
+            "duration": 11,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 72,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            100,
+            6,
+            42
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/pakistan-movement-history-part-04-dff09c89e03eb164.mp4",
+        "videoSha256": "dff09c89e03eb1642f25bd7313aefc288e08d61878c4d688db8463c95677165f",
+        "assetId": 829817268
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q100, 6, 42 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 100, 6, 42\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q100, 6, 42 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 100, 6, 42\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pakistan-movement-history\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q100, 6, 42 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 100, 6, 42\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pakistan-movement-history\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q100, 6, 42 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 100, 6, 42\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pakistan-movement-history\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3,
