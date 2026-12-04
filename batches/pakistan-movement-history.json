@@ -3178,9 +3178,17 @@
           "integrationId": "cmvwbbtq00220ro9du35l1wrs"
         },
         "tiktok": {
-          "status": "accepted",
+          "status": "QUEUE",
           "attemptedAt": "2026-12-04T01:07:57.559239+00:00",
-          "postId": "cmx8ab9uf02mqqpas8ggkxrxt"
+          "postId": "cmx8ab9uf02mqqpas8ggkxrxt",
+          "url": null,
+          "providerUrl": null,
+          "providerReleaseId": null,
+          "providerStatus": "QUEUE",
+          "providerError": null,
+          "publicUrlVerified": false,
+          "verification": "provider-status-only",
+          "integrationId": "cmvwbcule0222ro9dhocbic4w"
         }
       }
     },
