@@ -1575,7 +1575,131 @@
       "studioMedia": {
         "id": "6dc44a70-9010-469f-9ea3-09ec54a53eef",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6RVFZ9akFj.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 1/5 | Q31, 7 | 100 Clerical Office Procedures MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 31, 7\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [
+                {
+                  "id": "6dc44a70-9010-469f-9ea3-09ec54a53eef",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6RVFZ9akFj.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 31, 7\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "6dc44a70-9010-469f-9ea3-09ec54a53eef",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6RVFZ9akFj.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 1/5 | Q31, 7 | 100 Clerical Office Procedures MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 31, 7\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "6dc44a70-9010-469f-9ea3-09ec54a53eef",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6RVFZ9akFj.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 1/5 | Q31, 7 | 100 Clerical Office Procedures MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 31, 7\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "6dc44a70-9010-469f-9ea3-09ec54a53eef",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6RVFZ9akFj.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-04T10:00:00+05:00"
     },
     {
       "part": 2,
@@ -1815,7 +1939,131 @@
       "studioMedia": {
         "id": "a78bdc79-568f-4503-9380-d8f29d0e3bb4",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mKlJYOcUmh.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [
+                {
+                  "id": "a78bdc79-568f-4503-9380-d8f29d0e3bb4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mKlJYOcUmh.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "a78bdc79-568f-4503-9380-d8f29d0e3bb4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mKlJYOcUmh.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "a78bdc79-568f-4503-9380-d8f29d0e3bb4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mKlJYOcUmh.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "a78bdc79-568f-4503-9380-d8f29d0e3bb4",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/mKlJYOcUmh.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-04T13:00:00+05:00"
     },
     {
       "part": 3,
@@ -2055,7 +2303,131 @@
       "studioMedia": {
         "id": "632f84c4-bf4e-480a-b511-edc4ff5b23d2",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6SB8Hr5RR9.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [
+                {
+                  "id": "632f84c4-bf4e-480a-b511-edc4ff5b23d2",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6SB8Hr5RR9.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "632f84c4-bf4e-480a-b511-edc4ff5b23d2",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6SB8Hr5RR9.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "632f84c4-bf4e-480a-b511-edc4ff5b23d2",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6SB8Hr5RR9.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "632f84c4-bf4e-480a-b511-edc4ff5b23d2",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6SB8Hr5RR9.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-04T16:00:00+05:00"
     },
     {
       "part": 4,
@@ -2295,7 +2667,131 @@
       "studioMedia": {
         "id": "de2974cb-89fc-433f-9430-36528fea776c",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/eP3D5E0UPX.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [
+                {
+                  "id": "de2974cb-89fc-433f-9430-36528fea776c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/eP3D5E0UPX.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "de2974cb-89fc-433f-9430-36528fea776c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/eP3D5E0UPX.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "de2974cb-89fc-433f-9430-36528fea776c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/eP3D5E0UPX.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "de2974cb-89fc-433f-9430-36528fea776c",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/eP3D5E0UPX.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-04T19:00:00+05:00"
     },
     {
       "part": 5,
@@ -2535,7 +3031,131 @@
       "studioMedia": {
         "id": "e77e655b-f06b-4594-82cb-910b00bc79b0",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/9RqyGdinVR.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 5/5 | Q70, 99 | 100 Clerical Office Procedures MCQs with Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 70, 99\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [
+                {
+                  "id": "e77e655b-f06b-4594-82cb-910b00bc79b0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/9RqyGdinVR.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 70, 99\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "e77e655b-f06b-4594-82cb-910b00bc79b0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/9RqyGdinVR.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 5/5 | Q70, 99 | 100 Clerical Office Procedures MCQs with Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 70, 99\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "e77e655b-f06b-4594-82cb-910b00bc79b0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/9RqyGdinVR.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 5/5 | Q70, 99 | 100 Clerical Office Procedures MCQs with Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 70, 99\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "e77e655b-f06b-4594-82cb-910b00bc79b0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/9RqyGdinVR.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-04T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2614,5 +3234,12 @@
         "sha256": "e22936d6fe82b0fb4b8ff1c0d17380f83c1caceedabecea863672d309993c6e4"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-04T10:00:00+05:00",
+    "2026-12-04T13:00:00+05:00",
+    "2026-12-04T16:00:00+05:00",
+    "2026-12-04T19:00:00+05:00",
+    "2026-12-04T22:00:00+05:00"
+  ]
 }
