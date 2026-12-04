@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "clerical-office-procedures",
   "createdAt": "2026-12-04T00:58:53.807716+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "clerical-office-procedures",
     "title": "100 Clerical Office Procedures MCQs with Explanations",
@@ -2498,5 +2498,81 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "clerical-office-procedures",
+    "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+    "sourceTitle": "100 Clerical Office Procedures MCQs with Explanations",
+    "sourceContentHash": "1b52af862c9eb25a43e0d39bf12c009185c3ebebe682dd513588f9c49d1b1710",
+    "productionDeployment": {
+      "id": 8273257860,
+      "sha": "1e448da6ab91fe5c433705f2e0ef303052b525a8",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-04T00:58:53.494060+00:00",
+      "url": "https://mcqs-base-4qm756yti-as-projects-10921176.vercel.app",
+      "publisherRunId": 47237811053
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          31,
+          7
+        ],
+        "count": 2,
+        "durationSeconds": 77,
+        "sha256": "b7bfee0ddeef9a22339bba2c1be0a5a7794fe21fbfb70370525dc6f609ad18c2"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          85,
+          77
+        ],
+        "count": 2,
+        "durationSeconds": 77,
+        "sha256": "9f08fab1c668353f41cb2bc766cd5e6471e954cd6c4aa8ebb87fd5bd49895216"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          54,
+          37
+        ],
+        "count": 2,
+        "durationSeconds": 73,
+        "sha256": "1107234559dce4164bdffa041450cf907f287d8cd7ded98631f77da878402c02"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          58,
+          13
+        ],
+        "count": 2,
+        "durationSeconds": 74,
+        "sha256": "5c2a8c687188b2df0c42adb0812424e1724a93f1d2d5a185a42315c684b16b82"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          70,
+          99
+        ],
+        "count": 2,
+        "durationSeconds": 76,
+        "sha256": "e22936d6fe82b0fb4b8ff1c0d17380f83c1caceedabecea863672d309993c6e4"
+      }
+    ]
+  }
 }
