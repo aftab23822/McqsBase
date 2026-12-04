@@ -1430,6 +1430,16 @@
       "scheduledAt": [],
       "published": 0,
       "verifiedPublications": 0
+    },
+    "clerical-office-procedures": {
+      "status": "rendering",
+      "ledger": "batches/clerical-office-procedures.json",
+      "createdAt": "2026-12-04T00:58:53.807716+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
