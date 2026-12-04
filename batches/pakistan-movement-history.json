@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "pakistan-movement-history",
   "createdAt": "2026-12-02T21:10:37.902226+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "pakistan-movement-history",
     "title": "100 Pakistan Movement History MCQs with Explanations",
@@ -2744,5 +2744,85 @@
     }
   ],
   "thinkingSeconds": 3,
-  "renderFailures": 1
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "pakistan-movement-history",
+    "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+    "sourceTitle": "100 Pakistan Movement History MCQs with Explanations",
+    "sourceContentHash": "9a2f5d579e93b74b0257076b9b7a578487f39a40839c9db9cf8f9760ca19714a",
+    "productionDeployment": {
+      "id": 8238432043,
+      "sha": "e0bd372c33da0f440f1fab7d680d5d6d33c2a0ee",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-02T21:10:37.654641+00:00",
+      "url": "https://mcqs-base-6inzsvy97-as-projects-10921176.vercel.app",
+      "publisherRunId": 46969585836
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          87,
+          76,
+          56
+        ],
+        "count": 3,
+        "durationSeconds": 85,
+        "sha256": "ebcdc77bab4fef1198cd325115ca1e67d46dddb1b550b7797ae439bf373d8fbd"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          17,
+          31,
+          34
+        ],
+        "count": 3,
+        "durationSeconds": 73,
+        "sha256": "b8529aae98e6aedef71c69100b5a1ec3668ce150216e7e291fc251e617e6c753"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          1,
+          67,
+          41
+        ],
+        "count": 3,
+        "durationSeconds": 72,
+        "sha256": "b2bd2f08471cab084fd858c93ed85ab020afe4c322dfdcb33caceb7e0856ab02"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          100,
+          6,
+          42
+        ],
+        "count": 3,
+        "durationSeconds": 81,
+        "sha256": "dff09c89e03eb1642f25bd7313aefc288e08d61878c4d688db8463c95677165f"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          86,
+          38,
+          66
+        ],
+        "count": 3,
+        "durationSeconds": 78,
+        "sha256": "5a2b999e8ecdf5c3d198452e927d9429b6e3e4710933ce0174314957815ae3f8"
+      }
+    ]
+  }
 }
