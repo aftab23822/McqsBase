@@ -1422,15 +1422,14 @@
       "verifiedPublications": 0
     },
     "pakistan-movement-history": {
-      "status": "rendering",
+      "status": "ready",
       "ledger": "batches/pakistan-movement-history.json",
       "createdAt": "2026-12-02T21:10:37.902226+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
       "blockedNetworks": [],
       "scheduledAt": [],
       "published": 0,
-      "verifiedPublications": 0,
-      "renderFailures": 1
+      "verifiedPublications": 0
     }
   },
   "socialService": {
