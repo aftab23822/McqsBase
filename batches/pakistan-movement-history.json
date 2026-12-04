@@ -3619,9 +3619,17 @@
       "scheduledAt": "2026-12-04T22:00:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "accepted",
+          "status": "QUEUE",
           "attemptedAt": "2026-12-04T01:08:09.122186+00:00",
-          "postId": "cmx8abisz02msqpas9cswtclk"
+          "postId": "cmx8abisz02msqpas9cswtclk",
+          "url": null,
+          "providerUrl": null,
+          "providerReleaseId": null,
+          "providerStatus": "QUEUE",
+          "providerError": null,
+          "publicUrlVerified": false,
+          "verification": "provider-status-only",
+          "integrationId": "cmvwb4faa021yro9dgcj8vlww"
         }
       }
     }
