@@ -2205,16 +2205,16 @@
       "scheduledAt": "2026-12-01T21:07:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-01T15:35:18.082854+00:00",
           "postId": "cmx4uz4vj00aopnaqbro217uk",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "QUEUE",
+          "url": "https://www.facebook.com/reel/1491869836266059",
+          "providerUrl": "https://www.facebook.com/reel/1491869836266059",
+          "providerReleaseId": "1491869836266059",
+          "providerStatus": "PUBLISHED",
           "providerError": null,
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwb4faa021yro9dgcj8vlww"
         },
         "instagram": {
