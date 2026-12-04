@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mechanical-aptitude-practice",
   "createdAt": "2026-12-01T15:29:21.253455+00:00",
-  "status": "scheduling",
+  "status": "publication-needs-attention",
   "package": {
     "slug": "mechanical-aptitude-practice",
     "title": "99 Mechanical Aptitude MCQs for Technical Recruitment Practice",
@@ -3734,5 +3734,6 @@
   "blockedNetworks": {
     "youtube": "An existing provider post failed; repair its saved ID without recreating the video.",
     "tiktok": "The reserved same-day slot passed; retain receipts and request recovery of missing posts only."
-  }
+  },
+  "lastError": "Some networks need attention; successful receipts have been preserved."
 }
