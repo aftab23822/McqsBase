@@ -1617,6 +1617,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        17,
+        31,
+        34
+      ],
+      "count": 3,
+      "durationSeconds": 73,
+      "sha256": "b8529aae98e6aedef71c69100b5a1ec3668ce150216e7e291fc251e617e6c753",
+      "manifest": {
+        "title": "100 Pakistan Movement History MCQs with Explanations",
+        "sourceTitle": "100 Pakistan Movement History MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-02T21:10:37.654641+00:00",
+        "sourceContentHash": "9a2f5d579e93b74b0257076b9b7a578487f39a40839c9db9cf8f9760ca19714a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8238432043,
+          "sha": "e0bd372c33da0f440f1fab7d680d5d6d33c2a0ee",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-02T21:10:37.654641+00:00",
+          "url": "https://mcqs-base-6inzsvy97-as-projects-10921176.vercel.app",
+          "publisherRunId": 46969585836
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Where was the All-India Muslim League founded?",
+            "choices": [
+              "Dhaka",
+              "Aligarh",
+              "Lahore",
+              "Karachi"
+            ],
+            "correctIndex": 0,
+            "key": "16c15287f1a5a82405a483d86f63479457f59ff22e6d7fae7eb991940fb623d1",
+            "sourceNumber": 17
+          },
+          {
+            "question": "Which brothers were prominent leaders of the Khilafat Movement?",
+            "choices": [
+              "Muhammad Ali and Shaukat Ali",
+              "Liaquat Ali and Khizr Hayat",
+              "Hasan and Husain",
+              "Abul Kalam and Abul Hasan"
+            ],
+            "correctIndex": 0,
+            "key": "20cf5a648337132792f96f51377975e52e0930449ffd9222abfd49a7a3d5539b",
+            "sourceNumber": 31
+          },
+          {
+            "question": "The Chauri Chaura incident occurred in which year?",
+            "choices": [
+              "1922",
+              "1919",
+              "1928",
+              "1930"
+            ],
+            "correctIndex": 0,
+            "key": "1612235c1395986124c3f611403a2f4e8a24ad9f5ce30488af8ccafee8ba04e1",
+            "sourceNumber": 34
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 12,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 12,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 13,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 14,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 15,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 19,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 37,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 38,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 39,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 40,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 45,
+            "duration": 15,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 63,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            17,
+            31,
+            34
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/pakistan-movement-history-part-02-b8529aae98e6aede.mp4",
+        "videoSha256": "b8529aae98e6aedef71c69100b5a1ec3668ce150216e7e291fc251e617e6c753",
+        "assetId": 829812629
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q17, 31, 34 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 17, 31, 34\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q17, 31, 34 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 17, 31, 34\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pakistan-movement-history\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q17, 31, 34 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 17, 31, 34\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pakistan-movement-history\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q17, 31, 34 | 100 Pakistan Movement History MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 17, 31, 34\n100 Pakistan Movement History MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pakistan-movement-history\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pakistan-movement-history",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3,
