@@ -3152,9 +3152,17 @@
       "scheduledAt": "2026-12-04T19:00:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "accepted",
+          "status": "QUEUE",
           "attemptedAt": "2026-12-04T01:07:47.298364+00:00",
-          "postId": "cmx8ab1zt02mnqpasggva0bcc"
+          "postId": "cmx8ab1zt02mnqpasggva0bcc",
+          "url": null,
+          "providerUrl": null,
+          "providerReleaseId": null,
+          "providerStatus": "QUEUE",
+          "providerError": null,
+          "publicUrlVerified": false,
+          "verification": "provider-status-only",
+          "integrationId": "cmvwb4faa021yro9dgcj8vlww"
         }
       }
     },
