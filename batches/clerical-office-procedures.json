@@ -2032,6 +2032,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        58,
+        13
+      ],
+      "count": 2,
+      "durationSeconds": 74,
+      "sha256": "5c2a8c687188b2df0c42adb0812424e1724a93f1d2d5a185a42315c684b16b82",
+      "manifest": {
+        "title": "100 Clerical Office Procedures MCQs with Explanations",
+        "sourceTitle": "100 Clerical Office Procedures MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-04T00:58:53.494060+00:00",
+        "sourceContentHash": "1b52af862c9eb25a43e0d39bf12c009185c3ebebe682dd513588f9c49d1b1710",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8273257860,
+          "sha": "1e448da6ab91fe5c433705f2e0ef303052b525a8",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-04T00:58:53.494060+00:00",
+          "url": "https://mcqs-base-4qm756yti-as-projects-10921176.vercel.app",
+          "publisherRunId": 47237811053
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 74,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is a sensible way to protect the integrity of a digital record?",
+            "choices": [
+              "Use authorised storage and controls that restrict unauthorised changes",
+              "Share the editing password with everyone",
+              "Keep the only copy on an untracked personal device",
+              "Rename it repeatedly without documenting versions"
+            ],
+            "correctIndex": 0,
+            "key": "af28c15a93af3f2dc795f51f38c5ee0828b24c33a311aae5c3fa9188bb66b46b",
+            "sourceNumber": 58
+          },
+          {
+            "question": "Why is it useful to keep one authorised primary copy of a record in a defined location?",
+            "choices": [
+              "It reduces confusion about which copy is the controlled record",
+              "It means nobody may consult the record",
+              "It makes an index unnecessary in every case",
+              "It ensures the record cannot ever be damaged"
+            ],
+            "correctIndex": 0,
+            "key": "8e26c5a1f64dab378bda20a06df5efe424a017a0686caf5819dfcf3191ac1088",
+            "sourceNumber": 13
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 62,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 69,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            58,
+            13
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/clerical-office-procedures-part-04-5c2a8c687188b2df.mp4",
+        "videoSha256": "5c2a8c687188b2df0c42adb0812424e1724a93f1d2d5a185a42315c684b16b82",
+        "assetId": 829831609
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q58, 13 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 58, 13\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
