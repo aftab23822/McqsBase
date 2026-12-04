@@ -1568,6 +1568,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        85,
+        77
+      ],
+      "count": 2,
+      "durationSeconds": 77,
+      "sha256": "9f08fab1c668353f41cb2bc766cd5e6471e954cd6c4aa8ebb87fd5bd49895216",
+      "manifest": {
+        "title": "100 Clerical Office Procedures MCQs with Explanations",
+        "sourceTitle": "100 Clerical Office Procedures MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-04T00:58:53.494060+00:00",
+        "sourceContentHash": "1b52af862c9eb25a43e0d39bf12c009185c3ebebe682dd513588f9c49d1b1710",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8273257860,
+          "sha": "1e448da6ab91fe5c433705f2e0ef303052b525a8",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-04T00:58:53.494060+00:00",
+          "url": "https://mcqs-base-4qm756yti-as-projects-10921176.vercel.app",
+          "publisherRunId": 47237811053
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 77,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A caller claims to be an authorised official and asks for restricted file details. What is the safest initial response?",
+            "choices": [
+              "Verify identity and authority using the approved process before disclosure",
+              "Provide the details because the caller sounds confident",
+              "Read the file aloud in a public area",
+              "Send the information to an unverified address"
+            ],
+            "correctIndex": 0,
+            "key": "4e76bb8746a5b52eaa11a47b11a981ad3611e30f66c8ce3e8654b3d457ed3465",
+            "sourceNumber": 85
+          },
+          {
+            "question": "A participant asks for a correction to draft minutes. What should the secretary or clerk do?",
+            "choices": [
+              "Consider the correction through the established review process",
+              "Accept every requested change without checking",
+              "Reject all corrections automatically",
+              "Replace the minutes with a private note"
+            ],
+            "correctIndex": 0,
+            "key": "5a425884626433f709d7eacb2a9645434ee4f7225c32a895323d257400444e49",
+            "sourceNumber": 77
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 27,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 29,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 30,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 38,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 65,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 72,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            85,
+            77
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/clerical-office-procedures-part-02-9f08fab1c668353f.mp4",
+        "videoSha256": "9f08fab1c668353f41cb2bc766cd5e6471e954cd6c4aa8ebb87fd5bd49895216",
+        "assetId": 829826152
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q85, 77 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 85, 77\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
