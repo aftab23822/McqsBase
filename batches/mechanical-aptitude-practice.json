@@ -2244,16 +2244,16 @@
           "integrationId": "cmvwbcule0222ro9dhocbic4w"
         },
         "youtube": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-01T15:35:35.947395+00:00",
           "postId": "cmx4uzinr00aspnaq106x6fvj",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "QUEUE",
+          "url": "https://www.youtube.com/watch?v=eCwqHu1ET3w",
+          "providerUrl": "https://www.youtube.com/watch?v=eCwqHu1ET3w",
+          "providerReleaseId": "eCwqHu1ET3w",
+          "providerStatus": "PUBLISHED",
           "providerError": null,
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwb2nny021wro9d0gxp3wm4"
         }
       }
