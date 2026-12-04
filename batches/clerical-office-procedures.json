@@ -1800,6 +1800,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        54,
+        37
+      ],
+      "count": 2,
+      "durationSeconds": 73,
+      "sha256": "1107234559dce4164bdffa041450cf907f287d8cd7ded98631f77da878402c02",
+      "manifest": {
+        "title": "100 Clerical Office Procedures MCQs with Explanations",
+        "sourceTitle": "100 Clerical Office Procedures MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-04T00:58:53.494060+00:00",
+        "sourceContentHash": "1b52af862c9eb25a43e0d39bf12c009185c3ebebe682dd513588f9c49d1b1710",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8273257860,
+          "sha": "1e448da6ab91fe5c433705f2e0ef303052b525a8",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-04T00:58:53.494060+00:00",
+          "url": "https://mcqs-base-4qm756yti-as-projects-10921176.vercel.app",
+          "publisherRunId": 47237811053
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A register contains a blank entry between two completed entries. What is the best general approach?",
+            "choices": [
+              "Follow the register's procedure for explaining or controlling the unused space",
+              "Fill it with a guessed transaction",
+              "Remove the page without authorisation",
+              "Ignore all surrounding entries"
+            ],
+            "correctIndex": 0,
+            "key": "5ea7e1475ab4177eb95eaf2ee4a2da38cb5b3a0dc1c550640a1c0d94599ec85a",
+            "sourceNumber": 54
+          },
+          {
+            "question": "Which practice makes an office email easier to act on?",
+            "choices": [
+              "Use a clear subject and state the requested action plainly",
+              "Put unrelated requests in an unclear subject line",
+              "Omit context and assume every recipient knows it",
+              "Send it to every address in the directory"
+            ],
+            "correctIndex": 0,
+            "key": "9abaacd97022955004c2c5a787b75333136f105f95453a9a0d5a64fd64271724",
+            "sourceNumber": 37
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 61,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            54,
+            37
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/clerical-office-procedures-part-03-1107234559dce416.mp4",
+        "videoSha256": "1107234559dce4164bdffa041450cf907f287d8cd7ded98631f77da878402c02",
+        "assetId": 829829223
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q54, 37 | 100 Clerical Office Procedures MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 54, 37\n100 Clerical Office Procedures MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clerical-office-procedures\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clerical-office-procedures",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
