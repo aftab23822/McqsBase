@@ -2218,16 +2218,16 @@
           "integrationId": "cmvwb4faa021yro9dgcj8vlww"
         },
         "instagram": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-01T15:35:23.654677+00:00",
           "postId": "cmx4uz92000aqpnaqsj2t66xc",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "QUEUE",
+          "url": "https://www.instagram.com/reel/DgaXvp0uovB/",
+          "providerUrl": "https://www.instagram.com/reel/DgaXvp0uovB/",
+          "providerReleaseId": "18120873755085065",
+          "providerStatus": "PUBLISHED",
           "providerError": null,
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwbbtq00220ro9du35l1wrs"
         },
         "tiktok": {
