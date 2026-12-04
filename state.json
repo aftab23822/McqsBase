@@ -1430,7 +1430,13 @@
       "createdAt": "2026-12-02T21:10:37.902226+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-04T10:00:00+05:00",
+        "2026-12-04T13:00:00+05:00",
+        "2026-12-04T16:00:00+05:00",
+        "2026-12-04T19:00:00+05:00",
+        "2026-12-04T22:00:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     },
