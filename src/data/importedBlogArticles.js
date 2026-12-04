@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "clerical-office-procedures": {
+    title: "100 Clerical Office Procedures MCQs with Explanations",
+    excerpt:
+      "Practise filing, correspondence, records handling, meeting administration, and responsible information management with 100 original MCQs.",
+    category: "Subject Guide",
+    date: "2026-12-04",
+    readTime: "42 min",
+    content: null,
+    body: readImportedBlogBody("clerical-office-procedures")
+  },
   "pakistan-movement-history": {
     title: "100 Pakistan Movement History MCQs with Explanations",
     excerpt:
