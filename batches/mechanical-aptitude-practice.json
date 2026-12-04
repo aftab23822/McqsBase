@@ -3735,5 +3735,5 @@
     "youtube": "An existing provider post failed; repair its saved ID without recreating the video.",
     "tiktok": "The reserved same-day slot passed; retain receipts and request recovery of missing posts only."
   },
-  "lastError": "Some networks need attention; successful receipts have been preserved."
+  "lastError": "Some networks need attention; successful receipts have been preserved. youtube: An existing provider post failed; repair its saved ID without recreating the video.; tiktok: The reserved same-day slot passed; retain receipts and request recovery of missing posts only."
 }
