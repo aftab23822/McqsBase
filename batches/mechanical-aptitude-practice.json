@@ -1764,13 +1764,13 @@
           "integrationId": "cmvwbbtq00220ro9du35l1wrs"
         },
         "tiktok": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-01T15:35:06.514465+00:00",
           "postId": "cmx4uyvvl00ampnaqy2ysekfr",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "QUEUE",
+          "url": "https://www.tiktok.com/@mcqsbase",
+          "providerUrl": "https://www.tiktok.com/@mcqsbase",
+          "providerReleaseId": "v_pub_file~v2-1.7714362947157477396",
+          "providerStatus": "PUBLISHED",
           "providerError": null,
           "publicUrlVerified": false,
           "verification": "provider-status-only",
