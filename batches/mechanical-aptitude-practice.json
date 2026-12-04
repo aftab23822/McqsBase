@@ -3630,6 +3630,10 @@
           "publicUrlVerified": false,
           "verification": "provider-status-only",
           "integrationId": "cmvwbbtq00220ro9du35l1wrs"
+        },
+        "youtube": {
+          "status": "blocked",
+          "reason": "An existing provider post failed; repair its saved ID without recreating the video."
         }
       }
     }
@@ -3722,5 +3726,8 @@
     "2026-12-01T21:24:00+05:00",
     "2026-12-01T21:41:00+05:00",
     "2026-12-01T21:58:00+05:00"
-  ]
+  ],
+  "blockedNetworks": {
+    "youtube": "An existing provider post failed; repair its saved ID without recreating the video."
+  }
 }
