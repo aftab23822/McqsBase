@@ -3606,16 +3606,16 @@
       "scheduledAt": "2026-12-01T21:58:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-01T15:36:30.133614+00:00",
           "postId": "cmx4v0oci00b3pnaqgu0t0y6u",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "QUEUE",
+          "url": "https://www.facebook.com/reel/1465339909117656",
+          "providerUrl": "https://www.facebook.com/reel/1465339909117656",
+          "providerReleaseId": "1465339909117656",
+          "providerStatus": "PUBLISHED",
           "providerError": null,
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwb4faa021yro9dgcj8vlww"
         },
         "instagram": {
