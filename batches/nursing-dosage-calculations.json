@@ -2615,7 +2615,11 @@
       },
       "uploadIntent": {
         "filename": "nursing-dosage-calculations-part-05-d8e3e65e3a36f024.mp4",
-        "status": "uncertain"
+        "status": "verified"
+      },
+      "studioMedia": {
+        "id": "598500d3-1080-45be-bc90-252bb7e3edbe",
+        "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/j4outKsbFj.mp4"
       }
     }
   ],
