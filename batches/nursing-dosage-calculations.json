@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nursing-dosage-calculations",
+  "createdAt": "2026-12-05T07:07:04.279276+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nursing-dosage-calculations",
+    "title": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+    "url": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8305605502,
+      "sha": "f990b7c2a80dd57fd1124ab15db3a572a12f75d2",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-05T07:07:04.087366+00:00",
+      "url": "https://mcqs-base-3tr180id9-as-projects-10921176.vercel.app",
+      "publisherRunId": 47491904943
+    },
+    "fetchedAt": "2026-12-05T07:07:04.087366+00:00",
+    "contentHash": "0a6d82403fb6ec235a16a7ed9a1ce6dcb692542032f9b8a9049035e136c12d3d",
+    "questions": [
+      {
+        "question": "Convert 0.75 g to milligrams.",
+        "choices": [
+          "75 mg",
+          "750 mg",
+          "7,500 mg",
+          "0.075 mg"
+        ],
+        "key": "b9c7545b0c0c1bb5862fad6d4148b2aa5a0325a4b2748eb9dd737b1519ef6f1f",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 1,250 mg to grams.",
+        "choices": [
+          "12.5 g",
+          "1.25 g",
+          "0.125 g",
+          "125 g"
+        ],
+        "key": "3f9569b186ced57ae5d401def02585777a0ed38e7b2b7920519ef8ba3f4a2eb2",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 2.4 L to millilitres.",
+        "choices": [
+          "24 mL",
+          "240 mL",
+          "2,400 mL",
+          "24,000 mL"
+        ],
+        "key": "6e65564d07d024f70049074be39bc596417b1aab6e00386500e61ac9a87089d6",
+        "sourceNumber": 3,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 350 micrograms to milligrams.",
+        "choices": [
+          "3.5 mg",
+          "0.35 mg",
+          "35 mg",
+          "0.035 mg"
+        ],
+        "key": "0b9372c79dc0e54ae3bc950ea525c654d94a9c5365f590cbbb29a5fb151b259d",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 0.08 mg to micrograms.",
+        "choices": [
+          "8 micrograms",
+          "80 micrograms",
+          "800 micrograms",
+          "0.8 micrograms"
+        ],
+        "key": "b4301f34133822e693876dd24664076af71faa3f5351e0d5e2c52a1813fd2c79",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes are in 1.5 hours?",
+        "choices": [
+          "75 minutes",
+          "90 minutes",
+          "105 minutes",
+          "150 minutes"
+        ],
+        "key": "495c0ad0e44b2dc44a7f5fd4c413fd38a461624b085cec577ff0234605a7c5b0",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "Express 45 minutes as hours.",
+        "choices": [
+          "0.45 hours",
+          "0.75 hours",
+          "1.25 hours",
+          "4.5 hours"
+        ],
+        "key": "0b2bb587dfe7d3d9ce0aa1cd7049e2457a04a11e80081471399f99a0e5c8f2f1",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 2.5 mg to micrograms.",
+        "choices": [
+          "250 micrograms",
+          "2,500 micrograms",
+          "25,000 micrograms",
+          "0.25 micrograms"
+        ],
+        "key": "f628aca53fbb9ad3a8c2065b3a05c583357dfaf829817fcf0b06ab2a82ac7e4f",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 0.6 g to milligrams.",
+        "choices": [
+          "60 mg",
+          "600 mg",
+          "6,000 mg",
+          "0.006 mg"
+        ],
+        "key": "7ec2ee744f08d619f49b06f547700a363f03d5a30c11e4f2a23f2b219147e366",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 750 mL to litres.",
+        "choices": [
+          "7.5 L",
+          "0.075 L",
+          "0.75 L",
+          "75 L"
+        ],
+        "key": "c7b482164bf941b45e13e2ab98311db74c7e1f167c2ed1ead7cc17287b69a4e7",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 1.25 L to millilitres.",
+        "choices": [
+          "125 mL",
+          "1,250 mL",
+          "12,500 mL",
+          "0.125 mL"
+        ],
+        "key": "befb282814c233fbb4350af3420b998df70297c37da9840e0c7556547a128fdd",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 0.025 g to milligrams.",
+        "choices": [
+          "2.5 mg",
+          "25 mg",
+          "250 mg",
+          "0.25 mg"
+        ],
+        "key": "5f2567737f76843e94ed99ac047ada3126ff14a7d919380a159c5961148c34ff",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 3.2 mg to micrograms.",
+        "choices": [
+          "320 micrograms",
+          "3,200 micrograms",
+          "32,000 micrograms",
+          "0.0032 micrograms"
+        ],
+        "key": "63881f1667a16abf8fb8d734c6399b04eeb06c2e011b335921c2fd4e678084be",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 900 micrograms to milligrams.",
+        "choices": [
+          "9 mg",
+          "0.9 mg",
+          "90 mg",
+          "0.09 mg"
+        ],
+        "key": "0d088422961c1773bb136a29721c96cfbf9f08df67aaa878bcbd365c826d15b3",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 2 g to milligrams.",
+        "choices": [
+          "200 mg",
+          "2,000 mg",
+          "20,000 mg",
+          "0.002 mg"
+        ],
+        "key": "7ee55aca4ba64b39ce2ee656233eee96e8dba51c6d39d39db5025de45dddba28",
+        "sourceNumber": 15,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 0.4 L to millilitres.",
+        "choices": [
+          "40 mL",
+          "400 mL",
+          "4,000 mL",
+          "0.04 mL"
+        ],
+        "key": "63ec4fbab19a99f23ae93e7da56e9892964ab2fdbab31a084f5ce65f15c07c72",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 1,500 mL to litres.",
+        "choices": [
+          "15 L",
+          "1.5 L",
+          "0.15 L",
+          "150 L"
+        ],
+        "key": "82ad9881c23242712b21b067e9c3bd8c609ec49af3d9c2e221b7c6457443fd63",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes are in 2 hours and 20 minutes?",
+        "choices": [
+          "120 minutes",
+          "130 minutes",
+          "140 minutes",
+          "220 minutes"
+        ],
+        "key": "cd8861721b1f5c74b14c9004ac54df3f345291a3624a40a8b65fd96c5af91ea0",
+        "sourceNumber": 18,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many minutes are in 0.5 hour?",
+        "choices": [
+          "5 minutes",
+          "15 minutes",
+          "30 minutes",
+          "50 minutes"
+        ],
+        "key": "59779a45ddd837d5f72e510e72e19c067cb50b7f28ba10727e26ec8ba3deb755",
+        "sourceNumber": 19,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 75 micrograms to milligrams.",
+        "choices": [
+          "0.075 mg",
+          "0.75 mg",
+          "7.5 mg",
+          "750 mg"
+        ],
+        "key": "b09e238d1645fa1da3463446aa5953802961e7f87a3cdbd46eceb9e14f49de38",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "For arithmetic practice, assume tablets may be divided as needed. A stated amount is 500 mg, and each tablet contains 250 mg. How many tablets equal that amount?",
+        "choices": [
+          "1 tablet",
+          "2 tablets",
+          "2.5 tablets",
+          "4 tablets"
+        ],
+        "key": "dac50486707ee68bad11084496a14bbe48624a346ceb3e36efbdaad0fef7a778",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation calls for 375 mg, and each tablet contains 125 mg. How many tablets equal the stated amount?",
+        "choices": [
+          "2 tablets",
+          "3 tablets",
+          "4 tablets",
+          "5 tablets"
+        ],
+        "key": "5382e40769a27313c24ea8278b8d6b265a020b830bd519f93697b223cb36b49c",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "A stated amount is 0.5 g, and each tablet contains 250 mg. How many tablets equal the stated amount?",
+        "choices": [
+          "1 tablet",
+          "2 tablets",
+          "4 tablets",
+          "0.5 tablet"
+        ],
+        "key": "5f5efddd1f6b1999689656aea0f827a843292f5baad1e30859eeb4434c59487e",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "For arithmetic practice, assume a tablet can be divided into halves. A calculation calls for 750 mg, and each tablet contains 500 mg. How many tablets equal that amount?",
+        "choices": [
+          "0.75 tablet",
+          "1 tablet",
+          "1.5 tablets",
+          "2 tablets"
+        ],
+        "key": "19414b08c7f08d9ebcadce9d5a5fa536909ef5aba276cbe3e21e9d95460d12ac",
+        "sourceNumber": 24,
+        "correctIndex": 2
+      },
+      {
+        "question": "A stated amount is 1.2 g, and each tablet contains 400 mg. How many tablets equal the stated amount?",
+        "choices": [
+          "2 tablets",
+          "3 tablets",
+          "4 tablets",
+          "30 tablets"
+        ],
+        "key": "7d9707afd800266acdaa4d36706a1921558a2eaf976a7d4e887caec876e83830",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "For arithmetic practice, assume a tablet can be divided into halves. A calculation calls for 0.25 mg, and each tablet contains 0.5 mg. How many tablets equal that amount?",
+        "choices": [
+          "0.25 tablet",
+          "0.5 tablet",
+          "1 tablet",
+          "2 tablets"
+        ],
+        "key": "97c8566f9f55687769d5171eccdad82308b8e00c628454c5785425e757436dd8",
+        "sourceNumber": 26,
+        "correctIndex": 1
+      },
+      {
+        "question": "A stated amount is 0.75 mg, and each tablet contains 0.25 mg. How many tablets equal the stated amount?",
+        "choices": [
+          "1 tablet",
+          "2 tablets",
+          "3 tablets",
+          "4 tablets"
+        ],
+        "key": "44cd39e0ee3e52d4dfc09e247746796e816b21a95672650b321db4ef335e5c7d",
+        "sourceNumber": 27,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid contains 250 mg in 5 mL. What volume contains 500 mg?",
+        "choices": [
+          "5 mL",
+          "10 mL",
+          "12.5 mL",
+          "20 mL"
+        ],
+        "key": "7fcd83417adbdf359ae7ec1cd536addc19734bc687dee61335db5e4be4152b65",
+        "sourceNumber": 28,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 125 mg in 5 mL. What volume contains 375 mg?",
+        "choices": [
+          "10 mL",
+          "12 mL",
+          "15 mL",
+          "25 mL"
+        ],
+        "key": "d4993114df6b26dc95af3b71f1879cfec397566087b04a0dc35d2026411be524",
+        "sourceNumber": 29,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid contains 100 mg in 2 mL. What volume contains 250 mg?",
+        "choices": [
+          "2.5 mL",
+          "5 mL",
+          "10 mL",
+          "12.5 mL"
+        ],
+        "key": "25e8f0bd8481a0aa503f2e84398ae5e9b8298ebc8c8921cfa536da708dc491c1",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 200 mg in 5 mL. What volume contains 160 mg?",
+        "choices": [
+          "2 mL",
+          "4 mL",
+          "5 mL",
+          "8 mL"
+        ],
+        "key": "9d3a30858e342509c0926dd32ec704e11565fb4e7c584c98871fee5db4971e24",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 50 mg per mL. What volume contains 125 mg?",
+        "choices": [
+          "1.5 mL",
+          "2 mL",
+          "2.5 mL",
+          "5 mL"
+        ],
+        "key": "c9b4498e8a28229b9fa9660692c35fb2b37f4b635ff00ce1dfa62bd0216365f5",
+        "sourceNumber": 32,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid contains 40 mg per mL. What volume contains 120 mg?",
+        "choices": [
+          "2 mL",
+          "3 mL",
+          "4 mL",
+          "12 mL"
+        ],
+        "key": "77da8a72ef4977e4795479980f86fd303551eb96eaf0ed072ef12d324ed9da79",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 1 g in 10 mL. What volume contains 250 mg?",
+        "choices": [
+          "1.5 mL",
+          "2.5 mL",
+          "4 mL",
+          "5 mL"
+        ],
+        "key": "bea529581974bc388a4ff900dfd3bf54b3c178b1356607c4ab8df99ddb3d9201",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 600 mg in 5 mL. What volume contains 360 mg?",
+        "choices": [
+          "2 mL",
+          "3 mL",
+          "4 mL",
+          "5 mL"
+        ],
+        "key": "7fd9d3b7fd87d5b3de91d29f4f482d235ffe5b0b6a119f752a03f7dd91ac424e",
+        "sourceNumber": 35,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 80 mg in 2 mL. What volume contains 120 mg?",
+        "choices": [
+          "2 mL",
+          "3 mL",
+          "4 mL",
+          "6 mL"
+        ],
+        "key": "b76967781c46f6522eeaad2e39cf120134cb92a5e8cd5dd78e0fdfc1b395a9aa",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 25 mg in 5 mL. What volume contains 75 mg?",
+        "choices": [
+          "10 mL",
+          "15 mL",
+          "20 mL",
+          "25 mL"
+        ],
+        "key": "3886dc199c3cd1d24a8990728d4c46f8389f6fb1fdf83acc264e47a404d1688c",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 10 mg per mL. What volume contains 35 mg?",
+        "choices": [
+          "2.5 mL",
+          "3 mL",
+          "3.5 mL",
+          "35 mL"
+        ],
+        "key": "6d2a00219e0bc1518da06c8e3a31da61e35ca448f339be2af9295e407f0dc7d7",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "A calculation calls for 0.4 g, and the liquid contains 200 mg in 5 mL. What volume contains the stated amount?",
+        "choices": [
+          "5 mL",
+          "10 mL",
+          "15 mL",
+          "20 mL"
+        ],
+        "key": "6fbe6f26db8fa40fac26d1ceec28c48e4ce334524aec3b10808ca90eadf27744",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 150 mg in 3 mL. What volume contains 100 mg?",
+        "choices": [
+          "1 mL",
+          "2 mL",
+          "2.5 mL",
+          "3 mL"
+        ],
+        "key": "500a04cea129548e840a33f4e585927c26f7b9d5da16810380df717fda0884f9",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 10 mg per kg, what amount corresponds to a weight of 18 kg?",
+        "choices": [
+          "28 mg",
+          "180 mg",
+          "1,800 mg",
+          "10 mg"
+        ],
+        "key": "b5fbc58ad98c31c24b96b3a6002a172072ca7e8fcda31b7a8c78b29cc797d893",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 15 mg per kg, what amount corresponds to a weight of 22 kg?",
+        "choices": [
+          "165 mg",
+          "330 mg",
+          "352 mg",
+          "1,500 mg"
+        ],
+        "key": "c8526fc2998172c95887015731819d5e631b34dbaa49d831a5660063f9f7e1c1",
+        "sourceNumber": 42,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 7.5 mg per kg, what amount corresponds to a weight of 12 kg?",
+        "choices": [
+          "19.5 mg",
+          "90 mg",
+          "120 mg",
+          "900 mg"
+        ],
+        "key": "5c8a2ac6aab3b9bd95dd6aa497222cc7eb8675c6a9c1af2420b9d6a4acc91904",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 2 mg per kg, what amount corresponds to a weight of 30 kg?",
+        "choices": [
+          "15 mg",
+          "32 mg",
+          "60 mg",
+          "600 mg"
+        ],
+        "key": "0b5dbf946d273f056747fe0b64e8b34ee3c889e896ae588587ca3be9f88dad7a",
+        "sourceNumber": 44,
+        "correctIndex": 2
+      },
+      {
+        "question": "For a calculation requiring 12.5 mg per kg, what amount corresponds to a weight of 16 kg?",
+        "choices": [
+          "28.5 mg",
+          "150 mg",
+          "200 mg",
+          "2,000 mg"
+        ],
+        "key": "a6a1e9dc93532e17216a8ded16ab5ebbca78dcbc57e94079eff99806ca7e74cc",
+        "sourceNumber": 45,
+        "correctIndex": 2
+      },
+      {
+        "question": "A calculation specifies 5 mg per kg per day for a weight of 24 kg. What is the total amount for one day?",
+        "choices": [
+          "29 mg",
+          "120 mg",
+          "240 mg",
+          "1,200 mg"
+        ],
+        "key": "b0f1c3e5b1a0241a32ecc66587fe7ed02b2795934e61742a6cbf75225ccf1a09",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation specifies 30 mg per kg per day for a weight of 20 kg, divided evenly every 6 hours. What is the amount per administration?",
+        "choices": [
+          "150 mg",
+          "300 mg",
+          "600 mg",
+          "2,400 mg"
+        ],
+        "key": "570b6a6f56301036f9dc70d1c02e2028fb6e199326022539a41ae88bce6d4f2c",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A calculation specifies 20 mg per kg per day for a weight of 18 kg, divided evenly every 8 hours. What is the amount per administration?",
+        "choices": [
+          "120 mg",
+          "180 mg",
+          "360 mg",
+          "1,080 mg"
+        ],
+        "key": "2e964133266aba0c398621615364462582cb05b26251974cd8ac76737f50eaa7",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "A calculation specifies 40 mg per kg per day for a weight of 25 kg, divided into two equal administrations. What is the amount per administration?",
+        "choices": [
+          "250 mg",
+          "500 mg",
+          "1,000 mg",
+          "2,000 mg"
+        ],
+        "key": "2338548d67e7df2267317a8a453ef3126ec51397e81c4b250b74192c3efa30ce",
+        "sourceNumber": 49,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation specifies 24 mg per kg per day for a weight of 15 kg, divided evenly every 6 hours. What is the amount per administration?",
+        "choices": [
+          "60 mg",
+          "90 mg",
+          "180 mg",
+          "360 mg"
+        ],
+        "key": "dc39588e527e18e28455a4da631bd100f6e7a95c1a06039ac2ad74107fc516aa",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 6 mg per kg per administration, what amount corresponds to a weight of 8 kg?",
+        "choices": [
+          "14 mg",
+          "48 mg",
+          "56 mg",
+          "480 mg"
+        ],
+        "key": "5b1c48e3f44d8704a9dc76c52ac99a9d18271bd7057dd02f145db591693b7f7d",
+        "sourceNumber": 51,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 1.5 mg per kg, what amount corresponds to a weight of 32 kg?",
+        "choices": [
+          "33.5 mg",
+          "48 mg",
+          "64 mg",
+          "480 mg"
+        ],
+        "key": "849225d4d4fa068bb8af30ba8ce81fa57e6cbfa122895e8f198783868b316a6b",
+        "sourceNumber": 52,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 0.2 mg per kg, what amount corresponds to a weight of 14 kg?",
+        "choices": [
+          "0.28 mg",
+          "2.8 mg",
+          "14.2 mg",
+          "28 mg"
+        ],
+        "key": "716177cea55c6d65dce4fa2a5037906498607e8a802bf47b9b72930a95051ede",
+        "sourceNumber": 53,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation specifies 8 mg per kg per day for a weight of 27 kg, divided into two equal administrations. What is the amount per administration?",
+        "choices": [
+          "54 mg",
+          "108 mg",
+          "216 mg",
+          "432 mg"
+        ],
+        "key": "46794c31e0fbc569536e8cdc3b9cef186cbf433451d9ca57112a20376f280700",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation specifies 45 mg per kg per day for a weight of 10 kg, divided into three equal administrations. What is the amount per administration?",
+        "choices": [
+          "45 mg",
+          "100 mg",
+          "150 mg",
+          "450 mg"
+        ],
+        "key": "93c39e6bb641e74a946857790dfa27ac0ae2d33bdbb6fcf59f9b4a6969fb3992",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "For a calculation requiring 2.5 mg per kg per administration, what amount corresponds to a weight of 40 kg?",
+        "choices": [
+          "42.5 mg",
+          "100 mg",
+          "160 mg",
+          "1,000 mg"
+        ],
+        "key": "89d45dafc142bf08d16cca9f2863ede04bd6ec5009ac7706badd3be1855ba8e2",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation specifies 15 mg per kg per day for a weight of 6 kg, divided into three equal administrations. What is the amount per administration?",
+        "choices": [
+          "15 mg",
+          "30 mg",
+          "45 mg",
+          "90 mg"
+        ],
+        "key": "5bb5efbbfb7c71d9935996b9b99e53a1ebe25303b882f7844fb650ce14f440bf",
+        "sourceNumber": 57,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 3 mg per kg per day for a weight of 28 kg, what is the total amount for one day?",
+        "choices": [
+          "31 mg",
+          "84 mg",
+          "112 mg",
+          "840 mg"
+        ],
+        "key": "ba1b37609ebce5b4cf6ac914894efb1ceb5b0742a4c6ef4660dbc1371e7fa122",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a calculation requiring 0.4 mg per kg, what amount corresponds to a weight of 35 kg?",
+        "choices": [
+          "14 mg",
+          "35.4 mg",
+          "140 mg",
+          "1,400 mg"
+        ],
+        "key": "69dda6fddcc84b66e6efbae10b4ba66362e0e2e4f58304a8c238d9643dc03142",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "A calculation specifies 50 mg per kg per day for a weight of 11 kg, divided into two equal administrations. What is the amount per administration?",
+        "choices": [
+          "137.5 mg",
+          "275 mg",
+          "550 mg",
+          "1,100 mg"
+        ],
+        "key": "f112b8948b391044d048c721234e4389f799ec164b1d25dc59ad24afb020349a",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 1,000 mL is to run evenly over 8 hours. What is the rate in mL per hour?",
+        "choices": [
+          "80 mL/hour",
+          "125 mL/hour",
+          "128 mL/hour",
+          "800 mL/hour"
+        ],
+        "key": "d6a990e868261da81f2a66e078f03cb54e8cda71e83e6daeed4ba1aaed714797",
+        "sourceNumber": 61,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 750 mL is to run evenly over 6 hours. What is the rate in mL per hour?",
+        "choices": [
+          "100 mL/hour",
+          "125 mL/hour",
+          "150 mL/hour",
+          "180 mL/hour"
+        ],
+        "key": "489bac369af6ba1bb13953ebc8ba57c7f794728b34e4a2c4fde7674e34fa9cfe",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 500 mL is to run evenly over 4 hours. What is the rate in mL per hour?",
+        "choices": [
+          "100 mL/hour",
+          "120 mL/hour",
+          "125 mL/hour",
+          "200 mL/hour"
+        ],
+        "key": "5fc1cad83c23ea35cadf1678dcdc6307e3d51e79448bea2a64755bf414895fe9",
+        "sourceNumber": 63,
+        "correctIndex": 2
+      },
+      {
+        "question": "A volume of 1,200 mL is to run evenly over 10 hours. What is the rate in mL per hour?",
+        "choices": [
+          "100 mL/hour",
+          "120 mL/hour",
+          "150 mL/hour",
+          "1,200 mL/hour"
+        ],
+        "key": "0836bc58d41f3d3b19032a87eac86d78ef381073e614e10229b0952c83c7b378",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 100 mL is to run evenly over 30 minutes. What is the rate in mL per hour?",
+        "choices": [
+          "100 mL/hour",
+          "150 mL/hour",
+          "200 mL/hour",
+          "300 mL/hour"
+        ],
+        "key": "11bd19be323e85575b50d0c36c959b60694ae6f69dc8416986dc4c3425880a19",
+        "sourceNumber": 65,
+        "correctIndex": 2
+      },
+      {
+        "question": "A volume of 250 mL is to run evenly over 2 hours. What is the rate in mL per hour?",
+        "choices": [
+          "100 mL/hour",
+          "125 mL/hour",
+          "150 mL/hour",
+          "250 mL/hour"
+        ],
+        "key": "9be4b0fb47000ec3fc75c1c75f6a558ef9f8bc336a8c8ca599cf81cda6548271",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 900 mL is to run evenly over 12 hours. What is the rate in mL per hour?",
+        "choices": [
+          "65 mL/hour",
+          "75 mL/hour",
+          "90 mL/hour",
+          "108 mL/hour"
+        ],
+        "key": "a748c418e94b473d7124ba09cb0ffcb689994266d0951611f1c4b9840d26d01d",
+        "sourceNumber": 67,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 1,500 mL is to run evenly over 15 hours. What is the rate in mL per hour?",
+        "choices": [
+          "90 mL/hour",
+          "100 mL/hour",
+          "110 mL/hour",
+          "150 mL/hour"
+        ],
+        "key": "7062b726effc71e429c39ba6ede3b7bae14fb77cff6788a81d68f7f3e66f53f4",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "A volume of 80 mL is to run evenly over 40 minutes. What is the rate in mL per hour?",
+        "choices": [
+          "80 mL/hour",
+          "100 mL/hour",
+          "120 mL/hour",
+          "160 mL/hour"
+        ],
+        "key": "d5614724b5e2fb8f68f28a3a5834c0dc6a05a60709ad0429fc1183355c106803",
+        "sourceNumber": 69,
+        "correctIndex": 2
+      },
+      {
+        "question": "A volume of 60 mL is to run evenly over 20 minutes. What is the rate in mL per hour?",
+        "choices": [
+          "120 mL/hour",
+          "160 mL/hour",
+          "180 mL/hour",
+          "200 mL/hour"
+        ],
+        "key": "864e3963aa9c032c0cb0bd5c47976341ab585e75e3bd23f3000787665859256a",
+        "sourceNumber": 70,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 500 mL volume runs over 5 hours through tubing with a drop factor of 20 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "25 drops/minute",
+          "33 drops/minute",
+          "40 drops/minute",
+          "50 drops/minute"
+        ],
+        "key": "6313f7a54ea7c3d4a0d099a65664b0d1b6d46e93ee9debc928883b1efe4d4c9b",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 1,000 mL volume runs over 8 hours through tubing with a drop factor of 15 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "25 drops/minute",
+          "31 drops/minute",
+          "38 drops/minute",
+          "125 drops/minute"
+        ],
+        "key": "296cc44f176f720f36405bdbc21c67bef8d3171aed2c010f2ffeb5acda24368f",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 250 mL volume runs over 2 hours through tubing with a drop factor of 60 drops/mL. What is the rate in drops per minute?",
+        "choices": [
+          "60 drops/minute",
+          "100 drops/minute",
+          "125 drops/minute",
+          "250 drops/minute"
+        ],
+        "key": "038330fee514decb6a7fc185bbe515fd1c75969b8bb89422db2e1e2de28452a4",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 120 mL volume runs over 1 hour through tubing with a drop factor of 10 drops/mL. What is the rate in drops per minute?",
+        "choices": [
+          "10 drops/minute",
+          "20 drops/minute",
+          "30 drops/minute",
+          "120 drops/minute"
+        ],
+        "key": "ee9f924d41bed18a1a0e707c1f5bef365173e541c64d122421551f01005ff269",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 500 mL volume runs over 4 hours through tubing with a drop factor of 15 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "25 drops/minute",
+          "31 drops/minute",
+          "38 drops/minute",
+          "62 drops/minute"
+        ],
+        "key": "ab3a0d5949d0128b211d26119537f4dfbdb43a9dc6db6be6e2cff46f0c9692b3",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 300 mL volume runs over 3 hours through tubing with a drop factor of 20 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "25 drops/minute",
+          "33 drops/minute",
+          "40 drops/minute",
+          "60 drops/minute"
+        ],
+        "key": "bfc6a8e290811646541d9ae366329c7f64b5f4a67043c472ac1b6a8c0fb9b21a",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 150 mL volume runs over 90 minutes through tubing with a drop factor of 20 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "25 drops/minute",
+          "30 drops/minute",
+          "33 drops/minute",
+          "40 drops/minute"
+        ],
+        "key": "3be3e22173698df264ab11468c81413612c399f9a633dfead5c019aa2aaecdb8",
+        "sourceNumber": 77,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 100 mL volume runs over 40 minutes through tubing with a drop factor of 15 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "25 drops/minute",
+          "38 drops/minute",
+          "40 drops/minute",
+          "50 drops/minute"
+        ],
+        "key": "4784f37204f346f6baf4150e8348d8a2c0cadcb2a46b249881ffc911e8e47efe",
+        "sourceNumber": 78,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 75 mL volume runs over 30 minutes through tubing with a drop factor of 60 drops/mL. What is the rate in drops per minute?",
+        "choices": [
+          "75 drops/minute",
+          "100 drops/minute",
+          "150 drops/minute",
+          "300 drops/minute"
+        ],
+        "key": "a566cc7bfe3bab133ab5b541059cecf16cf0236432050c131f781481533a0337",
+        "sourceNumber": 79,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 1,000 mL volume runs over 10 hours through tubing with a drop factor of 20 drops/mL. What is the approximate rate in drops per minute, rounded to the nearest whole drop?",
+        "choices": [
+          "20 drops/minute",
+          "30 drops/minute",
+          "33 drops/minute",
+          "40 drops/minute"
+        ],
+        "key": "a98ea8224e39e03dd9dbd8f9a170dc7bc9573aa13d3c30b81c2512602a2a7f2c",
+        "sourceNumber": 80,
+        "correctIndex": 2
+      },
+      {
+        "question": "A solution contains 1,000 mg in 100 mL. At what rate in mL per hour would it deliver 50 mg per hour?",
+        "choices": [
+          "2 mL/hour",
+          "5 mL/hour",
+          "10 mL/hour",
+          "20 mL/hour"
+        ],
+        "key": "b02db27c4b2d4b9474cd004a2c4308892d57f5796b8e26b2771a7de1ba221ea4",
+        "sourceNumber": 81,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 500 mg in 250 mL. At what rate in mL per hour would it deliver 40 mg per hour?",
+        "choices": [
+          "10 mL/hour",
+          "20 mL/hour",
+          "40 mL/hour",
+          "50 mL/hour"
+        ],
+        "key": "371cd8d044fb3f52e0f7609b05f42837828a83fd88e048d1009c58d9c189b2ba",
+        "sourceNumber": 82,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 1 g in 200 mL. At what rate in mL per hour would it deliver 250 mg per hour?",
+        "choices": [
+          "25 mL/hour",
+          "40 mL/hour",
+          "50 mL/hour",
+          "100 mL/hour"
+        ],
+        "key": "8de885a1a87f8d39d23a287375f3134d83914289ff259ee7f8ecc56f7750a6ce",
+        "sourceNumber": 83,
+        "correctIndex": 2
+      },
+      {
+        "question": "A volume of 250 mL is to run evenly over 30 minutes. What is the rate in mL per hour?",
+        "choices": [
+          "125 mL/hour",
+          "250 mL/hour",
+          "500 mL/hour",
+          "750 mL/hour"
+        ],
+        "key": "753456d925a7c2e55bb8b690f7b8e3abf82c29415017e84d70936357892212e9",
+        "sourceNumber": 84,
+        "correctIndex": 2
+      },
+      {
+        "question": "A solution contains 100 mg in 20 mL. At what rate in mL per hour would it deliver 15 mg per hour?",
+        "choices": [
+          "1.5 mL/hour",
+          "3 mL/hour",
+          "5 mL/hour",
+          "15 mL/hour"
+        ],
+        "key": "298d1385b7d2c103670c59e146ea24b2edf5fef205bd4fb021dee9688ca8f108",
+        "sourceNumber": 85,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 2 g in 500 mL. At what rate in mL per hour would it deliver 0.4 g per hour?",
+        "choices": [
+          "50 mL/hour",
+          "100 mL/hour",
+          "200 mL/hour",
+          "400 mL/hour"
+        ],
+        "key": "e579e0cb767311c6924f72cf256b380a4ad4f27f47494de4a1709ab6a9ca47ed",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 400 mg in 100 mL. What volume contains 120 mg?",
+        "choices": [
+          "20 mL",
+          "30 mL",
+          "40 mL",
+          "50 mL"
+        ],
+        "key": "8d6d9e3b03a3c1f5c1a45140a1c716c33326b872fbb22a800c640f9986f0d87b",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 750 mg in 150 mL. What volume contains 250 mg?",
+        "choices": [
+          "25 mL",
+          "50 mL",
+          "75 mL",
+          "100 mL"
+        ],
+        "key": "c5154b69c46347d2e9740e189e23be18f763c6165a5b6ba871804be1611490d3",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "For this arithmetic exercise, a 1,000 mg amount is made up to a final volume of 4 mL. What volume contains 600 mg?",
+        "choices": [
+          "1.2 mL",
+          "2.4 mL",
+          "3 mL",
+          "3.6 mL"
+        ],
+        "key": "ee8cbd24de30d3ee53b93b9c4c2c7256cef2e7bc5a0d97fdb9561b4804acca60",
+        "sourceNumber": 89,
+        "correctIndex": 1
+      },
+      {
+        "question": "For this arithmetic exercise, a 500 mg amount is made up to a final volume of 10 mL. What volume contains 175 mg?",
+        "choices": [
+          "2.5 mL",
+          "3 mL",
+          "3.5 mL",
+          "5 mL"
+        ],
+        "key": "9536e43d66427aa72f6480181ba48789d2a7ab51e26d828c1784f315054ced17",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid contains 2 mg per mL. What volume contains 0.6 mg?",
+        "choices": [
+          "0.2 mL",
+          "0.3 mL",
+          "0.6 mL",
+          "1.2 mL"
+        ],
+        "key": "505b00fa46329539ad73532ae580ed8788fe05702a6dcc807412f602aa0d3c6f",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid contains 0.5 mg per mL. What volume contains 0.75 mg?",
+        "choices": [
+          "0.75 mL",
+          "1 mL",
+          "1.5 mL",
+          "2 mL"
+        ],
+        "key": "2f8d60a775e76024b698152324f3088f812079dee3b455e34433777057324f7d",
+        "sourceNumber": 92,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid contains 5 mg in 2 mL. What volume contains 7.5 mg?",
+        "choices": [
+          "2 mL",
+          "2.5 mL",
+          "3 mL",
+          "5 mL"
+        ],
+        "key": "0cd711874ba3d855db39f48440119f6e40cdf7e5d6a15352942ad48aa9e76b54",
+        "sourceNumber": 93,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid contains 40 mg in 4 mL. What volume contains 30 mg?",
+        "choices": [
+          "2 mL",
+          "3 mL",
+          "4 mL",
+          "6 mL"
+        ],
+        "key": "57c4b5b3d5eb019c363aa24bac4d3ee59541bcb9eb5502f5bafbd29a1c0ef2cb",
+        "sourceNumber": 94,
+        "correctIndex": 1
+      },
+      {
+        "question": "A calculation specifies three administrations per day for 7 days, with 2 tablets per administration. How many tablets are needed for the stated course?",
+        "choices": [
+          "21 tablets",
+          "28 tablets",
+          "42 tablets",
+          "49 tablets"
+        ],
+        "key": "b39cdadeeda2aff470d6a9e41ef531d99b2e600eabccd97b303c95b1dc9665b7",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "A calculation specifies 5 mL per administration, three times a day for 7 days. What total volume is required for the stated schedule?",
+        "choices": [
+          "35 mL",
+          "70 mL",
+          "105 mL",
+          "210 mL"
+        ],
+        "key": "f024284d8b52e49679ce89145dc3885b95459789d42915d06d37b698f73bcf27",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "A calculation specifies one tablet every 12 hours for 5 days. How many tablets are needed for the stated schedule?",
+        "choices": [
+          "5 tablets",
+          "10 tablets",
+          "12 tablets",
+          "24 tablets"
+        ],
+        "key": "88ebf6730802c99f0fc573d3937979e1f7b04e7d51ebd3f8ee11fb85f55f5c5d",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 600 mL infusion runs at a constant rate over 5 hours. How much volume remains after 2 hours?",
+        "choices": [
+          "240 mL",
+          "300 mL",
+          "360 mL",
+          "480 mL"
+        ],
+        "key": "d51c176273212d80aee4898893f7c0e8d2e4922af5d5d447eda307fb23d0ca59",
+        "sourceNumber": 98,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 900 mL infusion runs at a constant rate of 75 mL per hour. How long will the full volume take to run?",
+        "choices": [
+          "10 hours",
+          "12 hours",
+          "15 hours",
+          "18 hours"
+        ],
+        "key": "29d872038e5f6aaf1a0823755c5813ddbd67bab3dbea29cc81fa95298490dfb1",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "bc28211843c1e8ac8a25db51bd6ad6621f525474148911893518e414cf7524ad",
+      "sourceQuestionNumbers": [
+        97,
+        65,
+        42,
+        11,
+        28,
+        23,
+        81,
+        15,
+        41,
+        79,
+        78,
+        34,
+        80,
+        46,
+        19,
+        72,
+        25,
+        96,
+        52,
+        18,
+        7,
+        47,
+        29,
+        70,
+        99,
+        6,
+        58,
+        30,
+        61,
+        91,
+        38,
+        59,
+        1,
+        94,
+        74,
+        86,
+        39,
+        51,
+        13,
+        76,
+        35,
+        69,
+        90,
+        40,
+        12,
+        49,
+        37,
+        64,
+        9,
+        89,
+        16,
+        66,
+        87,
+        48,
+        24,
+        27,
+        43,
+        93,
+        10,
+        63,
+        32,
+        75,
+        83,
+        55,
+        3,
+        68,
+        20,
+        50,
+        82,
+        4,
+        26,
+        85,
+        45,
+        77,
+        2,
+        71,
+        92,
+        53,
+        21,
+        14,
+        54,
+        95,
+        22,
+        73,
+        8,
+        56,
+        5,
+        31,
+        60,
+        84,
+        98,
+        67,
+        17,
+        33,
+        44,
+        57,
+        36,
+        88,
+        62
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
