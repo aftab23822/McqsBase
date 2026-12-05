@@ -1555,6 +1555,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        42,
+        11,
+        28
+      ],
+      "count": 3,
+      "durationSeconds": 88,
+      "sha256": "245f62d27e24ac9b3b40d574491ce5e302e5dd513e44ee1debe5dcb1c96d6826",
+      "manifest": {
+        "title": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceTitle": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-05T07:07:04.087366+00:00",
+        "sourceContentHash": "0a6d82403fb6ec235a16a7ed9a1ce6dcb692542032f9b8a9049035e136c12d3d",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8305605502,
+          "sha": "f990b7c2a80dd57fd1124ab15db3a572a12f75d2",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-05T07:07:04.087366+00:00",
+          "url": "https://mcqs-base-3tr180id9-as-projects-10921176.vercel.app",
+          "publisherRunId": 47491904943
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 88,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "For a calculation requiring 15 mg per kg, what amount corresponds to a weight of 22 kg?",
+            "choices": [
+              "165 mg",
+              "330 mg",
+              "352 mg",
+              "1,500 mg"
+            ],
+            "correctIndex": 1,
+            "key": "c8526fc2998172c95887015731819d5e631b34dbaa49d831a5660063f9f7e1c1",
+            "sourceNumber": 42
+          },
+          {
+            "question": "Convert 1.25 L to millilitres.",
+            "choices": [
+              "125 mL",
+              "1,250 mL",
+              "12,500 mL",
+              "0.125 mL"
+            ],
+            "correctIndex": 1,
+            "key": "befb282814c233fbb4350af3420b998df70297c37da9840e0c7556547a128fdd",
+            "sourceNumber": 11
+          },
+          {
+            "question": "A liquid contains 250 mg in 5 mL. What volume contains 500 mg?",
+            "choices": [
+              "5 mL",
+              "10 mL",
+              "12.5 mL",
+              "20 mL"
+            ],
+            "correctIndex": 1,
+            "key": "7fcd83417adbdf359ae7ec1cd536addc19734bc687dee61335db5e4be4152b65",
+            "sourceNumber": 28
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 30,
+            "duration": 19,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 52,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 57,
+            "duration": 19,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 76,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 77,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 78,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 79,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 83,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            42,
+            11,
+            28
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nursing-dosage-calculations-part-02-245f62d27e24ac9b.mp4",
+        "videoSha256": "245f62d27e24ac9b3b40d574491ce5e302e5dd513e44ee1debe5dcb1c96d6826",
+        "assetId": 835654577
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
