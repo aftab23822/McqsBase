@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nursing-dosage-calculations": {
+    title: "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+    excerpt:
+      "Practise medication-calculation arithmetic with 99 original questions on unit conversions, tablets, liquid doses, weight-based calculations and infusion rates.",
+    category: "Subject Guide",
+    date: "2026-12-05",
+    readTime: "28 min",
+    content: null,
+    body: readImportedBlogBody("nursing-dosage-calculations")
+  },
   "clerical-office-procedures": {
     title: "100 Clerical Office Procedures MCQs with Explanations",
     excerpt:
