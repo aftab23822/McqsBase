@@ -1562,7 +1562,131 @@
       "studioMedia": {
         "id": "d03de62a-559a-4e04-b72b-4af0c60e33e0",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VmuYySd1QV.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [
+                {
+                  "id": "d03de62a-559a-4e04-b72b-4af0c60e33e0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VmuYySd1QV.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "d03de62a-559a-4e04-b72b-4af0c60e33e0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VmuYySd1QV.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "d03de62a-559a-4e04-b72b-4af0c60e33e0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VmuYySd1QV.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "d03de62a-559a-4e04-b72b-4af0c60e33e0",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/VmuYySd1QV.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-05T12:27:00+05:00"
     },
     {
       "part": 2,
@@ -1851,7 +1975,131 @@
       "studioMedia": {
         "id": "798cb573-2465-4758-a900-9936463bccad",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/BNOiaF9suo.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [
+                {
+                  "id": "798cb573-2465-4758-a900-9936463bccad",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/BNOiaF9suo.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "798cb573-2465-4758-a900-9936463bccad",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/BNOiaF9suo.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "798cb573-2465-4758-a900-9936463bccad",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/BNOiaF9suo.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 2/5 | Q42, 11, 28 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 42, 11, 28\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "798cb573-2465-4758-a900-9936463bccad",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/BNOiaF9suo.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-05T14:50:00+05:00"
     },
     {
       "part": 3,
@@ -2140,7 +2388,131 @@
       "studioMedia": {
         "id": "c06d7b07-870a-41d0-823e-0a0553e971fe",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/vdYpqw2joC.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [
+                {
+                  "id": "c06d7b07-870a-41d0-823e-0a0553e971fe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/vdYpqw2joC.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "c06d7b07-870a-41d0-823e-0a0553e971fe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/vdYpqw2joC.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "c06d7b07-870a-41d0-823e-0a0553e971fe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/vdYpqw2joC.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "c06d7b07-870a-41d0-823e-0a0553e971fe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/vdYpqw2joC.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-05T17:13:00+05:00"
     },
     {
       "part": 4,
@@ -2380,7 +2752,131 @@
       "studioMedia": {
         "id": "1b83419c-05ee-42f4-9c65-a11557b1f36e",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/SKqLquCnQD.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [
+                {
+                  "id": "1b83419c-05ee-42f4-9c65-a11557b1f36e",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/SKqLquCnQD.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "1b83419c-05ee-42f4-9c65-a11557b1f36e",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/SKqLquCnQD.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "1b83419c-05ee-42f4-9c65-a11557b1f36e",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/SKqLquCnQD.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "1b83419c-05ee-42f4-9c65-a11557b1f36e",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/SKqLquCnQD.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-05T19:36:00+05:00"
     },
     {
       "part": 5,
@@ -2620,7 +3116,131 @@
       "studioMedia": {
         "id": "598500d3-1080-45be-bc90-252bb7e3edbe",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/j4outKsbFj.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 5/5 | Q78, 34 | 99 Nursing Dosage Calculation MCQs with Worked Explanations"
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 78, 34\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [
+                {
+                  "id": "598500d3-1080-45be-bc90-252bb7e3edbe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/j4outKsbFj.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 78, 34\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "598500d3-1080-45be-bc90-252bb7e3edbe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/j4outKsbFj.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 5/5 | Q78, 34 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 78, 34\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "598500d3-1080-45be-bc90-252bb7e3edbe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/j4outKsbFj.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 5/5 | Q78, 34 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 78, 34\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "598500d3-1080-45be-bc90-252bb7e3edbe",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/j4outKsbFj.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-05T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2701,5 +3321,12 @@
         "sha256": "d8e3e65e3a36f0246d74ef62bbcb41607837c0a2054b990ce03e42e8e30f2ece"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-05T12:27:00+05:00",
+    "2026-12-05T14:50:00+05:00",
+    "2026-12-05T17:13:00+05:00",
+    "2026-12-05T19:36:00+05:00",
+    "2026-12-05T21:59:00+05:00"
+  ]
 }
