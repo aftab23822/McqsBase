@@ -1741,7 +1741,7 @@
           "integrationId": "cmvwbcule0222ro9dhocbic4w"
         },
         "youtube": {
-          "status": "ERROR",
+          "status": "QUEUE",
           "attemptedAt": "2026-12-04T01:09:18.547131+00:00",
           "postId": "cmx8ad0cm02n1qpaspc4u7bbj",
           "url": null,
@@ -1753,7 +1753,7 @@
           "verification": "provider-status-only",
           "integrationId": "cmvwb2nny021wro9d0gxp3wm4",
           "quotaRecovery": {
-            "status": "uncertain",
+            "status": "scheduled",
             "scheduledAt": "2026-12-05T00:15:00-08:00"
           },
           "scheduledAt": "2026-12-05T00:15:00-08:00"
