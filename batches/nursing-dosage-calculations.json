@@ -1836,6 +1836,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        23,
+        81,
+        15
+      ],
+      "count": 3,
+      "durationSeconds": 86,
+      "sha256": "2c866fdfd1f774d2fddfc4450a072215a60e8b65840c8ec3f22435e41f379e70",
+      "manifest": {
+        "title": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceTitle": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-05T07:07:04.087366+00:00",
+        "sourceContentHash": "0a6d82403fb6ec235a16a7ed9a1ce6dcb692542032f9b8a9049035e136c12d3d",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8305605502,
+          "sha": "f990b7c2a80dd57fd1124ab15db3a572a12f75d2",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-05T07:07:04.087366+00:00",
+          "url": "https://mcqs-base-3tr180id9-as-projects-10921176.vercel.app",
+          "publisherRunId": 47491904943
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 86,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A stated amount is 0.5 g, and each tablet contains 250 mg. How many tablets equal the stated amount?",
+            "choices": [
+              "1 tablet",
+              "2 tablets",
+              "4 tablets",
+              "0.5 tablet"
+            ],
+            "correctIndex": 1,
+            "key": "5f5efddd1f6b1999689656aea0f827a843292f5baad1e30859eeb4434c59487e",
+            "sourceNumber": 23
+          },
+          {
+            "question": "A solution contains 1,000 mg in 100 mL. At what rate in mL per hour would it deliver 50 mg per hour?",
+            "choices": [
+              "2 mL/hour",
+              "5 mL/hour",
+              "10 mL/hour",
+              "20 mL/hour"
+            ],
+            "correctIndex": 1,
+            "key": "b02db27c4b2d4b9474cd004a2c4308892d57f5796b8e26b2771a7de1ba221ea4",
+            "sourceNumber": 81
+          },
+          {
+            "question": "Convert 2 g to milligrams.",
+            "choices": [
+              "200 mg",
+              "2,000 mg",
+              "20,000 mg",
+              "0.002 mg"
+            ],
+            "correctIndex": 1,
+            "key": "7ee55aca4ba64b39ce2ee656233eee96e8dba51c6d39d39db5025de45dddba28",
+            "sourceNumber": 15
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 52,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 57,
+            "duration": 16,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 81,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            23,
+            81,
+            15
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nursing-dosage-calculations-part-03-2c866fdfd1f774d2.mp4",
+        "videoSha256": "2c866fdfd1f774d2fddfc4450a072215a60e8b65840c8ec3f22435e41f379e70",
+        "assetId": 835656167
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q23, 81, 15 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 23, 81, 15\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
