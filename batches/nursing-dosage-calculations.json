@@ -2117,6 +2117,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        41,
+        79
+      ],
+      "count": 2,
+      "durationSeconds": 65,
+      "sha256": "a857529cfbe30d11cbf88230ba36d4cc68d01849d8532710f4fba8538cbca28d",
+      "manifest": {
+        "title": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceTitle": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-05T07:07:04.087366+00:00",
+        "sourceContentHash": "0a6d82403fb6ec235a16a7ed9a1ce6dcb692542032f9b8a9049035e136c12d3d",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8305605502,
+          "sha": "f990b7c2a80dd57fd1124ab15db3a572a12f75d2",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-05T07:07:04.087366+00:00",
+          "url": "https://mcqs-base-3tr180id9-as-projects-10921176.vercel.app",
+          "publisherRunId": 47491904943
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 65,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "For a calculation requiring 10 mg per kg, what amount corresponds to a weight of 18 kg?",
+            "choices": [
+              "28 mg",
+              "180 mg",
+              "1,800 mg",
+              "10 mg"
+            ],
+            "correctIndex": 1,
+            "key": "b5fbc58ad98c31c24b96b3a6002a172072ca7e8fcda31b7a8c78b29cc797d893",
+            "sourceNumber": 41
+          },
+          {
+            "question": "A 75 mL volume runs over 30 minutes through tubing with a drop factor of 60 drops/mL. What is the rate in drops per minute?",
+            "choices": [
+              "75 drops/minute",
+              "100 drops/minute",
+              "150 drops/minute",
+              "300 drops/minute"
+            ],
+            "correctIndex": 2,
+            "key": "a566cc7bfe3bab133ab5b541059cecf16cf0236432050c131f781481533a0337",
+            "sourceNumber": 79
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 28,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 53,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 54,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 55,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            41,
+            79
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nursing-dosage-calculations-part-04-a857529cfbe30d11.mp4",
+        "videoSha256": "a857529cfbe30d11cbf88230ba36d4cc68d01849d8532710f4fba8538cbca28d",
+        "assetId": 835657459
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q41, 79 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 4/5 · Source questions 41, 79\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
