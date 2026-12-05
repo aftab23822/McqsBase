@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nursing-dosage-calculations",
   "createdAt": "2026-12-05T07:07:04.279276+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nursing-dosage-calculations",
     "title": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
@@ -2583,5 +2583,83 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nursing-dosage-calculations",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+    "sourceTitle": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+    "sourceContentHash": "0a6d82403fb6ec235a16a7ed9a1ce6dcb692542032f9b8a9049035e136c12d3d",
+    "productionDeployment": {
+      "id": 8305605502,
+      "sha": "f990b7c2a80dd57fd1124ab15db3a572a12f75d2",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-05T07:07:04.087366+00:00",
+      "url": "https://mcqs-base-3tr180id9-as-projects-10921176.vercel.app",
+      "publisherRunId": 47491904943
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          97,
+          65
+        ],
+        "count": 2,
+        "durationSeconds": 62,
+        "sha256": "b469793930297f4fd03f11c98a138eb53de5b03e454f50fda8f95fe5670029ad"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          42,
+          11,
+          28
+        ],
+        "count": 3,
+        "durationSeconds": 88,
+        "sha256": "245f62d27e24ac9b3b40d574491ce5e302e5dd513e44ee1debe5dcb1c96d6826"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          23,
+          81,
+          15
+        ],
+        "count": 3,
+        "durationSeconds": 86,
+        "sha256": "2c866fdfd1f774d2fddfc4450a072215a60e8b65840c8ec3f22435e41f379e70"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          41,
+          79
+        ],
+        "count": 2,
+        "durationSeconds": 65,
+        "sha256": "a857529cfbe30d11cbf88230ba36d4cc68d01849d8532710f4fba8538cbca28d"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          78,
+          34
+        ],
+        "count": 2,
+        "durationSeconds": 64,
+        "sha256": "d8e3e65e3a36f0246d74ef62bbcb41607837c0a2054b990ce03e42e8e30f2ece"
+      }
+    ]
+  }
 }
