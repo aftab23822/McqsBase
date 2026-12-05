@@ -1323,6 +1323,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        97,
+        65
+      ],
+      "count": 2,
+      "durationSeconds": 62,
+      "sha256": "b469793930297f4fd03f11c98a138eb53de5b03e454f50fda8f95fe5670029ad",
+      "manifest": {
+        "title": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceTitle": "99 Nursing Dosage Calculation MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-05T07:07:04.087366+00:00",
+        "sourceContentHash": "0a6d82403fb6ec235a16a7ed9a1ce6dcb692542032f9b8a9049035e136c12d3d",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8305605502,
+          "sha": "f990b7c2a80dd57fd1124ab15db3a572a12f75d2",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-05T07:07:04.087366+00:00",
+          "url": "https://mcqs-base-3tr180id9-as-projects-10921176.vercel.app",
+          "publisherRunId": 47491904943
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 62,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A calculation specifies one tablet every 12 hours for 5 days. How many tablets are needed for the stated schedule?",
+            "choices": [
+              "5 tablets",
+              "10 tablets",
+              "12 tablets",
+              "24 tablets"
+            ],
+            "correctIndex": 1,
+            "key": "88ebf6730802c99f0fc573d3937979e1f7b04e7d51ebd3f8ee11fb85f55f5c5d",
+            "sourceNumber": 97
+          },
+          {
+            "question": "A volume of 100 mL is to run evenly over 30 minutes. What is the rate in mL per hour?",
+            "choices": [
+              "100 mL/hour",
+              "150 mL/hour",
+              "200 mL/hour",
+              "300 mL/hour"
+            ],
+            "correctIndex": 2,
+            "key": "11bd19be323e85575b50d0c36c959b60694ae6f69dc8416986dc4c3425880a19",
+            "sourceNumber": 65
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 52,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 57,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            97,
+            65
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nursing-dosage-calculations-part-01-b469793930297f4f.mp4",
+        "videoSha256": "b469793930297f4fd03f11c98a138eb53de5b03e454f50fda8f95fe5670029ad",
+        "assetId": 835652797
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q97, 65 | 99 Nursing Dosage Calculation MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 97, 65\n99 Nursing Dosage Calculation MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nursing-dosage-calculations\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nursing-dosage-calculations",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
