@@ -2264,6 +2264,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        67,
+        45
+      ],
+      "count": 2,
+      "durationSeconds": 79,
+      "sha256": "5578e38d1d14533ba5d1bce5e8ae4b4ac69c2b9f4c92574decab81b1810ad125",
+      "manifest": {
+        "title": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+        "sourceTitle": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+        "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-07T07:29:38.789644+00:00",
+        "sourceContentHash": "8e81d505a4d21ea629cc4e420740a5856e6eee0884005cd55c2cd65aaafe170f",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8341348767,
+          "sha": "741084d267408e038d112a077400c103eb65f639",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-07T07:29:38.789644+00:00",
+          "url": "https://mcqs-base-3sqkow46b-as-projects-10921176.vercel.app",
+          "publisherRunId": 47771433102
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 79,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A multiple-choice item's correct option is much longer and more detailed than the distractors. What is a potential problem?",
+            "choices": [
+              "The option may give a test-wise clue unrelated to learning",
+              "It proves the item has strong validity",
+              "It guarantees equal option attractiveness",
+              "It removes the need for clear wording"
+            ],
+            "correctIndex": 0,
+            "key": "863e2291b1a8b91b04052ecaed3474de02ba19f3fa7b5186725b1b067358e093",
+            "sourceNumber": 67
+          },
+          {
+            "question": "A teacher notices that a lesson activity is taking longer than planned and learners have not yet practised the main skill. What should guide the adjustment?",
+            "choices": [
+              "Prioritize the stated learning objective and retain time to check it",
+              "Finish every planned activity even if the objective is missed",
+              "End the lesson without identifying what learners learned",
+              "Replace the objective with an unrelated task"
+            ],
+            "correctIndex": 0,
+            "key": "3df09dc82766e84a0cbcf1223b347c464e4dec7489c0b55516f4c647fa16dd22",
+            "sourceNumber": 45
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 25,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 28,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 28,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 66,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 74,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            67,
+            45
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/teacher-assessment-pedagogy-part-05-5578e38d1d14533b.mp4",
+        "videoSha256": "5578e38d1d14533ba5d1bce5e8ae4b4ac69c2b9f4c92574decab81b1810ad125",
+        "assetId": 844426011
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
