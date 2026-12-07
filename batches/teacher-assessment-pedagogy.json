@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "teacher-assessment-pedagogy",
+  "createdAt": "2026-12-07T07:29:39.131732+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "teacher-assessment-pedagogy",
+    "title": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+    "url": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8341348767,
+      "sha": "741084d267408e038d112a077400c103eb65f639",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-07T07:29:38.789644+00:00",
+      "url": "https://mcqs-base-3sqkow46b-as-projects-10921176.vercel.app",
+      "publisherRunId": 47771433102
+    },
+    "fetchedAt": "2026-12-07T07:29:38.789644+00:00",
+    "contentHash": "8e81d505a4d21ea629cc4e420740a5856e6eee0884005cd55c2cd65aaafe170f",
+    "questions": [
+      {
+        "question": "A teacher asks learners to solve one short problem halfway through a lesson and uses their responses to decide whether to reteach. What is the main purpose of this assessment?",
+        "choices": [
+          "Formative assessment",
+          "Summative assessment",
+          "Placement assessment",
+          "Certification assessment"
+        ],
+        "key": "05706223a5a7a613548634b8846d9ea802c4ce403075057712a1883255bab911",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "A test given before a unit is intended to identify what learners already know and which prerequisite skills they lack. What kind of assessment is it?",
+        "choices": [
+          "Diagnostic assessment",
+          "Summative assessment",
+          "Norm-referenced assessment",
+          "Certification assessment"
+        ],
+        "key": "6c328e7e45720fbf9a1927f31ec8c39701d48e82bce3ad36e03bbc92b734aef0",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "At the end of a unit, learners complete a test that contributes to their term grade. Which assessment purpose is most evident?",
+        "choices": [
+          "Summative assessment",
+          "Diagnostic assessment",
+          "Informal observation",
+          "Peer assessment"
+        ],
+        "key": "c89afdc8fa73b17c3d1c4833c80449873895ddd88cc45aaedacddddac7a846ee",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which objective is most directly observable and measurable?",
+        "choices": [
+          "Learners will understand fractions",
+          "Learners will appreciate fractions",
+          "Learners will compare two fractions using a common denominator",
+          "Learners will know fractions well"
+        ],
+        "key": "ca6f128dc3ceb0c24a8f8f8b0123303f1d09c05d19077252417ceb14b335b80b",
+        "sourceNumber": 4,
+        "correctIndex": 2
+      },
+      {
+        "question": "A teacher wants to check whether learners can explain a science process in their own words. Which task provides the clearest direct evidence?",
+        "choices": [
+          "Ask them to explain the process in a short response",
+          "Ask them to copy the process from the board",
+          "Ask them whether they enjoyed the lesson",
+          "Ask them to underline the title"
+        ],
+        "key": "2394fee9cb4fe8521b5db6beaccb444d97426422a7930c773899a9ce4f876bd4",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner's answer is incorrect. Which teacher response is most likely to reveal the learner's reasoning?",
+        "choices": [
+          "Ask the learner to explain the steps used",
+          "Immediately provide the correct answer",
+          "Move on without comment",
+          "Ask another learner to repeat the answer"
+        ],
+        "key": "36d2409ec6109637d3b023fd1aeaf20939d2fd2aa80fc74e5eecdc8453ef7486",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feedback comment gives the most actionable guidance on a paragraph?",
+        "choices": [
+          "Your paragraph is poor",
+          "Good work",
+          "Add a topic sentence that states your main point",
+          "Try harder next time"
+        ],
+        "key": "ca09413b33b0deccbf0394880031b2afad6638e755000ba0d25c4013a6f9cb64",
+        "sourceNumber": 7,
+        "correctIndex": 2
+      },
+      {
+        "question": "A class is learning to measure length to the nearest centimetre. Which assessment method best matches that objective?",
+        "choices": [
+          "Observe each learner measuring an object with a ruler",
+          "Ask learners to define the word length",
+          "Have learners copy a paragraph about rulers",
+          "Ask learners to draw a ruler from memory"
+        ],
+        "key": "9b79be8706a467152c94f0d644d346d24344475ee61af1669b2a4f6746167734",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher notices that several learners confuse the numerator and denominator. What is the most appropriate immediate response?",
+        "choices": [
+          "Re-explain the distinction using a visual model and check again",
+          "Continue to a harder topic without comment",
+          "Lower the marks on all completed work",
+          "Ask learners to memorize the terms without examples"
+        ],
+        "key": "b6e3b397f3e8905a30abb0cd0febc79cce0a018f2fc8974566de8ce01194616c",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes assessment for learning?",
+        "choices": [
+          "Using evidence to guide the next steps in learning",
+          "Giving a final grade after a course",
+          "Ranking learners from highest to lowest",
+          "Recording attendance"
+        ],
+        "key": "18deceff070ead87aacbc8e4c68afaaac69c7208fb07230cdfd35ccbf63b0cf7",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants learners to review one another's drafts using agreed criteria. Which practice is being used?",
+        "choices": [
+          "Peer assessment",
+          "Diagnostic testing",
+          "Teacher-only grading",
+          "Norm-referenced grading"
+        ],
+        "key": "5f0db5a8f7087faa974d07cacf8b3471a3bd4192c2157164ed582f1c9869c55f",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner checks their own work against a checklist before submitting it. What is this an example of?",
+        "choices": [
+          "Self-assessment",
+          "Placement testing",
+          "External moderation",
+          "Summative ranking"
+        ],
+        "key": "f7ab1ff4fd9457a064da1de6d6dc7ac06fcb536b47512cb01b1857c14a049394",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "A test is intended to measure reading comprehension, but most questions require advanced knowledge of unfamiliar science facts. Which quality is most directly threatened?",
+        "choices": [
+          "Validity",
+          "Reliability",
+          "Speed",
+          "Scoring consistency"
+        ],
+        "key": "579d4f4234f3ed864f4c7e39c6dd977191c828a4d4593d0d516e38cae5885e88",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two markers use the same rubric but give very different scores to the same response. Which concern is most apparent?",
+        "choices": [
+          "Inter-rater reliability",
+          "Content coverage",
+          "Test accessibility",
+          "Learner motivation"
+        ],
+        "key": "d072ed9ceba5277840e8b29e0eebb2d4f292ca5752dc824f4b40ccaf70f89e53",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner receives nearly the same score on two comparable tests given under similar conditions. What does this most directly suggest?",
+        "choices": [
+          "Score consistency",
+          "Complete validity",
+          "Perfect fairness",
+          "Full curriculum coverage"
+        ],
+        "key": "197c5a74ad9214852cb7acddb897300f4f7233c04c9183db9d573099571ce735",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants a scoring guide that describes different levels of performance for a presentation. Which tool is most suitable?",
+        "choices": [
+          "Analytic rubric",
+          "Attendance register",
+          "Answer key with one correct choice",
+          "Seating chart"
+        ],
+        "key": "2e681e0bca6c8f3e88e966ded2377d2c864d73c5c31091f6320195972cc3a726",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher uses a single overall judgment to score a short oral presentation rather than scoring separate criteria. Which rubric type is this?",
+        "choices": [
+          "Holistic rubric",
+          "Analytic rubric",
+          "Checklist",
+          "Diagnostic inventory"
+        ],
+        "key": "7684faaa565114eb0e19a7ff45a8f0acfe45fa3cbb8f31f0a0eb65e27ab6596b",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which assessment question is least likely to introduce irrelevant reading difficulty in a mathematics test for young learners?",
+        "choices": [
+          "Use short, clear wording for the mathematical task",
+          "Include a long story unrelated to the calculation",
+          "Use unfamiliar technical vocabulary in every option",
+          "Make the directions deliberately complex"
+        ],
+        "key": "825fa1fb88b79b36d41db3f89b0ccc09e36335a3c794dda62af7bb95d753c6c3",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to know whether every learner can perform a safety procedure, not merely describe it. Which evidence is strongest?",
+        "choices": [
+          "Each learner demonstrates the procedure",
+          "Learners copy the safety rules",
+          "Learners choose a definition from a list",
+          "Learners report whether the lesson was interesting"
+        ],
+        "key": "ce03f9e1eaa9efd3238008ef1408f0400fde048096f4c7570adf9813c3b6ee6a",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher asks an open question, waits several seconds, and then invites responses. What is the main instructional benefit of wait time?",
+        "choices": [
+          "It gives learners time to think and formulate answers",
+          "It guarantees every answer will be correct",
+          "It removes the need to check understanding",
+          "It makes the lesson shorter"
+        ],
+        "key": "10f8b4d22b2b277c1bcef7c254c6599841b63910ac0bb2d9fa0c482cc72ba830",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which classroom question best checks whether learners can apply a rule to a new example?",
+        "choices": [
+          "Use the rule to solve a problem they have not seen before",
+          "Repeat the rule exactly as written",
+          "Copy the rule into a notebook",
+          "State the page number where the rule appears"
+        ],
+        "key": "c3e150fd51b9ab635e4d1bd723122eb7bbcedd5e1060aae123db5ba7b6b963d0",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher asks learners to write one thing they understand and one question they still have at the end of class. What is the most useful purpose?",
+        "choices": [
+          "Identify understanding and unresolved questions for the next lesson",
+          "Assign a final grade without reviewing the responses",
+          "Measure physical fitness",
+          "Replace all future assessment"
+        ],
+        "key": "d1e83cfbbf485df8a3b650cff4962844e226a616bdc23af33c976b312b7f1f87",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher sees that most learners answer a question correctly, but a small group does not. What is a sensible next step?",
+        "choices": [
+          "Give targeted support to the learners who need it and check their progress",
+          "Assume the whole class has mastered the skill",
+          "Repeat the same explanation to everyone indefinitely",
+          "Ignore the incorrect responses"
+        ],
+        "key": "8155e14eb683d892e500f2fc9d98b147f8168d933197c6eea4c38c0c928c7fca",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher offers learners a choice between writing a short explanation and recording an oral explanation, while assessing the same science concept. What is the main aim?",
+        "choices": [
+          "Allow different ways to demonstrate the same learning",
+          "Remove the learning objective",
+          "Make the standard different for each learner",
+          "Avoid collecting evidence"
+        ],
+        "key": "0c96777ab273d89e5280a57e1ddcc51ce4e27d9e998e597bb4f78e968d20304b",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner understands a concept but has difficulty reading long instructions. What adjustment best preserves the intended assessment?",
+        "choices": [
+          "Read or simplify the directions without revealing the answer",
+          "Give the learner the answer key",
+          "Remove the concept from the assessment",
+          "Score the learner on handwriting instead"
+        ],
+        "key": "a69a347e8807761bc1dad85990eb0dffc651f7e1827aa85eef24b5449e9c467f",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher gives an extra ten minutes to one learner during a timed test because an approved access arrangement requires it. What is the central purpose of the adjustment?",
+        "choices": [
+          "Reduce an access barrier while assessing the same learning",
+          "Give the learner an easier learning objective",
+          "Guarantee a higher score",
+          "Change the correct answers"
+        ],
+        "key": "1ba7dc465df964e86493eae03d29be02dfef86ac6dbba922385481b838e2832f",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants a classroom discussion in which learners build on one another's ideas. Which prompt best supports that goal?",
+        "choices": [
+          "What evidence supports your view, and how does it relate to the previous idea?",
+          "Who can repeat the last sentence exactly?",
+          "Which learner can answer in the fewest words?",
+          "Can everyone stop asking questions?"
+        ],
+        "key": "fd3614605ebb9400c01f89229b8716007d3ef09d786902249651e9c9b32bc8da",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner answers correctly by guessing, but cannot explain the reasoning. What should the teacher do to judge understanding more accurately?",
+        "choices": [
+          "Ask the learner to explain or demonstrate the reasoning",
+          "Assume the learner has mastered every related skill",
+          "Mark the answer wrong automatically",
+          "Ignore the explanation and record attendance"
+        ],
+        "key": "ec50ad0bf6eb72d518d7b8d8bd0ad59af34015242a652e51ad4e13ca5f72e8e2",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "A test includes several items on one small detail but omits major learning objectives taught in the unit. Which issue is most evident?",
+        "choices": [
+          "Poor content representation",
+          "Excessive inter-rater agreement",
+          "Too much learner choice",
+          "Accurate sampling of all objectives"
+        ],
+        "key": "fd8e81162b79bfc649079480c44c1df3988fc80a3cfd4617a7b42b8d044a93a3",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to see how learners' writing develops over several weeks. Which evidence is especially useful?",
+        "choices": [
+          "A dated portfolio of successive writing samples",
+          "One attendance record",
+          "A single oral answer unrelated to writing",
+          "A seating plan"
+        ],
+        "key": "12ff1816b76b82ce4e4a8a300b7e9fb607409cfa6e220f59d2f9b698ca5740e6",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which practice is most likely to make scoring essay responses more consistent?",
+        "choices": [
+          "Use clear criteria and review sample responses before marking",
+          "Change the criteria for each learner",
+          "Score based on handwriting alone",
+          "Avoid recording how scores were assigned"
+        ],
+        "key": "0bdc0250359a7a56ac8678a89cebd9e88320c1a5ab48575af26b2f1d7582c884",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner's score is 18 out of 24. What percentage is this?",
+        "choices": [
+          "65%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "key": "07c69a19ed791fb6d1aaa6b4ac818a46741847ffdb2c6190d05d80eba11ce45a",
+        "sourceNumber": 32,
+        "correctIndex": 2
+      },
+      {
+        "question": "A class has 20 learners, and 15 meet a stated criterion. What proportion of the class met it?",
+        "choices": [
+          "60%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "key": "bc44a67e47a2135dfd21ac5b6ca9a967d503c2064e857c507eb723b7a7a81ecb",
+        "sourceNumber": 33,
+        "correctIndex": 2
+      },
+      {
+        "question": "A learner's marks on three quizzes are 6, 8 and 10 out of 10. What is the mean score?",
+        "choices": [
+          "7",
+          "8",
+          "9",
+          "24"
+        ],
+        "key": "dd5b60cadafda868b2776442e7ace0544d4c6056dc4e5c2eb456fc980c804b4e",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a class of 30, 6 learners missed a particular question. What percentage answered it correctly?",
+        "choices": [
+          "70%",
+          "75%",
+          "80%",
+          "85%"
+        ],
+        "key": "9018753b0dab5668a2eb7080625395a5f0209fab31b1aa8bdc804b9feaedab5d",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "A teacher records scores of 4, 5, 5, 7 and 9. What is the median score?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "key": "06ff8e6fc04ee21b1c9269b86d43c771d3c1a22d9488cd998af3071964ee995f",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "A learner scores 12 out of 15 on a quiz. How many percentage points are needed to reach 90%?",
+        "choices": [
+          "5 percentage points",
+          "10 percentage points",
+          "15 percentage points",
+          "20 percentage points"
+        ],
+        "key": "cf39f4b1a84cbedfb2f9e814378a13834c4c3cf481e2a9d26360152401f6d517",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "A test has 40 equally weighted questions. A learner answers 30 correctly. What is the score as a percentage?",
+        "choices": [
+          "65%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "key": "458ae5915dcfb5db246b413577fb415f2ed0ac39120160ce65bd876f091c9210",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "A class average rises from 60 to 66 marks. By how many marks did it rise?",
+        "choices": [
+          "4 marks",
+          "6 marks",
+          "10 marks",
+          "12 marks"
+        ],
+        "key": "9d7f48f6f16b6547c880a73e0347112dd21616f541ac46fe6bc8977140443b21",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "A learner earns 8, 6 and 10 points on three equally weighted tasks. What is the total?",
+        "choices": [
+          "22 points",
+          "23 points",
+          "24 points",
+          "26 points"
+        ],
+        "key": "60d115189b1a774864617c525ecb5fd28dad84226b232e68dcbfa76b625afb5c",
+        "sourceNumber": 40,
+        "correctIndex": 2
+      },
+      {
+        "question": "A teacher plans a lesson objective, learning activity and assessment. Which alignment is best?",
+        "choices": [
+          "The assessment checks the skill named in the objective through the activity",
+          "The assessment tests unrelated facts because they are easier to mark",
+          "The activity avoids the objective and the assessment checks attendance",
+          "The objective is omitted so the lesson can change at random"
+        ],
+        "key": "316a1f9a2c878a0e5da6269ac44c19fabb68bb31addb7f8adf0a7779c7212a07",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to teach learners how to write a strong claim supported by evidence. Which sequence is most appropriate?",
+        "choices": [
+          "Model an example, guide practice, then assess a new response",
+          "Give a final test before explaining the task",
+          "Ask learners to memorize unrelated vocabulary",
+          "Skip practice and grade only participation"
+        ],
+        "key": "8a2e197e320d3817ab017c470d7a2561e6cd963a86fe61a7704b1b69dcb3823b",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher begins a lesson by asking learners what they already know about a topic. What is a key benefit?",
+        "choices": [
+          "It reveals prior knowledge that can shape instruction",
+          "It proves every learner has mastered the topic",
+          "It replaces the need for learning objectives",
+          "It guarantees no misconceptions exist"
+        ],
+        "key": "5c6729612a9962e4378210ef935787d46960fe9debda8e2e6564c5383a0c608e",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which activity best supports learners in explaining why a solution works rather than only stating an answer?",
+        "choices": [
+          "Ask them to show and describe each reasoning step",
+          "Ask them to copy the final answer",
+          "Reward only the fastest response",
+          "Remove the problem-solving task"
+        ],
+        "key": "2bce80ca5d40cc110139efe30024facda85d871c1778f0f88d0cb9b186fd511f",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher notices that a lesson activity is taking longer than planned and learners have not yet practised the main skill. What should guide the adjustment?",
+        "choices": [
+          "Prioritize the stated learning objective and retain time to check it",
+          "Finish every planned activity even if the objective is missed",
+          "End the lesson without identifying what learners learned",
+          "Replace the objective with an unrelated task"
+        ],
+        "key": "3df09dc82766e84a0cbcf1223b347c464e4dec7489c0b55516f4c647fa16dd22",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to check understanding during group work without interrupting every group. Which action is most useful?",
+        "choices": [
+          "Circulate, listen to explanations and ask focused questions",
+          "Remain at the desk and assume all groups are progressing",
+          "Grade groups only on noise level",
+          "Wait until the end of term to ask what happened"
+        ],
+        "key": "159c7240736bd559e9c7c9366bb570ef769079417d8622185ecf76cd493d8aa3",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which classroom practice is most likely to encourage participation from learners who are unsure of an answer?",
+        "choices": [
+          "Allow brief thinking time before inviting responses",
+          "Mock incorrect answers",
+          "Accept responses only from the quickest learners",
+          "Require learners to answer without time to think"
+        ],
+        "key": "6ccd58f69a84d985d64d984ffd9c2d9495a2fea1c1aea2de0014d00d4b308928",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants learners to compare two historical explanations using evidence. Which task best measures that objective?",
+        "choices": [
+          "Have learners cite evidence and explain similarities or differences",
+          "Ask learners to copy both explanations",
+          "Ask learners to list page numbers",
+          "Have learners memorize one date without context"
+        ],
+        "key": "10e263bbed24dd47e64a7aff0f2f20d93cc0ff1ea2bd706533852fa930744c25",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "Learners can complete a worked example but struggle when the numbers change. What should the teacher emphasize next?",
+        "choices": [
+          "Practise the underlying method with varied examples",
+          "Repeat the same example only",
+          "Move directly to unrelated content",
+          "Mark all attempts as correct"
+        ],
+        "key": "506edd5aa88e7e42d9b0627b9d322646883abe71c715fb566cef4b79c1857a3c",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner makes repeated errors after receiving the same explanation. What is the most helpful next move?",
+        "choices": [
+          "Use a different representation and check the learner's reasoning",
+          "Repeat the identical explanation more loudly",
+          "Assume the learner is not trying",
+          "Stop collecting evidence"
+        ],
+        "key": "d24d3ffce49d25fc947bfca6a47eb5eb60529c698077efa8232695045757d129",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher gives learners a complex task with no model, criteria or opportunity to practise. Which support is most clearly missing?",
+        "choices": [
+          "Scaffolding",
+          "Summative grading",
+          "Attendance monitoring",
+          "Random grouping"
+        ],
+        "key": "6ab5de5eb1a89caa09a4b81a8d6fd27e6c708ba096f5e0274b77d08b2e1d2109",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher gradually removes prompts as learners become more capable of solving a problem. What teaching principle is being applied?",
+        "choices": [
+          "Fading support",
+          "Increasing dependence",
+          "Content omission",
+          "Unstructured assessment"
+        ],
+        "key": "ea115b7a4daf66c26d4783149ac5ceed86bf0f38d85bac44d4b3dc556ee17d6f",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner who finishes early needs a useful extension. Which option is most appropriate?",
+        "choices": [
+          "Ask the learner to apply the same concept to a more challenging case",
+          "Give the learner unrelated busywork",
+          "Ask the learner to disrupt classmates",
+          "Require repeated copying of completed answers"
+        ],
+        "key": "43791ca7ff7941c2469c7bfd355089460f421dc372b2ee168cb8db1dc232d0ac",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher finds that learners have different levels of readiness for a reading task. Which response best reflects differentiation?",
+        "choices": [
+          "Provide appropriately varied support while keeping the central learning goal clear",
+          "Give every learner identical support regardless of need",
+          "Remove the learning goal for the whole class",
+          "Assign lower expectations permanently to some learners"
+        ],
+        "key": "77550dece7bd95927b4d99268ae16e56d7b3b4b7c961426061743eafbd1651b8",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher asks groups to solve a problem, but only one learner speaks and completes the work. Which adjustment may improve individual accountability?",
+        "choices": [
+          "Ask every learner to submit a brief individual explanation",
+          "Give the group a score based only on one volunteer",
+          "Remove all roles and instructions",
+          "Let the group omit the problem"
+        ],
+        "key": "458eb03e14337d5dd994bbbe2415d252245e723d9b733686e6305188d5007e4b",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which teacher action best supports respectful correction of an error?",
+        "choices": [
+          "Address the reasoning and invite the learner to reconsider",
+          "Label the learner as incapable",
+          "Use the error to embarrass the learner",
+          "Ignore all errors throughout the lesson"
+        ],
+        "key": "3e1e293bd6c1b93c7851be073d5f24c2810c6da5c2662e4ce1a60d190f74610b",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants a classroom rule to be applied consistently. What is most important?",
+        "choices": [
+          "Explain the rule and respond to similar situations in a predictable way",
+          "Change the rule without telling learners",
+          "Apply it only to learners the teacher likes",
+          "Avoid explaining expected behaviour"
+        ],
+        "key": "12a6f4310e262dbd9f0b57c61ff751d8546685ec449d131986910a7d23eb6d55",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner repeatedly interrupts a discussion. Which initial response is most constructive?",
+        "choices": [
+          "Calmly restate the discussion norm and redirect the learner",
+          "Shout at the learner in front of the class",
+          "Cancel all classroom expectations",
+          "Assume the learner has mastered the topic"
+        ],
+        "key": "2000a361e6a756d57aa232cdc0448742f7920820a123a6ea1201e56f793c4077",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to reduce time lost when learners move between activities. What is a practical preventive measure?",
+        "choices": [
+          "Teach and practise a clear transition routine",
+          "Give transition instructions only after confusion begins",
+          "Change the routine every few minutes",
+          "Avoid explaining where materials belong"
+        ],
+        "key": "5aaf7e2abaec28b6a64ed733c5efeca1e0031c173d8af02ad1e6c6172302dec5",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher asks a learner to summarize a partner's idea before adding a different view. What skill does this especially encourage?",
+        "choices": [
+          "Active listening",
+          "Silent copying",
+          "Speed reading",
+          "Mechanical memorization"
+        ],
+        "key": "30f3357e5afb1ad8318503a4febb8ab1cb7c46fe0c6580242d6fa76d6d0dcbd0",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants learners to use a text as evidence rather than rely on unsupported opinions. Which prompt is most effective?",
+        "choices": [
+          "Which words or details in the text support your answer?",
+          "Can you guess what the teacher prefers?",
+          "Who can speak without referring to the text?",
+          "Can you repeat the question?"
+        ],
+        "key": "fba667bc3a305904dcc1666419411a3b720e4b4f876465ec28f725385181dd19",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner's work is incomplete because the instructions were unclear to several classmates as well. What should the teacher examine first?",
+        "choices": [
+          "Whether the task directions were clear and understood",
+          "Whether the learner deserves punishment",
+          "Whether the topic should be removed forever",
+          "Whether other learners can complete the work for them"
+        ],
+        "key": "6654cd22027b7473ae1a108a4f6f750181a7305423d7461d94e27939fb406a83",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to know whether a lesson's learning objective was met before moving on. What is the best approach?",
+        "choices": [
+          "Use a brief task aligned with the objective and review responses",
+          "Ask whether learners liked the classroom decoration",
+          "Count how many pages learners copied",
+          "Assume completion of the activity means mastery"
+        ],
+        "key": "baaec0e9ee578075f8251a0fa336c9566b85bb56429f63f323e89df3097ea1ac",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher asks learners to sort examples into categories and explain their choices. This task can reveal both classification and what else?",
+        "choices": [
+          "Their reasoning for the classifications",
+          "Their attendance record",
+          "Their handwriting speed only",
+          "Their preference for classroom seating"
+        ],
+        "key": "367b3986417c8a20945a71f25aa4b62d501443e12e400e7fc3f26ba204de402d",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which assessment practice gives learners a clearer understanding of what successful work looks like before they begin?",
+        "choices": [
+          "Share criteria and examine an example that meets them",
+          "Keep all criteria secret until marks are returned",
+          "Change expectations after submission",
+          "Give marks without describing the task"
+        ],
+        "key": "8027ca1c2ba5f7bb185cfd487ea7b9311c3a225172695e4fbd134df17870d795",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher is concerned that a multiple-choice question has two defensible answers. What should be done before using it?",
+        "choices": [
+          "Revise the wording or options so only one answer is defensible",
+          "Keep it because ambiguity makes the test harder",
+          "Mark both answers wrong",
+          "Remove the explanation but leave the item unchanged"
+        ],
+        "key": "8c36a3bfcd9d8adeb97b9e51a6aa5648c7c0147dbd2a0ee29393a9dafd3694f7",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "A multiple-choice item's correct option is much longer and more detailed than the distractors. What is a potential problem?",
+        "choices": [
+          "The option may give a test-wise clue unrelated to learning",
+          "It proves the item has strong validity",
+          "It guarantees equal option attractiveness",
+          "It removes the need for clear wording"
+        ],
+        "key": "863e2291b1a8b91b04052ecaed3474de02ba19f3fa7b5186725b1b067358e093",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher writes a question using a double negative that learners repeatedly misinterpret. What is the best improvement?",
+        "choices": [
+          "Rewrite it in clear, direct language",
+          "Add another negative for emphasis",
+          "Make the directions longer",
+          "Score misinterpretation as subject knowledge"
+        ],
+        "key": "f47b1f311d19962a6169c3c235fe37da814d57a2b7d44b5752dd7404724e88d0",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to know which specific skill caused learners to lose marks on a multi-step task. What should the scoring guide do?",
+        "choices": [
+          "Award or record marks by meaningful steps or criteria",
+          "Give only one unexplained total",
+          "Score all work by neatness alone",
+          "Ignore intermediate reasoning"
+        ],
+        "key": "4c1e80d3169518a775ca6771cff8f89f9f75893fdcc4df307089123d693707bd",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner answers 7 of 10 questions correctly. What fraction of the questions did the learner answer correctly?",
+        "choices": [
+          "3/10",
+          "7/10",
+          "7/3",
+          "10/7"
+        ],
+        "key": "876a60bd0489c8e7b3c5f19857a4850b7162e79dd086076e287fbe91b4d4ea37",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "A class has 25 learners. If 5 need additional practice on a skill, what percentage of the class is that?",
+        "choices": [
+          "10%",
+          "15%",
+          "20%",
+          "25%"
+        ],
+        "key": "5159ce8d7e1757a166236db4b8ad0e97f96476bd56a9931d139c47dcd52df743",
+        "sourceNumber": 71,
+        "correctIndex": 2
+      },
+      {
+        "question": "A quiz contains 12 questions, each worth 2 marks. What is the maximum score?",
+        "choices": [
+          "14 marks",
+          "20 marks",
+          "24 marks",
+          "26 marks"
+        ],
+        "key": "ba9c11ef69a2cc13cdb62a873c0aea24c9592be3f893d02da696fa0d4877ecc0",
+        "sourceNumber": 72,
+        "correctIndex": 2
+      },
+      {
+        "question": "A learner scores 16 out of 20. How many marks were lost?",
+        "choices": [
+          "2 marks",
+          "4 marks",
+          "6 marks",
+          "8 marks"
+        ],
+        "key": "93cf299e1c136468ba2b02c4444e9a82f5711f218d3394e0e4585abff3748615",
+        "sourceNumber": 73,
+        "correctIndex": 1
+      },
+      {
+        "question": "A teacher has scores of 60, 70 and 80 on three equally weighted tasks. What is their mean?",
+        "choices": [
+          "65",
+          "70",
+          "75",
+          "80"
+        ],
+        "key": "fc0ffbe5df5496c88f718c59a5c338fc1207029e3bf0008d306f2e93050a4f23",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "The class results show 9 learners answered correctly and 3 incorrectly. What is the ratio of correct to incorrect responses?",
+        "choices": [
+          "1:3",
+          "3:1",
+          "3:4",
+          "9:12"
+        ],
+        "key": "3631421630db904bec5adb4a18e856ed1283638380fd01990509044f1d62f398",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A test has 50 items and a learner answers 40 correctly. How many items were answered incorrectly?",
+        "choices": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "key": "5fab39979179049ee45750615fef9fad032623c2974dbf26bb32fca150f30a31",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "A teacher wants to compare a learner's current work with the learner's own earlier work. Which reference is being used?",
+        "choices": [
+          "Ipsative comparison",
+          "Norm-referenced comparison",
+          "Criterion-referenced comparison",
+          "Random comparison"
+        ],
+        "key": "ae17688dd86dc6c6e780398ac1144bbff349e07c00177d43916e50a9c1fa64b3",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher checks whether learners have met a stated mastery standard, regardless of how classmates performed. What type of interpretation is this?",
+        "choices": [
+          "Criterion-referenced",
+          "Norm-referenced",
+          "Ipsative only",
+          "Attendance-based"
+        ],
+        "key": "52757852285a99a5457049f77703f0f473fd759617a6a575edff5071b008f396",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "A score is interpreted by comparing a learner's performance with that of a defined group. What type of interpretation is being used?",
+        "choices": [
+          "Norm-referenced",
+          "Criterion-referenced",
+          "Diagnostic only",
+          "Self-assessment"
+        ],
+        "key": "7c1e52f1ae91bdef53c130faed57b238c28a0c53c9093761a4afbc6608433a4f",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to reduce bias when marking written responses. Which approach is most defensible?",
+        "choices": [
+          "Use the same stated criteria for all responses",
+          "Change expectations according to personal preference",
+          "Consider the learner's popularity",
+          "Give higher marks to longer answers regardless of quality"
+        ],
+        "key": "25f9a7d0b5f625600652a30e7657773969409f9772b760806d8394deb6e53e9a",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher discovers that an assessment question uses a cultural reference unfamiliar to many learners, although the reference is not part of the learning objective. What should the teacher do?",
+        "choices": [
+          "Replace it with a context that does not add irrelevant barriers",
+          "Keep it because unfamiliarity always improves validity",
+          "Score learners on whether they know the reference",
+          "Remove the learning objective"
+        ],
+        "key": "1842d4ff1141dcd989f643df222d366e11f9638af909d39efa9856d8b34ae56b",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner requests that a teacher explain what a returned score means. Which response best supports learning?",
+        "choices": [
+          "Discuss the criteria, evidence and a practical next step",
+          "Repeat the score without explanation",
+          "Compare the learner publicly with classmates",
+          "Refuse to discuss any feedback"
+        ],
+        "key": "5d22d27b0af647d5eba51e3c9b211b01d078092afc994236d101d7e23ce39697",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher notices that a learner's score is low but class observations suggest strong understanding. What is a sensible next step?",
+        "choices": [
+          "Review the assessment conditions and gather additional relevant evidence",
+          "Assume either the test or the observations must be ignored",
+          "Change the score without checking the work",
+          "Stop assessing the learning objective"
+        ],
+        "key": "e60b889e2d6a3380e28bf66fe6966c859b7689301a0b30a26f846a0a8cad6d11",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to identify whether a wrong answer resulted from a calculation error or a concept misunderstanding. What evidence is most helpful?",
+        "choices": [
+          "The learner's written working and explanation",
+          "The learner's seat number",
+          "The time the lesson started",
+          "The colour of the learner's notebook"
+        ],
+        "key": "90a6cbd7ca73e5e2fda391e96c4e06463b156fa73a1d93ff074469a348e1269f",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher observes a practical skill using a checklist. What makes the checklist useful?",
+        "choices": [
+          "It lists observable steps or behaviours relevant to the skill",
+          "It records unrelated personal opinions",
+          "It contains no criteria",
+          "It scores learners by alphabetical order"
+        ],
+        "key": "07d0e6ede35c6d1a0a6d29ba156d22ee4171a29bfcc4f7804434717cd8e0049c",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to make an oral assessment less dependent on memory of a single response. Which practice may help?",
+        "choices": [
+          "Use several relevant prompts and record evidence against criteria",
+          "Ask one vague question and rely on an impression",
+          "Change the criteria during each response",
+          "Score based only on confidence of voice"
+        ],
+        "key": "31eee2ea33717128a313b2b28ba8c02d9517839c66902d5921e9c359122ff095",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner receives feedback, revises the work and explains what changed. Which part is essential for feedback to influence learning?",
+        "choices": [
+          "The learner has an opportunity to act on the feedback",
+          "The feedback is kept secret",
+          "The teacher gives a score only",
+          "The learner is prevented from revising"
+        ],
+        "key": "e6651c677fd1eec96c8c7e10221c7bbbbf5e87ce0636ad57b832538be7327657",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher finds that nearly every learner selects the same incorrect option on a carefully written item. What is the most useful first interpretation?",
+        "choices": [
+          "Investigate a possible shared misconception or unclear instruction",
+          "Conclude that all learners are careless",
+          "Delete the learning objective",
+          "Assume the item is automatically perfect"
+        ],
+        "key": "31c02d0f602e87e0cc743d2f5d787bbaa9383560e36c499df14914bced2c49c1",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to encourage honest self-assessment. Which instruction is clearest?",
+        "choices": [
+          "Compare your work with each criterion and identify one next step",
+          "Give yourself full marks regardless of evidence",
+          "Guess what score the teacher will award",
+          "Compare your work only with the highest-scoring learner"
+        ],
+        "key": "fca14c58ea070e24f5455ea02090fe5b674a9da7add585c02b643b05f47b782e",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher is deciding whether to reteach a topic. Which evidence is most directly relevant?",
+        "choices": [
+          "Learners' responses to tasks that measure the topic's objectives",
+          "The number of posters on the classroom wall",
+          "Learners' favourite school subjects",
+          "How quickly the teacher completed the lesson plan"
+        ],
+        "key": "6d4cd23a97328002c69e822cdff3b46926eb8f1802cab7a276f2e16eb1c64a1d",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher keeps an assessment record with learner scores. Which practice best protects the learners' privacy?",
+        "choices": [
+          "Share individual results only with people who have an appropriate educational need",
+          "Post every learner's detailed results publicly",
+          "Discuss one learner's marks as entertainment",
+          "Leave records open for anyone to read"
+        ],
+        "key": "2c751a4f7d135e93fc4973a18eb91bc7e2ab95f3fe492e70fd0f39d7ba5d7a49",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher realizes that a test was marked using the wrong answer key. What is the fairest response?",
+        "choices": [
+          "Correct the marking consistently and explain the correction",
+          "Leave scores unchanged to avoid extra work",
+          "Change only the scores of learners who complain",
+          "Discard all learner work without review"
+        ],
+        "key": "1dc94e0b00e8afe1f9d69a5f10888d91d33ca951ce3ff3db4b16a72906eb24fd",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "A learner asks for help during an assessment intended to measure independent problem-solving. Which teacher response best preserves the assessment purpose?",
+        "choices": [
+          "Clarify the directions without suggesting a solution",
+          "Complete the difficult step for the learner",
+          "Tell the learner which option is correct",
+          "Change the task to an unrelated question"
+        ],
+        "key": "a7d4ca41148d0906512be998abab6a46e94d9e745973aaa0dd227d47d263f67d",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher notices that learners perform well in practice but poorly on a test with unfamiliar formatting. What should be considered?",
+        "choices": [
+          "Whether the format created a barrier unrelated to the intended learning",
+          "Whether the learning objective should be ignored",
+          "Whether practice should never be used again",
+          "Whether the test score automatically proves the learners know nothing"
+        ],
+        "key": "ca5de12a9ea6fbbff0d599c3a3e695c20ee30213d07e690ef1495bd13744d25b",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher has limited class time and wants an efficient check for understanding of a single concept. Which option is most suitable?",
+        "choices": [
+          "Ask every learner to answer one focused exit question",
+          "Ask one volunteer and assume the whole class agrees",
+          "Collect notebooks without reviewing them",
+          "Wait several weeks before checking"
+        ],
+        "key": "21e90de026d83b55204987705d53d95d73b07de016d4d68b854321fa4fe343aa",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher's objective is for learners to identify the main idea in a paragraph. Which assessment task is best aligned?",
+        "choices": [
+          "Ask learners to state the paragraph's main idea and cite a supporting detail",
+          "Ask learners to copy the paragraph",
+          "Ask learners to count the words in the title",
+          "Ask learners to name the author's birthplace"
+        ],
+        "key": "a059c30c95ea3e0c4125a0b65de090f253eb042329b0440827d11375832a3cea",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher wants to assess whether learners can follow a multi-step procedure independently. Which arrangement is most appropriate?",
+        "choices": [
+          "Observe each learner completing the procedure using a stated checklist",
+          "Ask learners to watch the teacher complete it",
+          "Have one learner perform while others receive the same score",
+          "Ask learners to copy the procedure's title"
+        ],
+        "key": "e279fbb5e6bf3f6f68217b7bf2b96ebc6b60c3732eac68bf7318378b6b27f526",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher returns marked work but gives no opportunity to ask questions or improve. What important learning opportunity is limited?",
+        "choices": [
+          "Using feedback to revise or guide future work",
+          "Taking attendance",
+          "Changing the subject of the lesson",
+          "Memorizing the score"
+        ],
+        "key": "390ad09ccaa91975a40deb9fc910d33adfaa7572f88deef8c2dc181bb5770840",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher asks learners to explain a solution to a partner, then listens for misconceptions. What is the teacher using the partner explanation for?",
+        "choices": [
+          "Formative evidence of reasoning",
+          "A final certificate",
+          "A measure of attendance",
+          "A substitute for the learning objective"
+        ],
+        "key": "9aa9857ad7565fd40c0e0fe9f05f77bf7d9f8c176a96c0d0ca8a4672ec40884d",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "A teacher compares assessment results with the lesson objective and finds that many learners missed the same step. What should inform the next lesson?",
+        "choices": [
+          "Plan instruction and practice that address the missed step",
+          "Repeat the exact test without teaching",
+          "Ignore the pattern because some learners succeeded",
+          "Change the objective to match the errors"
+        ],
+        "key": "615ad003b09cc6e886441f1888f15f46068fb4cb915b19bdb1a27dc2933f5e76",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "46d2c9e5586618ded1e3e7de62aec7042fa835ffb996a65f3dc13ca5f34bfcd5",
+      "sourceQuestionNumbers": [
+        78,
+        11,
+        83,
+        56,
+        24,
+        37,
+        85,
+        3,
+        67,
+        45,
+        94,
+        60,
+        12,
+        33,
+        69,
+        32,
+        96,
+        18,
+        76,
+        48,
+        46,
+        23,
+        9,
+        81,
+        64,
+        65,
+        35,
+        19,
+        51,
+        91,
+        90,
+        8,
+        54,
+        70,
+        39,
+        74,
+        27,
+        47,
+        88,
+        17,
+        100,
+        43,
+        20,
+        77,
+        30,
+        89,
+        40,
+        52,
+        71,
+        16,
+        93,
+        42,
+        26,
+        15,
+        73,
+        34,
+        10,
+        84,
+        68,
+        41,
+        99,
+        55,
+        14,
+        38,
+        75,
+        22,
+        72,
+        59,
+        7,
+        86,
+        4,
+        92,
+        58,
+        31,
+        63,
+        28,
+        82,
+        80,
+        13,
+        53,
+        44,
+        95,
+        21,
+        79,
+        5,
+        87,
+        36,
+        61,
+        6,
+        49,
+        57,
+        2,
+        29,
+        98,
+        62,
+        50,
+        25,
+        66,
+        1,
+        97
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
