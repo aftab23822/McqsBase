@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "pakistan-movement-history",
   "createdAt": "2026-12-02T21:10:37.902226+00:00",
-  "status": "scheduled",
+  "status": "provider-published",
   "package": {
     "slug": "pakistan-movement-history",
     "title": "100 Pakistan Movement History MCQs with Explanations",
@@ -1790,16 +1790,16 @@
           "integrationId": "cmvwbcule0222ro9dhocbic4w"
         },
         "youtube": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-04T01:06:56.433890+00:00",
           "postId": "cmx8a9yog02mcqpass0gum193",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "ERROR",
+          "url": "https://www.youtube.com/watch?v=RQwPhQ8NJ90",
+          "providerUrl": "https://www.youtube.com/watch?v=RQwPhQ8NJ90",
+          "providerReleaseId": "RQwPhQ8NJ90",
+          "providerStatus": "PUBLISHED",
           "providerError": "YouTube's daily upload quota is exhausted for today, please reschedule this post for a later time.",
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwb2nny021wro9d0gxp3wm4",
           "quotaRecovery": {
             "status": "scheduled",
