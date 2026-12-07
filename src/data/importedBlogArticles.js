@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "teacher-assessment-pedagogy": {
+    title: "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+    excerpt:
+      "Practise assessment literacy, feedback, lesson planning, inclusive teaching and classroom decision-making with 100 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-07",
+    readTime: "38 min",
+    content: null,
+    body: readImportedBlogBody("teacher-assessment-pedagogy")
+  },
   "nursing-dosage-calculations": {
     title: "99 Nursing Dosage Calculation MCQs with Worked Explanations",
     excerpt:
