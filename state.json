@@ -1441,7 +1441,7 @@
       "verifiedPublications": 15
     },
     "clerical-office-procedures": {
-      "status": "scheduled",
+      "status": "provider-published",
       "ledger": "batches/clerical-office-procedures.json",
       "createdAt": "2026-12-04T00:58:53.807716+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/clerical-office-procedures",
@@ -1453,8 +1453,8 @@
         "2026-12-04T19:00:00+05:00",
         "2026-12-04T22:00:00+05:00"
       ],
-      "published": 19,
-      "verifiedPublications": 14
+      "published": 20,
+      "verifiedPublications": 15
     },
     "nursing-dosage-calculations": {
       "status": "scheduled",
