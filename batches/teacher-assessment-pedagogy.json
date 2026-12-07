@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "teacher-assessment-pedagogy",
   "createdAt": "2026-12-07T07:29:39.131732+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "teacher-assessment-pedagogy",
     "title": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
@@ -2498,5 +2498,81 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "teacher-assessment-pedagogy",
+    "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+    "sourceTitle": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+    "sourceContentHash": "8e81d505a4d21ea629cc4e420740a5856e6eee0884005cd55c2cd65aaafe170f",
+    "productionDeployment": {
+      "id": 8341348767,
+      "sha": "741084d267408e038d112a077400c103eb65f639",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-07T07:29:38.789644+00:00",
+      "url": "https://mcqs-base-3sqkow46b-as-projects-10921176.vercel.app",
+      "publisherRunId": 47771433102
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          78,
+          11
+        ],
+        "count": 2,
+        "durationSeconds": 60,
+        "sha256": "3709300c229b74ba84016e7f874462b437e95690033224b45886b786a91cb982"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          83,
+          56
+        ],
+        "count": 2,
+        "durationSeconds": 73,
+        "sha256": "c84a8d8ffaf1fe05398fcfca040d4e9c33d99f63f23b45bc66e871c89c12832a"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          24,
+          37
+        ],
+        "count": 2,
+        "durationSeconds": 67,
+        "sha256": "7dc9f5d68c4013dea55af1886d0aa071f4fc753d28893f347149c485f8d48649"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          85,
+          3
+        ],
+        "count": 2,
+        "durationSeconds": 66,
+        "sha256": "973e82839b8c8296e668357bfde9d75fb7412fdef0a8ef6e008347bdf2848deb"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          67,
+          45
+        ],
+        "count": 2,
+        "durationSeconds": 79,
+        "sha256": "5578e38d1d14533ba5d1bce5e8ae4b4ac69c2b9f4c92574decab81b1810ad125"
+      }
+    ]
+  }
 }
