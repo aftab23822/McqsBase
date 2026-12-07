@@ -1575,7 +1575,131 @@
       "studioMedia": {
         "id": "2fc6f57c-8332-4e7d-ad0e-6efdde0c12e9",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6s5G0OoS42.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 1/5 | Q78, 11 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio"
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 78, 11\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [
+                {
+                  "id": "2fc6f57c-8332-4e7d-ad0e-6efdde0c12e9",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6s5G0OoS42.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 78, 11\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "2fc6f57c-8332-4e7d-ad0e-6efdde0c12e9",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6s5G0OoS42.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 1/5 | Q78, 11 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test ",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 78, 11\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "2fc6f57c-8332-4e7d-ad0e-6efdde0c12e9",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6s5G0OoS42.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 1/5 | Q78, 11 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 1/5 · Source questions 78, 11\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "2fc6f57c-8332-4e7d-ad0e-6efdde0c12e9",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/6s5G0OoS42.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-07T12:52:00+05:00"
     },
     {
       "part": 2,
@@ -1815,7 +1939,131 @@
       "studioMedia": {
         "id": "b8586eee-4e73-4605-8d9f-2c5c6d4b69ae",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/uQSWiDW3aT.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio"
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [
+                {
+                  "id": "b8586eee-4e73-4605-8d9f-2c5c6d4b69ae",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/uQSWiDW3aT.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "b8586eee-4e73-4605-8d9f-2c5c6d4b69ae",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/uQSWiDW3aT.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test ",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "b8586eee-4e73-4605-8d9f-2c5c6d4b69ae",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/uQSWiDW3aT.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "b8586eee-4e73-4605-8d9f-2c5c6d4b69ae",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/uQSWiDW3aT.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-07T15:09:00+05:00"
     },
     {
       "part": 3,
@@ -2055,7 +2303,131 @@
       "studioMedia": {
         "id": "243d6fe3-7953-436c-a3e8-9b792f456b59",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rt2dBfPgiE.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 3/5 | Q24, 37 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio"
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 24, 37\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [
+                {
+                  "id": "243d6fe3-7953-436c-a3e8-9b792f456b59",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rt2dBfPgiE.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 24, 37\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "243d6fe3-7953-436c-a3e8-9b792f456b59",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rt2dBfPgiE.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 3/5 | Q24, 37 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test ",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 24, 37\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "243d6fe3-7953-436c-a3e8-9b792f456b59",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rt2dBfPgiE.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 3/5 | Q24, 37 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 3/5 · Source questions 24, 37\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "243d6fe3-7953-436c-a3e8-9b792f456b59",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/Rt2dBfPgiE.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-07T17:26:00+05:00"
     },
     {
       "part": 4,
@@ -2295,7 +2667,131 @@
       "studioMedia": {
         "id": "b4ed1583-bf27-4b34-badd-4192e4bf43ed",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/4IJjCw4Van.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 4/5 | Q85, 3 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation"
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 85, 3\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [
+                {
+                  "id": "b4ed1583-bf27-4b34-badd-4192e4bf43ed",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/4IJjCw4Van.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 85, 3\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "b4ed1583-bf27-4b34-badd-4192e4bf43ed",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/4IJjCw4Van.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 4/5 | Q85, 3 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test P",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 85, 3\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "b4ed1583-bf27-4b34-badd-4192e4bf43ed",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/4IJjCw4Van.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 4/5 | Q85, 3 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 4/5 · Source questions 85, 3\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "b4ed1583-bf27-4b34-badd-4192e4bf43ed",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/4IJjCw4Van.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-07T19:43:00+05:00"
     },
     {
       "part": 5,
@@ -2535,7 +3031,131 @@
       "studioMedia": {
         "id": "3f03034d-95f2-4bd0-bd06-a5df239ef616",
         "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ymsqO1fXOE.mp4"
-      }
+      },
+      "payloads": {
+        "facebook": {
+          "integration": {
+            "id": "cmvwb4faa021yro9dgcj8vlww"
+          },
+          "settings": {
+            "__type": "facebook",
+            "post_type": "post",
+            "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio"
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [
+                {
+                  "id": "3f03034d-95f2-4bd0-bd06-a5df239ef616",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ymsqO1fXOE.mp4"
+                }
+              ]
+            },
+            {
+              "content": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+              "image": [],
+              "delay": 1
+            }
+          ]
+        },
+        "instagram": {
+          "integration": {
+            "id": "cmvwbbtq00220ro9du35l1wrs"
+          },
+          "settings": {
+            "__type": "instagram-standalone",
+            "post_type": "post",
+            "is_trial_reel": false
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "3f03034d-95f2-4bd0-bd06-a5df239ef616",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ymsqO1fXOE.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "tiktok": {
+          "integration": {
+            "id": "cmvwbcule0222ro9dhocbic4w"
+          },
+          "settings": {
+            "__type": "tiktok",
+            "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test ",
+            "content_posting_method": "DIRECT_POST",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "duet": false,
+            "stitch": false,
+            "comment": true,
+            "autoAddMusic": "no",
+            "brand_organic_toggle": true,
+            "brand_content_toggle": false,
+            "disclose": true,
+            "video_made_with_ai": true
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "3f03034d-95f2-4bd0-bd06-a5df239ef616",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ymsqO1fXOE.mp4"
+                }
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "integration": {
+            "id": "cmvwb2nny021wro9d0gxp3wm4"
+          },
+          "settings": {
+            "__type": "youtube",
+            "title": "Part 5/5 | Q67, 45 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+            "type": "public",
+            "selfDeclaredMadeForKids": "no",
+            "tags": [
+              {
+                "value": "MCQsBase",
+                "label": "MCQsBase"
+              },
+              {
+                "value": "MCQs",
+                "label": "MCQs"
+              },
+              {
+                "value": "TestPreparation",
+                "label": "TestPreparation"
+              },
+              {
+                "value": "QuizTime",
+                "label": "QuizTime"
+              },
+              {
+                "value": "Shorts",
+                "label": "Shorts"
+              }
+            ]
+          },
+          "value": [
+            {
+              "content": "Part 5/5 · Source questions 67, 45\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+              "image": [
+                {
+                  "id": "3f03034d-95f2-4bd0-bd06-a5df239ef616",
+                  "path": "https://pub-8cba39ca15cc41b7aaa6092f15f898ed.r2.dev/ymsqO1fXOE.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "scheduledAt": "2026-12-07T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2614,5 +3234,12 @@
         "sha256": "5578e38d1d14533ba5d1bce5e8ae4b4ac69c2b9f4c92574decab81b1810ad125"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-07T12:52:00+05:00",
+    "2026-12-07T15:09:00+05:00",
+    "2026-12-07T17:26:00+05:00",
+    "2026-12-07T19:43:00+05:00",
+    "2026-12-07T22:00:00+05:00"
+  ]
 }
