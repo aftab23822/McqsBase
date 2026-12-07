@@ -1425,7 +1425,7 @@
       "verifiedPublications": 14
     },
     "pakistan-movement-history": {
-      "status": "scheduled",
+      "status": "provider-published",
       "ledger": "batches/pakistan-movement-history.json",
       "createdAt": "2026-12-02T21:10:37.902226+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/pakistan-movement-history",
@@ -1437,8 +1437,8 @@
         "2026-12-04T19:00:00+05:00",
         "2026-12-04T22:00:00+05:00"
       ],
-      "published": 19,
-      "verifiedPublications": 14
+      "published": 20,
+      "verifiedPublications": 15
     },
     "clerical-office-procedures": {
       "status": "scheduled",
