@@ -1568,6 +1568,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        83,
+        56
+      ],
+      "count": 2,
+      "durationSeconds": 73,
+      "sha256": "c84a8d8ffaf1fe05398fcfca040d4e9c33d99f63f23b45bc66e871c89c12832a",
+      "manifest": {
+        "title": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+        "sourceTitle": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
+        "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-07T07:29:38.789644+00:00",
+        "sourceContentHash": "8e81d505a4d21ea629cc4e420740a5856e6eee0884005cd55c2cd65aaafe170f",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8341348767,
+          "sha": "741084d267408e038d112a077400c103eb65f639",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-07T07:29:38.789644+00:00",
+          "url": "https://mcqs-base-3sqkow46b-as-projects-10921176.vercel.app",
+          "publisherRunId": 47771433102
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A teacher notices that a learner's score is low but class observations suggest strong understanding. What is a sensible next step?",
+            "choices": [
+              "Review the assessment conditions and gather additional relevant evidence",
+              "Assume either the test or the observations must be ignored",
+              "Change the score without checking the work",
+              "Stop assessing the learning objective"
+            ],
+            "correctIndex": 0,
+            "key": "e60b889e2d6a3380e28bf66fe6966c859b7689301a0b30a26f846a0a8cad6d11",
+            "sourceNumber": 83
+          },
+          {
+            "question": "Which teacher action best supports respectful correction of an error?",
+            "choices": [
+              "Address the reasoning and invite the learner to reconsider",
+              "Label the learner as incapable",
+              "Use the error to embarrass the learner",
+              "Ignore all errors throughout the lesson"
+            ],
+            "correctIndex": 0,
+            "key": "3e1e293bd6c1b93c7851be073d5f24c2810c6da5c2662e4ce1a60d190f74610b",
+            "sourceNumber": 56
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 26,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 29,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 37,
+            "duration": 21,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 61,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            83,
+            56
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/teacher-assessment-pedagogy-part-02-c84a8d8ffaf1fe05.mp4",
+        "videoSha256": "c84a8d8ffaf1fe05398fcfca040d4e9c33d99f63f23b45bc66e871c89c12832a",
+        "assetId": 844415034
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q83, 56 | 100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparatio",
+          "text": "Part 2/5 · Source questions 83, 56\n100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
