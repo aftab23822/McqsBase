@@ -1604,6 +1604,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        67,
+        24,
+        12
+      ],
+      "count": 3,
+      "durationSeconds": 69,
+      "sha256": "29b86a085dd5e6e62bd23c7cc81e86e6d5cc9a5434ed5e990a3eead5f7832bb7",
+      "manifest": {
+        "title": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+        "sourceTitle": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-08T10:38:04.934965+00:00",
+        "sourceContentHash": "de64d89c54aa048516aa42c31c301391042d4135442604a2e94b98ca78f7c8be",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8375713502,
+          "sha": "d6932dba31b8c4caf7c5a7f25ac6920ffd22a451",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-08T10:38:04.934965+00:00",
+          "url": "https://mcqs-base-odra35105-as-projects-10921176.vercel.app",
+          "publisherRunId": 48040707038
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 69,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "How many characters are in the string \"PAKISTAN\"?",
+            "choices": [
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "correctIndex": 2,
+            "key": "19a34efdec10fc24f1cac161fa201d6f1093120c35e43b5eab60e640fb6d7814",
+            "sourceNumber": 67
+          },
+          {
+            "question": "If x = 8, an if-else statement tests x % 2 == 0 and assigns label = \"even\" when true. What is label?",
+            "choices": [
+              "\"odd\"",
+              "\"even\"",
+              "8",
+              "0"
+            ],
+            "correctIndex": 1,
+            "key": "e2d50e665a665636d0b2084ea7976fd0bb7dc191aab9f8e3c3c5e3b25b0c3243",
+            "sourceNumber": 24
+          },
+          {
+            "question": "What is the value of 10 - 3 - 2 when subtraction is evaluated from left to right?",
+            "choices": [
+              "5",
+              "9",
+              "11",
+              "15"
+            ],
+            "correctIndex": 0,
+            "key": "0a0d0e1d02c1929b41fa055013f15a76c663e4d88258232f41847036e699e692",
+            "sourceNumber": 12
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 11,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 11,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 12,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 13,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 14,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 18,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 36,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 37,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 38,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 39,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 43,
+            "duration": 14,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 60,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 64,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            67,
+            24,
+            12
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-programming-logic-part-02-29b86a085dd5e6e6.mp4",
+        "videoSha256": "29b86a085dd5e6e62bd23c7cc81e86e6d5cc9a5434ed5e990a3eead5f7832bb7",
+        "assetId": 849975223
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q67, 24, 12 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 2/5 · Source questions 67, 24, 12\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q67, 24, 12 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 2/5 · Source questions 67, 24, 12\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-programming-logic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q67, 24, 12 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 2/5 · Source questions 67, 24, 12\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-programming-logic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q67, 24, 12 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 2/5 · Source questions 67, 24, 12\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-programming-logic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
