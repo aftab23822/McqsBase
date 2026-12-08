@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nat-ics-programming-logic",
+  "createdAt": "2026-12-08T10:38:05.173111+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ics-programming-logic",
+    "title": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+    "url": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8375713502,
+      "sha": "d6932dba31b8c4caf7c5a7f25ac6920ffd22a451",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-08T10:38:04.934965+00:00",
+      "url": "https://mcqs-base-odra35105-as-projects-10921176.vercel.app",
+      "publisherRunId": 48040707038
+    },
+    "fetchedAt": "2026-12-08T10:38:04.934965+00:00",
+    "contentHash": "de64d89c54aa048516aa42c31c301391042d4135442604a2e94b98ca78f7c8be",
+    "questions": [
+      {
+        "question": "If a = 7 and b = 3, what is the value of a + b * 2?",
+        "choices": [
+          "20",
+          "13",
+          "17",
+          "10"
+        ],
+        "key": "8a28ee00f1fd7cf7858173e253f73c5d02c3152984ff2da813e4753391414da6",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the value of (18 - 6) / 3 + 2?",
+        "choices": [
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "key": "4118cef3f6d4e794772eb072aac703615ffa09117c5432b612118db9c28d5c5c",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "Using integer division, what is 17 // 5?",
+        "choices": [
+          "2",
+          "3",
+          "3.4",
+          "4"
+        ],
+        "key": "245c7e6bd73c76afe073aa9adc0bfcc6a6c5b10f147c13f49dec3cabbcfa0825",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the remainder when 23 is divided by 4?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "0cac871b3c02354dd3311abfbd2778097b900a67ef5a84f7545537f0bd07159d",
+        "sourceNumber": 4,
+        "correctIndex": 2
+      },
+      {
+        "question": "A variable x has value 5. After the assignment x = x + 4, what is x?",
+        "choices": [
+          "1",
+          "5",
+          "9",
+          "20"
+        ],
+        "key": "9b2574901e1622dc682a4c3af97f13b43299e155d38a7c64432dbebdfe3e7871",
+        "sourceNumber": 5,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the value of the Boolean expression 8 > 5 AND 2 == 2?",
+        "choices": [
+          "True",
+          "False",
+          "2",
+          "8"
+        ],
+        "key": "b53a678f916241f4d554c677223e31c4010c8dee893ad6aa9d418d4a9506ee7c",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the value of NOT (6 < 4)?",
+        "choices": [
+          "True",
+          "False",
+          "6",
+          "4"
+        ],
+        "key": "a89cea54bee8b05a886b195425db9f4765942adbee3af7170d2ae4e338490016",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "If x = 12, which condition is true?",
+        "choices": [
+          "x < 10",
+          "x == 10",
+          "x >= 12",
+          "x != 12"
+        ],
+        "key": "fe8a1b5a6fa72be9c5f9097c5d48cf9eb12eeebf5f1cae35a7109cbb00782a42",
+        "sourceNumber": 8,
+        "correctIndex": 2
+      },
+      {
+        "question": "If n = 9, what is the result of n % 2 == 0?",
+        "choices": [
+          "True",
+          "False",
+          "9",
+          "0"
+        ],
+        "key": "f11082a9781d51979179e6b6957d6543a03b22e4aeca14fbdd55c9a7e910ef3e",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "What does the expression 5 + 2 * 3 evaluate to?",
+        "choices": [
+          "21",
+          "11",
+          "15",
+          "13"
+        ],
+        "key": "88f77fa637b4bcf5c428565b6b7720283bc54e83ca4600c1d76331352ffd84fb",
+        "sourceNumber": 10,
+        "correctIndex": 1
+      },
+      {
+        "question": "A = 4 and B = 7. After swapping their values using a temporary variable, what is A?",
+        "choices": [
+          "4",
+          "7",
+          "11",
+          "0"
+        ],
+        "key": "76a9dcba0683d6d8e2805ed93d66a074fb4f7df0747669e172182ae855fb71e6",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the value of 10 - 3 - 2 when subtraction is evaluated from left to right?",
+        "choices": [
+          "5",
+          "9",
+          "11",
+          "15"
+        ],
+        "key": "0a0d0e1d02c1929b41fa055013f15a76c663e4d88258232f41847036e699e692",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "If x = 3, what is the value of x * x + 1?",
+        "choices": [
+          "7",
+          "10",
+          "12",
+          "16"
+        ],
+        "key": "5ef6b4514e43af44f971ec68a0cb646d90f4df01bf822d442cafb3e73de3d9c7",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which value is assigned to y if y = 14 / 2 and division produces a real number?",
+        "choices": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "key": "cac419fc95614e1777bd0e9b8173a7caeb4e0832a8256a5438433738b8959541",
+        "sourceNumber": 14,
+        "correctIndex": 2
+      },
+      {
+        "question": "If p = 6 and q = 2, what is p * (q + 3)?",
+        "choices": [
+          "15",
+          "30",
+          "36",
+          "20"
+        ],
+        "key": "fb5917790157180fab79a00d892aeaf8162d6d47d3d01b0263f8759cbd14d2c3",
+        "sourceNumber": 15,
+        "correctIndex": 1
+      },
+      {
+        "question": "In pseudocode, a = 3, then a = a * 2, then a = a - 1. What is the final value of a?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "key": "015330e813fe966dd8127ebef3686229095759d2359a947e92450f3c55affdc0",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "If x = 10, what is the value of x >= 10 AND x < 12?",
+        "choices": [
+          "True",
+          "False",
+          "10",
+          "12"
+        ],
+        "key": "a3f6c05874f32d93d3027d71fe6d21352798c169a858dccf7b4ac37ee80a603d",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the value of 3 * 4 == 12 OR 5 < 2?",
+        "choices": [
+          "True",
+          "False",
+          "12",
+          "2"
+        ],
+        "key": "c6fed8b578ca36fe286471204e333d5074f656fede0e203ab864bc45a2c33d8c",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a = 8 and b = 5, what does a > b evaluate to?",
+        "choices": [
+          "True",
+          "False",
+          "8",
+          "5"
+        ],
+        "key": "293b65f7fe1d0159613aba7a0701de70b4b57daf6393f649ff2d9777e643e000",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "If a = 2 and b = 3, what is the value of (a + b) * 4?",
+        "choices": [
+          "14",
+          "20",
+          "24",
+          "9"
+        ],
+        "key": "3cf5babe706c183e0744191df8d5325be4de2947ac77f4ec5eb3b117a35cafb8",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the condition x > 0, what does the symbol > mean?",
+        "choices": [
+          "Less than",
+          "Greater than",
+          "Equal to",
+          "Not equal to"
+        ],
+        "key": "3df0ec581a3602a842b60e09e3602b351e66de7e9d6421f789ff3051a23ce6f8",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "A variable score is 74. In an if-else statement that tests score >= 50, which branch runs?",
+        "choices": [
+          "The if branch",
+          "The else branch",
+          "Both branches",
+          "Neither branch"
+        ],
+        "key": "23fdc5923b550a87dbe474c6b1ce9e56092eb31270cd154851127e1f7a827231",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "A variable n is 4. An if statement tests n > 5 and its else branch sets result = 0. What is result after the statement?",
+        "choices": [
+          "0",
+          "4",
+          "5",
+          "The value is undefined"
+        ],
+        "key": "250abc0e110dd3f494e6d9a7a09b0560c22cf607dba746eb532d1d1c25a98a69",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "If x = 8, an if-else statement tests x % 2 == 0 and assigns label = \"even\" when true. What is label?",
+        "choices": [
+          "\"odd\"",
+          "\"even\"",
+          "8",
+          "0"
+        ],
+        "key": "e2d50e665a665636d0b2084ea7976fd0bb7dc191aab9f8e3c3c5e3b25b0c3243",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "If temperature = 0, which branch is selected by: if temperature < 0 then cold, else mild?",
+        "choices": [
+          "cold",
+          "mild",
+          "Both",
+          "Neither"
+        ],
+        "key": "934cbcc294fec18023cae2bb57b9c5b00e748c81816e0a3551172bb598e406cd",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "A program checks if age >= 18, then prints \"adult\"; otherwise it prints \"minor\". What is printed when age = 18?",
+        "choices": [
+          "\"adult\"",
+          "\"minor\"",
+          "Both messages",
+          "No message"
+        ],
+        "key": "135f5c84b59c65b87b3c43e541246c498303dba706fb6ea0271ff055b469a912",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "If x = 2 and y = 9, what is the value of x 10?",
+        "choices": [
+          "True",
+          "False",
+          "2",
+          "9"
+        ],
+        "key": "4395d104a78f6b64d630215a913dc6950722ae3a6b9b7fdca3ee756a139af400",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "A variable n is 15. An if-else checks n % 5 == 0 and assigns answer = 1 if true, otherwise answer = 2. What is answer?",
+        "choices": [
+          "0",
+          "1",
+          "2",
+          "5"
+        ],
+        "key": "292c8ad4266f75b8ee0743270b92e8513d14be0dd195d5428cb1a831826b0968",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "Given x = 5, which condition correctly tests whether x is between 1 and 10 inclusive?",
+        "choices": [
+          "x > 1 AND x < 10",
+          "x >= 1 AND x <= 10",
+          "x = 10",
+          "x == 1 OR x == 10"
+        ],
+        "key": "ccd18947803cdd7cbab37b83a361740989b0308f9eb90bfdb2b327d4a455ddba",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop starts with i = 1 and repeats while i <= 4, increasing i by 1 each time. How many times does the loop body run?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "key": "6f35a1bcdf1de70a59a716f13ea44f3277cdd2f68596f8e826e8fef88f641bce",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop starts with i = 0 and repeats while i < 5, increasing i by 1. What is the final value of i when the loop ends?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "0"
+        ],
+        "key": "7520ade47a7a01cbea5bfdd78b1d00fba673269e8b4863665b877acfc06b0b5c",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop starts with count = 0 and adds 2 to count while count < 7. What is count when the loop stops?",
+        "choices": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "key": "35bdd610156a878ae95dba1e68efb1afdfd56162c353dd1509d8072f6188f74c",
+        "sourceNumber": 33,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the final value of sum after this process: sum = 0; for i = 1 to 3 inclusive, add i to sum?",
+        "choices": [
+          "3",
+          "5",
+          "6",
+          "9"
+        ],
+        "key": "ccd368c11f71fe80f8bf8fd89e2364f82ed88c1236bf913d6db8f16f7d7500cf",
+        "sourceNumber": 34,
+        "correctIndex": 2
+      },
+      {
+        "question": "A loop runs for i = 2, 4, 6, 8, adding 1 to count each time. If count starts at 0, what is its final value?",
+        "choices": [
+          "3",
+          "4",
+          "6",
+          "8"
+        ],
+        "key": "b170a1a8ebcd96caf12648807c69888551ced5591db7d512fbbfd431afbdf85e",
+        "sourceNumber": 35,
+        "correctIndex": 1
+      },
+      {
+        "question": "A while loop starts with x = 10 and subtracts 3 while x > 0. What is x when the loop ends?",
+        "choices": [
+          "1",
+          "0",
+          "-2",
+          "-3"
+        ],
+        "key": "c6305099cb8abaff85578d8e6c5cd1943e2f0afa2e29b40d5648eefcd9ed5870",
+        "sourceNumber": 36,
+        "correctIndex": 2
+      },
+      {
+        "question": "A loop runs while i < 10, starting at i = 2 and adding 3 after each iteration. What is the last value of i for which the body runs?",
+        "choices": [
+          "5",
+          "8",
+          "10",
+          "11"
+        ],
+        "key": "c3ceed091dedf0cdc173cb9f60b01a8b8176cedb2e5ccdea588dc716f0214447",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop runs for i = 1 to 5 inclusive and adds 2 to total each time. If total starts at 0, what is the final total?",
+        "choices": [
+          "5",
+          "7",
+          "10",
+          "12"
+        ],
+        "key": "48355652cb2fecf30289d6c3b4342c0925337628cfb51fdd4462a00e783b61b6",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "A loop runs while n > 1, dividing n by 2 each time. If n starts at 16 and division is exact, how many times does the body run?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "8"
+        ],
+        "key": "ed8a45e96448c48f6d924f41e73e7f6c8444f35a121b9b7bde0505b7739e8c30",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop starts at i = 1 and repeats while i <= 10, increasing i by 2. How many iterations occur?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "10"
+        ],
+        "key": "353239ce4a3feff85ac174e5fd1ca12e8bef3d803a3bd989dfa0b664ddacf84e",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop starts with k = 3 and repeats while k < 3, adding 1 to k. How many times does the body run?",
+        "choices": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "key": "bd9261f3cf8f35493e7f5306ecc49cb73b6dac8ea49266d488718937771d6e04",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "A loop begins with product = 1 and multiplies product by i for i = 1, 2 and 3. What is product at the end?",
+        "choices": [
+          "5",
+          "6",
+          "8",
+          "9"
+        ],
+        "key": "202e35ff6425d726117e50aeb65f57bac1e3cdf0e1e3b940d9004095bbadaa24",
+        "sourceNumber": 42,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop increments i from 1 while i <= 3 and prints i after each increment. What sequence is printed?",
+        "choices": [
+          "1, 2, 3",
+          "2, 3, 4",
+          "0, 1, 2",
+          "1, 2, 3, 4"
+        ],
+        "key": "d3f58ed990cec655cb5adb9037b3914a9e0a8abfc263e15681ca3bee45557f8a",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop visits i = 1 through 4 inclusive. It adds i to sum only when i is even. If sum starts at 0, what is the final sum?",
+        "choices": [
+          "4",
+          "6",
+          "10",
+          "2"
+        ],
+        "key": "06e8e1248ec3a8c75fd57e24236f669bd64fcce48da1e274e4bc8a3226f1e5cd",
+        "sourceNumber": 44,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop runs for i = 0 through 4 inclusive and adds i * i to total. What is total?",
+        "choices": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "key": "fdcd9f9b23346ee7d787a4d0a8a01656fe5f2f19e87b4e48501674e484bc76f3",
+        "sourceNumber": 45,
+        "correctIndex": 2
+      },
+      {
+        "question": "A loop begins with x = 1. On each of four iterations it doubles x. What is x after the fourth iteration?",
+        "choices": [
+          "8",
+          "12",
+          "16",
+          "32"
+        ],
+        "key": "8545434a9fb80316d79ce690d0220853a511ae451d8a10f18b05ef9776394de9",
+        "sourceNumber": 46,
+        "correctIndex": 2
+      },
+      {
+        "question": "A loop starts at i = 5 and repeats while i >= 1, subtracting 1 each time. How many times does the body run?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "1"
+        ],
+        "key": "8033fe2e0d0d8b8de593dc2e5d73ebc5a6ac2021203f8dd8478ef8458eed38bd",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop adds the values 2, 4, 6 and 8 to sum, which starts at 0. What is the result?",
+        "choices": [
+          "16",
+          "18",
+          "20",
+          "24"
+        ],
+        "key": "9dc5cf183330d252dfcc09c41313b5f1e5ce901b5410c17a9ebaeb0fc9e4d358",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "A loop starts at i = 0 and repeats while i < 8, increasing i by 2. What is the final value of i?",
+        "choices": [
+          "6",
+          "7",
+          "8",
+          "10"
+        ],
+        "key": "bf20edaa963e8f3ca6504cebae1fc61187449519ff403ad322cf84f42902e10d",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a loop with i = 1 to 5 inclusive, the program stops as soon as i == 3. Which values are processed before stopping?",
+        "choices": [
+          "1 and 2",
+          "1, 2 and 3",
+          "2 and 3",
+          "1, 2, 3, 4 and 5"
+        ],
+        "key": "df5706ea8a6d396c64692cd04213f44bab4b6a8932136f4002a79b5250ad32db",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "A loop runs for i = 1 through 4. It skips the addition when i == 2 and otherwise adds i to sum. Starting from 0, what is sum?",
+        "choices": [
+          "6",
+          "8",
+          "10",
+          "7"
+        ],
+        "key": "6917e10f063136df51e5a0e2e8b7841f760e02162c2a24c907c848f4f3dc1e38",
+        "sourceNumber": 51,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop tests i < 6, starts at i = 1, and increases i by 1. If it prints i before updating it, what is the last printed value?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "key": "1f4e82bdc1abd715144bd541c1fe2ac55dc57407528b42025d5944029e47fed7",
+        "sourceNumber": 52,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop starts with total = 0 and adds 5 while total < 16. What is the final total?",
+        "choices": [
+          "15",
+          "16",
+          "20",
+          "25"
+        ],
+        "key": "36536e148657bff45776c1a5fd1b9afa0d777f563d5b09d088f7a69987f1190f",
+        "sourceNumber": 53,
+        "correctIndex": 2
+      },
+      {
+        "question": "A zero-indexed array is [4, 7, 9, 2]. What is the value at index 2?",
+        "choices": [
+          "4",
+          "7",
+          "9",
+          "2"
+        ],
+        "key": "93dd85ef6c2f4e4f634314d9802a1deb19a9d157890049c51986b1a8e2817c7b",
+        "sourceNumber": 54,
+        "correctIndex": 2
+      },
+      {
+        "question": "For the zero-indexed array [3, 6, 8, 10], what is the index of the value 10?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "10"
+        ],
+        "key": "5dd966e7fadc4c91bf3619f8509cdddf2c634cea243e1bfa8ca86f95bf59e926",
+        "sourceNumber": 55,
+        "correctIndex": 1
+      },
+      {
+        "question": "The array A is [5, 1, 4]. After A[1] = 9, what is A?",
+        "choices": [
+          "[5, 9, 4]",
+          "[9, 1, 4]",
+          "[5, 1, 9]",
+          "[5, 1, 4, 9]"
+        ],
+        "key": "94ad6b62517bcebf023f9bad05128454f2cde1e9b8ad305bba22aec4b9259f26",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the sum of the elements in [2, 5, 1]?",
+        "choices": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "key": "f9c538e6e05f72c75eb48550be74bba573858bf53c6651758c3f5d475434bbde",
+        "sourceNumber": 57,
+        "correctIndex": 1
+      },
+      {
+        "question": "A zero-indexed array is [2, 4, 6, 8]. What is the value of A[0] + A[3]?",
+        "choices": [
+          "8",
+          "10",
+          "12",
+          "14"
+        ],
+        "key": "f50c62a95ddd1fe1544f01f40b64731271eb96385eadc4947d5f949163b3dccd",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "An array has 6 elements, indexed from 0. What is the index of its last element?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "key": "00d3ff9e708e2a5fbd5823ecf1526052baa4f9029c762fab90537f75cdf32db3",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "A = [1, 3, 5]. What is the array after swapping A[0] and A[2]?",
+        "choices": [
+          "[5, 3, 1]",
+          "[3, 1, 5]",
+          "[1, 5, 3]",
+          "[1, 3, 5]"
+        ],
+        "key": "b18588c7033e89f622784d7dcea6831b162ce8e6fa5e5a29cb3f817ac56c75a7",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "A = [2, 4, 6]. A loop adds each element to total, starting from 1. What is total at the end?",
+        "choices": [
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "key": "8e7ed525704eb12f30d0bdc1d19d8ce7421f8d973ba70f286862b093ecadd611",
+        "sourceNumber": 61,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a zero-indexed array [8, 3, 7, 5], which value is at the middle index?",
+        "choices": [
+          "3",
+          "7",
+          "5",
+          "8"
+        ],
+        "key": "12f9d852f090bf5352951661607d1c937442f6a86d079168957b3707a0ca0ab8",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "An array is [4, 2, 9]. If each element is increased by 1, what is the new array?",
+        "choices": [
+          "[5, 3, 10]",
+          "[4, 3, 9]",
+          "[5, 2, 10]",
+          "[4, 2, 9, 1]"
+        ],
+        "key": "e6f031fc9e8ac4fdc488941cee7fe178ca334a54d14bf1815e828bbff027b1f2",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the largest value in [6, 2, 11, 4]?",
+        "choices": [
+          "6",
+          "2",
+          "11",
+          "4"
+        ],
+        "key": "1696fec541f94e483e54422511b43c03fcbb7a491fad6c6a671ff55e1d62109d",
+        "sourceNumber": 64,
+        "correctIndex": 2
+      },
+      {
+        "question": "A zero-indexed array is [10, 20, 30, 40]. What is the sum of the values at indices 1 and 2?",
+        "choices": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "key": "5bab7e9207a6a056fb531480d5940dd01ce10653844a3c09b0cc0ebb64fb8bad",
+        "sourceNumber": 65,
+        "correctIndex": 2
+      },
+      {
+        "question": "In the string \"CODE\", using zero-based indexing, which character is at index 1?",
+        "choices": [
+          "C",
+          "O",
+          "D",
+          "E"
+        ],
+        "key": "31376cb7b9b836f67c5e91392eb09e47bff738ff1357d9ac3e52a6559d094611",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many characters are in the string \"PAKISTAN\"?",
+        "choices": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "key": "19a34efdec10fc24f1cac161fa201d6f1093120c35e43b5eab60e640fb6d7814",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "If the string \"CAT\" is joined with \"DOG\" without a space, what is the result?",
+        "choices": [
+          "CAT DOG",
+          "CATDOG",
+          "DOGCAT",
+          "CAT+DOG"
+        ],
+        "key": "4ac9558d1ef83d487e9846eccf813ecaf62e26992ca2428046c57a65842fae4f",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the first character of the string \"logic\"?",
+        "choices": [
+          "l",
+          "o",
+          "g",
+          "c"
+        ],
+        "key": "e822fe8eb1a8fd871f48ead5d000d9dcf8113a86fabe76f6158e2fac7cf26c7a",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "A function returns the value n * 2. What does it return when called with n = 7?",
+        "choices": [
+          "9",
+          "12",
+          "14",
+          "49"
+        ],
+        "key": "65ebdb8dcf373bdb670d33bea630162b2a503c48bbea06c00fe6354a4b981c30",
+        "sourceNumber": 70,
+        "correctIndex": 2
+      },
+      {
+        "question": "A function adds its two inputs and returns the sum. What does it return for inputs 4 and 9?",
+        "choices": [
+          "5",
+          "13",
+          "36",
+          "49"
+        ],
+        "key": "6bd6a74da9a97ec292ec7f8a9094891908153ae4aa3c365133341c69cd869622",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "A function sets local variable x = 5 and returns x + 1. What value does it return?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "10"
+        ],
+        "key": "bbc4d7f41f08f9cd394b61c1e9c84aef07b1022886626772ab11c233159296ba",
+        "sourceNumber": 72,
+        "correctIndex": 2
+      },
+      {
+        "question": "A function call is f(3), where f(n) returns n * n. What is the result?",
+        "choices": [
+          "6",
+          "9",
+          "12",
+          "27"
+        ],
+        "key": "785915482c6fff605168320fb363a988ec8cabb2e50395f7028078975aaede4b",
+        "sourceNumber": 73,
+        "correctIndex": 1
+      },
+      {
+        "question": "A function returns the larger of its two inputs. What does it return for 12 and 8?",
+        "choices": [
+          "8",
+          "10",
+          "12",
+          "20"
+        ],
+        "key": "3dee7e193f65e392d198e7545013582be5693ba522f4fccd96bfefcc2d4e08fd",
+        "sourceNumber": 74,
+        "correctIndex": 2
+      },
+      {
+        "question": "A function g(x) returns x - 4. What is g(10)?",
+        "choices": [
+          "4",
+          "6",
+          "10",
+          "14"
+        ],
+        "key": "5c3594fbcd1d8b5ab538c689f75a059dbffdb10a8ec1dd301840b8a844fc92be",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A function returns the remainder when its input is divided by 3. What does it return for input 14?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "7bc5f3f58da4b04ee3ddee3bddacc74f34300408adc36473966f85b857f4fecd",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "A function f(n) returns n + 2. What is f(f(3))?",
+        "choices": [
+          "5",
+          "7",
+          "8",
+          "10"
+        ],
+        "key": "6e71a4ca29ae80ccb6987ab3f3cf464120befe79131c0f633059df7d9c90f036",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "A function returns the number of elements in a three-item array. What does it return?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "The last index"
+        ],
+        "key": "43b4d4b4c724fd0bf6ed09007b80aa09fd209a6323987d2378cda23717bc206f",
+        "sourceNumber": 78,
+        "correctIndex": 1
+      },
+      {
+        "question": "A recursive function is defined as f(1) = 1 and f(n) = n + f(n - 1) for n > 1. What is f(3)?",
+        "choices": [
+          "3",
+          "5",
+          "6",
+          "9"
+        ],
+        "key": "8e2a714518e69a62f1a9796806750eb20441e76bd35aa0d0fe6d6ff99ce84aba",
+        "sourceNumber": 79,
+        "correctIndex": 2
+      },
+      {
+        "question": "A recursive function is defined by f(0) = 2 and f(n) = f(n - 1) + 3 for n > 0. What is f(2)?",
+        "choices": [
+          "5",
+          "8",
+          "9",
+          "11"
+        ],
+        "key": "ebaa40b2443e172813fcb02e595b5290eee103aa89f22937d05e8a0293b89b8e",
+        "sourceNumber": 80,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a recursive function, what is the main purpose of a base case?",
+        "choices": [
+          "To stop further recursive calls",
+          "To make each call use a larger input",
+          "To repeat the same call forever",
+          "To declare every variable global"
+        ],
+        "key": "25999314a343063950ae198e17bce5abcc9992f6447e1126cb2db942f43d7363",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A function receives a number, adds 1 to its local parameter, and returns it. If called with x = 6 and the original variable is passed by value, what remains in the caller's x?",
+        "choices": [
+          "6",
+          "7",
+          "1",
+          "The variable is deleted"
+        ],
+        "key": "13dd4e1e4c701433a2b27080dfb4e21cda7e11ff77948f653437fa758e79cff9",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A procedure prints its input but has no return statement. Which statement is correct?",
+        "choices": [
+          "It prints the input but does not explicitly return a value",
+          "It returns the input automatically in every language",
+          "It cannot print anything",
+          "It returns the input multiplied by zero"
+        ],
+        "key": "8c73c0de8c65276456d07c65cdd36c2b5aeaf396e3eb7e363a93e40f987e5669",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A function h(a, b) returns a - b. What is h(9, 4)?",
+        "choices": [
+          "5",
+          "-5",
+          "13",
+          "36"
+        ],
+        "key": "ac75c2a3f7daf314b25adbef076397eb1b5e067acdf5b7030ee849845c7acf85",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A recursive function is defined by f(1) = 2 and f(n) = 2 * f(n - 1) for n > 1. What is f(4)?",
+        "choices": [
+          "8",
+          "12",
+          "16",
+          "32"
+        ],
+        "key": "2e1b6ff5a3bc33d3ea5528d9c26d43c744c0f64ad24442a32b81f72e6ad9eda6",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "A function returns true when its input is greater than 10 and false otherwise. What does it return for input 10?",
+        "choices": [
+          "True",
+          "False",
+          "10",
+          "Undefined"
+        ],
+        "key": "100de049e31ad6f54ef88b78b2dcc36b91d04daed3099ae68efd955ded36d5a8",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "A procedure is called with x = 4. It prints x + 1, then returns x. What is printed and what is returned?",
+        "choices": [
+          "Prints 5 and returns 4",
+          "Prints 4 and returns 5",
+          "Prints 5 and returns 5",
+          "Prints 4 and returns 4"
+        ],
+        "key": "f6efd0f59c9f70f88e0c6e84e40b0f847ae9aba737004799198fc98bb57c7808",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "A function f(x) returns x / 2. If real-number division is used, what does f(9) return?",
+        "choices": [
+          "4",
+          "4.5",
+          "5",
+          "18"
+        ],
+        "key": "f151539cc02e5c019ea3c1cd22618cbb0c90e02f05088cda96153726b64c3df9",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "A function returns the first element of a zero-indexed array [7, 2, 5]. What value does it return?",
+        "choices": [
+          "2",
+          "5",
+          "7",
+          "0"
+        ],
+        "key": "05626eca76702904717564c0d38dab80d2cd45e312aecaf3177d8be114c3a7a8",
+        "sourceNumber": 89,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the usual time complexity of accessing an array element directly by index?",
+        "choices": [
+          "O(1)",
+          "O(n)",
+          "O(n²)",
+          "O(2ⁿ)"
+        ],
+        "key": "b007ff03c0c34d1f1745ecd1c246b1cf28345de11130fecc9ceb45fe0e59fe6b",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A loop examines every one of n items exactly once, doing a constant amount of work per item. What is its time complexity?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "da014a21980a033f3e0c0c55157e638c3996d010725e3be1e7bf6fa001ddc7e8",
+        "sourceNumber": 91,
+        "correctIndex": 2
+      },
+      {
+        "question": "A simple algorithm uses two nested loops, each running n times, with constant work inside. What is its time complexity?",
+        "choices": [
+          "O(1)",
+          "O(n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "e297029c242db4d18b5d315ca82f8fd0ef186a70cf6a54cb68923fb4f049e6ec",
+        "sourceNumber": 92,
+        "correctIndex": 3
+      },
+      {
+        "question": "An algorithm halves the remaining search range at every step. What is its typical time complexity?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "0559bf4bd060093398a46bda54ee1c4d9cbf029e83d1a525b74db67a8617f8d4",
+        "sourceNumber": 93,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a list of n unsorted items, what is the worst-case number of comparisons for a sequential search for a missing value?",
+        "choices": [
+          "1",
+          "log₂ n",
+          "n",
+          "n²"
+        ],
+        "key": "a0f19076690ec8172b688d8044fc980f6f82ebaabe2cef609e9c3410c45d7fdc",
+        "sourceNumber": 94,
+        "correctIndex": 2
+      },
+      {
+        "question": "What condition is required for ordinary binary search to work correctly on an array?",
+        "choices": [
+          "The array must be sorted",
+          "The array must contain only positive integers",
+          "The array must have an even number of elements",
+          "Every value must be unique"
+        ],
+        "key": "93c037b61f2b685835b4ca5f57344cec010fe88620e77d229c5cb2163c3802fb",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the worst case, how many comparisons can sequential search require in a sorted list of n items if it does not use early stopping?",
+        "choices": [
+          "1",
+          "log₂ n",
+          "n",
+          "n²"
+        ],
+        "key": "9333bd2237d6b81380da81d02c2e5abad705096cd827db46a2915b514817fa8d",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which data structure follows the last-in, first-out rule?",
+        "choices": [
+          "Queue",
+          "Stack",
+          "Tree",
+          "Graph"
+        ],
+        "key": "9d241a9e62f5c00b93d837394948df3ae4a929be451e2856b2a9caf97f95667a",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which data structure normally follows the first-in, first-out rule?",
+        "choices": [
+          "Stack",
+          "Queue",
+          "Heap",
+          "Set"
+        ],
+        "key": "51baef82ced5d2a7bb5670e09ab09ed10f42974b70200f7e6f94faf8a63de378",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which operation adds a new item to the top of a stack?",
+        "choices": [
+          "Dequeue",
+          "Pop",
+          "Push",
+          "Search"
+        ],
+        "key": "a9c2912315964030e1ddc1f0663038ac2eba4a3933e91f472427deda85ebab4f",
+        "sourceNumber": 99,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which operation removes the front item from a queue?",
+        "choices": [
+          "Push",
+          "Pop",
+          "Enqueue",
+          "Dequeue"
+        ],
+        "key": "dc92495ce11fa1414968b821dc82f9044cf0c787990ab11ccda221e92f89a947",
+        "sourceNumber": 100,
+        "correctIndex": 3
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "0db28a381777c84a19afaa1e9716b9814773b67fb15b3bf3bec4a2f5aa54fe14",
+      "sourceQuestionNumbers": [
+        16,
+        45,
+        91,
+        67,
+        24,
+        12,
+        74,
+        88,
+        29,
+        42,
+        20,
+        11,
+        97,
+        62,
+        52,
+        94,
+        61,
+        5,
+        49,
+        21,
+        47,
+        26,
+        80,
+        7,
+        100,
+        38,
+        83,
+        43,
+        15,
+        76,
+        32,
+        98,
+        57,
+        63,
+        6,
+        56,
+        90,
+        34,
+        2,
+        70,
+        72,
+        84,
+        44,
+        33,
+        14,
+        8,
+        51,
+        35,
+        93,
+        73,
+        46,
+        64,
+        37,
+        18,
+        99,
+        82,
+        4,
+        39,
+        53,
+        65,
+        27,
+        50,
+        3,
+        92,
+        71,
+        10,
+        25,
+        96,
+        68,
+        54,
+        36,
+        66,
+        17,
+        59,
+        89,
+        58,
+        86,
+        77,
+        1,
+        40,
+        23,
+        55,
+        85,
+        9,
+        75,
+        95,
+        60,
+        31,
+        69,
+        19,
+        30,
+        13,
+        41,
+        81,
+        78,
+        48,
+        79,
+        87,
+        22
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
