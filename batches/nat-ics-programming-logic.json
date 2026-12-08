@@ -2672,9 +2672,17 @@
       "scheduledAt": "2026-12-08T18:58:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "accepted",
+          "status": "QUEUE",
           "attemptedAt": "2026-12-08T10:43:27.200100+00:00",
-          "postId": "cmxekms2406p4s5azsfra0b40"
+          "postId": "cmxekms2406p4s5azsfra0b40",
+          "url": null,
+          "providerUrl": null,
+          "providerReleaseId": null,
+          "providerStatus": "QUEUE",
+          "providerError": null,
+          "publicUrlVerified": false,
+          "verification": "provider-status-only",
+          "integrationId": "cmvwb4faa021yro9dgcj8vlww"
         }
       }
     },
