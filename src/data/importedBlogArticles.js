@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ics-programming-logic": {
+    title: "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+    excerpt:
+      "Practise programming fundamentals, pseudocode tracing, arrays, functions and basic algorithm analysis with 100 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-08",
+    readTime: "28 min",
+    content: null,
+    body: readImportedBlogBody("nat-ics-programming-logic")
+  },
   "teacher-assessment-pedagogy": {
     title: "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
     excerpt:
