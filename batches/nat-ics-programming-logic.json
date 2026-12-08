@@ -3139,8 +3139,9 @@
       "scheduledAt": "2026-12-08T20:28:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "uncertain",
-          "attemptedAt": "2026-12-08T10:43:52.131619+00:00"
+          "status": "accepted",
+          "attemptedAt": "2026-12-08T10:43:52.131619+00:00",
+          "postId": "cmxeknb6l06p9s5azhftxz1yk"
         }
       }
     },
