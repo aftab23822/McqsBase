@@ -2447,6 +2447,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        97,
+        62,
+        52
+      ],
+      "count": 3,
+      "durationSeconds": 71,
+      "sha256": "cabb0bb80b219ede759118334c5b902e34d55d617c583d8be0e040134db6bf3e",
+      "manifest": {
+        "title": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+        "sourceTitle": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-08T10:38:04.934965+00:00",
+        "sourceContentHash": "de64d89c54aa048516aa42c31c301391042d4135442604a2e94b98ca78f7c8be",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8375713502,
+          "sha": "d6932dba31b8c4caf7c5a7f25ac6920ffd22a451",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-08T10:38:04.934965+00:00",
+          "url": "https://mcqs-base-odra35105-as-projects-10921176.vercel.app",
+          "publisherRunId": 48040707038
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 71,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which data structure follows the last-in, first-out rule?",
+            "choices": [
+              "Queue",
+              "Stack",
+              "Tree",
+              "Graph"
+            ],
+            "correctIndex": 1,
+            "key": "9d241a9e62f5c00b93d837394948df3ae4a929be451e2856b2a9caf97f95667a",
+            "sourceNumber": 97
+          },
+          {
+            "question": "In a zero-indexed array [8, 3, 7, 5], which value is at the middle index?",
+            "choices": [
+              "3",
+              "7",
+              "5",
+              "8"
+            ],
+            "correctIndex": 1,
+            "key": "12f9d852f090bf5352951661607d1c937442f6a86d079168957b3707a0ca0ab8",
+            "sourceNumber": 62
+          },
+          {
+            "question": "A loop tests i < 6, starts at i = 1, and increases i by 1. If it prints i before updating it, what is the last printed value?",
+            "choices": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "correctIndex": 1,
+            "key": "1f4e82bdc1abd715144bd541c1fe2ac55dc57407528b42025d5944029e47fed7",
+            "sourceNumber": 52
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 13,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 13,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 14,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 16,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 20,
+            "duration": 14,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 34,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 35,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 36,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 37,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 41,
+            "duration": 18,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 62,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 66,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            97,
+            62,
+            52
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-programming-logic-part-05-cabb0bb80b219ede.mp4",
+        "videoSha256": "cabb0bb80b219ede759118334c5b902e34d55d617c583d8be0e040134db6bf3e",
+        "assetId": 849981621
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q97, 62, 52 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 5/5 · Source questions 97, 62, 52\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q97, 62, 52 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 5/5 · Source questions 97, 62, 52\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-programming-logic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q97, 62, 52 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 5/5 · Source questions 97, 62, 52\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-programming-logic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q97, 62, 52 | 100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+          "text": "Part 5/5 · Source questions 97, 62, 52\n100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-programming-logic\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
