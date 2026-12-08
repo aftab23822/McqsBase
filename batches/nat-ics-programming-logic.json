@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ics-programming-logic",
   "createdAt": "2026-12-08T10:38:05.173111+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ics-programming-logic",
     "title": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
@@ -2730,5 +2730,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ics-programming-logic",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+    "sourceTitle": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
+    "sourceContentHash": "de64d89c54aa048516aa42c31c301391042d4135442604a2e94b98ca78f7c8be",
+    "productionDeployment": {
+      "id": 8375713502,
+      "sha": "d6932dba31b8c4caf7c5a7f25ac6920ffd22a451",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-08T10:38:04.934965+00:00",
+      "url": "https://mcqs-base-odra35105-as-projects-10921176.vercel.app",
+      "publisherRunId": 48040707038
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          16,
+          45,
+          91
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "a829243dbfead558678a8a01663d212edd1fb772adfc6a74936388df15659550"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          67,
+          24,
+          12
+        ],
+        "count": 3,
+        "durationSeconds": 69,
+        "sha256": "29b86a085dd5e6e62bd23c7cc81e86e6d5cc9a5434ed5e990a3eead5f7832bb7"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          74,
+          88,
+          29
+        ],
+        "count": 3,
+        "durationSeconds": 78,
+        "sha256": "459ad04bc7b0abad37b41a3bb640fecff711b5ac98bee25e328bda95f777b4ff"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          42,
+          20,
+          11
+        ],
+        "count": 3,
+        "durationSeconds": 73,
+        "sha256": "e91d1d9e38f3c657a645e9b476bb1d8ec5970f8020879eb06a1ca4029c356d52"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          97,
+          62,
+          52
+        ],
+        "count": 3,
+        "durationSeconds": 71,
+        "sha256": "cabb0bb80b219ede759118334c5b902e34d55d617c583d8be0e040134db6bf3e"
+      }
+    ]
+  }
 }
