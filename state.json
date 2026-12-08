@@ -1487,6 +1487,16 @@
       ],
       "published": 0,
       "verifiedPublications": 0
+    },
+    "nat-ics-programming-logic": {
+      "status": "rendering",
+      "ledger": "batches/nat-ics-programming-logic.json",
+      "createdAt": "2026-12-08T10:38:05.173111+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-programming-logic",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
