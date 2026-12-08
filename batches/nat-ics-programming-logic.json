@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ics-programming-logic",
   "createdAt": "2026-12-08T10:38:05.173111+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ics-programming-logic",
     "title": "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
@@ -1736,7 +1736,12 @@
         }
       },
       "scheduledAt": "2026-12-08T15:58:00+05:00",
-      "receipts": {}
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-08T10:42:35.153568+00:00"
+        }
+      }
     },
     {
       "part": 2,
