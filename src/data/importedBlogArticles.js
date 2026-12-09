@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ie-solution-concentration": {
+    title: "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+    excerpt:
+      "Practise molarity, dilution, solution mixing, mass percentage, mole fraction, ppm, and acid–base titration calculations with 99 original multiple-choice questions.",
+    category: "Subject Guide",
+    date: "2026-12-09",
+    readTime: "30 min",
+    content: null,
+    body: readImportedBlogBody("nat-ie-solution-concentration")
+  },
   "nat-ics-programming-logic": {
     title: "100 NAT-ICS-Style Programming Logic and Code-Tracing MCQs",
     excerpt:
