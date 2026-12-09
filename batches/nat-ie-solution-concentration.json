@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-solution-concentration",
   "createdAt": "2026-12-09T10:49:02.750603+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ie-solution-concentration",
     "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
@@ -1687,7 +1687,12 @@
         }
       },
       "scheduledAt": "2026-12-09T16:11:00+05:00",
-      "receipts": {}
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-09T10:55:06.701278+00:00"
+        }
+      }
     },
     {
       "part": 2,
