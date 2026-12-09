@@ -1555,6 +1555,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        36,
+        43
+      ],
+      "count": 2,
+      "durationSeconds": 73,
+      "sha256": "d712a105a94933ba1b5bb592bc18a20e4211fe60745ac5f0a792e0b15c10da54",
+      "manifest": {
+        "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceTitle": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-09T10:49:02.480456+00:00",
+        "sourceContentHash": "cfe32304325a6b87087ead2dd7cd16cb2efc0e421b32e18b88c13decd6040456",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8406903621,
+          "sha": "0d82a558f47b1c60abee1e0f5d142af1fe6e1d2d",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-09T10:49:02.480456+00:00",
+          "url": "https://mcqs-base-5o272esbb-as-projects-10921176.vercel.app",
+          "publisherRunId": 48283948161
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What final volume is needed to dilute 100 mL of 3.0 mol L^-1 solution to 0.60 mol L^-1?",
+            "choices": [
+              "0.18 L",
+              "0.30 L",
+              "0.50 L",
+              "1.8 L"
+            ],
+            "correctIndex": 2,
+            "key": "719dab81a380f05882f39a6c53f7b157a19b1ed19fc7c405bbce06b50a103ae1",
+            "sourceNumber": 36
+          },
+          {
+            "question": "A 50 mL portion of 0.20 mol L^-1 solution is diluted with water to a final volume of 250 mL. What is the final concentration?",
+            "choices": [
+              "0.020 mol L^-1",
+              "0.040 mol L^-1",
+              "0.10 mol L^-1",
+              "1.0 mol L^-1"
+            ],
+            "correctIndex": 1,
+            "key": "9ad361f83e2ff7c925337b68a0f3d7be551ef500066d57307ffb66a58d4a7514",
+            "sourceNumber": 43
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 31,
+            "duration": 28,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 62,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            36,
+            43
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-solution-concentration-part-02-d712a105a94933ba.mp4",
+        "videoSha256": "d712a105a94933ba1b5bb592bc18a20e4211fe60745ac5f0a792e0b15c10da54",
+        "assetId": 854942472
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q36, 43 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 36, 43\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q36, 43 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 36, 43\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q36, 43 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 36, 43\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q36, 43 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 2/5 · Source questions 36, 43\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
