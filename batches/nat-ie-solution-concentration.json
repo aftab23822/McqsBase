@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nat-ie-solution-concentration",
+  "createdAt": "2026-12-09T10:49:02.750603+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ie-solution-concentration",
+    "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+    "url": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8406903621,
+      "sha": "0d82a558f47b1c60abee1e0f5d142af1fe6e1d2d",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-09T10:49:02.480456+00:00",
+      "url": "https://mcqs-base-5o272esbb-as-projects-10921176.vercel.app",
+      "publisherRunId": 48283948161
+    },
+    "fetchedAt": "2026-12-09T10:49:02.480456+00:00",
+    "contentHash": "cfe32304325a6b87087ead2dd7cd16cb2efc0e421b32e18b88c13decd6040456",
+    "questions": [
+      {
+        "question": "A solution contains 0.20 mol of solute in 0.50 L of solution. What is its molarity?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.40 mol L^-1",
+          "2.5 mol L^-1",
+          "4.0 mol L^-1"
+        ],
+        "key": "59315cc3acc1c4a475704fb850605047ddc00f8e43d337a8587d8854a93b3a08",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the molarity of a solution containing 0.75 mol of solute in 1.50 L?",
+        "choices": [
+          "0.25 mol L^-1",
+          "0.50 mol L^-1",
+          "1.13 mol L^-1",
+          "2.00 mol L^-1"
+        ],
+        "key": "bd6086079d8412eb004440e9d7de46905d6e14c01da9de818892b3c205e94ad2",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution has 0.12 mol of solute in 300 mL. What is its molarity?",
+        "choices": [
+          "0.040 mol L^-1",
+          "0.36 mol L^-1",
+          "0.40 mol L^-1",
+          "2.50 mol L^-1"
+        ],
+        "key": "b0bb4c9f9600b05896888c8d4df48e2bed02173dd60b0b0b92ce118624573d24",
+        "sourceNumber": 3,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many moles of solute are in 2.00 L of a 0.25 mol L^-1 solution?",
+        "choices": [
+          "0.125 mol",
+          "0.50 mol",
+          "2.25 mol",
+          "8.00 mol"
+        ],
+        "key": "d97dde9dd4d9c0f60de67dd9ab48184ca29b5d2f3bdec47052f217f128a8a722",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "A student dissolves 5.85 g of NaCl (molar mass 58.5 g mol^-1) to make 0.500 L of solution. What is the molarity?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.50 mol L^-1",
+          "1.00 mol L^-1"
+        ],
+        "key": "896915331e5e13788c00d8dc50be80009b1457fb0ac60a99de54cf858d3865ab",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the molarity when 9.0 g of glucose (molar mass 180 g mol^-1) is made up to 250 mL of solution?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.50 mol L^-1",
+          "2.00 mol L^-1"
+        ],
+        "key": "060314f689eda73c9c0722ccaf9da08840a80aedfe065d80d56d4b272eb1e53b",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 200 mL solution contains 10.1 g of KNO3 (molar mass 101 g mol^-1). What is its molarity?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.50 mol L^-1",
+          "1.00 mol L^-1",
+          "2.00 mol L^-1"
+        ],
+        "key": "ccd22b6e40d650589fb79f108240ad70bcfff83d2132517b7b9b66837fd41f4a",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "Four grams of NaOH (molar mass 40 g mol^-1) is present in 500 mL of solution. What is the molarity?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.40 mol L^-1",
+          "0.80 mol L^-1"
+        ],
+        "key": "aab2e41172c6ddae9b0d3e6781151ed02c99a5999db07562cc46258a244ee0b1",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 500 mL solution contains 24.5 g of H2SO4 (molar mass 98 g mol^-1). What is its molarity?",
+        "choices": [
+          "0.25 mol L^-1",
+          "0.50 mol L^-1",
+          "1.00 mol L^-1",
+          "2.00 mol L^-1"
+        ],
+        "key": "acea2ec7a9fcae025b61d8fbc6af3bf8df39de04febc1b3f475960c54a48a4d6",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of solute are present in 400 mL of a 0.30 mol L^-1 solution?",
+        "choices": [
+          "0.012 mol",
+          "0.075 mol",
+          "0.12 mol",
+          "1.20 mol"
+        ],
+        "key": "d3f9334d5740e3b746e3ba6773e88bf8876b6e7812c558982e10e6c19ff5a98b",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "What volume of a 1.5 mol L^-1 solution contains 0.60 mol of solute?",
+        "choices": [
+          "0.25 L",
+          "0.40 L",
+          "0.90 L",
+          "2.25 L"
+        ],
+        "key": "bda515d25c7b42a876acef94a6d70b7ca01a2eaddeb70109e6c601ae8cfdbdfb",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the molarity of 0.050 mol of solute in 250 mL of solution?",
+        "choices": [
+          "0.020 mol L^-1",
+          "0.125 mol L^-1",
+          "0.20 mol L^-1",
+          "1.25 mol L^-1"
+        ],
+        "key": "e835228f76936f044acf3ad41b420f050aacc64bcfa0c79071b5105ee109c645",
+        "sourceNumber": 12,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 4.0 L solution contains 2.0 mol of solute. What is its concentration in mol L^-1?",
+        "choices": [
+          "0.25 mol L^-1",
+          "0.50 mol L^-1",
+          "2.0 mol L^-1",
+          "8.0 mol L^-1"
+        ],
+        "key": "baa1a81a4b6dcdb1adf4227524dc78d1c62ee10c819d5381d324fbea9f5712e3",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the molarity of a solution containing 0.080 mol in 200 mL?",
+        "choices": [
+          "0.16 mol L^-1",
+          "0.40 mol L^-1",
+          "2.5 mol L^-1",
+          "4.0 mol L^-1"
+        ],
+        "key": "637b279fae7b5cf53e3c9d5345cec71695060d31c6eb20cfaf0b6ac6d343b767",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 0.90 mol of solute in 3.0 L. What is its molarity?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.30 mol L^-1",
+          "2.7 mol L^-1",
+          "3.3 mol L^-1"
+        ],
+        "key": "277ff43f224ca50aa30f88a02d629af679c9a45b61318e871ecd201e05b23003",
+        "sourceNumber": 15,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of NaCl (molar mass 58.5 g mol^-1) is needed to prepare 500 mL of 0.20 mol L^-1 solution?",
+        "choices": [
+          "2.93 g",
+          "5.85 g",
+          "11.7 g",
+          "29.3 g"
+        ],
+        "key": "bdf9662ff165ecd3a40b6b5bb4701df91929556b94d8cc7298dc0209e344e7cb",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of CaCl2 (molar mass 111 g mol^-1) is required for 250 mL of 0.10 mol L^-1 solution?",
+        "choices": [
+          "1.39 g",
+          "2.78 g",
+          "11.1 g",
+          "27.8 g"
+        ],
+        "key": "66e62d8d5ea2029c63529f72473f090ec21c88523c67a69768e7e39d2423a4a9",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many grams of NaOH (molar mass 40 g mol^-1) are needed for 200 mL of 0.75 mol L^-1 solution?",
+        "choices": [
+          "3.0 g",
+          "6.0 g",
+          "15 g",
+          "30 g"
+        ],
+        "key": "70cedcaccf67adf5dbaaaacbc09b94f48bd2254e98908411959e8c8287485849",
+        "sourceNumber": 18,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of glucose (molar mass 180 g mol^-1) is needed to make 1.00 L of 0.10 mol L^-1 solution?",
+        "choices": [
+          "1.8 g",
+          "18 g",
+          "90 g",
+          "180 g"
+        ],
+        "key": "7e60b4c91e7c773aabc304ae6b7ebf2f0e1fee6571d0e2460c7a6bf57e4da943",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of KCl (molar mass 74.5 g mol^-1) is needed to prepare 250 mL of 0.40 mol L^-1 solution?",
+        "choices": [
+          "3.73 g",
+          "7.45 g",
+          "18.6 g",
+          "29.8 g"
+        ],
+        "key": "b7729bfb48e6d6becb9d97ad6e3728d89ceba985f69beb2cfbc741a36ae78a35",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "A chemist prepares 500 mL of 0.20 mol L^-1 HNO3. What mass is needed if its molar mass is 63 g mol^-1?",
+        "choices": [
+          "3.15 g",
+          "6.30 g",
+          "12.6 g",
+          "31.5 g"
+        ],
+        "key": "6e718b35f97dabd2e9a97e5b36d576ba300da94187bc630f0ab8ff94c0c9ead2",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of MgCl2 (molar mass 95 g mol^-1) gives 400 mL of a 0.050 mol L^-1 solution?",
+        "choices": [
+          "0.95 g",
+          "1.90 g",
+          "3.80 g",
+          "19.0 g"
+        ],
+        "key": "c4ebd970c249bb2d2faea72c4ffa72b76d9dba4fa73dbde4afdae6f712a0991c",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of urea (molar mass 60 g mol^-1) is required for 200 mL of 0.25 mol L^-1 solution?",
+        "choices": [
+          "1.5 g",
+          "3.0 g",
+          "6.0 g",
+          "12 g"
+        ],
+        "key": "33783b14c53684ba750aa2c1fdb4e58c242a8080b0796f69a8d7d92abb35b49f",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much H2SO4 (molar mass 98 g mol^-1) is needed for 250 mL of 0.10 mol L^-1 solution?",
+        "choices": [
+          "1.23 g",
+          "2.45 g",
+          "4.90 g",
+          "9.80 g"
+        ],
+        "key": "5b25d4d8147d1d49b273573bfa2e4528f6c01bc2da28d15ce0fa65783105fd34",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "What mass of Na2CO3 (molar mass 106 g mol^-1) is needed for 500 mL of 0.20 mol L^-1 solution?",
+        "choices": [
+          "5.30 g",
+          "10.6 g",
+          "21.2 g",
+          "53.0 g"
+        ],
+        "key": "4bc0af6f5d2714be3dd1846e8d7679e83faca60640496262edf8ab29e79ea4d3",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles are in 2.0 g of NaOH (molar mass 40 g mol^-1)?",
+        "choices": [
+          "0.005 mol",
+          "0.050 mol",
+          "0.20 mol",
+          "5.0 mol"
+        ],
+        "key": "df59bd77acfac8f6fa47c4b2a5bfb8541f4d454707d1481f5471a6ea28f2c167",
+        "sourceNumber": 26,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles are in 4.9 g of H2SO4 (molar mass 98 g mol^-1)?",
+        "choices": [
+          "0.0050 mol",
+          "0.050 mol",
+          "0.20 mol",
+          "2.0 mol"
+        ],
+        "key": "798dceaf15fc94dfbbe27e5c7b3b9752c8e3f1c8e66eb45411de37eb0d4429b6",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sample contains 11.1 g of CaCl2 (molar mass 111 g mol^-1). How many moles is this?",
+        "choices": [
+          "0.010 mol",
+          "0.10 mol",
+          "1.0 mol",
+          "10 mol"
+        ],
+        "key": "fffc793237f10233bfde79af982197887ea6394c653de65741e9d3898c74e4bc",
+        "sourceNumber": 28,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles are present in 3.6 g of glucose (molar mass 180 g mol^-1)?",
+        "choices": [
+          "0.0020 mol",
+          "0.020 mol",
+          "0.20 mol",
+          "2.0 mol"
+        ],
+        "key": "6bdbcd6512832df365474de1f96edf0c4a892ab7f84a24d1a2fb657807542b51",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sample has 14.9 g of KCl (molar mass 74.5 g mol^-1). What amount of KCl is present?",
+        "choices": [
+          "0.10 mol",
+          "0.20 mol",
+          "0.50 mol",
+          "2.0 mol"
+        ],
+        "key": "c8d62beff170161c9f165c5ea69197c36e12df4e3c0c2351dd5c0edf6c4e9d97",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "What volume of 2.0 mol L^-1 stock solution is needed to prepare 1.00 L of 0.50 mol L^-1 solution?",
+        "choices": [
+          "0.125 L",
+          "0.250 L",
+          "0.500 L",
+          "4.00 L"
+        ],
+        "key": "1b2b7962ce196798727bdbdb4821e7b4e6c84a3083bd9771c50335e8fa2238ba",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 100 mL portion of 1.5 mol L^-1 solution is diluted to 500 mL. What is the final concentration?",
+        "choices": [
+          "0.15 mol L^-1",
+          "0.30 mol L^-1",
+          "0.75 mol L^-1",
+          "7.5 mol L^-1"
+        ],
+        "key": "3452f0f6c1f15f54fdbada67183d4b1adb2dfc43a0b468139431da060177157c",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 50 mL sample of 0.80 mol L^-1 solution is diluted to a final volume of 200 mL. What is its new concentration?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.32 mol L^-1",
+          "3.2 mol L^-1"
+        ],
+        "key": "1580ae0b2ed77387a4c45ee931eba9bf1f24c97aef75ee28636ce34492265ab2",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 20 mL portion of 5.0 mol L^-1 stock is diluted to 250 mL. What is the final molarity?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.40 mol L^-1",
+          "1.0 mol L^-1",
+          "2.5 mol L^-1"
+        ],
+        "key": "fd63ea571b9de3a0097f97a8795271dd9e711fa924c60e1a257758274f220873",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 400 mL sample of 0.25 mol L^-1 solution is diluted to 1.00 L. What concentration results?",
+        "choices": [
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.25 mol L^-1",
+          "0.625 mol L^-1"
+        ],
+        "key": "9347beb24ea25c0d97a768d5b3305a8f2d66b966b61f59e24e74a420fb65c46d",
+        "sourceNumber": 35,
+        "correctIndex": 1
+      },
+      {
+        "question": "What final volume is needed to dilute 100 mL of 3.0 mol L^-1 solution to 0.60 mol L^-1?",
+        "choices": [
+          "0.18 L",
+          "0.30 L",
+          "0.50 L",
+          "1.8 L"
+        ],
+        "key": "719dab81a380f05882f39a6c53f7b157a19b1ed19fc7c405bbce06b50a103ae1",
+        "sourceNumber": 36,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 250 mL sample of 1.2 mol L^-1 solution is diluted to 0.30 mol L^-1. What is the final volume?",
+        "choices": [
+          "0.25 L",
+          "0.50 L",
+          "1.00 L",
+          "4.00 L"
+        ],
+        "key": "9e6ab9a9a1bac082b060867194109da2070269975c70246820d4ee3b0f95f1ae",
+        "sourceNumber": 37,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 25 mL portion of 2.4 mol L^-1 stock is diluted to a final concentration of 0.60 mol L^-1. What final volume is required?",
+        "choices": [
+          "50 mL",
+          "75 mL",
+          "100 mL",
+          "240 mL"
+        ],
+        "key": "b17ff460fee31245c623e25be5bbaa8a0e1fe20c91204a1e8279d3a7e8c65883",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 200 mL portion of 0.90 mol L^-1 solution is diluted to 600 mL. What is the final concentration?",
+        "choices": [
+          "0.15 mol L^-1",
+          "0.30 mol L^-1",
+          "0.60 mol L^-1",
+          "2.7 mol L^-1"
+        ],
+        "key": "134f9785db9f2249e30808a17df863eec2dfa870f2635dbc3a091b1e07540217",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much 4.0 mol L^-1 stock is needed to make 400 mL of 0.50 mol L^-1 solution?",
+        "choices": [
+          "25 mL",
+          "50 mL",
+          "100 mL",
+          "200 mL"
+        ],
+        "key": "5ddfe5aad3f706974ba2b07f0d9bc23e2c8cc4dbc0092519b2a06a3ab344293e",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "Water is added to 100 mL of 0.50 mol L^-1 solution to make a 0.20 mol L^-1 solution. How much water is added, assuming volumes are additive?",
+        "choices": [
+          "100 mL",
+          "150 mL",
+          "250 mL",
+          "400 mL"
+        ],
+        "key": "3e3e4e229d8fa17859592464d748dc6178dc600f424e79efcc04521e3ad0cd74",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much water must be added to 100 mL of 1.0 mol L^-1 solution to make a final concentration of 0.10 mol L^-1?",
+        "choices": [
+          "100 mL",
+          "500 mL",
+          "900 mL",
+          "1,000 mL"
+        ],
+        "key": "dd4224c87b91535fec6a103c4c210bfd84a31bd74cacbc890c8c02c637920a85",
+        "sourceNumber": 42,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 50 mL portion of 0.20 mol L^-1 solution is diluted with water to a final volume of 250 mL. What is the final concentration?",
+        "choices": [
+          "0.020 mol L^-1",
+          "0.040 mol L^-1",
+          "0.10 mol L^-1",
+          "1.0 mol L^-1"
+        ],
+        "key": "9ad361f83e2ff7c925337b68a0f3d7be551ef500066d57307ffb66a58d4a7514",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 20 mL portion of 2.5 mol L^-1 solution is diluted to 500 mL. What is the final concentration?",
+        "choices": [
+          "0.010 mol L^-1",
+          "0.10 mol L^-1",
+          "0.25 mol L^-1",
+          "1.0 mol L^-1"
+        ],
+        "key": "ac1e387a624d4f2764595a2dc06eeac7047d159c79f6ba79d27b8722c486ae76",
+        "sourceNumber": 44,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 300 mL portion of 0.40 mol L^-1 solution is diluted to 1.20 L. What is the new molarity?",
+        "choices": [
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.30 mol L^-1",
+          "1.6 mol L^-1"
+        ],
+        "key": "7c01ee5b9b8ae14cd710d2be3d8656e0f2d0493304cda275272c567ca8aff2e3",
+        "sourceNumber": 45,
+        "correctIndex": 1
+      },
+      {
+        "question": "Equal volumes of 0.20 mol L^-1 and 0.60 mol L^-1 solutions of the same solute are mixed. What is the final concentration, assuming additive volumes?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.40 mol L^-1",
+          "0.60 mol L^-1",
+          "0.80 mol L^-1"
+        ],
+        "key": "449993236a97f0b803bfd7025c657d638a17129f616af233ce44fea8064c31b4",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "Equal volumes of 0.10 mol L^-1 and 0.30 mol L^-1 solutions of the same solute are mixed. What is the resulting concentration?",
+        "choices": [
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.30 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "d1fb11cf8c0f20801784d62d3a1fe0a2bfff95e16343e8ce1c8af72c2b075f10",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the concentration after mixing 200 mL of 0.50 mol L^-1 solution with 300 mL of 0.10 mol L^-1 solution of the same solute?",
+        "choices": [
+          "0.18 mol L^-1",
+          "0.26 mol L^-1",
+          "0.30 mol L^-1",
+          "0.60 mol L^-1"
+        ],
+        "key": "937a3176abfa099885114f061069e9d8a38ed07647bfaf3516d6de6be7949709",
+        "sourceNumber": 48,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture is made from 100 mL of 1.0 mol L^-1 solution and 400 mL of 0.25 mol L^-1 solution of the same solute. What is its concentration?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.40 mol L^-1",
+          "0.50 mol L^-1",
+          "0.75 mol L^-1"
+        ],
+        "key": "2d8108eec2a8231d7ac6f9c12cf88bfa1463d85fe768032c018e5d9fa09b88d4",
+        "sourceNumber": 49,
+        "correctIndex": 1
+      },
+      {
+        "question": "Equal volumes of 0.40 mol L^-1 and 0.20 mol L^-1 solutions of the same solute are mixed. What is the final concentration?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.30 mol L^-1",
+          "0.40 mol L^-1",
+          "0.60 mol L^-1"
+        ],
+        "key": "c0dcf1e76c965ad14857e5009e2392da6a9bef224269802396abaef965337067",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "What concentration results when 50 mL of 2.0 mol L^-1 solution is mixed with 150 mL of 0.20 mol L^-1 solution of the same solute?",
+        "choices": [
+          "0.35 mol L^-1",
+          "0.65 mol L^-1",
+          "1.10 mol L^-1",
+          "2.20 mol L^-1"
+        ],
+        "key": "08c2e650ed5ab9124c8b0b5d504cbb4375f8cf8ca99e60b5c1580158adbc64f5",
+        "sourceNumber": 51,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 100 mL portion of 0.30 mol L^-1 solution is mixed with 200 mL of 0.60 mol L^-1 solution of the same solute. What is the final concentration?",
+        "choices": [
+          "0.40 mol L^-1",
+          "0.50 mol L^-1",
+          "0.60 mol L^-1",
+          "0.90 mol L^-1"
+        ],
+        "key": "0d9438d2eab0ccce8f048f68edc65c042306725dd0ffd2066989937fc0152d41",
+        "sourceNumber": 52,
+        "correctIndex": 1
+      },
+      {
+        "question": "One litre of 0.10 mol L^-1 solution is mixed with 3.0 L of 0.30 mol L^-1 solution of the same solute. What is the final concentration?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.25 mol L^-1",
+          "0.30 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "9424b03f9a891288d0a1bdbb23dbf9dc2023056369b1241dcc8a16bc39037e47",
+        "sourceNumber": 53,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution is made by mixing 400 mL of 0.25 mol L^-1 with 100 mL of 0.50 mol L^-1 solution of the same solute. What is the final concentration?",
+        "choices": [
+          "0.25 mol L^-1",
+          "0.30 mol L^-1",
+          "0.35 mol L^-1",
+          "0.75 mol L^-1"
+        ],
+        "key": "0fb217861cfa359a645429fcb509971fa8bd725ec45edb47e9e548fac1a3bb76",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the concentration after mixing 200 mL of 0.15 mol L^-1 and 300 mL of 0.25 mol L^-1 solutions of the same solute?",
+        "choices": [
+          "0.19 mol L^-1",
+          "0.21 mol L^-1",
+          "0.23 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "d68d29ecc4403be34dbe39e7748412d76f6fa9bb372f51b5b2d536038ecb92ba",
+        "sourceNumber": 55,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution is prepared by dissolving 10 g of solute in 90 g of water. What is the solute mass percentage?",
+        "choices": [
+          "9%",
+          "10%",
+          "11.1%",
+          "90%"
+        ],
+        "key": "fc2e5bd63f5085a37e93b7c8a83ed2847d7d7f6282bba036605a84cfb8a23be1",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution has a total mass of 100 g, including 15 g of solute. What is its solute mass percentage?",
+        "choices": [
+          "15%",
+          "17.6%",
+          "85%",
+          "150%"
+        ],
+        "key": "cb21099cdecedddbdd7ae9d9935eaf08a52dd131c357fd1f5164cad8cbf3bb6b",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "Twenty grams of solute is dissolved in 180 g of solvent. What is the mass percentage of solute?",
+        "choices": [
+          "10%",
+          "11.1%",
+          "20%",
+          "90%"
+        ],
+        "key": "549b154f1c7f83a927c20ae8aa4640dafe2d5916c2c05d77f02df9e42ee7d2a0",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "Five grams of solute is dissolved in 45 g of solvent. What is the solute mass percentage?",
+        "choices": [
+          "5%",
+          "10%",
+          "11.1%",
+          "45%"
+        ],
+        "key": "551f627527590badb8fbfdee1400b9ecb750195b2253ea9e393c01d72834c0b1",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution has a total mass of 80 g, of which 12 g is solute. What is the solute mass percentage?",
+        "choices": [
+          "12%",
+          "15%",
+          "17.6%",
+          "68%"
+        ],
+        "key": "ce313defcf27b6c4e0013dc992014f400e4df08bc112a07625e3c8e28b0a4ccf",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the mass percentage of solute in a mixture of 25 g solute and 225 g solvent?",
+        "choices": [
+          "10%",
+          "11.1%",
+          "25%",
+          "90%"
+        ],
+        "key": "d8528803ebf12c6c6629cba2da31f91e802d40ecb4433fa17384b5ede1015688",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 200 g solution contains 8 g of solute. What is the solute mass percentage?",
+        "choices": [
+          "2%",
+          "4%",
+          "8%",
+          "25%"
+        ],
+        "key": "58ac197b41cbc95e5705f71ee83998c4142f6c755044b2ec249d189551da6700",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution is made from 30 g of solute and 70 g of solvent. What is the solute mass percentage?",
+        "choices": [
+          "23.1%",
+          "30%",
+          "42.9%",
+          "70%"
+        ],
+        "key": "ee30a42efd39f122ed398729f86ffa896bcea6305ffe61ac21e4225838cb1a98",
+        "sourceNumber": 63,
+        "correctIndex": 1
+      },
+      {
+        "question": "Three grams of solute is dissolved in 27 g of solvent. What is the mass percentage of solute?",
+        "choices": [
+          "3%",
+          "10%",
+          "11.1%",
+          "27%"
+        ],
+        "key": "d3a62e7cba7b431d97097972158a07f446be8f09c18e2407a70b392484b47db3",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture contains 18 g of solute and 42 g of solvent. What is the solute mass percentage?",
+        "choices": [
+          "18%",
+          "30%",
+          "42%",
+          "60%"
+        ],
+        "key": "3489bc8699fba6992b52b2d643081697f1048636836a6545e4f566324e0c0068",
+        "sourceNumber": 65,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many grams of solute are in 250 g of a 4% by-mass solution?",
+        "choices": [
+          "4 g",
+          "10 g",
+          "25 g",
+          "62.5 g"
+        ],
+        "key": "cabd4a1e05ad16de22e11fdc1d3b5ac28f678cc60973ca56ac2731cc41815d2f",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much solute is present in 150 g of a 12% by-mass solution?",
+        "choices": [
+          "12 g",
+          "18 g",
+          "24 g",
+          "36 g"
+        ],
+        "key": "fa899cbfed3be5510ffbbb4d30e80e477b09b4afd7ea7d5023690613bd2a17c7",
+        "sourceNumber": 67,
+        "correctIndex": 1
+      },
+      {
+        "question": "What total mass of a 2% by-mass solution contains 5 g of solute?",
+        "choices": [
+          "100 g",
+          "200 g",
+          "250 g",
+          "500 g"
+        ],
+        "key": "21e326332e30f0116a81d7a2745e264550538b62719e8d82ad0be6c0ac2cfde9",
+        "sourceNumber": 68,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 250 g solution contains 20 g of solute. What is its mass percentage?",
+        "choices": [
+          "5%",
+          "8%",
+          "12.5%",
+          "20%"
+        ],
+        "key": "d37a101734eef92d066739bad0421c8b32d0dbec3f685da0e24ae5e371aef6df",
+        "sourceNumber": 69,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sample contains 1 mol of component A and 3 mol of component B. What is the mole fraction of A?",
+        "choices": [
+          "0.20",
+          "0.25",
+          "0.33",
+          "0.75"
+        ],
+        "key": "abac1cc8926312b70409a835255445a7180f9734b9b3285ce44889a35c3d91b0",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture contains 2 mol of A and 6 mol of B. What is the mole fraction of A?",
+        "choices": [
+          "0.20",
+          "0.25",
+          "0.33",
+          "0.75"
+        ],
+        "key": "86f1e912a5e591b2b7caf9774a580caa9828e0c2958c2067d48b95596e383757",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture contains 0.5 mol of ethanol and 1.5 mol of water. What is the mole fraction of ethanol?",
+        "choices": [
+          "0.20",
+          "0.25",
+          "0.50",
+          "0.75"
+        ],
+        "key": "9799bb9bed054b351a8cdf5155c0d097cc1ca3546327cbcb53e9ae842ca8de30",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "A binary mixture has a mole fraction of 0.20 for component A. What is the mole fraction of component B?",
+        "choices": [
+          "0.20",
+          "0.40",
+          "0.80",
+          "1.20"
+        ],
+        "key": "27a297667d725f645235db9c343d46fa49a52f97b67cf9861b583bc9196625e7",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "A mixture contains 1 mol of A and 1 mol of B. What is the mole fraction of A?",
+        "choices": [
+          "0.25",
+          "0.50",
+          "0.75",
+          "1.00"
+        ],
+        "key": "dc9a8feb9c2b09ffdb4357097308817aa56d70e2151333baadd91c2e7ca1a114",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 0.25 mol of solute and 0.75 mol of solvent. What is the solute mole fraction?",
+        "choices": [
+          "0.20",
+          "0.25",
+          "0.50",
+          "0.75"
+        ],
+        "key": "30a5891c5dd2eebb9507a33b7d4a1d9b5535e3cce7d9c213480973445269facc",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture has 3 mol of A and 1 mol of B. What is the mole fraction of B?",
+        "choices": [
+          "0.20",
+          "0.25",
+          "0.50",
+          "0.75"
+        ],
+        "key": "133b928869dfc1ff59c36dde3be1a6ef2d78aab20870495ef27a63098c830f99",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture contains 5 mol in total, including 2 mol of solute. What is the mole fraction of solvent?",
+        "choices": [
+          "0.20",
+          "0.40",
+          "0.60",
+          "0.80"
+        ],
+        "key": "402008d36fdb2660dc5aead1b776b9eabda19c514377cfea0fa75e1e82b2ad99",
+        "sourceNumber": 77,
+        "correctIndex": 2
+      },
+      {
+        "question": "A binary mixture has a solute mole fraction of 0.40. What is the solvent mole fraction?",
+        "choices": [
+          "0.40",
+          "0.50",
+          "0.60",
+          "1.40"
+        ],
+        "key": "75a7c43b5e1c7d68970eea983b6e95d8deee64ccaf8616656de8fd442b2743fd",
+        "sourceNumber": 78,
+        "correctIndex": 2
+      },
+      {
+        "question": "A mixture contains 10 mol in total and has a mole fraction of 0.30 for A. How many moles of A are present?",
+        "choices": [
+          "0.30 mol",
+          "3.0 mol",
+          "7.0 mol",
+          "30 mol"
+        ],
+        "key": "82d7837d9b87b589d472352bf97b94e3ef986eb3aa71fd465075a79b8bea06af",
+        "sourceNumber": 79,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 2 mg of solute per 1 kg of solution. What is its mass concentration in ppm?",
+        "choices": [
+          "0.5 ppm",
+          "2 ppm",
+          "200 ppm",
+          "2,000 ppm"
+        ],
+        "key": "8ef4fa32cac307697a153fac189edf95e280a7caf0a39bd2ffdcfc526c65781a",
+        "sourceNumber": 80,
+        "correctIndex": 1
+      },
+      {
+        "question": "A mixture contains 5 mg of solute in 0.50 kg of solution. What is its concentration in mass-based ppm?",
+        "choices": [
+          "2.5 ppm",
+          "10 ppm",
+          "50 ppm",
+          "100 ppm"
+        ],
+        "key": "e91f569eafcca3424117a57dadd411ed8cecd9943c2d4e3b97de01f09463bc3d",
+        "sourceNumber": 81,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 1.00 kg solution contains 0.003 g of solute. What is its mass concentration in ppm?",
+        "choices": [
+          "0.3 ppm",
+          "3 ppm",
+          "30 ppm",
+          "300 ppm"
+        ],
+        "key": "d610e3ac98a860e16b96de82c3df910f4949e95f53c3250b246f33f23c6f4a48",
+        "sourceNumber": 82,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 4 kg solution contains 20 mg of solute. What is its concentration in mass-based ppm?",
+        "choices": [
+          "2 ppm",
+          "5 ppm",
+          "20 ppm",
+          "80 ppm"
+        ],
+        "key": "c75f926ef6d46c39500b19b0ec33403c3bf78803c008b1090d880747ed3f4d1e",
+        "sourceNumber": 83,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solution contains 1 g of solute per 1,000 kg of solution. What is its concentration in ppm by mass?",
+        "choices": [
+          "0.1 ppm",
+          "1 ppm",
+          "10 ppm",
+          "1,000 ppm"
+        ],
+        "key": "bcb15be11d4573601ed5ed200a23ec094c073c79a19a95f5b2e0e077d24c96a6",
+        "sourceNumber": 84,
+        "correctIndex": 1
+      },
+      {
+        "question": "A dilute aqueous solution contains 12 mg of solute in 3.0 L. Assuming its density is approximately 1.00 kg L^-1, what is its concentration in ppm?",
+        "choices": [
+          "0.25 ppm",
+          "4 ppm",
+          "12 ppm",
+          "36 ppm"
+        ],
+        "key": "9253b4d1ad5a2b0a7d95361bc94e5be8469bf3ca0f4812633068377cdc59deba",
+        "sourceNumber": 85,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 250 g solution contains 0.50 mg of solute. What is its mass concentration in ppm?",
+        "choices": [
+          "0.5 ppm",
+          "2 ppm",
+          "5 ppm",
+          "125 ppm"
+        ],
+        "key": "0ff1863510054351fa286f25568c107def8dff9f0434c529d0d6b0931ac7b7ea",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 5 kg solution contains 25 mg of solute. What is its concentration in ppm by mass?",
+        "choices": [
+          "2 ppm",
+          "5 ppm",
+          "25 ppm",
+          "125 ppm"
+        ],
+        "key": "5e6e7d94a3f12b61348326cb0ac6bd391dafa6147d1a65b6623fd17975dad036",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 2 kg solution contains 0.010 g of solute. What is its mass concentration in ppm?",
+        "choices": [
+          "2 ppm",
+          "5 ppm",
+          "10 ppm",
+          "20 ppm"
+        ],
+        "key": "8888cbfa5744896ba8a2ffb9c5ed670e24d9e10bdbe935d0cdb67886f903f50c",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many milligrams of solute are in 0.50 kg of a solution with a concentration of 6 ppm by mass?",
+        "choices": [
+          "1.5 mg",
+          "3.0 mg",
+          "6.0 mg",
+          "12 mg"
+        ],
+        "key": "b647ac300ab429a4812c19a050fb7327d3f5c8040655ff5afd46a53309356612",
+        "sourceNumber": 89,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 25 mL sample of monoprotic HCl is exactly neutralized by 25 mL of 0.10 mol L^-1 NaOH. What is the HCl concentration?",
+        "choices": [
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "67519164bdef46c1e3b95663e7f0fdab7b176134629a6464afaa14fa4acac9c3",
+        "sourceNumber": 90,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 20 mL sample of H2SO4 is fully neutralized by 40 mL of 0.10 mol L^-1 NaOH. What is the H2SO4 concentration?",
+        "choices": [
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "84746d283f051ad3f0ba1682804710dd2aca9ad6138cf24cd69a7b16a330eded",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 30 mL sample of monoprotic acid is neutralized by 15 mL of 0.20 mol L^-1 base in a 1:1 reaction. What is the acid concentration?",
+        "choices": [
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "a48f473b03686eaf474ae3d6283f5d1c1907be572898f1051c6680f067100f58",
+        "sourceNumber": 92,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 25 mL sample of diprotic H2SO4 is completely neutralized by 50 mL of 0.10 mol L^-1 NaOH. What is the acid concentration?",
+        "choices": [
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.20 mol L^-1",
+          "0.40 mol L^-1"
+        ],
+        "key": "3276eb6f03503d4313dea6d986da3ce440db1ec70e3693681a3e5ccf6af35845",
+        "sourceNumber": 93,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 10 mL sample of HCl requires 25 mL of 0.20 mol L^-1 NaOH for complete neutralization. What is the HCl concentration?",
+        "choices": [
+          "0.20 mol L^-1",
+          "0.40 mol L^-1",
+          "0.50 mol L^-1",
+          "2.0 mol L^-1"
+        ],
+        "key": "0e6cff7e44965142606a05ae2b965cf8bcf2877b8917d010a63891535a362c88",
+        "sourceNumber": 94,
+        "correctIndex": 2
+      },
+      {
+        "question": "What volume of 0.10 mol L^-1 NaOH is needed to neutralize 20 mL of 0.15 mol L^-1 HCl?",
+        "choices": [
+          "15 mL",
+          "20 mL",
+          "30 mL",
+          "45 mL"
+        ],
+        "key": "ef649626f69804a91774afc0caa80e9b88be633348e0ed46e3411a3076cdfda7",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "What volume of 0.50 mol L^-1 NaOH completely neutralizes 25 mL of 0.20 mol L^-1 H2SO4?",
+        "choices": [
+          "10 mL",
+          "20 mL",
+          "25 mL",
+          "50 mL"
+        ],
+        "key": "73591b57d1f0bf1c936403139c52baf08a7b35331c3469bd3751c524d0c9a306",
+        "sourceNumber": 96,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 15 mL sample of H3PO4 is fully neutralized by NaOH. What volume of 0.30 mol L^-1 NaOH is needed for 15 mL of 0.20 mol L^-1 H3PO4?",
+        "choices": [
+          "10 mL",
+          "20 mL",
+          "30 mL",
+          "45 mL"
+        ],
+        "key": "fadfe4c8d1b4c34bbdf07d77ba3cdb393538606d220fe675a8ca83c0cd3fc6a3",
+        "sourceNumber": 97,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 40 mL sample of HCl is neutralized by 20 mL of NaOH. If both react in a 1:1 ratio and the NaOH concentration is 0.10 mol L^-1, what is the HCl concentration?",
+        "choices": [
+          "0.025 mol L^-1",
+          "0.050 mol L^-1",
+          "0.10 mol L^-1",
+          "0.20 mol L^-1"
+        ],
+        "key": "bf14805b4ececcc9ed1676370a30f20a68c002a5a1d4297255bcf8d191f23908",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "What volume of 0.20 mol L^-1 NaOH is required for complete neutralization of 10 mL of 0.30 mol L^-1 H2SO4?",
+        "choices": [
+          "15 mL",
+          "20 mL",
+          "30 mL",
+          "60 mL"
+        ],
+        "key": "643fb7c73935675fb05a99f302d352b2458e3a161240c935fadb08a83f7338f9",
+        "sourceNumber": 99,
+        "correctIndex": 2
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "01e08f4344415fdb9930646d6c33d66ec41cd75c2cca2c33ca7124a53ec1ca9b",
+      "sourceQuestionNumbers": [
+        61,
+        98,
+        36,
+        43,
+        18,
+        5,
+        28,
+        69,
+        81,
+        56,
+        65,
+        22,
+        46,
+        19,
+        80,
+        35,
+        70,
+        54,
+        90,
+        4,
+        91,
+        64,
+        50,
+        13,
+        21,
+        72,
+        7,
+        89,
+        24,
+        47,
+        23,
+        75,
+        12,
+        45,
+        87,
+        37,
+        86,
+        14,
+        78,
+        51,
+        97,
+        79,
+        17,
+        58,
+        31,
+        11,
+        68,
+        92,
+        52,
+        34,
+        99,
+        62,
+        8,
+        40,
+        33,
+        55,
+        71,
+        26,
+        82,
+        6,
+        59,
+        95,
+        15,
+        27,
+        73,
+        84,
+        63,
+        10,
+        48,
+        38,
+        2,
+        57,
+        88,
+        60,
+        30,
+        25,
+        42,
+        94,
+        67,
+        3,
+        39,
+        1,
+        53,
+        66,
+        83,
+        16,
+        29,
+        76,
+        85,
+        44,
+        96,
+        9,
+        77,
+        41,
+        32,
+        74,
+        93,
+        20,
+        49
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
