@@ -1510,7 +1510,13 @@
       "createdAt": "2026-12-09T10:49:02.750603+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-09T16:11:00+05:00",
+        "2026-12-09T17:38:00+05:00",
+        "2026-12-09T19:05:00+05:00",
+        "2026-12-09T20:32:00+05:00",
+        "2026-12-09T21:59:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
