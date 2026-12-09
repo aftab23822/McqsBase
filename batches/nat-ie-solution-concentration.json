@@ -2300,6 +2300,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        56,
+        65,
+        22
+      ],
+      "count": 3,
+      "durationSeconds": 88,
+      "sha256": "3e1bafc18e9365e0bdce53ce409c7ca7bd49f51335b2e0a16537477d7820174a",
+      "manifest": {
+        "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceTitle": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-09T10:49:02.480456+00:00",
+        "sourceContentHash": "cfe32304325a6b87087ead2dd7cd16cb2efc0e421b32e18b88c13decd6040456",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8406903621,
+          "sha": "0d82a558f47b1c60abee1e0f5d142af1fe6e1d2d",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-09T10:49:02.480456+00:00",
+          "url": "https://mcqs-base-5o272esbb-as-projects-10921176.vercel.app",
+          "publisherRunId": 48283948161
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 88,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A solution is prepared by dissolving 10 g of solute in 90 g of water. What is the solute mass percentage?",
+            "choices": [
+              "9%",
+              "10%",
+              "11.1%",
+              "90%"
+            ],
+            "correctIndex": 1,
+            "key": "fc2e5bd63f5085a37e93b7c8a83ed2847d7d7f6282bba036605a84cfb8a23be1",
+            "sourceNumber": 56
+          },
+          {
+            "question": "A mixture contains 18 g of solute and 42 g of solvent. What is the solute mass percentage?",
+            "choices": [
+              "18%",
+              "30%",
+              "42%",
+              "60%"
+            ],
+            "correctIndex": 1,
+            "key": "3489bc8699fba6992b52b2d643081697f1048636836a6545e4f566324e0c0068",
+            "sourceNumber": 65
+          },
+          {
+            "question": "What mass of MgCl2 (molar mass 95 g mol^-1) gives 400 mL of a 0.050 mol L^-1 solution?",
+            "choices": [
+              "0.95 g",
+              "1.90 g",
+              "3.80 g",
+              "19.0 g"
+            ],
+            "correctIndex": 1,
+            "key": "c4ebd970c249bb2d2faea72c4ffa72b76d9dba4fa73dbde4afdae6f712a0991c",
+            "sourceNumber": 22
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 47,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 51,
+            "duration": 24,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 76,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 77,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 78,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 83,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            56,
+            65,
+            22
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-solution-concentration-part-05-3e1bafc18e9365e0.mp4",
+        "videoSha256": "3e1bafc18e9365e0bdce53ce409c7ca7bd49f51335b2e0a16537477d7820174a",
+        "assetId": 854952651
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q56, 65, 22 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 5/5 · Source questions 56, 65, 22\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q56, 65, 22 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 5/5 · Source questions 56, 65, 22\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q56, 65, 22 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 5/5 · Source questions 56, 65, 22\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q56, 65, 22 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 5/5 · Source questions 56, 65, 22\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
