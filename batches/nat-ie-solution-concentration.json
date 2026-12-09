@@ -1323,6 +1323,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        61,
+        98
+      ],
+      "count": 2,
+      "durationSeconds": 75,
+      "sha256": "08c6bff2eb36b748cafe590e88550828fe334591ce74ab45135e9ed41efd133c",
+      "manifest": {
+        "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceTitle": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-09T10:49:02.480456+00:00",
+        "sourceContentHash": "cfe32304325a6b87087ead2dd7cd16cb2efc0e421b32e18b88c13decd6040456",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8406903621,
+          "sha": "0d82a558f47b1c60abee1e0f5d142af1fe6e1d2d",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-09T10:49:02.480456+00:00",
+          "url": "https://mcqs-base-5o272esbb-as-projects-10921176.vercel.app",
+          "publisherRunId": 48283948161
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 75,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is the mass percentage of solute in a mixture of 25 g solute and 225 g solvent?",
+            "choices": [
+              "10%",
+              "11.1%",
+              "25%",
+              "90%"
+            ],
+            "correctIndex": 0,
+            "key": "d8528803ebf12c6c6629cba2da31f91e802d40ecb4433fa17384b5ede1015688",
+            "sourceNumber": 61
+          },
+          {
+            "question": "A 40 mL sample of HCl is neutralized by 20 mL of NaOH. If both react in a 1:1 ratio and the NaOH concentration is 0.10 mol L^-1, what is the HCl concentration?",
+            "choices": [
+              "0.025 mol L^-1",
+              "0.050 mol L^-1",
+              "0.10 mol L^-1",
+              "0.20 mol L^-1"
+            ],
+            "correctIndex": 1,
+            "key": "bf14805b4ececcc9ed1676370a30f20a68c002a5a1d4297255bcf8d191f23908",
+            "sourceNumber": 98
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 35,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 64,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 70,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            61,
+            98
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-solution-concentration-part-01-08c6bff2eb36b748.mp4",
+        "videoSha256": "08c6bff2eb36b748cafe590e88550828fe334591ce74ab45135e9ed41efd133c",
+        "assetId": 854939374
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q61, 98 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 61, 98\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q61, 98 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 61, 98\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q61, 98 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 61, 98\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q61, 98 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 1/5 · Source questions 61, 98\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
