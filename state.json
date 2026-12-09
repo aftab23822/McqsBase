@@ -1473,7 +1473,7 @@
       "verifiedPublications": 15
     },
     "teacher-assessment-pedagogy": {
-      "status": "scheduled",
+      "status": "provider-published",
       "ledger": "batches/teacher-assessment-pedagogy.json",
       "createdAt": "2026-12-07T07:29:39.131732+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/teacher-assessment-pedagogy",
@@ -1485,8 +1485,8 @@
         "2026-12-07T19:43:00+05:00",
         "2026-12-07T22:00:00+05:00"
       ],
-      "published": 19,
-      "verifiedPublications": 14
+      "published": 20,
+      "verifiedPublications": 15
     },
     "nat-ics-programming-logic": {
       "status": "scheduled",
