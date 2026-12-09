@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "teacher-assessment-pedagogy",
   "createdAt": "2026-12-07T07:29:39.131732+00:00",
-  "status": "scheduled",
+  "status": "provider-published",
   "package": {
     "slug": "teacher-assessment-pedagogy",
     "title": "100 Classroom Assessment and Teaching MCQs for Pakistan Teacher Test Preparation",
@@ -1741,16 +1741,16 @@
           "integrationId": "cmvwbcule0222ro9dhocbic4w"
         },
         "youtube": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "attemptedAt": "2026-12-07T07:36:58.912525+00:00",
           "postId": "cmxcyj4fp04hxs5azqqvqigie",
-          "url": null,
-          "providerUrl": null,
-          "providerReleaseId": null,
-          "providerStatus": "ERROR",
+          "url": "https://www.youtube.com/watch?v=BjYwZIJ476A",
+          "providerUrl": "https://www.youtube.com/watch?v=BjYwZIJ476A",
+          "providerReleaseId": "BjYwZIJ476A",
+          "providerStatus": "PUBLISHED",
           "providerError": "YouTube's daily upload quota is exhausted for today, please reschedule this post for a later time.",
-          "publicUrlVerified": false,
-          "verification": "provider-status-only",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url",
           "integrationId": "cmvwb2nny021wro9d0gxp3wm4",
           "quotaRecovery": {
             "status": "scheduled",
