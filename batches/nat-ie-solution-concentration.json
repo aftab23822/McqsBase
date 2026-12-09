@@ -1787,6 +1787,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        18,
+        5
+      ],
+      "count": 2,
+      "durationSeconds": 71,
+      "sha256": "d599f31e399c461d19e56220252d5392c0ef30f372b934e859fbaf226f17cc7c",
+      "manifest": {
+        "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceTitle": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-09T10:49:02.480456+00:00",
+        "sourceContentHash": "cfe32304325a6b87087ead2dd7cd16cb2efc0e421b32e18b88c13decd6040456",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8406903621,
+          "sha": "0d82a558f47b1c60abee1e0f5d142af1fe6e1d2d",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-09T10:49:02.480456+00:00",
+          "url": "https://mcqs-base-5o272esbb-as-projects-10921176.vercel.app",
+          "publisherRunId": 48283948161
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 71,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "How many grams of NaOH (molar mass 40 g mol^-1) are needed for 200 mL of 0.75 mol L^-1 solution?",
+            "choices": [
+              "3.0 g",
+              "6.0 g",
+              "15 g",
+              "30 g"
+            ],
+            "correctIndex": 1,
+            "key": "70cedcaccf67adf5dbaaaacbc09b94f48bd2254e98908411959e8c8287485849",
+            "sourceNumber": 18
+          },
+          {
+            "question": "A student dissolves 5.85 g of NaCl (molar mass 58.5 g mol^-1) to make 0.500 L of solution. What is the molarity?",
+            "choices": [
+              "0.10 mol L^-1",
+              "0.20 mol L^-1",
+              "0.50 mol L^-1",
+              "1.00 mol L^-1"
+            ],
+            "correctIndex": 1,
+            "key": "896915331e5e13788c00d8dc50be80009b1457fb0ac60a99de54cf858d3865ab",
+            "sourceNumber": 5
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 21,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 24,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 29,
+            "duration": 28,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 66,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            18,
+            5
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-solution-concentration-part-03-d599f31e399c461d.mp4",
+        "videoSha256": "d599f31e399c461d19e56220252d5392c0ef30f372b934e859fbaf226f17cc7c",
+        "assetId": 854945694
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q18, 5 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 18, 5\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q18, 5 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 18, 5\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q18, 5 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 18, 5\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q18, 5 | 99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+          "text": "Part 3/5 · Source questions 18, 5\n99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-solution-concentration\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
