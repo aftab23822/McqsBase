@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-solution-concentration",
   "createdAt": "2026-12-09T10:49:02.750603+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ie-solution-concentration",
     "title": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
@@ -2583,5 +2583,83 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ie-solution-concentration",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-solution-concentration",
+    "sourceTitle": "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
+    "sourceContentHash": "cfe32304325a6b87087ead2dd7cd16cb2efc0e421b32e18b88c13decd6040456",
+    "productionDeployment": {
+      "id": 8406903621,
+      "sha": "0d82a558f47b1c60abee1e0f5d142af1fe6e1d2d",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-09T10:49:02.480456+00:00",
+      "url": "https://mcqs-base-5o272esbb-as-projects-10921176.vercel.app",
+      "publisherRunId": 48283948161
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          61,
+          98
+        ],
+        "count": 2,
+        "durationSeconds": 75,
+        "sha256": "08c6bff2eb36b748cafe590e88550828fe334591ce74ab45135e9ed41efd133c"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          36,
+          43
+        ],
+        "count": 2,
+        "durationSeconds": 73,
+        "sha256": "d712a105a94933ba1b5bb592bc18a20e4211fe60745ac5f0a792e0b15c10da54"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          18,
+          5
+        ],
+        "count": 2,
+        "durationSeconds": 71,
+        "sha256": "d599f31e399c461d19e56220252d5392c0ef30f372b934e859fbaf226f17cc7c"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          28,
+          69,
+          81
+        ],
+        "count": 3,
+        "durationSeconds": 89,
+        "sha256": "04fce34a160bd89f4872811d9717d71eae153ba053487857f889df7640513055"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          56,
+          65,
+          22
+        ],
+        "count": 3,
+        "durationSeconds": 88,
+        "sha256": "3e1bafc18e9365e0bdce53ce409c7ca7bd49f51335b2e0a16537477d7820174a"
+      }
+    ]
+  }
 }
