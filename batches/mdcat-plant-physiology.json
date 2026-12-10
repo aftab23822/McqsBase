@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-plant-physiology",
   "createdAt": "2026-12-10T14:03:45.529824+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "mdcat-plant-physiology",
     "title": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
@@ -2669,5 +2669,8 @@
     "2026-12-10T21:20:00+05:00",
     "2026-12-10T21:59:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
