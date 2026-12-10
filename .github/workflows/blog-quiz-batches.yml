@@ -22,6 +22,7 @@ on:
   pull_request:
     paths:
       - 'scripts/*studio*'
+      - 'scripts/*direct-social*'
       - 'scripts/*quiz-batch*'
       - 'scripts/quiz-cloud*'
       - 'scripts/quiz-social-copy.py'
@@ -45,6 +46,7 @@ jobs:
       - run: |
           python scripts/test-quiz-batch.py
           python scripts/test-studio-cloud.py
+          python scripts/test-direct-social.py
           python scripts/test-cloud-quiz-batches.py
   plan:
     if: >-
@@ -126,11 +128,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: master}
-      - run: python -m pip install --retries 5 --timeout 60 requests==2.32.5
+      - run: python -m pip install --retries 5 --timeout 60 requests==2.32.5 cryptography==44.0.0
       - name: Verify exact imported bytes, then schedule twenty free posts with durable receipts
         env:
           GH_TOKEN: ${{ github.token }}
           MCQS_STUDIO_API_KEY: ${{ secrets.MCQS_STUDIO_API_KEY }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_API: ${{ secrets.INSTAGRAM_API }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          SOCIAL_STATE_KEY: ${{ secrets.SOCIAL_STATE_KEY }}
           VALIDATE: ${{ inputs.validation == true && '--validation' || '' }}
           VERIFY: ${{ inputs.verify_only == true && '--verify-only' || '' }}
         run: python scripts/cloud-quiz-batches.py --phase publish $VALIDATE $VERIFY
