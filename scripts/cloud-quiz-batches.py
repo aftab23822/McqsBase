@@ -396,6 +396,54 @@ def read_video(part):
     return data
 
 
+def test_upload(storage, state):
+    """Upload one real quiz video to every connected network without a public post:
+    YouTube private, Facebook draft (then deleted), Instagram processed but not published."""
+    networks, held = direct.clients(stored_tiktok_token=stored_tiktok_token(state))
+    rotated, problems = direct.prepare(networks, held)
+    if rotated:
+        store_tiktok_token(state, rotated)
+        storage.save(state)
+    newest = sorted(state.get('videoBatches', {}).items(), key=lambda kv: kv[1].get('createdAt') or '', reverse=True)
+    part = None
+    for slug, _ in newest:
+        record = Ledger(storage, slug).load()
+        part = next((p for p in (record or {}).get('parts', []) if (p.get('asset') or {}).get('videoUrl')), None)
+        if part:
+            break
+    if not part:
+        raise RuntimeError('No rendered quiz video is available to test with.')
+    data = read_video(part)
+    report = {'video': f"{slug} part {part['part']} ({len(data) // 1024} KB)"}
+    now = datetime.now(timezone.utc)
+    for network in direct.NETWORKS:
+        if network in problems:
+            report[network] = 'skipped: ' + problems[network]
+            continue
+        client = networks[network]
+        caption, text = direct._caption(part, network)
+        try:
+            if network == 'youtube':
+                location, _ = client.start({**caption, 'title': '[test] ' + caption['title']}, data, now, now, private_only=True)
+                video_id = client.upload(location, data)
+                report[network] = f'uploaded privately: https://www.youtube.com/watch?v={video_id} (only you can see it)'
+            elif network == 'facebook':
+                video_id = client.facebook_draft(data, text)
+                deleted = client.facebook_delete(video_id)
+                report[network] = 'uploaded as an unpublished draft' + (' and deleted' if deleted else f' (draft id {video_id})')
+            elif network == 'instagram':
+                container = client.instagram_container(text)
+                client.instagram_publish(container, data, uploaded=False, publish=False)
+                report[network] = 'uploaded and processed by Instagram; not published'
+            else:
+                report[network] = 'skipped: TikTok is tested by its first real post'
+        except (direct.SocialError, RuntimeError, ValueError, KeyError) as error:
+            report[network] = 'FAILED: ' + str(error)
+    print(json.dumps(report, indent=2))
+    if any(str(v).startswith('FAILED') for v in report.values()):
+        raise RuntimeError('The test upload failed on at least one network.')
+
+
 def legacy_studio(record):
     if record.get('provider') == 'direct':
         return False
@@ -481,6 +529,8 @@ def main():
                         help='Explicit compact recovery override; routine batches spread through the day.')
     parser.add_argument('--validation', action='store_true', help='Allow the expressly approved first-article rollout check.')
     parser.add_argument('--verify-only', action='store_true')
+    parser.add_argument('--test-upload', action='store_true',
+                        help='Upload one real video to each network without a public post.')
     parser.add_argument('--check-connections', action='store_true',
                         help='Only sign in to each network and report which ones are ready; posts nothing.')
     args = parser.parse_args()
@@ -493,6 +543,9 @@ def main():
     state = storage.load()
     if not storage.sha:
         raise RuntimeError('The established baseline must already exist; do not initialize another queue.')
+    if args.phase == 'deliver' and args.test_upload:
+        test_upload(storage, state)
+        return
     if args.phase == 'deliver' and args.check_connections:
         networks, held = direct.clients(stored_tiktok_token=stored_tiktok_token(state))
         rotated, problems = direct.prepare(networks, held)

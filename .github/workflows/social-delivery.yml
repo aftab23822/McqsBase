@@ -12,6 +12,10 @@ on:
         description: 'Only check which networks are connected; post nothing'
         type: boolean
         default: false
+      test_upload:
+        description: 'Upload one video to each network without a public post (YouTube private, Facebook draft)'
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -46,5 +50,5 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           SOCIAL_STATE_KEY: ${{ secrets.SOCIAL_STATE_KEY }}
-          CHECK: ${{ (github.event_name == 'pull_request' || inputs.check_connections == true) && '--check-connections' || '' }}
+          CHECK: ${{ inputs.test_upload == true && '--test-upload' || ((github.event_name == 'pull_request' || inputs.check_connections == true) && '--check-connections' || '') }}
         run: python scripts/cloud-quiz-batches.py --phase deliver $CHECK
