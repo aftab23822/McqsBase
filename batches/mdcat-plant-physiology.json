@@ -1787,6 +1787,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        31,
+        97
+      ],
+      "count": 2,
+      "durationSeconds": 65,
+      "sha256": "828ecedb64d1c78d95465825da225853c78c28935eb15be683da1a0167a8a37f",
+      "manifest": {
+        "title": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+        "sourceTitle": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-10T14:03:45.287048+00:00",
+        "sourceContentHash": "6a5fef2c9727bd72bf532cf263470c8c85eca051485c1142850f348788b663b3",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8443025764,
+          "sha": "d4700696ae61c19dcfc6f02a0756f20991850097",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-10T14:03:45.287048+00:00",
+          "url": "https://mcqs-base-3pbcywj5h-as-projects-10921176.vercel.app",
+          "publisherRunId": 48562124961
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 65,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "In non-cyclic electron flow, which photosystem is associated with the splitting of water?",
+            "choices": [
+              "Photosystem II",
+              "Photosystem I",
+              "Neither photosystem",
+              "Both photosystems split water directly"
+            ],
+            "correctIndex": 0,
+            "key": "a5ec7f8ebd4d6951921d49d673bc46e600d415a1f4e114c94a599daa7384bdd4",
+            "sourceNumber": 31
+          },
+          {
+            "question": "Which statement about plant growth regulators is most accurate?",
+            "choices": [
+              "They act at low concentrations and can influence development",
+              "They are all enzymes that digest starch",
+              "They function only outside plant cells",
+              "Each regulator controls exactly one process"
+            ],
+            "correctIndex": 0,
+            "key": "1a288c02c899451300a466a5a2e51f52dfb42f9ebfd2efe5876c1338657ff5a4",
+            "sourceNumber": 97
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 28,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 53,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            31,
+            97
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-plant-physiology-part-03-828ecedb64d1c78d.mp4",
+        "videoSha256": "828ecedb64d1c78d95465825da225853c78c28935eb15be683da1a0167a8a37f",
+        "assetId": 860661165
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q31, 97 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 31, 97\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q31, 97 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 31, 97\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q31, 97 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 31, 97\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q31, 97 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 31, 97\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
