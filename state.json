@@ -1526,12 +1526,18 @@
       "verifiedPublications": 0
     },
     "mdcat-plant-physiology": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/mdcat-plant-physiology.json",
       "createdAt": "2026-12-10T14:03:45.529824+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-10T19:23:00+05:00",
+        "2026-12-10T20:02:00+05:00",
+        "2026-12-10T20:41:00+05:00",
+        "2026-12-10T21:20:00+05:00",
+        "2026-12-10T21:59:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
