@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-organic-chemistry",
   "createdAt": "2026-11-25T08:01:03.533493+00:00",
-  "status": "publication-needs-attention",
+  "status": "skipped",
   "package": {
     "slug": "nat-ie-organic-chemistry",
     "title": "99 NAT-IE-Style Organic Chemistry MCQs with Explanations",
@@ -3699,5 +3699,6 @@
     "2026-11-25T19:49:00+05:00",
     "2026-11-25T21:58:00+05:00"
   ],
-  "lastError": "An existing receipt needs attention; preserve IDs and repair only the missing step. "
+  "lastError": "An existing receipt needs attention; preserve IDs and repair only the missing step. ",
+  "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
 }

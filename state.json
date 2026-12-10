@@ -1294,7 +1294,7 @@
       "verifiedPublications": 15
     },
     "nts-reading-comprehension": {
-      "status": "publication-needs-attention",
+      "status": "skipped",
       "ledger": "batches/nts-reading-comprehension.json",
       "createdAt": "2026-11-24T09:28:04.573237+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nts-reading-comprehension",
@@ -1307,10 +1307,11 @@
         "2026-11-24T21:58:00+05:00"
       ],
       "published": 15,
-      "verifiedPublications": 10
+      "verifiedPublications": 10,
+      "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
     },
     "nat-ie-organic-chemistry": {
-      "status": "publication-needs-attention",
+      "status": "skipped",
       "ledger": "batches/nat-ie-organic-chemistry.json",
       "createdAt": "2026-11-25T08:01:03.533493+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-organic-chemistry",
@@ -1323,10 +1324,11 @@
         "2026-11-25T21:58:00+05:00"
       ],
       "published": 15,
-      "verifiedPublications": 10
+      "verifiedPublications": 10,
+      "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
     },
     "nat-ie-equilibrium-kinetics": {
-      "status": "publication-needs-attention",
+      "status": "skipped",
       "ledger": "batches/nat-ie-equilibrium-kinetics.json",
       "createdAt": "2026-11-26T07:51:08.732230+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-equilibrium-kinetics",
@@ -1339,10 +1341,11 @@
         "2026-11-26T21:57:00+05:00"
       ],
       "published": 15,
-      "verifiedPublications": 10
+      "verifiedPublications": 10,
+      "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
     },
     "nts-quantitative-data-sufficiency": {
-      "status": "publication-needs-attention",
+      "status": "skipped",
       "ledger": "batches/nts-quantitative-data-sufficiency.json",
       "createdAt": "2026-11-27T07:51:25.070598+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nts-quantitative-data-sufficiency",
@@ -1355,7 +1358,8 @@
         "2026-11-27T21:58:00+05:00"
       ],
       "published": 15,
-      "verifiedPublications": 10
+      "verifiedPublications": 10,
+      "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
     },
     "nts-ordering-scheduling-reasoning": {
       "status": "provider-published",
@@ -1374,7 +1378,7 @@
       "verifiedPublications": 15
     },
     "banking-financial-arithmetic": {
-      "status": "publication-needs-attention",
+      "status": "skipped",
       "ledger": "batches/banking-financial-arithmetic.json",
       "createdAt": "2026-11-29T06:51:14.346544+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/banking-financial-arithmetic",
@@ -1387,7 +1391,8 @@
         "2026-11-29T22:00:00+05:00"
       ],
       "published": 19,
-      "verifiedPublications": 14
+      "verifiedPublications": 14,
+      "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
     },
     "nat-ics-networking-cybersecurity": {
       "status": "provider-published",

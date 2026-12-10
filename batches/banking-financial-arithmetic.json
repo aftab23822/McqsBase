@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "banking-financial-arithmetic",
   "createdAt": "2026-11-29T06:51:14.346544+00:00",
-  "status": "publication-needs-attention",
+  "status": "skipped",
   "package": {
     "slug": "banking-financial-arithmetic",
     "title": "100 Banking Test Financial Arithmetic MCQs with Explanations",
@@ -3567,5 +3567,6 @@
     "2026-11-29T19:33:00+05:00",
     "2026-11-29T22:00:00+05:00"
   ],
-  "lastError": "An existing receipt needs attention; preserve IDs and repair only the missing step. "
+  "lastError": "An existing receipt needs attention; preserve IDs and repair only the missing step. ",
+  "reason": "Abandoned by owner request on 2026-12-10: Instagram posts failed while the account was missing permissions (Nov 24-29); the other networks published. Not retried."
 }
