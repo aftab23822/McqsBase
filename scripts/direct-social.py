@@ -138,6 +138,20 @@ class Meta:
             raise SocialError('facebook', 200, 'Facebook did not confirm the Reel.')
         return state
 
+    def facebook_draft(self, data, description):
+        """Upload a Reel that is never published (end-to-end upload test)."""
+        video_id = self.http.json('facebook', 'POST', f'{GRAPH}/{self.page_id}/video_reels',
+                                  data={'upload_phase': 'start'}, headers=self._auth())['video_id']
+        self.http.json('facebook', 'POST', f'{RUPLOAD}/video-upload/v23.0/{video_id}', data=data,
+                       headers={**self._auth(), 'offset': '0', 'file_size': str(len(data))})
+        self.http.json('facebook', 'POST', f'{GRAPH}/{self.page_id}/video_reels', headers=self._auth(),
+                       data={'upload_phase': 'finish', 'video_id': video_id, 'video_state': 'DRAFT',
+                             'description': description})
+        return video_id
+
+    def facebook_delete(self, video_id):
+        return self.http.json('facebook', 'DELETE', f'{GRAPH}/{video_id}', headers=self._auth()).get('success') is True
+
     def facebook_status(self, video_id):
         info = self.http.json('facebook', 'GET', f'{GRAPH}/{video_id}', retry=True,
                               params={'fields': 'permalink_url,published,status'}, headers=self._auth())
@@ -160,7 +174,7 @@ class Meta:
         return self.http.json('instagram', 'POST', f'{self.graph}/{self.ig_user_id}/media', headers=self._auth(), data={
             'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true'})['id']
 
-    def instagram_publish(self, container_id, data, uploaded):
+    def instagram_publish(self, container_id, data, uploaded, publish=True):
         if not uploaded:
             self.http.json('instagram', 'POST', f'{RUPLOAD}/ig-api-upload/v23.0/{container_id}', data=data,
                            headers={**self._auth(), 'offset': '0', 'file_size': str(len(data))})
@@ -175,6 +189,8 @@ class Meta:
             self.sleep(10)
         else:
             raise RuntimeError('instagram: the video was still processing after ten minutes.')
+        if not publish:
+            return None  # Uploaded and processed; an unpublished container expires by itself in 24 hours.
         media_id = self.http.json('instagram', 'POST', f'{self.graph}/{self.ig_user_id}/media_publish',
                                   data={'creation_id': container_id}, headers=self._auth())['id']
         return media_id
@@ -307,9 +323,11 @@ class YouTube:
                                params={'part': 'id,snippet', 'mine': 'true'}, headers=self._auth()).get('items') or []
         return items[0] if items else {}
 
-    def start(self, caption, data, publish_at, now):
+    def start(self, caption, data, publish_at, now, private_only=False):
         status = {'selfDeclaredMadeForKids': False, 'embeddable': True, 'license': 'youtube'}
-        if publish_at - now >= NATIVE_LEAD:
+        if private_only:
+            status['privacyStatus'] = 'private'
+        elif publish_at - now >= NATIVE_LEAD:
             status.update(privacyStatus='private', publishAt=publish_at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
         else:
             status['privacyStatus'] = 'public'
@@ -322,7 +340,7 @@ class YouTube:
         location = session.headers.get('Location', '')
         if not location.startswith('https://www.googleapis.com/upload/youtube/v3/videos'):
             raise ValueError('YouTube returned an unexpected upload address.')
-        return location, 'QUEUE' if 'publishAt' in status else 'PUBLISHED'
+        return location, 'QUEUE' if status['privacyStatus'] == 'private' else 'PUBLISHED'
 
     def upload(self, location, data):
         video = self.http.json('youtube', 'PUT', location, data=data,
