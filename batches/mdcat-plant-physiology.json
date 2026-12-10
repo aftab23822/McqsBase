@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-plant-physiology",
   "createdAt": "2026-12-10T14:03:45.529824+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "mdcat-plant-physiology",
     "title": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
@@ -2485,5 +2485,81 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "mdcat-plant-physiology",
+    "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+    "sourceTitle": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+    "sourceContentHash": "6a5fef2c9727bd72bf532cf263470c8c85eca051485c1142850f348788b663b3",
+    "productionDeployment": {
+      "id": 8443025764,
+      "sha": "d4700696ae61c19dcfc6f02a0756f20991850097",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-10T14:03:45.287048+00:00",
+      "url": "https://mcqs-base-3pbcywj5h-as-projects-10921176.vercel.app",
+      "publisherRunId": 48562124961
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          4,
+          46
+        ],
+        "count": 2,
+        "durationSeconds": 63,
+        "sha256": "2266051c8a0b4bbe7834d357152ce148ef88a15c8cab4bde8cad128fe6134b01"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          87,
+          64
+        ],
+        "count": 2,
+        "durationSeconds": 63,
+        "sha256": "de733cae9983dedbc01bda5485110b14fc4309fbcadf4cf80f996d516e90abe8"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          31,
+          97
+        ],
+        "count": 2,
+        "durationSeconds": 65,
+        "sha256": "828ecedb64d1c78d95465825da225853c78c28935eb15be683da1a0167a8a37f"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          23,
+          75
+        ],
+        "count": 2,
+        "durationSeconds": 66,
+        "sha256": "880028b1b268be173977cbe83e7a399c2773a09254984e0b7b35f3e72d5ef300"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          1,
+          50
+        ],
+        "count": 2,
+        "durationSeconds": 79,
+        "sha256": "e110d6af0e7b9be732301537be58641d8a4bff19385f93265dbf09cdbd9de180"
+      }
+    ]
+  }
 }
