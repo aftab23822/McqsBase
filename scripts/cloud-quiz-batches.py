@@ -30,7 +30,11 @@ batcher = module('five_batcher', 'create-quiz-batch.py')
 cloud = module('five_cloud', 'quiz-cloud-state.py')
 media = module('five_media', 'quiz-cloud-media.py')
 publisher = module('five_publisher', 'studio-cloud.py')
+direct = module('five_direct', 'direct-social.py')
 POLICY = json.loads((ROOT / 'config/quiz-batch-policy.json').read_text(encoding='utf-8'))
+# 'direct' posts through each network's own free API; 'voholabs-studio' is the legacy paid scheduler.
+DIRECT = POLICY.get('provider') == 'direct'
+DIRECT_ACTIVE = ('ready', 'scheduling', 'partially-scheduled', 'scheduled', 'publication-needs-attention')
 AWAITING = 'awaiting-deployment'
 RESUMABLE = ('rendering', 'retry', AWAITING)
 # Automatic retries stop after this many failed renders; a manual run can still resume it.
@@ -357,6 +361,105 @@ def publish(storage, state, channels, studio, spacing, verify_only=False):
     report_handoff(state)
 
 
+def _fernet():
+    key = os.environ.get('SOCIAL_STATE_KEY', '').strip()
+    if not key:
+        return None
+    from cryptography.fernet import Fernet
+    return Fernet(key.encode())
+
+
+def stored_tiktok_token(state):
+    """TikTok rotates refresh tokens; the newest one is kept encrypted on the state branch."""
+    sealed, fernet = state.get('socialTokens', {}).get('tiktok'), _fernet()
+    if not sealed or not fernet:
+        return None
+    try:
+        return fernet.decrypt(sealed.encode()).decode()
+    except Exception:
+        warn('The stored TikTok sign-in could not be decrypted; using the repository secret.')
+        return None
+
+
+def store_tiktok_token(state, token):
+    fernet = _fernet()
+    if not fernet:
+        warn('TikTok issued a new sign-in token but SOCIAL_STATE_KEY is missing; reconnect TikTok within a year.')
+        return
+    state.setdefault('socialTokens', {})['tiktok'] = fernet.encrypt(token.encode()).decode()
+
+
+def read_video(part):
+    data = public_bytes(part['asset']['videoUrl'])
+    if hashlib.sha256(data).hexdigest() != part['sha256']:
+        raise ValueError('Source video bytes differ from the validated batch part.')
+    return data
+
+
+def legacy_studio(record):
+    if record.get('provider') == 'direct':
+        return False
+    return any(part.get('studioMedia') or part.get('receipts') for part in record.get('parts', []))
+
+
+def publish_direct(storage, state, spacing, now=None):
+    """Post due videos through the networks' own APIs; safe to run every few minutes."""
+    batches = {slug: info for slug, info in state.get('videoBatches', {}).items() if info['status'] in DIRECT_ACTIVE}
+    if not batches:
+        print('No social posts are due.')
+        report_handoff(state)
+        return
+    networks, held = direct.clients(stored_tiktok_token=stored_tiktok_token(state))
+    rotated, problems = direct.prepare(networks, held)
+    if rotated:
+        store_tiktok_token(state, rotated)
+    state['socialService'] = {'status': 'checked', 'provider': 'direct', 'checkedAt': datetime.now(timezone.utc).isoformat(),
+                              'blockedNetworks': problems}
+    storage.save(state)
+    failures = []
+    for slug in batches:
+        ledger = Ledger(storage, slug)
+        record = ledger.load()
+        if record is None:
+            raise RuntimeError('A reserved batch ledger is missing; never reset it.')
+        if legacy_studio(record):
+            continue  # Batches handed to Studio finish there; never post them a second time.
+
+        def save(updated=record):
+            ledger.save(updated)
+            summary(state, updated, ledger)
+            storage.save(state)
+        if not record.get('schedule'):
+            if len(record['parts']) != 5:
+                raise ValueError('Do not publish an incomplete batch.')
+            next_question = 1
+            for number, part in enumerate(record['parts'], 1):
+                next_question = batcher.validate_part(part['manifest'], record['package'], number, next_question)
+                if part['sha256'] != part['asset']['videoSha256']:
+                    raise ValueError('The saved asset hash differs from its validated batch part.')
+            record['schedule'] = batcher.same_day_slots(now or datetime.now(timezone.utc), spacing_minutes=spacing)
+            for part, when in zip(record['parts'], record['schedule']):
+                part['scheduledAt'] = when
+            record['provider'] = 'direct'
+            record['status'] = 'scheduling'
+            save()  # Freeze the same-day plan before the first post.
+        attention = direct.deliver(record, networks, problems, read_video, save, now=now)
+        if attention:
+            record['lastError'] = '; '.join(attention)[:1500]
+            save()
+        if record['status'] == 'publication-needs-attention' and not record.get('attentionReported'):
+            record['attentionReported'] = True  # Report once, not every fifteen minutes.
+            save()
+            failures.append(slug)
+        print(json.dumps({'slug': slug, 'status': record['status'], 'held': record.get('blockedNetworks', {}),
+                          'attention': attention}))
+    if failures:
+        report_handoff(state, 'Social batches need attention: ' + ', '.join(failures))
+        raise RuntimeError('Social batches need attention: ' + ', '.join(failures) +
+                           '. Successful posts are kept; never re-post them.')
+    report_handoff(state)
+
+
 def local_hour():
     return datetime.now(ZoneInfo(POLICY['timezone'])).hour
 
@@ -373,11 +476,13 @@ def write_outputs(generate_new, work):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase', choices=('plan', 'render', 'publish'), required=True)
+    parser.add_argument('--phase', choices=('plan', 'render', 'publish', 'deliver'), required=True)
     parser.add_argument('--spacing', type=int, choices=(5, 30), default=None,
                         help='Explicit compact recovery override; routine batches spread through the day.')
     parser.add_argument('--validation', action='store_true', help='Allow the expressly approved first-article rollout check.')
     parser.add_argument('--verify-only', action='store_true')
+    parser.add_argument('--check-connections', action='store_true',
+                        help='Only sign in to each network and report which ones are ready; posts nothing.')
     args = parser.parse_args()
     if not POLICY['enabled'] and not args.validation:
         print('Five-video cutover is not active yet.')
@@ -388,6 +493,25 @@ def main():
     state = storage.load()
     if not storage.sha:
         raise RuntimeError('The established baseline must already exist; do not initialize another queue.')
+    if args.phase == 'deliver' and args.check_connections:
+        networks, held = direct.clients(stored_tiktok_token=stored_tiktok_token(state))
+        rotated, problems = direct.prepare(networks, held)
+        if rotated:
+            store_tiktok_token(state, rotated)
+            storage.save(state)
+        report = {n: ('ready' if n not in problems else 'held: ' + problems[n]) for n in direct.NETWORKS}
+        if 'youtube' not in problems:
+            report['youtube'] += ' (channel: ' + networks['youtube'].channel().get('snippet', {}).get('title', '?') + ')'
+        if 'facebook' not in problems:
+            report['facebook'] += ' (page: ' + networks['facebook'].check().get('name', '?') + ')'
+        print(json.dumps(report, indent=2))
+        return
+    if args.phase == 'deliver':
+        if DIRECT and not args.verify_only:
+            publish_direct(storage, state, args.spacing)
+        else:
+            print('Direct delivery is not the active provider.')
+        return
     # Scheduled runs are a self-healing retry only: they never poll receipts or create posts
     # unless they just finished a batch that an earlier event could not.
     automatic = os.environ.get('GITHUB_EVENT_NAME') == 'schedule'
@@ -430,6 +554,9 @@ def main():
         if waiting:
             report_handoff(state, 'Waiting for the Production deployment of: ' + ', '.join(waiting) +
                            '. A scheduled retry continues automatically; act only if this persists for a day.')
+    elif DIRECT:
+        if not args.verify_only:
+            publish_direct(storage, state, args.spacing)
     else:
         studio = publisher.Studio()
         try:
