@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-plant-physiology",
   "createdAt": "2026-12-10T14:03:45.529824+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "mdcat-plant-physiology",
     "title": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
@@ -1554,7 +1554,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-10T19:23:00+05:00"
     },
     {
       "part": 2,
@@ -1786,7 +1787,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-10T20:02:00+05:00"
     },
     {
       "part": 3,
@@ -2018,7 +2020,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-10T20:41:00+05:00"
     },
     {
       "part": 4,
@@ -2250,7 +2253,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-10T21:20:00+05:00"
     },
     {
       "part": 5,
@@ -2482,7 +2486,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-10T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2561,5 +2566,13 @@
         "sha256": "e110d6af0e7b9be732301537be58641d8a4bff19385f93265dbf09cdbd9de180"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-10T19:23:00+05:00",
+    "2026-12-10T20:02:00+05:00",
+    "2026-12-10T20:41:00+05:00",
+    "2026-12-10T21:20:00+05:00",
+    "2026-12-10T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
