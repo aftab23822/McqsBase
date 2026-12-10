@@ -4,6 +4,8 @@ name: Social Delivery
 on:
   schedule:
     - cron: '*/15 * * * *'
+  pull_request:
+    paths: ['scripts/*direct-social*', 'scripts/cloud-quiz-batches.py', '.github/workflows/social-delivery.yml']
   workflow_dispatch:
     inputs:
       check_connections:
@@ -14,18 +16,19 @@ permissions:
   contents: read
 concurrency:
   # Shared with Blog Quiz Batches so the two never write the same ledger at once.
-  group: blog-quiz-batches-production
+  group: ${{ github.event_name == 'pull_request' && format('social-check-{0}', github.head_ref) || 'blog-quiz-batches-production' }}
   cancel-in-progress: false
 jobs:
   deliver:
-    if: github.ref == 'refs/heads/master'
+    # On a pull request it only checks the connections (posts nothing).
+    if: github.ref == 'refs/heads/master' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-        with: {ref: master}
+        with: {ref: "${{ github.event_name == 'pull_request' && github.head_ref || 'master' }}"}
       - run: python -m pip install --retries 5 --timeout 60 requests==2.32.5 cryptography==44.0.0
       - name: Post due videos with each network's own API
         env:
@@ -33,6 +36,9 @@ jobs:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_API: ${{ secrets.INSTAGRAM_API }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
@@ -40,5 +46,5 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           SOCIAL_STATE_KEY: ${{ secrets.SOCIAL_STATE_KEY }}
-          CHECK: ${{ inputs.check_connections == true && '--check-connections' || '' }}
+          CHECK: ${{ (github.event_name == 'pull_request' || inputs.check_connections == true) && '--check-connections' || '' }}
         run: python scripts/cloud-quiz-batches.py --phase deliver $CHECK

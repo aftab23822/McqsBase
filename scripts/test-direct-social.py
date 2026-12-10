@@ -177,6 +177,41 @@ class DirectPublisher(unittest.TestCase):
         self.assertEqual(attention, [])
         self.assertEqual(batch['status'], 'publication-held')  # Nothing failed, nothing was posted.
 
+    def test_separate_instagram_account_uses_its_own_token(self):
+        class Response:
+            def __init__(self, body):
+                self.status_code, self.body, self.text = 200, body, json.dumps(body)
+            def json(self):
+                return self.body
+        class Session:
+            def __init__(self):
+                self.urls = []
+            def request(self, method, url, **kwargs):
+                self.urls.append(url)
+                if url.endswith('/me'):
+                    return Response({'user_id': 17841, 'username': 'mcqsbase'})
+                if url.endswith('/99'):
+                    return Response({'id': '99', 'username': 'thedramalenz'})
+                raise AssertionError(url)
+        session = Session()
+        networks, held = direct.clients(environ={'META_PAGE_ID': 'p', 'META_PAGE_TOKEN': 't', 'INSTAGRAM_TOKEN': 'IG'},
+                                        session=session)
+        self.assertIsInstance(networks['instagram'], direct.Instagram)
+        self.assertIsNot(networks['instagram'], networks['facebook'])
+        self.assertNotIn('instagram', held)
+        del networks['facebook']  # Only the Instagram sign-in is under test here.
+        _, problems = direct.prepare(networks, held)
+        self.assertNotIn('instagram', problems)
+        self.assertEqual(networks['instagram'].ig_user_id, '17841')
+        self.assertTrue(all(url.startswith(direct.IG_GRAPH) for url in session.urls))
+        # Another account on the same login is refused rather than posted to.
+        wrong = direct.Instagram(direct.Http(session=session), 'IG', '99')
+        with self.assertRaises(ValueError):
+            wrong.check()
+        # A Facebook-hosted token posts through graph.facebook.com with the saved account id.
+        networks, _ = direct.clients(environ={'INSTAGRAM_TOKEN': 'IG', 'INSTAGRAM_USER_ID': '42', 'INSTAGRAM_API': 'facebook'})
+        self.assertEqual((networks['instagram'].graph, networks['instagram'].ig_user_id), (direct.GRAPH, '42'))
+
     def test_http_errors_never_leak_secrets(self):
         class Response:
             status_code = 400

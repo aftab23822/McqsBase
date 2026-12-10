@@ -502,6 +502,10 @@ def main():
         report = {n: ('ready' if n not in problems else 'held: ' + problems[n]) for n in direct.NETWORKS}
         if 'youtube' not in problems:
             report['youtube'] += ' (channel: ' + networks['youtube'].channel().get('snippet', {}).get('title', '?') + ')'
+        if 'instagram' not in problems and isinstance(networks['instagram'], direct.Instagram):
+            report['instagram'] += ' (account: @' + networks['instagram'].check().get('username', '?') + ')'
+        if isinstance(networks.get('instagram'), direct.Instagram):
+            report['instagramAccountsReachable'] = [f'{name} (id {ig_id})' for ig_id, name in networks['instagram'].accounts()]
         if 'facebook' not in problems:
             report['facebook'] += ' (page: ' + networks['facebook'].check().get('name', '?') + ')'
         print(json.dumps(report, indent=2))

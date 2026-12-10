@@ -19,6 +19,8 @@ import time
 
 NETWORKS = ('facebook', 'instagram', 'tiktok', 'youtube')
 GRAPH = 'https://graph.facebook.com/v23.0'
+IG_GRAPH = 'https://graph.instagram.com/v23.0'
+INSTAGRAM_NAME = 'mcqs'  # Only post to an Instagram account whose username contains this.
 RUPLOAD = 'https://rupload.facebook.com'
 TIKTOK = 'https://open.tiktokapis.com/v2'
 YOUTUBE = 'https://www.googleapis.com/youtube/v3'
@@ -100,6 +102,7 @@ class Meta:
 
     def __init__(self, http, page_id, page_token, ig_user_id, sleep=time.sleep):
         self.http, self.page_id, self.token, self.ig_user_id, self.sleep = http, page_id, page_token, ig_user_id, sleep
+        self.graph = GRAPH
 
     def _auth(self):
         return {'Authorization': 'OAuth ' + self.token}
@@ -154,7 +157,7 @@ class Meta:
 
     # Instagram --------------------------------------------------------------
     def instagram_container(self, caption):
-        return self.http.json('instagram', 'POST', f'{GRAPH}/{self.ig_user_id}/media', headers=self._auth(), data={
+        return self.http.json('instagram', 'POST', f'{self.graph}/{self.ig_user_id}/media', headers=self._auth(), data={
             'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true'})['id']
 
     def instagram_publish(self, container_id, data, uploaded):
@@ -162,7 +165,7 @@ class Meta:
             self.http.json('instagram', 'POST', f'{RUPLOAD}/ig-api-upload/v23.0/{container_id}', data=data,
                            headers={**self._auth(), 'offset': '0', 'file_size': str(len(data))})
         for _ in range(60):  # Up to ten minutes of processing.
-            status = self.http.json('instagram', 'GET', f'{GRAPH}/{container_id}', retry=True,
+            status = self.http.json('instagram', 'GET', f'{self.graph}/{container_id}', retry=True,
                                     params={'fields': 'status_code,status'}, headers=self._auth())
             code = status.get('status_code')
             if code == 'FINISHED':
@@ -172,13 +175,57 @@ class Meta:
             self.sleep(10)
         else:
             raise RuntimeError('instagram: the video was still processing after ten minutes.')
-        media_id = self.http.json('instagram', 'POST', f'{GRAPH}/{self.ig_user_id}/media_publish',
+        media_id = self.http.json('instagram', 'POST', f'{self.graph}/{self.ig_user_id}/media_publish',
                                   data={'creation_id': container_id}, headers=self._auth())['id']
         return media_id
 
     def instagram_permalink(self, media_id):
-        return self.http.json('instagram', 'GET', f'{GRAPH}/{media_id}', retry=True,
+        return self.http.json('instagram', 'GET', f'{self.graph}/{media_id}', retry=True,
                               params={'fields': 'permalink'}, headers=self._auth()).get('permalink')
+
+
+class Instagram(Meta):
+    """Instagram Reels for an account not linked to the Facebook Page, signed in through the
+    app's "Instagram API (unified login)" configuration, whose system-user token never expires."""
+
+    def __init__(self, http, token, user_id=None, graph=IG_GRAPH, sleep=time.sleep):
+        self.http, self.token, self.ig_user_id, self.graph, self.sleep = http, token, user_id, graph, sleep
+
+    def check(self):
+        if self.ig_user_id:
+            me = self.http.json('instagram', 'GET', f'{self.graph}/{self.ig_user_id}', retry=True,
+                                params={'fields': 'id,username'}, headers=self._auth())
+        else:
+            me = self.http.json('instagram', 'GET', f'{self.graph}/me', retry=True,
+                                params={'fields': 'user_id,username'}, headers=self._auth())
+            self.ig_user_id = str(me['user_id'])
+        # The same Meta login also reaches the owner's other Instagram accounts (e.g. DramaLenz).
+        if INSTAGRAM_NAME not in (me.get('username') or '').lower():
+            raise ValueError(f"The connected Instagram account is @{me.get('username')}, not McqsBase; nothing will be posted.")
+        return me
+
+    def accounts(self):
+        """Every Instagram account this token can reach, as (id, username), for choosing the right one."""
+        found = {}
+        def add(items):
+            for item in items or []:
+                item = item.get('instagram_business_account') or item
+                if item.get('id') and item.get('username'):
+                    found[str(item['id'])] = item['username']
+        def get(path, fields):
+            try:
+                return self.http.json('instagram', 'GET', f'{GRAPH}/{path}', params={'fields': fields},
+                                      headers=self._auth()).get('data')
+            except (SocialError, RuntimeError):
+                return None
+        add(get('me/instagram_accounts', 'id,username'))
+        add(get('me/accounts', 'instagram_business_account{id,username}'))
+        for business in get('me/businesses', 'id,name') or []:
+            for edge in ('owned_instagram_accounts', 'instagram_accounts', 'client_instagram_assets'):
+                add(get(f"{business['id']}/{edge}", 'id,username'))
+            add(get(f"{business['id']}/owned_pages", 'instagram_business_account{id,username}'))
+            add(get(f"{business['id']}/client_pages", 'instagram_business_account{id,username}'))
+        return sorted(found.items(), key=lambda pair: pair[1])
 
 
 class TikTok:
@@ -298,7 +345,7 @@ class YouTube:
 def clients(environ=None, session=None, sleep=time.sleep, stored_tiktok_token=None):
     """Build the configured clients. A network without credentials is held, not failed."""
     environ = os.environ if environ is None else environ
-    names = ('META_PAGE_TOKEN', 'TIKTOK_CLIENT_SECRET', 'TIKTOK_REFRESH_TOKEN', 'YOUTUBE_CLIENT_SECRET', 'YOUTUBE_REFRESH_TOKEN')
+    names = ('META_PAGE_TOKEN', 'INSTAGRAM_TOKEN', 'TIKTOK_CLIENT_SECRET', 'TIKTOK_REFRESH_TOKEN', 'YOUTUBE_CLIENT_SECRET', 'YOUTUBE_REFRESH_TOKEN')
     http = Http(session=session, secrets=[_env(n, environ) for n in names] + [stored_tiktok_token or ''], sleep=sleep)
     result, held = {}, {}
     if _env('META_PAGE_TOKEN', environ) and _env('META_PAGE_ID', environ):
@@ -310,7 +357,14 @@ def clients(environ=None, session=None, sleep=time.sleep, stored_tiktok_token=No
         else:
             held['instagram'] = 'Instagram is not connected yet.'
     else:
-        held['facebook'] = held['instagram'] = 'Facebook and Instagram are not connected yet.'
+        held['facebook'] = 'Facebook is not connected yet.'
+        held['instagram'] = 'Instagram is not connected yet.'
+    # A separate Instagram account (unified login) takes precedence over a Page-linked one.
+    if _env('INSTAGRAM_TOKEN', environ):
+        graph = GRAPH if _env('INSTAGRAM_API', environ) == 'facebook' else IG_GRAPH
+        result['instagram'] = Instagram(http, _env('INSTAGRAM_TOKEN', environ), _env('INSTAGRAM_USER_ID', environ) or None,
+                                        graph=graph, sleep=sleep)
+        held.pop('instagram', None)
     if all(_env(n, environ) for n in ('TIKTOK_CLIENT_KEY', 'TIKTOK_CLIENT_SECRET')) and (
             stored_tiktok_token or _env('TIKTOK_REFRESH_TOKEN', environ)):
         result['tiktok'] = TikTok(http, _env('TIKTOK_CLIENT_KEY', environ), _env('TIKTOK_CLIENT_SECRET', environ),
@@ -332,7 +386,14 @@ def prepare(networks, held):
         try:
             networks['facebook'].check()
         except (SocialError, RuntimeError, ValueError, KeyError) as error:
-            problems['facebook'] = problems['instagram'] = str(error)
+            problems['facebook'] = str(error)
+            if networks.get('instagram') is networks['facebook']:
+                problems['instagram'] = str(error)
+    if isinstance(networks.get('instagram'), Instagram):
+        try:
+            networks['instagram'].check()
+        except (SocialError, RuntimeError, ValueError, KeyError) as error:
+            problems['instagram'] = 'Instagram sign-in failed; reconnect Instagram. ' + str(error)
     if 'youtube' in networks:
         try:
             networks['youtube'].authorize()
