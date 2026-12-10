@@ -49,6 +49,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_APP_APPROVED: ${{ vars.TIKTOK_APP_APPROVED }}
           SOCIAL_STATE_KEY: ${{ secrets.SOCIAL_STATE_KEY }}
           CHECK: ${{ inputs.test_upload == true && '--test-upload' || ((github.event_name == 'pull_request' || inputs.check_connections == true) && '--check-connections' || '') }}
         run: python scripts/cloud-quiz-batches.py --phase deliver $CHECK

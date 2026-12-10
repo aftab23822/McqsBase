@@ -268,7 +268,8 @@ def connect_youtube():
 
 def connect_tiktok():
     print('TikTok\n')
-    print('Copy the Client key and Client secret of the McqsBase Publisher app from https://developers.tiktok.com/apps')
+    print('In the browser pane (TikTok app > Sandbox > Credentials), click the eye icons and copy')
+    print('the Client key and Client secret. Posts stay paused until TikTok approves the app.')
     key = input('Client key: ').strip()
     secret = getpass.getpass('Client secret (hidden): ').strip()
     redirect = 'https://www.mcqsbase.com/'
