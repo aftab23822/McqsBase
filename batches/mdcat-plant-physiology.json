@@ -1323,6 +1323,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        4,
+        46
+      ],
+      "count": 2,
+      "durationSeconds": 63,
+      "sha256": "2266051c8a0b4bbe7834d357152ce148ef88a15c8cab4bde8cad128fe6134b01",
+      "manifest": {
+        "title": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+        "sourceTitle": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-10T14:03:45.287048+00:00",
+        "sourceContentHash": "6a5fef2c9727bd72bf532cf263470c8c85eca051485c1142850f348788b663b3",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8443025764,
+          "sha": "d4700696ae61c19dcfc6f02a0756f20991850097",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-10T14:03:45.287048+00:00",
+          "url": "https://mcqs-base-3pbcywj5h-as-projects-10921176.vercel.app",
+          "publisherRunId": 48562124961
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 63,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "At standard reference conditions, what is the water potential of pure water?",
+            "choices": [
+              "Zero",
+              "Always positive",
+              "Always negative",
+              "Equal to its solute concentration"
+            ],
+            "correctIndex": 0,
+            "key": "3c4f8e7c4b56820b4e4c578aa0d074e5dac707a0f9166334a2196e8b0720fbb9",
+            "sourceNumber": 4
+          },
+          {
+            "question": "In a standard chloroplast, which process directly produces ATP during the light reactions?",
+            "choices": [
+              "Photophosphorylation driven by a proton gradient",
+              "Carbon dioxide diffusion through stomata",
+              "Sugar breakdown in the cytosol",
+              "Nitrogen fixation in root nodules"
+            ],
+            "correctIndex": 0,
+            "key": "3f8eb7202d879cb2e8d14cacbdc156537ccc104bd7d6039a10b0729e021fb264",
+            "sourceNumber": 46
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 17,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 20,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 24,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 51,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 58,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            4,
+            46
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-plant-physiology-part-01-2266051c8a0b4bbe.mp4",
+        "videoSha256": "2266051c8a0b4bbe7834d357152ce148ef88a15c8cab4bde8cad128fe6134b01",
+        "assetId": 860656159
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q4, 46 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 46\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q4, 46 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 46\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q4, 46 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 46\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q4, 46 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 46\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
