@@ -16,6 +16,10 @@ on:
         description: 'Upload one video to each network without a public post (YouTube private, Facebook draft)'
         type: boolean
         default: false
+      test_only:
+        description: 'Limit the test upload to one network (facebook, instagram, tiktok, youtube)'
+        type: string
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -51,5 +55,6 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TIKTOK_APP_APPROVED: ${{ vars.TIKTOK_APP_APPROVED }}
           SOCIAL_STATE_KEY: ${{ secrets.SOCIAL_STATE_KEY }}
+          TEST_ONLY: ${{ inputs.test_only }}
           CHECK: ${{ inputs.test_upload == true && '--test-upload' || ((github.event_name == 'pull_request' || inputs.check_connections == true) && '--check-connections' || '') }}
         run: python scripts/cloud-quiz-batches.py --phase deliver $CHECK
