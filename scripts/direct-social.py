@@ -272,9 +272,9 @@ class TikTok:
                                 retry=True, headers=self._headers(), json={})
         return result.get('data') or {}
 
-    def start(self, title, data, comment_disabled):
+    def start(self, title, data, comment_disabled, privacy='PUBLIC_TO_EVERYONE'):
         result = self.http.json('tiktok', 'POST', f'{TIKTOK}/post/publish/video/init/', headers=self._headers(), json={
-            'post_info': {'title': title, 'privacy_level': 'PUBLIC_TO_EVERYONE', 'disable_duet': True,
+            'post_info': {'title': title, 'privacy_level': privacy, 'disable_duet': True,
                           'disable_stitch': True, 'disable_comment': bool(comment_disabled),
                           'video_cover_timestamp_ms': 1000, 'brand_content_toggle': False,
                           'brand_organic_toggle': True, 'is_aigc': True},

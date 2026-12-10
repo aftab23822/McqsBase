@@ -416,7 +416,33 @@ def test_upload(storage, state):
     data = read_video(part)
     report = {'video': f"{slug} part {part['part']} ({len(data) // 1024} KB)"}
     now = datetime.now(timezone.utc)
+    if 'tiktok' in problems and os.environ.get('TIKTOK_REFRESH_TOKEN') and os.environ.get('TEST_ONLY', 'tiktok') in ('', 'tiktok'):
+        # Before TikTok's review the app may only post privately ("Only me"); that is enough to
+        # prove the upload and to record the review's demo video.
+        tiktok = direct.TikTok(direct.Http(secrets=[os.environ.get('TIKTOK_CLIENT_SECRET', '')]),
+                               os.environ.get('TIKTOK_CLIENT_KEY', ''), os.environ.get('TIKTOK_CLIENT_SECRET', ''),
+                               stored_tiktok_token(state) or os.environ['TIKTOK_REFRESH_TOKEN'])
+        try:
+            fresh = tiktok.authorize()
+            if fresh:
+                store_tiktok_token(state, fresh)
+                storage.save(state)
+            creator = tiktok.creator()
+            caption, text = direct._caption(part, 'tiktok')
+            publish_id, upload_url = tiktok.start(('[test] ' + text)[:2200], data, False, privacy='SELF_ONLY')
+            tiktok.upload(upload_url, data)
+            state_, post_id, error = tiktok.status(publish_id)
+            report['tiktok'] = (f"posted privately (Only me) to @{creator.get('creator_username', '?')}: {state_}"
+                                + (f' post {post_id}' if post_id else '') + (f' - {error}' if error else ''))
+        except (direct.SocialError, RuntimeError, ValueError, KeyError) as error:
+            report['tiktok'] = 'FAILED: ' + str(error)
+        problems = {k: v for k, v in problems.items() if k != 'tiktok'}
+        networks = {k: v for k, v in networks.items() if k != 'tiktok'}
     for network in direct.NETWORKS:
+        if network == 'tiktok' and 'tiktok' in report:
+            continue
+        if os.environ.get('TEST_ONLY') and network != os.environ['TEST_ONLY']:
+            continue
         if network in problems:
             report[network] = 'skipped: ' + problems[network]
             continue
