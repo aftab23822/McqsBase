@@ -12,8 +12,11 @@ import {
   Users
 } from 'lucide-react';
 import { parseBlogBody } from '../../lib/utils/blogContent';
+import { blogQuestionPath, getBlogQuestionPages, toPlainText } from '../../lib/utils/blogQuestions';
 
-const BlogArticleDetail = ({ article }) => {
+// questionPagesSlug is set only when this article is the published file the
+// question pages are built from, so every link drawn has a page behind it.
+const BlogArticleDetail = ({ article, questionPagesSlug }) => {
   if (!article) {
     return (
       <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white flex items-center justify-center">
@@ -47,6 +50,12 @@ const BlogArticleDetail = ({ article }) => {
   };
 
   const dynamicBlocks = article.body ? parseBlogBody(article.body) : [];
+  // Question number -> its own page, for questions that have one.
+  const questionPages = new Map(
+    questionPagesSlug && article.body
+      ? getBlogQuestionPages(questionPagesSlug, article.body).map((item) => [item.number, blogQuestionPath(questionPagesSlug, item.slug)])
+      : []
+  );
   const wordTheme = {
     navy: '#0B2A4A',
     green: '#16865A',
@@ -222,11 +231,13 @@ const BlogArticleDetail = ({ article }) => {
               const answer = row[2] || '';
               const answerKey = getAnswerKey(answer);
               const explanation = explanationIndex >= 0 ? row[explanationIndex] : '';
+              const questionPath = questionPages.get(String(number).replace(/\D/g, ''));
 
               return (
                 <article
                   key={rowIndex}
-                  className="overflow-hidden rounded-lg border bg-white shadow-sm"
+                  id={`q${String(number).replace(/\D/g, '')}`}
+                  className="scroll-mt-24 overflow-hidden rounded-lg border bg-white shadow-sm"
                   style={{ borderColor: '#d7e5ee' }}
                 >
                   <div className="flex items-center justify-between gap-4 border-b px-5 py-3" style={{ backgroundColor: wordTheme.lightBlue, borderColor: '#d7e5ee' }}>
@@ -247,7 +258,12 @@ const BlogArticleDetail = ({ article }) => {
 
                   <div className="px-5 py-5">
                     <p className="mb-5 text-lg font-semibold leading-relaxed" style={{ color: wordTheme.navy }}>
-                      {renderInlineText(question)}
+                      {questionPath ? (
+                        // Plain text here: a markdown link inside the question would nest <a> tags.
+                        <Link href={questionPath} className="hover:underline decoration-blue-300 underline-offset-4">
+                          {toPlainText(question)}
+                        </Link>
+                      ) : renderInlineText(question)}
                     </p>
 
                     {options.length > 0 && (
