@@ -120,7 +120,7 @@ export default async function BlogArticlePage({ params }) {
       />
       <ReCaptchaProvider siteKey={recaptchaSiteKey}>
         <Navbar />
-        <BlogArticleDetail article={article} />
+        <BlogArticleDetail article={article} questionPagesSlug={!databaseArticle && blogArticles[slug] ? slug : undefined} />
         <BlogLinkList title="Related practice articles" articles={linkGroups.related} />
         <BlogLinkList title="Latest articles" articles={linkGroups.latest} viewAll />
         <Footer />

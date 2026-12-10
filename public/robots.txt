@@ -1,3 +1,24 @@
+# AI training crawlers: they used most of the site's bandwidth without sending
+# visitors. The Vercel firewall also denies them; this asks well-behaved ones to
+# stop requesting at all. Google-Extended controls AI training only and does not
+# affect Googlebot or Google Search. AI assistants fetching a page for a user
+# (e.g. ChatGPT-User) are intentionally not listed.
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: PerplexityBot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: Omgilibot
+Disallow: /
+
 User-agent: *
 
 # NOTE: Do not broadly disallow query strings on sitemap URLs. Question sitemap
@@ -7,6 +28,7 @@ User-agent: *
 # Sitemap index
 Sitemap: https://www.mcqsbase.com/sitemap.xml
 Sitemap: https://www.mcqsbase.com/sitemap-main.xml
+Sitemap: https://www.mcqsbase.com/sitemap-blog-questions.xml
 Sitemap: https://www.mcqsbase.com/sitemap-questions.xml
 
 # Disallow admin areas
