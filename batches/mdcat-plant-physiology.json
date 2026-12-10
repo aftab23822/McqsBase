@@ -2251,6 +2251,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        1,
+        50
+      ],
+      "count": 2,
+      "durationSeconds": 79,
+      "sha256": "e110d6af0e7b9be732301537be58641d8a4bff19385f93265dbf09cdbd9de180",
+      "manifest": {
+        "title": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+        "sourceTitle": "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-10T14:03:45.287048+00:00",
+        "sourceContentHash": "6a5fef2c9727bd72bf532cf263470c8c85eca051485c1142850f348788b663b3",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8443025764,
+          "sha": "d4700696ae61c19dcfc6f02a0756f20991850097",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-10T14:03:45.287048+00:00",
+          "url": "https://mcqs-base-3pbcywj5h-as-projects-10921176.vercel.app",
+          "publisherRunId": 48562124961
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 79,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A plant cell is placed in a solution with a lower water potential than its cytoplasm. If the membrane is selectively permeable to water, which change is most likely?",
+            "choices": [
+              "Water enters the cell and it becomes more turgid",
+              "Water leaves the cell and it loses turgor",
+              "Solute leaves the cell until both solutions are pure water",
+              "No net water movement can occur"
+            ],
+            "correctIndex": 1,
+            "key": "10683cefed4d94be673b952e5fa940e8c17c3c4b490af7fdc87766f83f01a5e9",
+            "sourceNumber": 1
+          },
+          {
+            "question": "Which statement about stomatal opening during photosynthesis is most accurate?",
+            "choices": [
+              "Opening can increase carbon dioxide entry but also increases water loss",
+              "Opening prevents carbon dioxide from entering",
+              "Opening has no possible effect on transpiration",
+              "Opening converts oxygen into glucose"
+            ],
+            "correctIndex": 0,
+            "key": "27765e4a36e34949e41e726b86bcec368927e9b37afedc0940f4a413bdab071d",
+            "sourceNumber": 50
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 27,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 29,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 30,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 36,
+            "duration": 26,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 65,
+            "duration": 9,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 74,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            1,
+            50
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-plant-physiology-part-05-e110d6af0e7b9be7.mp4",
+        "videoSha256": "e110d6af0e7b9be732301537be58641d8a4bff19385f93265dbf09cdbd9de180",
+        "assetId": 860667357
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q1, 50 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 1, 50\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q1, 50 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 1, 50\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q1, 50 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 1, 50\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q1, 50 | 99 MDCAT-Style Plant Physiology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 1, 50\n99 MDCAT-Style Plant Physiology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-plant-physiology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-plant-physiology",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
