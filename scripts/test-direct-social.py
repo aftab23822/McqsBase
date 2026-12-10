@@ -212,6 +212,14 @@ class DirectPublisher(unittest.TestCase):
         networks, _ = direct.clients(environ={'INSTAGRAM_TOKEN': 'IG', 'INSTAGRAM_USER_ID': '42', 'INSTAGRAM_API': 'facebook'})
         self.assertEqual((networks['instagram'].graph, networks['instagram'].ig_user_id), (direct.GRAPH, '42'))
 
+    def test_tiktok_is_held_until_the_app_review_passes(self):
+        keys = {'TIKTOK_CLIENT_KEY': 'k', 'TIKTOK_CLIENT_SECRET': 's', 'TIKTOK_REFRESH_TOKEN': 'r'}
+        networks, held = direct.clients(environ=keys)
+        self.assertNotIn('tiktok', networks)
+        self.assertIn('review', held['tiktok'])
+        networks, held = direct.clients(environ={**keys, 'TIKTOK_APP_APPROVED': 'true'})
+        self.assertIn('tiktok', networks)
+
     def test_http_errors_never_leak_secrets(self):
         class Response:
             status_code = 400

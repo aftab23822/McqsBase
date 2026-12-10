@@ -389,6 +389,10 @@ def clients(environ=None, session=None, sleep=time.sleep, stored_tiktok_token=No
                                   stored_tiktok_token or _env('TIKTOK_REFRESH_TOKEN', environ), sleep=sleep)
     else:
         held['tiktok'] = 'TikTok is not connected yet.'
+    if 'tiktok' in result and _env('TIKTOK_APP_APPROVED', environ).lower() != 'true':
+        # TikTok rejects public posts from apps that have not passed its review; hold instead of failing daily.
+        del result['tiktok']
+        held['tiktok'] = 'TikTok public posting awaits TikTok app review.'
     if all(_env(n, environ) for n in ('YOUTUBE_CLIENT_ID', 'YOUTUBE_CLIENT_SECRET', 'YOUTUBE_REFRESH_TOKEN')):
         result['youtube'] = YouTube(http, _env('YOUTUBE_CLIENT_ID', environ), _env('YOUTUBE_CLIENT_SECRET', environ),
                                     _env('YOUTUBE_REFRESH_TOKEN', environ))
