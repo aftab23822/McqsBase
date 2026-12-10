@@ -1528,8 +1528,10 @@
   },
   "socialService": {
     "status": "checked",
-    "checkedAt": "2026-12-09T10:54:12.612043+00:00",
-    "blockedNetworks": {},
-    "authRecovery": {}
+    "provider": "direct",
+    "checkedAt": "2026-12-10T09:38:19.532531+00:00",
+    "blockedNetworks": {
+      "tiktok": "TikTok is not connected yet."
+    }
   }
 }
