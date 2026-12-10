@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "mdcat-plant-physiology": {
+    title: "99 MDCAT-Style Plant Physiology MCQs with Explanations",
+    excerpt:
+      "Practise plant water relations, mineral nutrition, photosynthesis, respiration and growth regulation with 99 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-10",
+    readTime: "35 min",
+    content: null,
+    body: readImportedBlogBody("mdcat-plant-physiology")
+  },
   "nat-ie-solution-concentration": {
     title: "99 NAT-IE-Style Solution Concentration MCQs with Worked Explanations",
     excerpt:
