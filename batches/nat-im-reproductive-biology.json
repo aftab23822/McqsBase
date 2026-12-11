@@ -1568,6 +1568,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        80,
+        55,
+        37
+      ],
+      "count": 3,
+      "durationSeconds": 88,
+      "sha256": "965669d35718393faf5e636a0d7e07cbaf08b171862cfbab58fad220b7390dd6",
+      "manifest": {
+        "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceTitle": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-11T14:38:15.711391+00:00",
+        "sourceContentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8474027876,
+          "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+          "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+          "publisherRunId": 48803238240
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 88,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A diploid human cell undergoes meiosis. What chromosome number is expected in each normal gamete?",
+            "choices": [
+              "23",
+              "46",
+              "69",
+              "92"
+            ],
+            "correctIndex": 0,
+            "key": "d166d452416611227dad22ca1baa0924db1fca07ce236a0c3c90141a9819e52a",
+            "sourceNumber": 80
+          },
+          {
+            "question": "Which process helps sperm become capable of fertilising an oocyte after entering the female reproductive tract?",
+            "choices": [
+              "Capacitation",
+              "Spermiogenesis",
+              "Implantation",
+              "Gastrulation"
+            ],
+            "correctIndex": 0,
+            "key": "a8826ede2f275f99934c2d6ac43bf472f5c7c834dee7a7fc5414e20eda6d5655",
+            "sourceNumber": 55
+          },
+          {
+            "question": "What is a major effect of progesterone on the uterine lining after ovulation?",
+            "choices": [
+              "It supports a secretory endometrium.",
+              "It triggers shedding of the functional layer immediately.",
+              "It converts the myometrium into an ovary.",
+              "It prevents all endometrial gland activity."
+            ],
+            "correctIndex": 0,
+            "key": "641acaa382fff88d5a1fb432891afb442fbcd1a0cecca2c12711104aec9a9839",
+            "sourceNumber": 37
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 17,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 20,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 24,
+            "duration": 19,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 46,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 50,
+            "duration": 24,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 76,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 77,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 83,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            80,
+            55,
+            37
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-im-reproductive-biology-part-02-965669d35718393f.mp4",
+        "videoSha256": "965669d35718393faf5e636a0d7e07cbaf08b171862cfbab58fad220b7390dd6",
+        "assetId": 865793139
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q80, 55, 37 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 80, 55, 37\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q80, 55, 37 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 80, 55, 37\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q80, 55, 37 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 80, 55, 37\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q80, 55, 37 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 80, 55, 37\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
