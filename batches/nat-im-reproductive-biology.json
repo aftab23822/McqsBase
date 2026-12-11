@@ -1336,6 +1336,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        4,
+        90
+      ],
+      "count": 2,
+      "durationSeconds": 82,
+      "sha256": "3b533267f44534857bf99805a93a986f6206920a9a78bce22decc39d007c9b0d",
+      "manifest": {
+        "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceTitle": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-11T14:38:15.711391+00:00",
+        "sourceContentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8474027876,
+          "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+          "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+          "publisherRunId": 48803238240
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 82,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which glands contribute a fructose-containing secretion that can provide energy for sperm?",
+            "choices": [
+              "Seminal vesicles",
+              "Thyroid glands",
+              "Adrenal glands",
+              "Pituitary gland"
+            ],
+            "correctIndex": 0,
+            "key": "1b6bff10e42628013862a8b2c843948aca87bdbc1ef59b9de2f03d9c33f38d62",
+            "sourceNumber": 4
+          },
+          {
+            "question": "Which statement correctly compares sperm and oocyte production in humans?",
+            "choices": [
+              "Spermatogenesis can produce four haploid cells from one primary spermatocyte, while oogenesis usually produces one functional ovum from one primary oocyte.",
+              "Both processes produce four equal functional gametes from each precursor.",
+              "Oogenesis occurs in seminiferous tubules, while spermatogenesis occurs in ovarian follicles.",
+              "Neither process involves meiosis."
+            ],
+            "correctIndex": 0,
+            "key": "c8eae75c450b9a830782193f485468d589418e734119bb2002e13a4be2a65a2b",
+            "sourceNumber": 90
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 17,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 20,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 24,
+            "duration": 36,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 63,
+            "duration": 14,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 77,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            4,
+            90
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-im-reproductive-biology-part-01-3b533267f4453485.mp4",
+        "videoSha256": "3b533267f44534857bf99805a93a986f6206920a9a78bce22decc39d007c9b0d",
+        "assetId": 865789891
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q4, 90 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 90\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q4, 90 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 90\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q4, 90 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 90\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q4, 90 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 4, 90\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
