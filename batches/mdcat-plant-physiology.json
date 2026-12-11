@@ -2085,7 +2085,8 @@
           "providerError": null,
           "url": "https://www.facebook.com/reel/1500181675394293/",
           "publicUrlVerified": true,
-          "verification": "provider-post-url"
+          "verification": "provider-post-url",
+          "commentStatus": "uncertain"
         },
         "tiktok": {
           "status": "held",
