@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-im-reproductive-biology",
   "createdAt": "2026-12-11T14:38:16.040824+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-im-reproductive-biology",
     "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
@@ -2694,5 +2694,85 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-im-reproductive-biology",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+    "sourceTitle": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+    "sourceContentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+    "productionDeployment": {
+      "id": 8474027876,
+      "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+      "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+      "publisherRunId": 48803238240
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          4,
+          90
+        ],
+        "count": 2,
+        "durationSeconds": 82,
+        "sha256": "3b533267f44534857bf99805a93a986f6206920a9a78bce22decc39d007c9b0d"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          80,
+          55,
+          37
+        ],
+        "count": 3,
+        "durationSeconds": 88,
+        "sha256": "965669d35718393faf5e636a0d7e07cbaf08b171862cfbab58fad220b7390dd6"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          32,
+          46,
+          68
+        ],
+        "count": 3,
+        "durationSeconds": 81,
+        "sha256": "968dbf8d73abdd5c99dec1706aff5a9ce9481f5e67ab842bd469c783da8fa13e"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          81,
+          5,
+          72
+        ],
+        "count": 3,
+        "durationSeconds": 77,
+        "sha256": "73a6d2ff8b6188809cdd896fff57eca368f3c61cd458a26f7d53ff79d5e491fd"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          45,
+          14,
+          87
+        ],
+        "count": 3,
+        "durationSeconds": 80,
+        "sha256": "a32c39f2de187b838c3e6da7298d41017514cfa6f10cc22db0be6331500bbbd6"
+      }
+    ]
+  }
 }
