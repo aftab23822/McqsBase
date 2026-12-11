@@ -1544,12 +1544,18 @@
       "verifiedPublications": 9
     },
     "nat-im-reproductive-biology": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/nat-im-reproductive-biology.json",
       "createdAt": "2026-12-11T14:38:16.040824+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-11T19:59:00+05:00",
+        "2026-12-11T20:29:00+05:00",
+        "2026-12-11T20:59:00+05:00",
+        "2026-12-11T21:29:00+05:00",
+        "2026-12-11T21:59:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
