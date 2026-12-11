@@ -2130,6 +2130,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        81,
+        5,
+        72
+      ],
+      "count": 3,
+      "durationSeconds": 77,
+      "sha256": "73a6d2ff8b6188809cdd896fff57eca368f3c61cd458a26f7d53ff79d5e491fd",
+      "manifest": {
+        "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceTitle": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-11T14:38:15.711391+00:00",
+        "sourceContentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8474027876,
+          "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+          "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+          "publisherRunId": 48803238240
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 77,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A cell with 46 chromosomes completes DNA replication before meiosis. How many chromosomes does it have immediately after replication?",
+            "choices": [
+              "46",
+              "23",
+              "92",
+              "184"
+            ],
+            "correctIndex": 0,
+            "key": "3ebc9f03f7b7aa4449bc4b9af1474e435d230b6228d519e873a5d78e05f9a1e1",
+            "sourceNumber": 81
+          },
+          {
+            "question": "Which gland surrounds the proximal part of the male urethra and adds fluid to semen?",
+            "choices": [
+              "Prostate gland",
+              "Seminal vesicle",
+              "Epididymis",
+              "Bulbourethral duct"
+            ],
+            "correctIndex": 0,
+            "key": "cab36f986678b090c2d28365bbf0ba9e80c4e9fb38a23f926635fa842124136a",
+            "sourceNumber": 5
+          },
+          {
+            "question": "Which germ layer gives rise to much of the nervous system?",
+            "choices": [
+              "Ectoderm",
+              "Mesoderm",
+              "Endoderm",
+              "Trophoblast"
+            ],
+            "correctIndex": 0,
+            "key": "7e2656567d0596dcfb90fd9b03c587bbca6019c86a474ce7eb9eb33a330b0b07",
+            "sourceNumber": 72
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 47,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 51,
+            "duration": 14,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 68,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 72,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            81,
+            5,
+            72
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-im-reproductive-biology-part-04-73a6d2ff8b618880.mp4",
+        "videoSha256": "73a6d2ff8b6188809cdd896fff57eca368f3c61cd458a26f7d53ff79d5e491fd",
+        "assetId": 865799611
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q81, 5, 72 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 81, 5, 72\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q81, 5, 72 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 81, 5, 72\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q81, 5, 72 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 81, 5, 72\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q81, 5, 72 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 81, 5, 72\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
