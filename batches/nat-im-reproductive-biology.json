@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-im-reproductive-biology",
   "createdAt": "2026-12-11T14:38:16.040824+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nat-im-reproductive-biology",
     "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
@@ -2882,5 +2882,8 @@
     "2026-12-11T21:29:00+05:00",
     "2026-12-11T21:59:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
