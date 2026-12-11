@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-im-reproductive-biology",
   "createdAt": "2026-12-11T14:38:16.040824+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-im-reproductive-biology",
     "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
@@ -1567,7 +1567,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-11T19:59:00+05:00"
     },
     {
       "part": 2,
@@ -1848,7 +1849,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-11T20:29:00+05:00"
     },
     {
       "part": 3,
@@ -2129,7 +2131,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-11T20:59:00+05:00"
     },
     {
       "part": 4,
@@ -2410,7 +2413,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-11T21:29:00+05:00"
     },
     {
       "part": 5,
@@ -2691,7 +2695,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-11T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2774,5 +2779,13 @@
         "sha256": "a32c39f2de187b838c3e6da7298d41017514cfa6f10cc22db0be6331500bbbd6"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-11T19:59:00+05:00",
+    "2026-12-11T20:29:00+05:00",
+    "2026-12-11T20:59:00+05:00",
+    "2026-12-11T21:29:00+05:00",
+    "2026-12-11T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
