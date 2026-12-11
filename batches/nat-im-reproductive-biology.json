@@ -2411,6 +2411,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        45,
+        14,
+        87
+      ],
+      "count": 3,
+      "durationSeconds": 80,
+      "sha256": "a32c39f2de187b838c3e6da7298d41017514cfa6f10cc22db0be6331500bbbd6",
+      "manifest": {
+        "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceTitle": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-11T14:38:15.711391+00:00",
+        "sourceContentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8474027876,
+          "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+          "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+          "publisherRunId": 48803238240
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 80,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which event marks day 1 of a menstrual cycle?",
+            "choices": [
+              "The first day of menstrual bleeding",
+              "The day of ovulation",
+              "The last day of the luteal phase",
+              "The day implantation occurs"
+            ],
+            "correctIndex": 0,
+            "key": "1f5a9c52a30b20bb05722df950b3a74c4e1aebd2c544e8ebdaba1e2b4da67eb7",
+            "sourceNumber": 45
+          },
+          {
+            "question": "How many sperm cells can form from one primary spermatocyte after completion of meiosis?",
+            "choices": [
+              "Four",
+              "Two",
+              "One",
+              "Eight"
+            ],
+            "correctIndex": 0,
+            "key": "63281b3496cf3f6fa37697584b0bec860c9d68936c63a33bb63a300695b0182d",
+            "sourceNumber": 14
+          },
+          {
+            "question": "Which hormone is most directly associated with maintaining the endometrium in early pregnancy before the placenta takes over much of hormone production?",
+            "choices": [
+              "Progesterone",
+              "FSH",
+              "Adrenaline",
+              "Melatonin"
+            ],
+            "correctIndex": 0,
+            "key": "9ae80bdff9c7411a174ce41da8ceefc6c07f79009d22734a71cc3aab55efbd4f",
+            "sourceNumber": 87
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 18,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 21,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 15,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 41,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 44,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 48,
+            "duration": 20,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 71,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 75,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            45,
+            14,
+            87
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-im-reproductive-biology-part-05-a32c39f2de187b83.mp4",
+        "videoSha256": "a32c39f2de187b838c3e6da7298d41017514cfa6f10cc22db0be6331500bbbd6",
+        "assetId": 865802840
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q45, 14, 87 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 45, 14, 87\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q45, 14, 87 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 45, 14, 87\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q45, 14, 87 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 45, 14, 87\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q45, 14, 87 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 45, 14, 87\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
