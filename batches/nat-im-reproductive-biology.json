@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nat-im-reproductive-biology",
+  "createdAt": "2026-12-11T14:38:16.040824+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-im-reproductive-biology",
+    "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8474027876,
+      "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+      "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+      "publisherRunId": 48803238240
+    },
+    "fetchedAt": "2026-12-11T14:38:15.711391+00:00",
+    "contentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+    "questions": [
+      {
+        "question": "Where are sperm produced in the human male reproductive system?",
+        "choices": [
+          "Seminiferous tubules",
+          "Epididymal duct",
+          "Vas deferens",
+          "Prostate gland"
+        ],
+        "key": "769488ebd0c6de0ed6037b3cb379b4757426de9aac51cca17521be85d6665dc6",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure is the principal site where sperm mature and are stored before transport?",
+        "choices": [
+          "Epididymis",
+          "Seminiferous tubule",
+          "Seminal vesicle",
+          "Prostate gland"
+        ],
+        "key": "ba4be2468286ab0cf10e3d4f882b5b2372dbe8913adcb5f0f158fd7082ac8ea5",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which tube carries sperm from the epididymis toward the ejaculatory duct?",
+        "choices": [
+          "Vas deferens",
+          "Ureter",
+          "Urethra",
+          "Seminiferous tubule"
+        ],
+        "key": "5a70e470b5e62a7f65e0431b6250e81b91a14b9251e8886fc6d2896a7ca9b8a6",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which glands contribute a fructose-containing secretion that can provide energy for sperm?",
+        "choices": [
+          "Seminal vesicles",
+          "Thyroid glands",
+          "Adrenal glands",
+          "Pituitary gland"
+        ],
+        "key": "1b6bff10e42628013862a8b2c843948aca87bdbc1ef59b9de2f03d9c33f38d62",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which gland surrounds the proximal part of the male urethra and adds fluid to semen?",
+        "choices": [
+          "Prostate gland",
+          "Seminal vesicle",
+          "Epididymis",
+          "Bulbourethral duct"
+        ],
+        "key": "cab36f986678b090c2d28365bbf0ba9e80c4e9fb38a23f926635fa842124136a",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which male reproductive structure also serves as a passage for urine?",
+        "choices": [
+          "Urethra",
+          "Vas deferens",
+          "Epididymis",
+          "Seminal vesicle"
+        ],
+        "key": "186d19ace32b38ec539f02bd7f09cff99fe9bd83d315def710c0b1f1f82ea181",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main role of the scrotum in relation to sperm production?",
+        "choices": [
+          "It helps keep the testes cooler than core body temperature.",
+          "It secretes most of the seminal fluid.",
+          "It stores urine before ejaculation.",
+          "It produces follicle-stimulating hormone."
+        ],
+        "key": "3fd606b459fd67ac4df0216747c900a43206f4faed441dfccac8b2d548b4bc2e",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cells in the testes produce testosterone in response to luteinising hormone?",
+        "choices": [
+          "Leydig cells",
+          "Sertoli cells",
+          "Spermatids",
+          "Spermatogonia"
+        ],
+        "key": "232905509a40a93147985e0a6cefb215a5169a143920fc2189e32b30f1c5633b",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cells support and nourish developing sperm cells within seminiferous tubules?",
+        "choices": [
+          "Sertoli cells",
+          "Leydig cells",
+          "Oocytes",
+          "Granulosa cells"
+        ],
+        "key": "7e583319996650da903c2cb578ca3469ed658a460a409b6b1661bff7d50bfc4e",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which sequence correctly follows sperm as it leaves the testes and reaches the urethra?",
+        "choices": [
+          "Epididymis, vas deferens, ejaculatory duct, urethra",
+          "Vas deferens, epididymis, urethra, ejaculatory duct",
+          "Urethra, epididymis, vas deferens, ejaculatory duct",
+          "Seminal vesicle, seminiferous tubule, epididymis, urethra"
+        ],
+        "key": "51652a6ae9f2a85068b3aeabbb06e576cf72623497bc7320d988c6a16eab6493",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the usual chromosome number of a human spermatogonium before meiosis?",
+        "choices": [
+          "46",
+          "23",
+          "92",
+          "22"
+        ],
+        "key": "03f70d81357dc090abbd876e20d04cea77e033f3f4d4c1028c57436fd0f49a0a",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many chromosomes are normally present in a human sperm cell?",
+        "choices": [
+          "23",
+          "46",
+          "22",
+          "44"
+        ],
+        "key": "f6588876154f37718b0f06f4f763a76b032c1c61f7cc18bb71481429fc331b85",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the usual chromosome number in a human primary spermatocyte before meiosis I?",
+        "choices": [
+          "46",
+          "23",
+          "92",
+          "22"
+        ],
+        "key": "088918052ca7fd86d28027f241ba1cc28f25fbca3b5676139b47c03aa844bbb4",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many sperm cells can form from one primary spermatocyte after completion of meiosis?",
+        "choices": [
+          "Four",
+          "Two",
+          "One",
+          "Eight"
+        ],
+        "key": "63281b3496cf3f6fa37697584b0bec860c9d68936c63a33bb63a300695b0182d",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the name of the process by which spermatids develop into spermatozoa?",
+        "choices": [
+          "Spermiogenesis",
+          "Spermatocytogenesis",
+          "Ovulation",
+          "Capacitation"
+        ],
+        "key": "8c17b99fd03f8705413215b5e479ba8f75fbb5d9953127de8cf8ad1dbc701cbd",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure on a sperm contains enzymes that help it penetrate the outer coverings of the oocyte?",
+        "choices": [
+          "Acrosome",
+          "Midpiece",
+          "Flagellum",
+          "Nucleus"
+        ],
+        "key": "b622e34fca45728aa079bf7d3bbc3efda7aba46ba395957878869ba6206bfb68",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the principal function of the sperm midpiece?",
+        "choices": [
+          "Providing ATP for movement through its mitochondria",
+          "Storing the sperm’s chromosomes",
+          "Releasing the oocyte from the ovary",
+          "Producing seminal fluid"
+        ],
+        "key": "cfe94afca670c1a2daef2de55426a0f3215358ab56528d5d01ad55b4e2bf79fa",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pituitary hormone acts directly on Leydig cells to stimulate testosterone production?",
+        "choices": [
+          "Luteinising hormone",
+          "Follicle-stimulating hormone",
+          "Prolactin",
+          "Oxytocin"
+        ],
+        "key": "0713a93f03afd70d7736e9d3b7764a79e3f338dd6aa9a3915a6c299f5ac6fe6f",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone acts on Sertoli cells and supports spermatogenesis?",
+        "choices": [
+          "Follicle-stimulating hormone",
+          "Thyroxine",
+          "Calcitonin",
+          "Glucagon"
+        ],
+        "key": "b37a810eadc3b7c728c5108a29f28818160f7cf05983c45e8b4cba565c209838",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure releases an oocyte during ovulation?",
+        "choices": [
+          "Ovary",
+          "Uterus",
+          "Cervix",
+          "Vagina"
+        ],
+        "key": "f7400ed194cf5e6123d9eaabdc8277d211ad7fae751d410f0914682985b8aaa7",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structures at the end of a uterine tube help collect the ovulated oocyte?",
+        "choices": [
+          "Fimbriae",
+          "Villi",
+          "Cilia of the cervix",
+          "Endometrial glands"
+        ],
+        "key": "d68d3a6fa3558188d1c0d5e0f7da1558a67b8dd3001811d1539fa53166066f9d",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where does fertilisation most commonly occur in humans?",
+        "choices": [
+          "Uterine tube",
+          "Cervical canal",
+          "Uterine cavity",
+          "Vagina"
+        ],
+        "key": "2971660a47ac8da09e8111689c95f5247fc6196176074ebbc22f68735937d7dc",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which layer of the uterus is shed during menstruation?",
+        "choices": [
+          "Functional layer of the endometrium",
+          "Myometrium",
+          "Perimetrium",
+          "Entire uterine wall"
+        ],
+        "key": "5c9f8d01b9437eed729017b8b2f7be7dfeefa669cb41a91c6c00bd48a39682cf",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which uterine layer is made primarily of smooth muscle?",
+        "choices": [
+          "Myometrium",
+          "Endometrium",
+          "Perimetrium",
+          "Cervical epithelium"
+        ],
+        "key": "7c0276732c90ebff6ed76fca68e438e4a9e14beb0afd4a83c86c0410e28011d3",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure forms the lower, narrow opening of the uterus into the vagina?",
+        "choices": [
+          "Cervix",
+          "Fundus",
+          "Ovary",
+          "Fimbria"
+        ],
+        "key": "c955e7cf6d894f5f3820315e4c1a9d8e759cbbfadd014dfbff46e54a8e87a77f",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cells in an ovarian follicle produce much of the oestrogen during follicular development?",
+        "choices": [
+          "Granulosa cells",
+          "Leydig cells",
+          "Sertoli cells",
+          "Trophoblast cells"
+        ],
+        "key": "5525bd15de049a84acbde0a8faa969546332ab475487ff8eb8cd420b362c17a0",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which ovarian cells produce androgen precursors in response to LH?",
+        "choices": [
+          "Theca interna cells",
+          "Granulosa cells",
+          "Oocytes",
+          "Endometrial cells"
+        ],
+        "key": "84e5719c85b8748a8d960eee0d69c456bc0326603ab6e90d8ff0af075dfcf634",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the usual chromosome number of a human oogonium before meiosis?",
+        "choices": [
+          "46",
+          "23",
+          "22",
+          "92"
+        ],
+        "key": "406a725b8d616b6a8180550f663befddea771609f2c491765e9dfec967392a91",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many functional ova usually result from the meiotic divisions of one primary oocyte?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "45ecddc9626cb41a77fa008d3c9eeeeff9c7974541ac9961ebf3ced68b0dbcb9",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "At which stage is the primary oocyte arrested for a long period before ovulation?",
+        "choices": [
+          "Prophase I",
+          "Metaphase I",
+          "Prophase II",
+          "Metaphase II"
+        ],
+        "key": "aa5a9c6c0818e976aa1ae92f5d6ca5f038b699ff0c9096d13daf3eaebc87dc0f",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "At what stage is the secondary oocyte typically arrested when it is ovulated?",
+        "choices": [
+          "Metaphase II",
+          "Prophase I",
+          "Anaphase I",
+          "Telophase I"
+        ],
+        "key": "b47d0d37ecf50dfa4bfe88daec8c4bc2ed1f1ef36da3f579edb816fae27f9b4e",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which event normally causes a secondary oocyte to complete meiosis II?",
+        "choices": [
+          "Fertilisation",
+          "Menstruation",
+          "Implantation",
+          "Follicle recruitment"
+        ],
+        "key": "e62623cb9e1270f4ba65e9d5a522353f5440c4dbe81a25309a59f5ac0148c8d0",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone surge is the immediate trigger for ovulation in a typical cycle?",
+        "choices": [
+          "Luteinising hormone",
+          "Progesterone",
+          "Prolactin",
+          "Human chorionic gonadotropin"
+        ],
+        "key": "5ed6eeaeb73ef395cefae08f63e93b089ad61bab244c455e3ff4f90f2710be8b",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pituitary hormone primarily stimulates growth of ovarian follicles?",
+        "choices": [
+          "Follicle-stimulating hormone",
+          "Oxytocin",
+          "Vasopressin",
+          "Melatonin"
+        ],
+        "key": "28ad2a9f0e688e4afb904571e21070210d593511f89853c0b5091fdd097fb74f",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which ovarian structure forms from the follicle after ovulation?",
+        "choices": [
+          "Corpus luteum",
+          "Corpus albicans immediately before ovulation",
+          "Primary follicle",
+          "Zona pellucida"
+        ],
+        "key": "ab3847d49078e1701429d3ae19191a6edb584f179560118743ca562e2ef9f2bd",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone is secreted mainly by the corpus luteum during the luteal phase?",
+        "choices": [
+          "Progesterone",
+          "Thyroxine",
+          "Adrenaline",
+          "Insulin"
+        ],
+        "key": "2f3ee003af2861843cff6a09aea250f44d5f96efddc2f1f18b8c6c5af91f2f98",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a major effect of progesterone on the uterine lining after ovulation?",
+        "choices": [
+          "It supports a secretory endometrium.",
+          "It triggers shedding of the functional layer immediately.",
+          "It converts the myometrium into an ovary.",
+          "It prevents all endometrial gland activity."
+        ],
+        "key": "641acaa382fff88d5a1fb432891afb442fbcd1a0cecca2c12711104aec9a9839",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "What change in ovarian hormones commonly precedes menstruation when pregnancy has not occurred?",
+        "choices": [
+          "A fall in progesterone and oestrogen",
+          "A sustained rise in hCG",
+          "A continuous rise in progesterone",
+          "A sudden rise in testosterone"
+        ],
+        "key": "8fdd988da420f726230869f97ab5e2e3298e1d7bba4ac460e8306d700cbfea42",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone is produced by the early embryo and helps maintain the corpus luteum in early pregnancy?",
+        "choices": [
+          "Human chorionic gonadotropin",
+          "Follicle-stimulating hormone",
+          "Prolactin",
+          "Oxytocin"
+        ],
+        "key": "06576808c93aa2288b7228af54e852410534c8734bd2355d8bf545f088275771",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone is secreted by the anterior pituitary and promotes milk production after birth?",
+        "choices": [
+          "Prolactin",
+          "Oxytocin",
+          "LH",
+          "hCG"
+        ],
+        "key": "1cb7ebdc09307d29a4ec80b0a047dbdf6db0029d505f903827917b9ee7e71043",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone causes milk ejection from the mammary glands?",
+        "choices": [
+          "Oxytocin",
+          "Prolactin",
+          "FSH",
+          "Progesterone"
+        ],
+        "key": "0a908c838e4b5c17cefa9a4899ea270da31c0fe1e426b05dde16462dc356d23e",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main function of GnRH in reproductive hormone control?",
+        "choices": [
+          "It stimulates the anterior pituitary to release FSH and LH.",
+          "It directly causes the uterus to contract during labour.",
+          "It is secreted by the corpus luteum to maintain the endometrium.",
+          "It converts an oocyte into a zygote."
+        ],
+        "key": "31d71e5d488e318c2341ce43447088d39ce8efcb8d22b947dce8caf47c0f16a4",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes negative feedback in the reproductive hormone axis?",
+        "choices": [
+          "A rise in a downstream hormone can reduce upstream hormone release.",
+          "Every hormone rise causes a larger rise in all other hormones.",
+          "Ovarian hormones have no effect on the brain or pituitary.",
+          "Negative feedback occurs only after fertilisation."
+        ],
+        "key": "06828e446686dcc6b1630977ceae3d99987295f44608b9e549d5197b0152660e",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a typical 28-day cycle, around which day does ovulation often occur?",
+        "choices": [
+          "Day 14",
+          "Day 1",
+          "Day 7",
+          "Day 28 in every cycle"
+        ],
+        "key": "314e808e57d2dc1ef033ddde11e75f557587955fcff5c0f77c9ba41cd8b74f5e",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which event marks day 1 of a menstrual cycle?",
+        "choices": [
+          "The first day of menstrual bleeding",
+          "The day of ovulation",
+          "The last day of the luteal phase",
+          "The day implantation occurs"
+        ],
+        "key": "1f5a9c52a30b20bb05722df950b3a74c4e1aebd2c544e8ebdaba1e2b4da67eb7",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which phase of the ovarian cycle occurs before ovulation?",
+        "choices": [
+          "Follicular phase",
+          "Luteal phase",
+          "Menstrual phase only",
+          "Secretory phase"
+        ],
+        "key": "c32d7e45960871a4d751ce9b2c9dee6d289f19da2a3af44c484a9eb852d2f5ad",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which phase of the ovarian cycle follows ovulation?",
+        "choices": [
+          "Luteal phase",
+          "Follicular phase",
+          "Menstrual phase",
+          "Proliferative phase"
+        ],
+        "key": "38ed1d4203af42719cf1b4b3afd5c2c4134cc3a70c167462298f5c42ba263433",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which uterine phase is characterised by rebuilding and thickening of the endometrium after menstruation?",
+        "choices": [
+          "Proliferative phase",
+          "Secretory phase",
+          "Luteal phase",
+          "Ovulatory phase"
+        ],
+        "key": "1935eeb878d102fc6f181f683b01d6ac379129f51480a15f048122a7d4d6f78b",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which uterine phase follows ovulation and is strongly influenced by progesterone?",
+        "choices": [
+          "Secretory phase",
+          "Menstrual phase",
+          "Proliferative phase",
+          "Follicular phase"
+        ],
+        "key": "c341696c9bce8f2641f46b810266690edbcb2cc4e47b54ea68b7c2e3664dd853",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does basal body temperature often rise slightly after ovulation?",
+        "choices": [
+          "Progesterone has a mild temperature-raising effect.",
+          "FSH causes a large immediate fall in body temperature.",
+          "The endometrium releases heat into the blood.",
+          "The oocyte produces thyroid hormone."
+        ],
+        "key": "8e8643ac991ce02b44aa85ba1a824a6f52e84d861982653a5ec12772b28d7bf6",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "If fertilisation does not occur, what usually happens to the corpus luteum?",
+        "choices": [
+          "It regresses.",
+          "It becomes the placenta.",
+          "It releases a new oocyte.",
+          "It remains active indefinitely."
+        ],
+        "key": "e4e07c4ceb8083430c476a57a4709721cc0c27c8360be505d91d42f430d884ac",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cell normally enters the uterine tube at ovulation?",
+        "choices": [
+          "Secondary oocyte",
+          "Primary oocyte",
+          "Oogonium",
+          "Blastocyst"
+        ],
+        "key": "d946a14d60b18b8b2df33df8ac280d84e377f3cc5b7d58eada59c21c418232a1",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the name of the glycoprotein coat surrounding the mammalian oocyte?",
+        "choices": [
+          "Zona pellucida",
+          "Endometrium",
+          "Myometrium",
+          "Acrosome"
+        ],
+        "key": "a92994963de090be11d068bda213e939bb321294df63f0ec0a6c880365cf535d",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cells form the outer layer surrounding the zona pellucida of a recently ovulated oocyte?",
+        "choices": [
+          "Corona radiata cells",
+          "Leydig cells",
+          "Sertoli cells",
+          "Trophoblast cells"
+        ],
+        "key": "bb0a17c86f267890f425ab46db38d5038b3c213456f1188500254120be602b9e",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which process helps sperm become capable of fertilising an oocyte after entering the female reproductive tract?",
+        "choices": [
+          "Capacitation",
+          "Spermiogenesis",
+          "Implantation",
+          "Gastrulation"
+        ],
+        "key": "a8826ede2f275f99934c2d6ac43bf472f5c7c834dee7a7fc5414e20eda6d5655",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the acrosome reaction associated with?",
+        "choices": [
+          "Release of enzymes that help sperm cross the oocyte’s surrounding layers",
+          "Formation of the endometrium",
+          "Completion of meiosis by a spermatogonium",
+          "Release of progesterone by the corpus luteum"
+        ],
+        "key": "9ae6f97540f94af42714d70c11a94a74822cdc3de1292ad13b05d86160f77b37",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is one key effect of the cortical reaction after a sperm fuses with an oocyte?",
+        "choices": [
+          "It helps prevent additional sperm from entering.",
+          "It causes the uterus to release a second oocyte.",
+          "It changes the zygote back into a haploid cell.",
+          "It starts sperm production in the ovary."
+        ],
+        "key": "933215b7c9e2dd3153b60e1199738acb58410972c41cf75c234c5e7110a3c1f9",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the usual chromosome number of a human zygote after normal fertilisation?",
+        "choices": [
+          "46",
+          "23",
+          "22",
+          "92"
+        ],
+        "key": "180a0af3f507910be599c3a1c90560ed6f383f3ef61d5a308ec2c5942148e1b3",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "A human sperm contributes 23 chromosomes. How many chromosomes does the oocyte normally contribute?",
+        "choices": [
+          "23",
+          "46",
+          "22",
+          "44"
+        ],
+        "key": "102fa47583421c81cd13c5944150906102753acddd9b03201879295d757e0859",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which sex chromosome can a normal human egg contribute?",
+        "choices": [
+          "X only",
+          "Y only",
+          "Either X or Y",
+          "Neither X nor Y"
+        ],
+        "key": "26f0e617d86083d64bc1944799458a87e3df549837ae11ba91e5582db2df4663",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which combination of gametes usually forms an XX zygote?",
+        "choices": [
+          "X-bearing egg and X-bearing sperm",
+          "Y-bearing egg and X-bearing sperm",
+          "X-bearing egg and Y-bearing sperm",
+          "Y-bearing egg and Y-bearing sperm"
+        ],
+        "key": "9a20a7ad43bbfd16a3f9387385adcaf842f07e8248598f667ebfae8d5243b2f1",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which combination of gametes usually forms an XY zygote?",
+        "choices": [
+          "X-bearing egg and Y-bearing sperm",
+          "Y-bearing egg and X-bearing sperm",
+          "X-bearing egg and X-bearing sperm",
+          "Y-bearing egg and Y-bearing sperm"
+        ],
+        "key": "200757ad95281d2f7c1fd33eb7d881373f4410eb4c0bd322bcbec35b223a7c88",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the name for the rapid mitotic divisions of the zygote without a substantial increase in the embryo’s overall size?",
+        "choices": [
+          "Cleavage",
+          "Gastrulation",
+          "Implantation",
+          "Ovulation"
+        ],
+        "key": "f836f9f6b85b6ec674c2748338bf88686de55c31f455a89e9627f60d3d7dd41a",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which early embryo stage is a compact ball of cells formed after cleavage?",
+        "choices": [
+          "Morula",
+          "Blastocyst",
+          "Gastrula",
+          "Foetus"
+        ],
+        "key": "8287a8fd614ffb0343bb71b1fa0ffec8c502841fcef16fffc2ead5f51273eea1",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure is formed when a cavity develops within the early embryo?",
+        "choices": [
+          "Blastocyst",
+          "Morula",
+          "Spermatid",
+          "Primary follicle"
+        ],
+        "key": "368dc235e59741b063049e83f8730089ba046b1dd86ba61d2ac1c4032e6398af",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which part of the blastocyst gives rise to most of the embryo proper?",
+        "choices": [
+          "Inner cell mass",
+          "Trophoblast",
+          "Zona pellucida",
+          "Corona radiata"
+        ],
+        "key": "aec87356fc1b82dca0c80670c3bc0de99c20c7113d8190cee89ff7061caef446",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which blastocyst component contributes substantially to the fetal portion of the placenta?",
+        "choices": [
+          "Trophoblast",
+          "Inner cell mass alone",
+          "Zona pellucida",
+          "Morula’s outermost blastomeres only"
+        ],
+        "key": "49fef6088dbe141038f0e6ea759d4f0c97e83765a3ed058f7157eedae0067971",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is implantation?",
+        "choices": [
+          "Attachment and embedding of the blastocyst in the endometrium",
+          "Release of an oocyte from an ovarian follicle",
+          "Fusion of two sperm cells",
+          "Shedding of the uterine lining"
+        ],
+        "key": "da7f2068ff698457fee99393aafa23da50d6d6cea0e5866e7899bed569c7d11e",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which tissue layer of the blastocyst first interacts with the endometrium during implantation?",
+        "choices": [
+          "Trophoblast",
+          "Inner cell mass",
+          "Myometrium",
+          "Zona pellucida"
+        ],
+        "key": "a4528d1ba3b8ceec937882c2bb6e53204aed9e6fb22571831bfae3db0d661384",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which process establishes the three primary germ layers in the developing embryo?",
+        "choices": [
+          "Gastrulation",
+          "Cleavage",
+          "Ovulation",
+          "Capacitation"
+        ],
+        "key": "3ec038a4eb17031b7b25933868af932ef691e6889a6dc69aa7edd03e276c82e8",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which set contains the three primary germ layers?",
+        "choices": [
+          "Ectoderm, mesoderm, endoderm",
+          "Trophoblast, zona pellucida, amnion",
+          "Epidermis, dermis, hypodermis",
+          "Follicle, corpus luteum, endometrium"
+        ],
+        "key": "5ee8340f22b74769cd521d401007a9ebab37c2d4d2d6c662803d1bb8af6cdfb1",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which germ layer gives rise to much of the nervous system?",
+        "choices": [
+          "Ectoderm",
+          "Mesoderm",
+          "Endoderm",
+          "Trophoblast"
+        ],
+        "key": "7e2656567d0596dcfb90fd9b03c587bbca6019c86a474ce7eb9eb33a330b0b07",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which germ layer gives rise to much of the skeletal muscle and connective tissue?",
+        "choices": [
+          "Mesoderm",
+          "Ectoderm",
+          "Endoderm",
+          "Trophoblast"
+        ],
+        "key": "bab2b54b6f66a3235b08b60aed70ff96ba84c6f93a93368439b70f6422f4dbd7",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which germ layer gives rise to the epithelial lining of much of the digestive tract?",
+        "choices": [
+          "Endoderm",
+          "Ectoderm",
+          "Mesoderm",
+          "Trophoblast"
+        ],
+        "key": "6931ea0f8b942515589b8ea87973b6d165fb6f7d19695782a57308b368a40980",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main role of the placenta in exchange between maternal and fetal blood?",
+        "choices": [
+          "It permits exchange of gases, nutrients and wastes without normally mixing the two blood supplies directly.",
+          "It produces sperm for the fetus.",
+          "It replaces the fetal heart throughout development.",
+          "It makes the fetal blood identical to maternal blood."
+        ],
+        "key": "06dc280332b4df199b0ff228bd06a039fb2705a4f261c494d0a4e5a4db9e01e1",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which membrane surrounds the fluid-filled cavity that cushions the developing embryo?",
+        "choices": [
+          "Amnion",
+          "Chorion only",
+          "Endometrium",
+          "Zona pellucida"
+        ],
+        "key": "5baef18c8658ece87b9be6a55ed82cf71f60940aca00892401d4b0c37a77c667",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a principal function of amniotic fluid?",
+        "choices": [
+          "It cushions the developing embryo and permits movement.",
+          "It supplies the embryo with sperm cells.",
+          "It becomes the maternal endometrium.",
+          "It triggers ovulation in the next cycle."
+        ],
+        "key": "388dc2ae5bda0cbdb44cb9691913c948144f34bbc4d3b06213ad7a081956bf34",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best distinguishes an embryo from a gamete?",
+        "choices": [
+          "An embryo develops from a fertilised egg; a gamete is a reproductive cell.",
+          "An embryo is always haploid; a gamete is always diploid.",
+          "An embryo is produced only in the testes; a gamete only in the uterus.",
+          "An embryo has no cells; a gamete is a tissue."
+        ],
+        "key": "ecb39a5d5de4b96a560bee2cf34ecc4e6916225bfca8efbbca830f5ab88308f1",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cell division increases the number of cells during early cleavage?",
+        "choices": [
+          "Mitosis",
+          "Meiosis I",
+          "Meiosis II only",
+          "Binary fission"
+        ],
+        "key": "daea7e8c56fee7546c45e76104bbdd4732e36da4ec5d76439714529981818eb6",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "A diploid human cell undergoes meiosis. What chromosome number is expected in each normal gamete?",
+        "choices": [
+          "23",
+          "46",
+          "69",
+          "92"
+        ],
+        "key": "d166d452416611227dad22ca1baa0924db1fca07ce236a0c3c90141a9819e52a",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A cell with 46 chromosomes completes DNA replication before meiosis. How many chromosomes does it have immediately after replication?",
+        "choices": [
+          "46",
+          "23",
+          "92",
+          "184"
+        ],
+        "key": "3ebc9f03f7b7aa4449bc4b9af1474e435d230b6228d519e873a5d78e05f9a1e1",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "At the end of meiosis I, what happens to homologous chromosomes?",
+        "choices": [
+          "They separate into different cells.",
+          "They remain paired in one cell and become identical.",
+          "They replicate for a second time.",
+          "They fuse to form a zygote."
+        ],
+        "key": "cc14f8a773a99512eeb350ccebe2e9e1228f117c1763909dbaea641f14c26cc1",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which event in meiosis contributes to genetic variation by exchanging DNA between homologous chromosomes?",
+        "choices": [
+          "Crossing over",
+          "Cytokinesis",
+          "Implantation",
+          "Spermiogenesis"
+        ],
+        "key": "3fa92f50f5bcc5533d4912128b05283fb365463d059105b7c51258dd711b1449",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about polar bodies in human oogenesis is correct?",
+        "choices": [
+          "They receive little cytoplasm and usually do not develop into functional ova.",
+          "They are the main cells that become sperm.",
+          "They are formed by mitosis in the uterus.",
+          "They carry twice the chromosomes of the ovum."
+        ],
+        "key": "0cfb47dbd1ff95e82e4f9ccae42638b98af8b947638813a704b45a2c2b54a84a",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which event occurs first in a typical sequence after sperm and oocyte unite?",
+        "choices": [
+          "Formation of a zygote",
+          "Implantation",
+          "Gastrulation",
+          "Birth"
+        ],
+        "key": "00dc2c8ae176d6d7a2631f1aff4e50e94ff9a3fa54919808fc7776fb64f13010",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which sequence correctly orders early human development?",
+        "choices": [
+          "Zygote, cleavage, morula, blastocyst, implantation",
+          "Blastocyst, zygote, implantation, morula, cleavage",
+          "Morula, implantation, zygote, blastocyst, cleavage",
+          "Cleavage, gastrulation, ovulation, zygote, morula"
+        ],
+        "key": "11cd7158ad74936092953f72cf1ca482f1ec4bbe0a715d1b1c630f9b5ee8e2e5",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone is most directly associated with maintaining the endometrium in early pregnancy before the placenta takes over much of hormone production?",
+        "choices": [
+          "Progesterone",
+          "FSH",
+          "Adrenaline",
+          "Melatonin"
+        ],
+        "key": "9ae80bdff9c7411a174ce41da8ceefc6c07f79009d22734a71cc3aab55efbd4f",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the source of hCG shortly after implantation?",
+        "choices": [
+          "Trophoblast tissue",
+          "Sertoli cells",
+          "Leydig cells",
+          "Anterior pituitary only"
+        ],
+        "key": "f3b1ace2a8834124aca283d6bbd144f8a0fdf5321bfcb59239988034cdce4141",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pathway best describes the route an ovulated oocyte takes toward the uterus?",
+        "choices": [
+          "Ovary, uterine tube, uterus",
+          "Ovary, ureter, bladder, uterus",
+          "Uterus, uterine tube, ovary",
+          "Ovary, cervix, vagina, uterus"
+        ],
+        "key": "3bc6bb2fa26118f41e0e1955f47c72b952cc7d9e5d7d22ef344957718624d2db",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement correctly compares sperm and oocyte production in humans?",
+        "choices": [
+          "Spermatogenesis can produce four haploid cells from one primary spermatocyte, while oogenesis usually produces one functional ovum from one primary oocyte.",
+          "Both processes produce four equal functional gametes from each precursor.",
+          "Oogenesis occurs in seminiferous tubules, while spermatogenesis occurs in ovarian follicles.",
+          "Neither process involves meiosis."
+        ],
+        "key": "c8eae75c450b9a830782193f485468d589418e734119bb2002e13a4be2a65a2b",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A secondary oocyte has not been fertilised. Which statement best describes its meiotic state at ovulation?",
+        "choices": [
+          "It is arrested in metaphase II.",
+          "It has completed both meiotic divisions.",
+          "It is still a diploid oogonium.",
+          "It has completed meiosis I but already formed a zygote."
+        ],
+        "key": "6516ebcbbf40fbe3e0e7d1eef4f9aae576175e0b76dc33e58d4cb02d78ecff21",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is the uterine lining relatively thick and glandular after ovulation?",
+        "choices": [
+          "Progesterone promotes secretory changes that prepare it for possible implantation.",
+          "LH converts the endometrium into ovarian tissue.",
+          "The myometrium moves into the uterine cavity.",
+          "The oocyte directly builds the endometrial glands."
+        ],
+        "key": "d6f2a532da59f15c2fc68d3a56ed1f6ff2edc3d8d16cda031d0cc61f7a4f569e",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best explains the relationship between ovulation and the menstrual cycle?",
+        "choices": [
+          "Ovulation separates the follicular phase from the luteal phase of the ovarian cycle.",
+          "Ovulation begins the secretory phase before follicle development.",
+          "Ovulation is the same event as menstruation.",
+          "Ovulation occurs in the uterus when the endometrium is shed."
+        ],
+        "key": "8e932054074f4b2d5833b3db27e104fe5d022cf8f2511246dabbd8ce38438c49",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "If LH does not surge in a cycle, which event is most directly unlikely to occur normally?",
+        "choices": [
+          "Ovulation",
+          "Sperm production in the testes",
+          "Implantation of an already formed blastocyst",
+          "Milk ejection"
+        ],
+        "key": "5c3376c3e597a5af4699b467cfcbedc38727e7b231134e01c03ff2b3f46571ba",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which hormone level rises substantially in the follicular phase as the developing follicle grows?",
+        "choices": [
+          "Oestrogen",
+          "hCG",
+          "Oxytocin",
+          "Calcitonin"
+        ],
+        "key": "e0efdd917279c49b28bad791578eae0ae59858718653c507b3559a24ff04bf34",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about the two pituitary gonadotropins is accurate?",
+        "choices": [
+          "FSH and LH are released by the anterior pituitary.",
+          "FSH is released by the ovary, while LH is released by the uterus.",
+          "Both are produced by the placenta throughout life.",
+          "LH is a steroid made by Sertoli cells."
+        ],
+        "key": "574e1304cd0a2e7eee9f8e153cad492e07c9ef38cbee465efe54efd908675799",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a typical male reproductive hormone pathway, which sequence is correct?",
+        "choices": [
+          "GnRH stimulates pituitary FSH and LH; LH stimulates Leydig-cell testosterone production.",
+          "Testosterone stimulates the ovary to release GnRH; GnRH produces sperm directly.",
+          "Prolactin stimulates the testes to release hCG; hCG forms the epididymis.",
+          "Oxytocin stimulates Leydig cells to produce FSH."
+        ],
+        "key": "3003b8f303b30231db0f65b012d57efa9c6d47342916a73915bbcac125f07463",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes the function of the epididymis compared with the seminiferous tubules?",
+        "choices": [
+          "The tubules produce sperm, while the epididymis supports sperm maturation and storage.",
+          "The epididymis produces sperm, while the tubules store urine.",
+          "Both structures produce seminal fluid but not sperm.",
+          "The tubules transport sperm to the bladder, while the epididymis produces testosterone."
+        ],
+        "key": "7e7cbb3acd6c9f5345385a0cdc574e1fa40dc0ddf92b3deb85fd0ef5cbb1f058",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which option correctly pairs a reproductive structure with its principal role?",
+        "choices": [
+          "Vas deferens — transports sperm",
+          "Seminal vesicle — produces oocytes",
+          "Ovary — produces sperm",
+          "Cervix — produces testosterone"
+        ],
+        "key": "7fdfeb87a4464abbd4d469d50c1560bb9ebee64350150b1101170d05cb258a51",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about the female gamete is correct?",
+        "choices": [
+          "The ovulated secondary oocyte is haploid and arrested in meiosis II.",
+          "The ovulated primary oocyte is diploid and has completed meiosis II.",
+          "The ovulated ovum always contains 46 chromosomes.",
+          "A mature oocyte is produced in the uterine lining."
+        ],
+        "key": "dcca3a71ea2aaa396034ffba632fcaa73dde04eb37d593167cb1ca367a6d4b46",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "2f748704e0f7208939c7352cce4a00824f79884bee0129e31d70ecbe4fc9f8ba",
+      "sourceQuestionNumbers": [
+        4,
+        90,
+        80,
+        55,
+        37,
+        32,
+        46,
+        68,
+        81,
+        5,
+        72,
+        45,
+        14,
+        87,
+        28,
+        82,
+        57,
+        31,
+        16,
+        67,
+        10,
+        78,
+        49,
+        93,
+        22,
+        88,
+        33,
+        43,
+        73,
+        17,
+        56,
+        13,
+        76,
+        27,
+        84,
+        53,
+        35,
+        7,
+        64,
+        95,
+        71,
+        2,
+        41,
+        36,
+        100,
+        44,
+        40,
+        61,
+        1,
+        99,
+        42,
+        39,
+        62,
+        9,
+        83,
+        75,
+        8,
+        29,
+        60,
+        94,
+        63,
+        26,
+        89,
+        48,
+        6,
+        11,
+        50,
+        66,
+        30,
+        85,
+        23,
+        18,
+        91,
+        59,
+        69,
+        79,
+        96,
+        24,
+        19,
+        52,
+        77,
+        38,
+        97,
+        12,
+        54,
+        51,
+        34,
+        74,
+        15,
+        98,
+        47,
+        21,
+        3,
+        92,
+        65,
+        58,
+        70,
+        25,
+        20,
+        86
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
