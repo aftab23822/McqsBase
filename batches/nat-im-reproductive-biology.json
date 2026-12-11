@@ -2219,10 +2219,11 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
+          "status": "ERROR",
           "attemptedAt": "2026-12-11T18:42:13.898132+00:00",
           "scheduledAt": "2026-12-11T20:59:00+05:00",
-          "containerId": "18161857186524316"
+          "containerId": "18161857186524316",
+          "providerError": "instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
         }
       }
     },
