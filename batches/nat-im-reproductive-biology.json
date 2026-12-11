@@ -1849,6 +1849,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        32,
+        46,
+        68
+      ],
+      "count": 3,
+      "durationSeconds": 81,
+      "sha256": "968dbf8d73abdd5c99dec1706aff5a9ce9481f5e67ab842bd469c783da8fa13e",
+      "manifest": {
+        "title": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceTitle": "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-11T14:38:15.711391+00:00",
+        "sourceContentHash": "53f0a81b87e79f3afd200634941c4e95b3da350dab1307c963bef1df712b0eee",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8474027876,
+          "sha": "8e6dfba92d72c81584e2dd252e672fdb5690f969",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-11T14:38:15.711391+00:00",
+          "url": "https://mcqs-base-4fpnfngfj-as-projects-10921176.vercel.app",
+          "publisherRunId": 48803238240
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 81,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which event normally causes a secondary oocyte to complete meiosis II?",
+            "choices": [
+              "Fertilisation",
+              "Menstruation",
+              "Implantation",
+              "Follicle recruitment"
+            ],
+            "correctIndex": 0,
+            "key": "e62623cb9e1270f4ba65e9d5a522353f5440c4dbe81a25309a59f5ac0148c8d0",
+            "sourceNumber": 32
+          },
+          {
+            "question": "Which phase of the ovarian cycle occurs before ovulation?",
+            "choices": [
+              "Follicular phase",
+              "Luteal phase",
+              "Menstrual phase only",
+              "Secretory phase"
+            ],
+            "correctIndex": 0,
+            "key": "c32d7e45960871a4d751ce9b2c9dee6d289f19da2a3af44c484a9eb852d2f5ad",
+            "sourceNumber": 46
+          },
+          {
+            "question": "What is implantation?",
+            "choices": [
+              "Attachment and embedding of the blastocyst in the endometrium",
+              "Release of an oocyte from an ovarian follicle",
+              "Fusion of two sperm cells",
+              "Shedding of the uterine lining"
+            ],
+            "correctIndex": 0,
+            "key": "da7f2068ff698457fee99393aafa23da50d6d6cea0e5866e7899bed569c7d11e",
+            "sourceNumber": 68
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 17,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 20,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 24,
+            "duration": 16,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 40,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 41,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 43,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 47,
+            "duration": 19,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 69,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            32,
+            46,
+            68
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-im-reproductive-biology-part-03-968dbf8d73abdd5c.mp4",
+        "videoSha256": "968dbf8d73abdd5c99dec1706aff5a9ce9481f5e67ab842bd469c783da8fa13e",
+        "assetId": 865796470
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q32, 46, 68 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 32, 46, 68\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q32, 46, 68 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 32, 46, 68\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q32, 46, 68 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 32, 46, 68\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q32, 46, 68 | 100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 32, 46, 68\n100 NAT-IM-Style Reproductive Biology MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-im-reproductive-biology\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-im-reproductive-biology",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
