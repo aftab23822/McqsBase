@@ -2526,12 +2526,13 @@
           "reason": "TikTok public posting awaits TikTok app review."
         },
         "youtube": {
-          "status": "QUEUE",
+          "status": "ERROR",
           "postId": "xhG-HSCF30Q",
           "scheduledAt": "2026-12-11T21:29:00+05:00",
           "url": null,
           "publicUrlVerified": false,
-          "verification": "provider-post-url"
+          "verification": "provider-post-url",
+          "providerError": "youtube HTTP 403: The request cannot be completed because you have exceeded your <a href=\"/youtube/data/getting-started#quota\">quota</a>."
         },
         "instagram": {
           "status": "ERROR",
