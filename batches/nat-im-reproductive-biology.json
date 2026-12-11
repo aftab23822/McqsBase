@@ -1881,9 +1881,13 @@
       "scheduledAt": "2026-12-11T20:29:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "postId": "2404306743675215",
-          "scheduledAt": "2026-12-11T20:29:00+05:00"
+          "scheduledAt": "2026-12-11T20:29:00+05:00",
+          "providerError": null,
+          "url": "https://www.facebook.com/reel/2404306743675215/",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url"
         },
         "tiktok": {
           "status": "held",
