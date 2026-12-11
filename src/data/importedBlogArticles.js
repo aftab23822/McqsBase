@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-im-reproductive-biology": {
+    title: "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
+    excerpt:
+      "Practise 100 original questions on human reproductive anatomy, hormone control, the menstrual cycle, fertilisation and early development, with concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-11",
+    readTime: "30 min",
+    content: null,
+    body: readImportedBlogBody("nat-im-reproductive-biology")
+  },
   "mdcat-plant-physiology": {
     title: "99 MDCAT-Style Plant Physiology MCQs with Explanations",
     excerpt:
