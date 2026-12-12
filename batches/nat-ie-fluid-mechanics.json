@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nat-ie-fluid-mechanics",
+  "createdAt": "2026-12-12T14:27:40.790270+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ie-fluid-mechanics",
+    "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+    "url": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8496787067,
+      "sha": "4b07fb65ea4e007024583cd21be422ec3f378fea",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-12T14:27:40.469065+00:00",
+      "url": "https://mcqs-base-51fz7p4fq-as-projects-10921176.vercel.app",
+      "publisherRunId": 48984965806
+    },
+    "fetchedAt": "2026-12-12T14:27:40.469065+00:00",
+    "contentHash": "ed804f88890ec899d91a4b41ca1d3f8e241151265cdcb0f4147b8383ec4adc9e",
+    "questions": [
+      {
+        "question": "A force of 60 N acts perpendicular to an area of 0.20 m². What pressure does it produce?",
+        "choices": [
+          "12 Pa",
+          "120 Pa",
+          "300 Pa",
+          "3,000 Pa"
+        ],
+        "key": "3dfa562bcdd3931de3ff11dc7476cc4f3076a175d4f40a0f3eac2f9b8680080a",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the SI unit of pressure?",
+        "choices": [
+          "Newton",
+          "Pascal",
+          "Joule",
+          "Watt"
+        ],
+        "key": "cc4416882716fdda00d1e9753732bd864d56f52dec349924bc064649c9712a69",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid has density 1,000 kg/m³. Taking g = 10 m/s², what gauge pressure is produced 2 m below its surface?",
+        "choices": [
+          "2,000 Pa",
+          "10,000 Pa",
+          "20,000 Pa",
+          "40,000 Pa"
+        ],
+        "key": "49c2008980833cc2a8ec5b4a5a04d85fbe0fa49d326fb3758a15fbf13cbc6f49",
+        "sourceNumber": 3,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a stationary liquid of uniform density, how does gauge pressure change with depth?",
+        "choices": [
+          "It decreases linearly",
+          "It increases linearly",
+          "It stays constant",
+          "It increases with the square of depth"
+        ],
+        "key": "442787fdcf1c77955af284eb6ab6ed2fecb90ade18743734bb027a338dd1b701",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two points in the same stationary liquid are at the same depth. What can be concluded about their pressures?",
+        "choices": [
+          "They are equal",
+          "The point nearer the wall has greater pressure",
+          "The point over a larger area has greater pressure",
+          "They differ according to container shape"
+        ],
+        "key": "cbd06bd2be985c01a11182307a38d849f815ee29c7a417aabc830b9c1332f6a4",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "A diver is 5 m below the surface of water of density 1,000 kg/m³. Take g = 10 m/s² and atmospheric pressure as 100,000 Pa. What is the diver’s absolute pressure?",
+        "choices": [
+          "50,000 Pa",
+          "100,000 Pa",
+          "150,000 Pa",
+          "200,000 Pa"
+        ],
+        "key": "a06274cdf9a64c53cfe1ccc99c0deca42de485193c091cc5abe62524cbd8992c",
+        "sourceNumber": 6,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid’s density is doubled while depth and g remain unchanged. What happens to its hydrostatic gauge pressure?",
+        "choices": [
+          "It halves",
+          "It doubles",
+          "It stays the same",
+          "It quadruples"
+        ],
+        "key": "b8173d515ff3270ac19a82ffacc8e34a4fe65c06da9943e7e7e58c9aa4cb3a21",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid column exerts a gauge pressure of 30,000 Pa at a depth of 3 m. What is the product ρg for this liquid?",
+        "choices": [
+          "1,000 N/m³",
+          "10,000 N/m³",
+          "30,000 N/m³",
+          "90,000 N/m³"
+        ],
+        "key": "79a57074fd5e3c8f58e84cfc68ecce63c8688c81d5cff80bb0caff5b7f21fa8d",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pressure of 2,000 Pa acts uniformly on a surface of area 0.5 m². What force acts on the surface?",
+        "choices": [
+          "1,000 N",
+          "4,000 N",
+          "2,000 N",
+          "250 N"
+        ],
+        "key": "7183ae3ed6da8c011de8680d2b4e3690193f053c514c6864ee80666652861d0b",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a hydraulic press, the small piston has area 0.01 m² and the large piston has area 0.20 m². If the input force is 50 N, what output force is ideal?",
+        "choices": [
+          "2.5 N",
+          "50 N",
+          "1,000 N",
+          "10,000 N"
+        ],
+        "key": "6b21ee1c27a61d43961aa2585c32488eb47ea95c0e89d542d825b144c34bfb17",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "In an ideal hydraulic system, a force of 100 N moves a small piston down 0.40 m. If the output force is 400 N, how far does the larger piston rise?",
+        "choices": [
+          "0.025 m",
+          "0.10 m",
+          "0.40 m",
+          "1.60 m"
+        ],
+        "key": "479e30117a00e55ba61df887e7a11c246ea28a32becfbf44bf7d80eef9768227",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which principle explains pressure transmission throughout an enclosed fluid?",
+        "choices": [
+          "Archimedes’ principle",
+          "Pascal’s principle",
+          "Hooke’s law",
+          "Newton’s law of cooling"
+        ],
+        "key": "efd2dc23fe05de9a58a0fba44b805639ff406426b308506c5faf86b7763f3234",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "A block displaces 0.003 m³ of water. Taking water density as 1,000 kg/m³ and g = 10 m/s², what buoyant force acts on it?",
+        "choices": [
+          "3 N",
+          "30 N",
+          "300 N",
+          "3,000 N"
+        ],
+        "key": "b0c2ad81ef5e10740001e63369a2c90ac1a44c1cba64cf0afe4567d039e0b358",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object floats at rest in a liquid. How does the buoyant force compare with its weight?",
+        "choices": [
+          "It is smaller than the weight",
+          "It equals the weight",
+          "It is greater than the weight",
+          "It must be zero"
+        ],
+        "key": "8acba84f31a38d39bd5130e67d0886d4e027522c043eecfa1200b20652f1e4ab",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object has volume 0.002 m³ and is fully submerged in water of density 1,000 kg/m³. Take g = 10 m/s². What is the buoyant force?",
+        "choices": [
+          "2 N",
+          "20 N",
+          "200 N",
+          "2,000 N"
+        ],
+        "key": "f47950f83a57a8d2b939f34894d4bdc0e7cc9911d435ac410117cbf2590efc05",
+        "sourceNumber": 15,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object weighs 50 N in air and 35 N when fully immersed in water. What is the buoyant force?",
+        "choices": [
+          "15 N",
+          "35 N",
+          "50 N",
+          "85 N"
+        ],
+        "key": "d559f683bdd0d020880e5596796242ed12f20e6e77d94191e90a480950e506af",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "A uniform object of density 600 kg/m³ floats in water of density 1,000 kg/m³. What fraction of its volume is submerged?",
+        "choices": [
+          "0.40",
+          "0.60",
+          "1.00",
+          "1.67"
+        ],
+        "key": "9919d1f8a9372b5657451c8dcbe1f800273c01dea8db86e92a462df2da1cff80",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "A fully submerged object displaces 0.01 m³ of a liquid with density 800 kg/m³. Take g = 10 m/s². What is the buoyant force?",
+        "choices": [
+          "8 N",
+          "80 N",
+          "800 N",
+          "8,000 N"
+        ],
+        "key": "2444c70b07a785265538cab6bd9d1fd15ef9bd8243b5267c9b48617ef48af330",
+        "sourceNumber": 18,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solid has mass 2 kg and volume 0.001 m³. What is its average density?",
+        "choices": [
+          "200 kg/m³",
+          "500 kg/m³",
+          "2,000 kg/m³",
+          "20,000 kg/m³"
+        ],
+        "key": "529b980d96fbe3ce51839ba5e3031148dc64de893f0fa98ba718e720acbfc9b2",
+        "sourceNumber": 19,
+        "correctIndex": 2
+      },
+      {
+        "question": "Water flows steadily through a pipe with cross-sectional area 0.04 m² at 2 m/s. What is the volume flow rate?",
+        "choices": [
+          "0.02 m³/s",
+          "0.08 m³/s",
+          "0.8 m³/s",
+          "20 m³/s"
+        ],
+        "key": "7b5ac46029c16e00517bf9e183c5c610d40a29f2369001a272750dcee16d548c",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "For steady incompressible flow, a pipe narrows from area 0.06 m² to 0.02 m². If speed in the wider section is 1 m/s, what is speed in the narrow section?",
+        "choices": [
+          "0.33 m/s",
+          "1 m/s",
+          "3 m/s",
+          "6 m/s"
+        ],
+        "key": "751d2c33d516885603c98665dfbdc2d287f2f4f3a88829386dcad88fc99adfe7",
+        "sourceNumber": 21,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid flows at 4 m/s through a pipe of area 0.5 m². What area is needed for speed 2 m/s if flow remains steady and incompressible?",
+        "choices": [
+          "0.25 m²",
+          "0.5 m²",
+          "1.0 m²",
+          "2.0 m²"
+        ],
+        "key": "a7fe6f8707125d0d071baf09f5bade94a689c674dbedd8b7e2a640d31465c8c9",
+        "sourceNumber": 22,
+        "correctIndex": 2
+      },
+      {
+        "question": "A pipe carries water at a volume flow rate of 0.12 m³/s through a section of area 0.03 m². What is the water speed there?",
+        "choices": [
+          "0.25 m/s",
+          "4 m/s",
+          "9 m/s",
+          "36 m/s"
+        ],
+        "key": "f8d14c2f1f2c6f407806b2e067eb219cda742e64a9cffd70eb2a97f5d30e101c",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "For steady incompressible flow, the cross-sectional area of a horizontal pipe is halved. How does the speed change?",
+        "choices": [
+          "It halves",
+          "It doubles",
+          "It stays unchanged",
+          "It becomes four times as large"
+        ],
+        "key": "bcf28886f2e21f46ae8bc40fc273eabcee1127e6001e34cec8e6e5447991211e",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "Water flows through a circular pipe. At one point its radius is twice the radius at another point. If the narrow section speed is 8 m/s, what is the wide-section speed?",
+        "choices": [
+          "2 m/s",
+          "4 m/s",
+          "8 m/s",
+          "32 m/s"
+        ],
+        "key": "7ddcb9f1aa127964f67ee05b6b3979abbb15aded47262a5ef30ca9277298420a",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "A liquid of density 900 kg/m³ flows steadily through a pipe. At a section of area 0.03 m² its speed is 2 m/s. What is the mass flow rate?",
+        "choices": [
+          "5.4 kg/s",
+          "27 kg/s",
+          "54 kg/s",
+          "540 kg/s"
+        ],
+        "key": "15c8886ce2e6d53b8ebb8c091886548460b70a4b2399a8d3ebe87b5a6bba7bde",
+        "sourceNumber": 26,
+        "correctIndex": 2
+      },
+      {
+        "question": "In steady flow through a pipe, what does the continuity equation conserve for an incompressible liquid?",
+        "choices": [
+          "Pressure at every point",
+          "Volume flow rate",
+          "Speed at every point",
+          "Kinetic energy at every point"
+        ],
+        "key": "79811b4bd5ed1642b77d75cee06dcc54ae1c8453b6a52125a01fa094a0fecea8",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid moves at 3 m/s through an area of 0.02 m². What volume passes a section in 10 seconds?",
+        "choices": [
+          "0.6 m³",
+          "6 m³",
+          "60 m³",
+          "0.006 m³"
+        ],
+        "key": "4cfc9e2a3b26464994323710db59946e86f47ae7f78c03b4d07dec176354eedc",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "For ideal steady flow along a horizontal streamline, a fluid’s speed increases. What happens to its static pressure according to Bernoulli’s equation?",
+        "choices": [
+          "It increases",
+          "It decreases",
+          "It remains constant",
+          "It becomes atmospheric in every case"
+        ],
+        "key": "5d64786eaeafd0a504d666657fa0f0904c08c47a445acb60869464a1f9583951",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "Water of density 1,000 kg/m³ flows horizontally. Its speed rises from 2 m/s to 4 m/s between two points. For ideal flow, what is the pressure change p₂ − p₁?",
+        "choices": [
+          "−6,000 Pa",
+          "−4,000 Pa",
+          "6,000 Pa",
+          "12,000 Pa"
+        ],
+        "key": "6440e2b41ad7625bf92ffb67556a08d949406103ed80b4be094412d37f93d2c5",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "In ideal flow, a fluid moves through two points at the same speed and height. What is the pressure difference between the points?",
+        "choices": [
+          "Zero",
+          "ρgh",
+          "½ρv²",
+          "It cannot be determined without pipe area"
+        ],
+        "key": "d5e87ecaa1ab215b92c7afaa5aba5548ada432025c88a7c83da7cd6c3e1e5ec1",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "Water of density 1,000 kg/m³ flows ideally from a point at height 5 m to a point at height 2 m. The speed is unchanged. What is p₂ − p₁? Take g = 10 m/s².",
+        "choices": [
+          "−30,000 Pa",
+          "0 Pa",
+          "30,000 Pa",
+          "70,000 Pa"
+        ],
+        "key": "cf577f4a4e8881c729d2bd94d6d9c22e95c0b12b94d262290b51e7428e6b4526",
+        "sourceNumber": 32,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a horizontal Venturi tube, which location has lower static pressure during ideal flow?",
+        "choices": [
+          "The wider section, where speed is lower",
+          "The narrower section, where speed is higher",
+          "Both sections must have equal pressure",
+          "Pressure is lowest wherever the tube is longest"
+        ],
+        "key": "81567da213b0f3b1f6c9016a9b5553b7aec000d3ebce4c88cfadf43b5a41637f",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "A horizontal ideal-flow tube has water speeds of 1 m/s and 3 m/s at two points. With ρ = 1,000 kg/m³, what is the pressure at the slower point minus pressure at the faster point?",
+        "choices": [
+          "2,000 Pa",
+          "4,000 Pa",
+          "8,000 Pa",
+          "10,000 Pa"
+        ],
+        "key": "3fc4b7d6412cf5cbe7afd925da857faeb05a1da52767ab5115d7d2c534cb5a97",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which quantity is the same at all points along a streamline in the usual ideal-fluid Bernoulli model?",
+        "choices": [
+          "p + ½ρv² + ρgh",
+          "p − ½ρv² − ρgh",
+          "p + ρv + gh",
+          "p/(ρv²)"
+        ],
+        "key": "1ff9e6cccba277e9c6e4433f0c6d52d7b8cc1c9ef87be08be09b6a188f669ab4",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "A horizontal water flow has speed 5 m/s at one point. What is its dynamic pressure ½ρv² if ρ = 1,000 kg/m³?",
+        "choices": [
+          "2,500 Pa",
+          "5,000 Pa",
+          "12,500 Pa",
+          "25,000 Pa"
+        ],
+        "key": "a5813c39a6705083d67fa20f4697e20b8150de631f9c02b741374a409e540b1f",
+        "sourceNumber": 36,
+        "correctIndex": 2
+      },
+      {
+        "question": "Water exits a small hole in a large open tank. If the water surface is 1.8 m above the hole and losses are negligible, what is the exit speed? Take g = 10 m/s².",
+        "choices": [
+          "3 m/s",
+          "6 m/s",
+          "9 m/s",
+          "18 m/s"
+        ],
+        "key": "abe602b01ec85bb33a02eb0f7d72a0a107be995433e1f99a7fd6fc254c1fa298",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "In ideal horizontal flow, the speed of a liquid doubles at a constriction. How does the dynamic pressure change?",
+        "choices": [
+          "It halves",
+          "It doubles",
+          "It becomes four times as large",
+          "It becomes eight times as large"
+        ],
+        "key": "945083aa6e27b95a5889c897c91df75f4b4b2e6dd778806cd44f86c2bd280fdd",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which condition is needed for the standard Bernoulli equation to apply without a viscosity-loss term?",
+        "choices": [
+          "The fluid must be highly viscous",
+          "The flow should be steady with negligible viscosity effects",
+          "The pipe must be vertical",
+          "The fluid must be at rest"
+        ],
+        "key": "862c5ce0669870e8e81d982a480ae5a8eb098d03bf736f157a8581d2a208e41b",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the SI unit of dynamic viscosity?",
+        "choices": [
+          "Pa·s",
+          "N/m",
+          "kg/m³",
+          "m²/s"
+        ],
+        "key": "17c9f406cf4cdcbd885eac9b3ebe431622c12d8716121cbc7dd067f5d9bfcb81",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a fluid’s dynamic viscosity quantify?",
+        "choices": [
+          "Its resistance to shear flow",
+          "Its mass per unit volume",
+          "Its pressure at the surface",
+          "Its volume flow rate"
+        ],
+        "key": "73d2f276d62a00e53e9faef3e88fc91049c6752c0fa8dbfa7f1218c50560842c",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "A fluid has dynamic viscosity 0.5 Pa·s and density 1,000 kg/m³. What is its kinematic viscosity?",
+        "choices": [
+          "0.0005 m²/s",
+          "0.005 m²/s",
+          "0.5 m²/s",
+          "500 m²/s"
+        ],
+        "key": "3eaa59154d185274e71e0d077479fa9271f154c5ac2c0f9e827484672b8286bb",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "A layer of fluid has viscosity 2 Pa·s, velocity gradient 3 s⁻¹, and area 0.5 m². What viscous force is required under Newton’s viscosity law?",
+        "choices": [
+          "1.5 N",
+          "3 N",
+          "6 N",
+          "12 N"
+        ],
+        "key": "abc9e45610109ae1e4187a7735402eba3b1c2fa94ff5708e70f73b27834f23f6",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a sphere moving slowly through a viscous fluid under Stokes’ law, how does drag depend on the sphere’s radius if speed and fluid viscosity stay fixed?",
+        "choices": [
+          "It is proportional to radius",
+          "It is proportional to radius squared",
+          "It is inversely proportional to radius",
+          "It is independent of radius"
+        ],
+        "key": "ac457801e542fa9e72d4dd6852eb57d344d12d5991233d961d4408e90725994c",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sphere falls at terminal speed through a fluid. Which statement describes the net force on it?",
+        "choices": [
+          "The net force is downward",
+          "The net force is upward",
+          "The net force is zero",
+          "The net force equals its weight"
+        ],
+        "key": "8fc7d47734ff98a007165dbf91227e201bb5524a7ff5a51ed5cf08d0c975a3f4",
+        "sourceNumber": 45,
+        "correctIndex": 2
+      },
+      {
+        "question": "In Stokes’ law, the drag on a sphere is F = 6πμrv. If speed doubles while other factors remain fixed, what happens to drag?",
+        "choices": [
+          "It halves",
+          "It doubles",
+          "It quadruples",
+          "It stays unchanged"
+        ],
+        "key": "d6dcee84b11130589a7729a32f7e337a940d35c749605f7d671e5c89e2872375",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "A fluid has density 1,200 kg/m³ and speed 0.5 m/s in a pipe of diameter 0.02 m. If its dynamic viscosity is 0.6 Pa·s, what is the Reynolds number using Re = ρvD/μ?",
+        "choices": [
+          "10",
+          "20",
+          "40",
+          "80"
+        ],
+        "key": "647fe593ad688f770520bfb4de1e2756f62f2065942f76a210114478b9f55215",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the SI unit of Reynolds number?",
+        "choices": [
+          "Pascal",
+          "Metre per second",
+          "It has no unit",
+          "Kilogram per cubic metre"
+        ],
+        "key": "a2248528c2d2483552b62f60f654f4371c361a6b90ea78c279404ecacdc287d8",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "For flow in a circular pipe, which change tends to increase the Reynolds number if other quantities remain fixed?",
+        "choices": [
+          "Reducing the fluid speed",
+          "Reducing the pipe diameter",
+          "Increasing the fluid density",
+          "Increasing the dynamic viscosity"
+        ],
+        "key": "ee16382aa1146314a6573a6ff7876f1d862eaaf7cd4644c9707bed87aecf2578",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "What force keeps a small liquid drop approximately spherical when gravity is negligible?",
+        "choices": [
+          "Surface tension",
+          "Buoyant force",
+          "Atmospheric pressure alone",
+          "Viscous drag"
+        ],
+        "key": "56a82d5b6f84d9690e3b7dfe7e8e8316bc10a39396dc8bbda14453f9232fc939",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the SI unit of surface tension?",
+        "choices": [
+          "N/m",
+          "N/m²",
+          "Pa·s",
+          "J/m³"
+        ],
+        "key": "7dbe9950a3a8ff0d900fa8860a5916f33638fb413e9012192251b826fa5b2bf7",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "A wire of length 0.20 m pulls on one surface of a liquid film with surface tension 0.03 N/m. What force does the surface exert?",
+        "choices": [
+          "0.0015 N",
+          "0.006 N",
+          "0.012 N",
+          "0.060 N"
+        ],
+        "key": "52dfff525235a5d6034774aaeeb450e2b6455c9da565b1a75cf9dfa26ac018ed",
+        "sourceNumber": 52,
+        "correctIndex": 1
+      },
+      {
+        "question": "A soap film has two surfaces, each with surface tension 0.025 N/m. What force acts along a movable edge of length 0.10 m?",
+        "choices": [
+          "0.0025 N",
+          "0.0050 N",
+          "0.010 N",
+          "0.025 N"
+        ],
+        "key": "896bc4827ea902dcd112be9a864d3f111ec3a09bccac83b5b71cf5401b61ba7c",
+        "sourceNumber": 53,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a spherical liquid drop of radius r and surface tension γ, what is the excess pressure inside the drop?",
+        "choices": [
+          "γ/r",
+          "2γ/r",
+          "4γ/r",
+          "8γ/r"
+        ],
+        "key": "8ff4cb22f45391d413235fdcf4c58b32808dee0ee2262f3cc71cbc35c176b2b9",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "A soap bubble has radius 0.01 m and surface tension 0.03 N/m. What is its excess internal pressure?",
+        "choices": [
+          "3 Pa",
+          "6 Pa",
+          "12 Pa",
+          "24 Pa"
+        ],
+        "key": "ceb07f8cb0d7d0c235b03652def5f4f41b548ca4bf32e292164a32ab998bca20",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "Two liquid drops of the same liquid have radii 1 mm and 2 mm. What is the ratio of their excess pressures, smaller drop to larger drop?",
+        "choices": [
+          "1:2",
+          "2:1",
+          "1:4",
+          "4:1"
+        ],
+        "key": "621a41601a50d1fdf667657593bca4f4dce6fb7a63b546c7bb2110ecc1539273",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "Water wets clean glass, and its contact angle is less than 90°. What shape does its meniscus take near the glass wall?",
+        "choices": [
+          "Concave",
+          "Convex",
+          "Flat in every tube",
+          "A closed spherical cap"
+        ],
+        "key": "761c5223ed78cb622eaad6aa89c6990f5d6d0df48aa19e2fb8ff8f4c912f4c2e",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "A narrow capillary tube is placed in a wetting liquid. What happens to capillary rise when the tube radius is reduced, with other factors fixed?",
+        "choices": [
+          "The rise decreases",
+          "The rise increases",
+          "The rise stays constant",
+          "The liquid must be depressed"
+        ],
+        "key": "c6bb651206c1a4d00d096b5f8256f97b83f4c80a71f5b63726884a0e5cc814b5",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a liquid with surface tension 0.072 N/m, density 1,000 kg/m³, contact angle 0°, tube radius 0.001 m, and g = 10 m/s², what capillary rise is predicted?",
+        "choices": [
+          "0.0072 m",
+          "0.0144 m",
+          "0.072 m",
+          "0.144 m"
+        ],
+        "key": "6f841857d46d43133e596dbea911ab6e6139b52643af0111fcc94432f90aa831",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "Mercury does not wet glass and has a contact angle greater than 90°. What is the direction of its meniscus in a glass capillary?",
+        "choices": [
+          "Concave, with capillary rise",
+          "Convex, with capillary depression",
+          "Flat, with no pressure difference",
+          "Concave, with capillary depression"
+        ],
+        "key": "7e8658a9342b612666c1663842a6c663cde2791343646ea579aa9beefb6fdcfd",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "Why do tiny liquid droplets tend to merge into larger drops when they can do so freely?",
+        "choices": [
+          "The total surface area can decrease",
+          "Their density always decreases",
+          "Their viscosity becomes zero",
+          "Their internal pressure must equal zero"
+        ],
+        "key": "bc064b9d2d92ba0bfcbde83cf96e2c6361eda9ccc75f12b118feb939f04b9ada",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "A U-tube contains two immiscible liquids at rest. At the same horizontal level within the connected liquid, what must be true?",
+        "choices": [
+          "The pressures are equal",
+          "The densities are equal",
+          "The heights above the level are equal",
+          "The liquids have equal surface tension"
+        ],
+        "key": "5b57e7ede668b4c43ef64e99f01840d883f56dc085c84f92810fe730d719ce67",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "An open mercury barometer has a mercury column 0.76 m high. Taking mercury density as 13,600 kg/m³ and g = 10 m/s², what atmospheric pressure does it indicate?",
+        "choices": [
+          "10,336 Pa",
+          "103,360 Pa",
+          "136,000 Pa",
+          "1,033,600 Pa"
+        ],
+        "key": "1e462c024ae9a228db020b9daaf863d2b026c21b06bc5bacb439c5f3ed294926",
+        "sourceNumber": 63,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pressure gauge reads 25 kPa. If atmospheric pressure is 100 kPa, what is the absolute pressure?",
+        "choices": [
+          "25 kPa",
+          "75 kPa",
+          "100 kPa",
+          "125 kPa"
+        ],
+        "key": "c49ed3731d5483352333c6e52b6f41af132a780a4cc92bcadcb4ac9718f1583c",
+        "sourceNumber": 64,
+        "correctIndex": 3
+      },
+      {
+        "question": "A gas has an absolute pressure of 180 kPa where atmospheric pressure is 100 kPa. What is its gauge pressure?",
+        "choices": [
+          "80 kPa",
+          "100 kPa",
+          "180 kPa",
+          "280 kPa"
+        ],
+        "key": "a37acdf4d1ee742127d55f2cf22513c0df69a3d0f004eb35217555847f1ce779",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "A liquid’s free surface is exposed to the atmosphere. What is the gauge pressure exactly at that surface?",
+        "choices": [
+          "Zero",
+          "Equal to atmospheric pressure",
+          "Negative atmospheric pressure",
+          "Dependent on container width"
+        ],
+        "key": "c733df0d1f8b59a455935b47f3dcafa408338de77296d3ee84927c1d860b8967",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "A horizontal plate of area 0.10 m² is 4 m below the surface of water. Taking ρ = 1,000 kg/m³ and g = 10 m/s², what net force due to water gauge pressure acts on one side?",
+        "choices": [
+          "400 N",
+          "4,000 N",
+          "40,000 N",
+          "400,000 N"
+        ],
+        "key": "cd12d0e0123cc7406f367e76fab433714ffccfad12b60d9de810aec69bd70345",
+        "sourceNumber": 67,
+        "correctIndex": 1
+      },
+      {
+        "question": "Why does a dam generally need to be thicker near its base than near its top?",
+        "choices": [
+          "Water pressure is greater at greater depth",
+          "Water density increases greatly near the bottom",
+          "Gravity is stronger at the bottom",
+          "Surface tension pulls the base outward"
+        ],
+        "key": "1511ed94182443ac4aa5ce1950550308c0d40697f404c3ba2eb2860e0be981b9",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A floating wooden block is pushed slightly farther into water and then released. If it remains floating, what happens to buoyancy as more of it is submerged?",
+        "choices": [
+          "Buoyancy increases until it balances the block’s weight",
+          "Buoyancy decreases to zero",
+          "Buoyancy remains zero",
+          "Buoyancy becomes independent of displaced volume"
+        ],
+        "key": "2dd40fe792c245fa1907743e760b48374b9d1015ecb6638731df3ad1ad826522",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "A body weighs 120 N in air and experiences a buoyant force of 30 N in a liquid. What is its apparent weight in that liquid?",
+        "choices": [
+          "30 N",
+          "90 N",
+          "120 N",
+          "150 N"
+        ],
+        "key": "6960ce4dcbedc79b3f35ad1108f7974731260484010d3e58cf03a516200bdad6",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object has density 1,200 kg/m³ and is placed in a liquid of density 900 kg/m³. If released and fully immersed initially, what is its tendency?",
+        "choices": [
+          "It tends to sink",
+          "It tends to rise and float",
+          "It stays neutrally suspended",
+          "Its motion cannot depend on density"
+        ],
+        "key": "9dbbcb979f6cabf7fb6815660b157b4a59fdf62b3402740f4408fd2de1380239",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "A floating object displaces 0.004 m³ of water. Take water density as 1,000 kg/m³ and g = 10 m/s². What is the object’s weight?",
+        "choices": [
+          "4 N",
+          "40 N",
+          "400 N",
+          "4,000 N"
+        ],
+        "key": "c0430f9e1b8187c449a453eea09badfb0977d0d1f48f2d7a0befb6197ad8f937",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "A solid cube of volume 0.01 m³ is completely immersed in water. How does its buoyant force compare with that on the same cube completely immersed in a deeper part of the same water?",
+        "choices": [
+          "It is greater in the deeper part",
+          "It is smaller in the deeper part",
+          "It is the same",
+          "It becomes zero in the deeper part"
+        ],
+        "key": "1b4ac0fc620d283c78fdb7c5cb39c528a5c09bf8e9fb78f13c3b879c7f09b448",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "A hydrometer floats higher in a liquid than in water. What does this indicate, assuming the hydrometer’s weight is unchanged?",
+        "choices": [
+          "The liquid is less dense than water",
+          "The liquid is denser than water",
+          "The liquid has zero viscosity",
+          "The liquid has lower atmospheric pressure"
+        ],
+        "key": "f9ba061b64f2b8840a2d6cac0016a44e9dc01da4be22b825d5c1d2fdecf5ec1f",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object of volume 0.005 m³ is fully submerged in a liquid of density 800 kg/m³. Taking g = 10 m/s², what is the displaced liquid’s mass?",
+        "choices": [
+          "0.625 kg",
+          "4 kg",
+          "40 kg",
+          "400 kg"
+        ],
+        "key": "28c9bb60552185c02730041828d21b806c3b2f5aff214f344ecc2c1ecf4c0553",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A floating object displaces liquid weighing 75 N. What is the object’s weight?",
+        "choices": [
+          "0 N",
+          "37.5 N",
+          "75 N",
+          "150 N"
+        ],
+        "key": "5d88c36e4e66d460b5ec17b3b7090022df9989bbbd327b0f223fa25f3e86a214",
+        "sourceNumber": 76,
+        "correctIndex": 2
+      },
+      {
+        "question": "At a junction, an incompressible liquid enters through one pipe at 0.03 m³/s and leaves through another at 0.01 m³/s. What must the flow rate in a third outlet be if there is no accumulation?",
+        "choices": [
+          "0.01 m³/s outward",
+          "0.02 m³/s outward",
+          "0.03 m³/s inward",
+          "0.04 m³/s outward"
+        ],
+        "key": "39672c88383fda4ce0d2a2b9dd6dd1b72be016e2ca2f5345a52faae3912efa81",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "Water flows through a pipe of area 0.05 m² at 2 m/s. What is the volume delivered in 30 seconds?",
+        "choices": [
+          "1.5 m³",
+          "3.0 m³",
+          "6.0 m³",
+          "30 m³"
+        ],
+        "key": "d2eb905a8319d9dbab41793d01d0ff98ed3b43013bcb0708f137557b3a78e643",
+        "sourceNumber": 78,
+        "correctIndex": 1
+      },
+      {
+        "question": "An incompressible liquid speeds up from 2 m/s to 5 m/s in a pipe. If the first section has area 0.10 m², what is the second section’s area?",
+        "choices": [
+          "0.025 m²",
+          "0.040 m²",
+          "0.10 m²",
+          "0.25 m²"
+        ],
+        "key": "3b86d060590e2d7b4a73c9935c720d3aa81df3075c578c11cfca5f1621de8a0a",
+        "sourceNumber": 79,
+        "correctIndex": 1
+      },
+      {
+        "question": "A water pipe’s diameter is reduced to one-third of its original value. For steady incompressible flow, by what factor does speed change?",
+        "choices": [
+          "One-third",
+          "Three times",
+          "Nine times",
+          "Twenty-seven times"
+        ],
+        "key": "6070a735aaade21000f38fac4755678c417a1fdb5e8719828559a8929dc02860",
+        "sourceNumber": 80,
+        "correctIndex": 2
+      },
+      {
+        "question": "Water of density 1,000 kg/m³ flows horizontally at 3 m/s. At a second point, ideal-flow pressure is 5,000 Pa lower. What is the speed there?",
+        "choices": [
+          "1 m/s",
+          "3 m/s",
+          "5 m/s",
+          "7 m/s"
+        ],
+        "key": "a03f0fde73656e24dc28a4d3d520251da067021a8045841ca2e8f8e3727d5ee6",
+        "sourceNumber": 81,
+        "correctIndex": 2
+      },
+      {
+        "question": "A horizontal ideal-flow pipe has pressure 120 kPa and speed 2 m/s at one point. At a second point the speed is 6 m/s. For water of density 1,000 kg/m³, what is the second-point pressure?",
+        "choices": [
+          "104 kPa",
+          "112 kPa",
+          "120 kPa",
+          "136 kPa"
+        ],
+        "key": "97b4c494c2f6642f72bc8f5df9f11d247194c1609f26489a7367f87c2ea34cdd",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "Air flows through a horizontal ideal-flow tube, and its speed is greatest at the narrowest section. Which statement follows from Bernoulli’s principle?",
+        "choices": [
+          "Static pressure is lowest at the narrowest section",
+          "Static pressure is highest at the narrowest section",
+          "Static pressure is unchanged at all sections",
+          "Density must be zero at the narrowest section"
+        ],
+        "key": "2a4b3a9e3e04b3022e1388563b0092f45b039fe2b5461a797130955b7e89afdf",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Water flows ideally from a reservoir surface to an outlet 5 m below it. If the reservoir is large and the outlet is open to air, what is the approximate exit speed? Take g = 10 m/s².",
+        "choices": [
+          "5 m/s",
+          "10 m/s",
+          "25 m/s",
+          "50 m/s"
+        ],
+        "key": "c6b517a94e4e70d0d2109040fb44f6eb86050516df955fd1bd75d35b6fa88512",
+        "sourceNumber": 84,
+        "correctIndex": 1
+      },
+      {
+        "question": "A horizontal ideal-flow pipe carries water at 4 m/s through a wide section and 8 m/s through a narrow section. What is p_wide − p_narrow for ρ = 1,000 kg/m³?",
+        "choices": [
+          "12,000 Pa",
+          "24,000 Pa",
+          "32,000 Pa",
+          "48,000 Pa"
+        ],
+        "key": "b1c51155aa3a397c8984f06d7150c3b5117fc73f6bc3564fa110813145baf398",
+        "sourceNumber": 85,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid with viscosity 0.8 Pa·s experiences a velocity gradient of 5 s⁻¹. What shear stress does Newton’s viscosity law predict?",
+        "choices": [
+          "0.16 Pa",
+          "1.6 Pa",
+          "4 Pa",
+          "6.25 Pa"
+        ],
+        "key": "c9d61ac3d476843e1edf32c367d085085ef5694456a0ad0bac01cd591891108b",
+        "sourceNumber": 86,
+        "correctIndex": 2
+      },
+      {
+        "question": "Two fluid layers have relative speed 0.6 m/s and separation 0.02 m. What is their velocity gradient if the change is uniform?",
+        "choices": [
+          "0.03 s⁻¹",
+          "3 s⁻¹",
+          "30 s⁻¹",
+          "300 s⁻¹"
+        ],
+        "key": "a7d12d903a17f517a41dd892a540b6cd2d18a2cce9042f6236b67f10fcdb2ad2",
+        "sourceNumber": 87,
+        "correctIndex": 2
+      },
+      {
+        "question": "A liquid has dynamic viscosity 1.2 Pa·s and a velocity gradient of 2 s⁻¹. What shear stress does it exert?",
+        "choices": [
+          "0.6 Pa",
+          "2.4 Pa",
+          "3.2 Pa",
+          "6 Pa"
+        ],
+        "key": "0137614d820a3d8e2bbea05e62bb2996a972a7f060c20f1e90b68b12efddbe36",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "For an idealised laminar flow in a narrow tube, which description best fits the fluid motion?",
+        "choices": [
+          "Layers move smoothly with limited mixing across them",
+          "The fluid moves in unpredictable eddies throughout",
+          "The fluid is stationary",
+          "The pressure must be identical at all locations"
+        ],
+        "key": "85c181a1a0f45e3d6918102ea1f9ceb2c4abcfac19379a5778c406b10f695cec",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which change, by itself, tends to lower the Reynolds number for flow in a pipe?",
+        "choices": [
+          "Increasing speed",
+          "Increasing pipe diameter",
+          "Increasing dynamic viscosity",
+          "Increasing fluid density"
+        ],
+        "key": "8ea4a7dc1a3560798d399141d0003b7ac4137eb85280ae00bbaf181c4a5246ab",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "A pipe’s Reynolds number is 500 under a given set of conditions. If its speed doubles and all else remains fixed, what is the new Reynolds number?",
+        "choices": [
+          "250",
+          "500",
+          "1,000",
+          "2,000"
+        ],
+        "key": "3ae84f803f487b444c97be07bdd1e44f94df6f547adaf802a273410b00da5df9",
+        "sourceNumber": 91,
+        "correctIndex": 2
+      },
+      {
+        "question": "In Poiseuille flow through a circular tube, the volume flow rate is proportional to which power of the tube radius, with pressure difference and other factors fixed?",
+        "choices": [
+          "First power",
+          "Second power",
+          "Third power",
+          "Fourth power"
+        ],
+        "key": "fe7b26b2c870f58de4bee15511a93f4461e68b630659da08ddd4a6b67f3fdbb6",
+        "sourceNumber": 92,
+        "correctIndex": 3
+      },
+      {
+        "question": "For laminar Poiseuille flow, what happens to volume flow rate if the pressure difference across the same tube doubles while other factors are fixed?",
+        "choices": [
+          "It halves",
+          "It doubles",
+          "It becomes four times as large",
+          "It stays constant"
+        ],
+        "key": "6c20421a98e07d0906091f9b2c39c395f548f7df58495503934f3f8b089fbea5",
+        "sourceNumber": 93,
+        "correctIndex": 1
+      },
+      {
+        "question": "A narrow tube has its radius doubled while pressure difference, length, and fluid viscosity remain fixed. By what factor does Poiseuille flow rate change?",
+        "choices": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "key": "ff1b9ac5f0f56b437e7e3eb99a78ecafefa1e2bf5f8e2fbd7083b508afdc97d5",
+        "sourceNumber": 94,
+        "correctIndex": 3
+      },
+      {
+        "question": "For laminar flow through the same tube, the fluid’s viscosity is doubled while pressure difference remains fixed. What happens to the volume flow rate?",
+        "choices": [
+          "It doubles",
+          "It halves",
+          "It becomes four times as large",
+          "It is unchanged"
+        ],
+        "key": "67089df42deafb2961d5c80afa4e9cd750c6e4051deeedc176cbd4a6dbf11ea7",
+        "sourceNumber": 95,
+        "correctIndex": 1
+      },
+      {
+        "question": "A tube has length 2 m. If its length is doubled while radius, viscosity, and pressure difference remain fixed in laminar flow, what happens to the flow rate?",
+        "choices": [
+          "It doubles",
+          "It halves",
+          "It becomes four times as large",
+          "It stays the same"
+        ],
+        "key": "4f9d1b9d22ecc4787865e4e59929a484b29ba75ba9c656261fa38dfc4a63a4b2",
+        "sourceNumber": 96,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid drop has radius 2 mm and surface tension 0.04 N/m. What is its excess internal pressure?",
+        "choices": [
+          "20 Pa",
+          "40 Pa",
+          "80 Pa",
+          "160 Pa"
+        ],
+        "key": "4e2b3debd27b9e02bee46eb86435c3c01d75b16296f2039f27fd34cfd21d8bd6",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "A soap bubble of radius 0.02 m has surface tension 0.04 N/m. What is the excess pressure inside it?",
+        "choices": [
+          "2 Pa",
+          "4 Pa",
+          "8 Pa",
+          "16 Pa"
+        ],
+        "key": "5db4bbeaba9a09b61baae4472d756b909060d5c75899cb72c31197db824e525e",
+        "sourceNumber": 98,
+        "correctIndex": 2
+      },
+      {
+        "question": "If the radius of a soap bubble is tripled while surface tension remains fixed, what happens to its excess pressure?",
+        "choices": [
+          "It triples",
+          "It becomes one-third",
+          "It becomes nine times as large",
+          "It stays constant"
+        ],
+        "key": "bf17c6c1b4b83577bf6fdd4e4ce02c64d6c0c9607bc57b7e6edc4b8d79c379ff",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      },
+      {
+        "question": "A capillary tube’s radius changes from 0.5 mm to 1.0 mm. For the same wetting liquid and other fixed conditions, how does capillary rise change?",
+        "choices": [
+          "It doubles",
+          "It halves",
+          "It becomes four times as large",
+          "It stays constant"
+        ],
+        "key": "ded221645a51053046854c9cbb77d7a3aa73122f0decc1e7984227dc9d754a1a",
+        "sourceNumber": 100,
+        "correctIndex": 1
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "59ec29fcf65a17b6973befa1bab2dcf101e7337398d285778d6492e6226a0940",
+      "sourceQuestionNumbers": [
+        4,
+        34,
+        74,
+        47,
+        89,
+        31,
+        11,
+        44,
+        77,
+        83,
+        1,
+        63,
+        35,
+        91,
+        41,
+        19,
+        61,
+        33,
+        59,
+        98,
+        62,
+        10,
+        58,
+        23,
+        97,
+        80,
+        17,
+        94,
+        48,
+        37,
+        39,
+        76,
+        88,
+        6,
+        42,
+        12,
+        100,
+        50,
+        22,
+        67,
+        54,
+        78,
+        8,
+        36,
+        82,
+        85,
+        32,
+        13,
+        68,
+        45,
+        52,
+        72,
+        16,
+        27,
+        81,
+        71,
+        2,
+        29,
+        43,
+        99,
+        20,
+        79,
+        87,
+        53,
+        24,
+        90,
+        21,
+        3,
+        60,
+        69,
+        64,
+        28,
+        96,
+        15,
+        51,
+        38,
+        66,
+        57,
+        84,
+        14,
+        18,
+        30,
+        75,
+        55,
+        92,
+        86,
+        40,
+        46,
+        9,
+        65,
+        49,
+        5,
+        25,
+        95,
+        73,
+        93,
+        7,
+        70,
+        26,
+        56
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
