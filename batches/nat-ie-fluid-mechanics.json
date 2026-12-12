@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-fluid-mechanics",
   "createdAt": "2026-12-12T14:27:40.790270+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nat-ie-fluid-mechanics",
     "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
@@ -2632,5 +2632,8 @@
     "2026-12-12T21:27:00+05:00",
     "2026-12-12T22:00:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
