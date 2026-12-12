@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ie-fluid-mechanics": {
+    title: "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+    excerpt:
+      "Practise pressure, buoyancy, fluid flow, viscosity, and surface tension with 100 original multiple-choice questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-12",
+    readTime: "32 min",
+    content: null,
+    body: readImportedBlogBody("nat-ie-fluid-mechanics")
+  },
   "nat-im-reproductive-biology": {
     title: "100 NAT-IM-Style Reproductive Biology MCQs with Explanations",
     excerpt:
