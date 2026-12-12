@@ -1336,6 +1336,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        4,
+        34
+      ],
+      "count": 2,
+      "durationSeconds": 65,
+      "sha256": "32bdfcd014e6ea21487583fa5e71ab80eebe3fe57bdfcb0858a5ce044e3d099b",
+      "manifest": {
+        "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-12T14:27:40.469065+00:00",
+        "sourceContentHash": "ed804f88890ec899d91a4b41ca1d3f8e241151265cdcb0f4147b8383ec4adc9e",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8496787067,
+          "sha": "4b07fb65ea4e007024583cd21be422ec3f378fea",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-12T14:27:40.469065+00:00",
+          "url": "https://mcqs-base-51fz7p4fq-as-projects-10921176.vercel.app",
+          "publisherRunId": 48984965806
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 65,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "In a stationary liquid of uniform density, how does gauge pressure change with depth?",
+            "choices": [
+              "It decreases linearly",
+              "It increases linearly",
+              "It stays constant",
+              "It increases with the square of depth"
+            ],
+            "correctIndex": 1,
+            "key": "442787fdcf1c77955af284eb6ab6ed2fecb90ade18743734bb027a338dd1b701",
+            "sourceNumber": 4
+          },
+          {
+            "question": "A horizontal ideal-flow tube has water speeds of 1 m/s and 3 m/s at two points. With ρ = 1,000 kg/m³, what is the pressure at the slower point minus pressure at the faster point?",
+            "choices": [
+              "2,000 Pa",
+              "4,000 Pa",
+              "8,000 Pa",
+              "10,000 Pa"
+            ],
+            "correctIndex": 1,
+            "key": "3fc4b7d6412cf5cbe7afd925da857faeb05a1da52767ab5115d7d2c534cb5a97",
+            "sourceNumber": 34
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 26,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 53,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 54,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 55,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 56,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            4,
+            34
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-fluid-mechanics-part-01-32bdfcd014e6ea21.mp4",
+        "videoSha256": "32bdfcd014e6ea21487583fa5e71ab80eebe3fe57bdfcb0858a5ce044e3d099b",
+        "assetId": 870427434
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q4, 34 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 4, 34\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q4, 34 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 4, 34\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q4, 34 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 4, 34\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q4, 34 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 4, 34\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
