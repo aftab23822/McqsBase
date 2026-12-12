@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-fluid-mechanics",
   "createdAt": "2026-12-12T14:27:40.790270+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ie-fluid-mechanics",
     "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
@@ -2449,5 +2449,80 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ie-fluid-mechanics",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+    "sourceTitle": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+    "sourceContentHash": "ed804f88890ec899d91a4b41ca1d3f8e241151265cdcb0f4147b8383ec4adc9e",
+    "productionDeployment": {
+      "id": 8496787067,
+      "sha": "4b07fb65ea4e007024583cd21be422ec3f378fea",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-12T14:27:40.469065+00:00",
+      "url": "https://mcqs-base-51fz7p4fq-as-projects-10921176.vercel.app",
+      "publisherRunId": 48984965806
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          4,
+          34
+        ],
+        "count": 2,
+        "durationSeconds": 65,
+        "sha256": "32bdfcd014e6ea21487583fa5e71ab80eebe3fe57bdfcb0858a5ce044e3d099b"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          74,
+          47
+        ],
+        "count": 2,
+        "durationSeconds": 69,
+        "sha256": "c789a27df33058246028b86e78343d117185a28d88bb887d4625b37b22931859"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          89,
+          31
+        ],
+        "count": 2,
+        "durationSeconds": 66,
+        "sha256": "af513aac956734cd680eb09114fb240111a6fa799497bc808a8255430ee2e23e"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          11,
+          44
+        ],
+        "count": 2,
+        "durationSeconds": 72,
+        "sha256": "67cd7d61346707468705c81e46139a202f703cf21651e2b9a97c73975e5b3dee"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          77
+        ],
+        "count": 1,
+        "durationSeconds": 54,
+        "sha256": "83c24c1ce77376b461a67d7296e3a2810bbe9da7c97e4558834c0cccf4ed3e87"
+      }
+    ]
+  }
 }
