@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-fluid-mechanics",
   "createdAt": "2026-12-12T14:27:40.790270+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ie-fluid-mechanics",
     "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
@@ -1567,7 +1567,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-12T19:48:00+05:00"
     },
     {
       "part": 2,
@@ -1799,7 +1800,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-12T20:21:00+05:00"
     },
     {
       "part": 3,
@@ -2031,7 +2033,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-12T20:54:00+05:00"
     },
     {
       "part": 4,
@@ -2263,7 +2266,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-12T21:27:00+05:00"
     },
     {
       "part": 5,
@@ -2446,7 +2450,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-12T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2524,5 +2529,13 @@
         "sha256": "83c24c1ce77376b461a67d7296e3a2810bbe9da7c97e4558834c0cccf4ed3e87"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-12T19:48:00+05:00",
+    "2026-12-12T20:21:00+05:00",
+    "2026-12-12T20:54:00+05:00",
+    "2026-12-12T21:27:00+05:00",
+    "2026-12-12T22:00:00+05:00"
+  ],
+  "provider": "direct"
 }
