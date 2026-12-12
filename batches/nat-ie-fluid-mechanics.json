@@ -2032,6 +2032,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        11,
+        44
+      ],
+      "count": 2,
+      "durationSeconds": 72,
+      "sha256": "67cd7d61346707468705c81e46139a202f703cf21651e2b9a97c73975e5b3dee",
+      "manifest": {
+        "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-12T14:27:40.469065+00:00",
+        "sourceContentHash": "ed804f88890ec899d91a4b41ca1d3f8e241151265cdcb0f4147b8383ec4adc9e",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8496787067,
+          "sha": "4b07fb65ea4e007024583cd21be422ec3f378fea",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-12T14:27:40.469065+00:00",
+          "url": "https://mcqs-base-51fz7p4fq-as-projects-10921176.vercel.app",
+          "publisherRunId": 48984965806
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 72,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "In an ideal hydraulic system, a force of 100 N moves a small piston down 0.40 m. If the output force is 400 N, how far does the larger piston rise?",
+            "choices": [
+              "0.025 m",
+              "0.10 m",
+              "0.40 m",
+              "1.60 m"
+            ],
+            "correctIndex": 1,
+            "key": "479e30117a00e55ba61df887e7a11c246ea28a32becfbf44bf7d80eef9768227",
+            "sourceNumber": 11
+          },
+          {
+            "question": "For a sphere moving slowly through a viscous fluid under Stokes’ law, how does drag depend on the sphere’s radius if speed and fluid viscosity stay fixed?",
+            "choices": [
+              "It is proportional to radius",
+              "It is proportional to radius squared",
+              "It is inversely proportional to radius",
+              "It is independent of radius"
+            ],
+            "correctIndex": 0,
+            "key": "ac457801e542fa9e72d4dd6852eb57d344d12d5991233d961d4408e90725994c",
+            "sourceNumber": 44
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 26,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 29,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 34,
+            "duration": 25,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 62,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 67,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            11,
+            44
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-fluid-mechanics-part-04-67cd7d6134670746.mp4",
+        "videoSha256": "67cd7d61346707468705c81e46139a202f703cf21651e2b9a97c73975e5b3dee",
+        "assetId": 870437136
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q11, 44 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 4/5 · Source questions 11, 44\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q11, 44 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 4/5 · Source questions 11, 44\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q11, 44 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 4/5 · Source questions 11, 44\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q11, 44 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 4/5 · Source questions 11, 44\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
