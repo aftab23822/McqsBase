@@ -1568,6 +1568,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        74,
+        47
+      ],
+      "count": 2,
+      "durationSeconds": 69,
+      "sha256": "c789a27df33058246028b86e78343d117185a28d88bb887d4625b37b22931859",
+      "manifest": {
+        "title": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-12T14:27:40.469065+00:00",
+        "sourceContentHash": "ed804f88890ec899d91a4b41ca1d3f8e241151265cdcb0f4147b8383ec4adc9e",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8496787067,
+          "sha": "4b07fb65ea4e007024583cd21be422ec3f378fea",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-12T14:27:40.469065+00:00",
+          "url": "https://mcqs-base-51fz7p4fq-as-projects-10921176.vercel.app",
+          "publisherRunId": 48984965806
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 69,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A hydrometer floats higher in a liquid than in water. What does this indicate, assuming the hydrometer’s weight is unchanged?",
+            "choices": [
+              "The liquid is less dense than water",
+              "The liquid is denser than water",
+              "The liquid has zero viscosity",
+              "The liquid has lower atmospheric pressure"
+            ],
+            "correctIndex": 1,
+            "key": "f9ba061b64f2b8840a2d6cac0016a44e9dc01da4be22b825d5c1d2fdecf5ec1f",
+            "sourceNumber": 74
+          },
+          {
+            "question": "A fluid has density 1,200 kg/m³ and speed 0.5 m/s in a pipe of diameter 0.02 m. If its dynamic viscosity is 0.6 Pa·s, what is the Reynolds number using Re = ρvD/μ?",
+            "choices": [
+              "10",
+              "20",
+              "40",
+              "80"
+            ],
+            "correctIndex": 1,
+            "key": "647fe593ad688f770520bfb4de1e2756f62f2065942f76a210114478b9f55215",
+            "sourceNumber": 47
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 31,
+            "duration": 26,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 64,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            74,
+            47
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-fluid-mechanics-part-02-c789a27df3305824.mp4",
+        "videoSha256": "c789a27df33058246028b86e78343d117185a28d88bb887d4625b37b22931859",
+        "assetId": 870430676
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q74, 47 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 74, 47\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q74, 47 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 74, 47\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q74, 47 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 74, 47\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q74, 47 | 100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 74, 47\n100 Fluid Mechanics MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-fluid-mechanics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
