@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "motorway-defensive-driving",
   "createdAt": "2026-12-13T12:53:34.900688+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "motorway-defensive-driving",
     "title": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
@@ -1567,7 +1567,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-13T18:15:00+05:00"
     },
     {
       "part": 2,
@@ -1799,7 +1800,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-13T19:11:00+05:00"
     },
     {
       "part": 3,
@@ -2031,7 +2033,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-13T20:07:00+05:00"
     },
     {
       "part": 4,
@@ -2263,7 +2266,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-13T21:03:00+05:00"
     },
     {
       "part": 5,
@@ -2495,7 +2499,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-13T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2574,5 +2579,13 @@
         "sha256": "3323f596833fe96d4f3f572a1cea4cf678ff7294f69cf0c3f6297aab2d91a414"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-13T18:15:00+05:00",
+    "2026-12-13T19:11:00+05:00",
+    "2026-12-13T20:07:00+05:00",
+    "2026-12-13T21:03:00+05:00",
+    "2026-12-13T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
