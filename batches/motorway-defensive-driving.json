@@ -2576,7 +2576,14 @@
           "format": "short"
         }
       },
-      "scheduledAt": "2026-12-13T21:59:00+05:00"
+      "scheduledAt": "2026-12-13T21:59:00+05:00",
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-13T12:59:03.921235+00:00",
+          "scheduledAt": "2026-12-13T21:59:00+05:00"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3,
