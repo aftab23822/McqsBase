@@ -1590,10 +1590,11 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
+          "status": "ERROR",
           "attemptedAt": "2026-12-13T15:23:57.528385+00:00",
           "scheduledAt": "2026-12-13T18:15:00+05:00",
-          "containerId": "18162045259524316"
+          "containerId": "18162045259524316",
+          "providerError": "instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
         }
       }
     },
