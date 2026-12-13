@@ -1580,12 +1580,18 @@
       "verifiedPublications": 9
     },
     "motorway-defensive-driving": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/motorway-defensive-driving.json",
       "createdAt": "2026-12-13T12:53:34.900688+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-13T18:15:00+05:00",
+        "2026-12-13T19:11:00+05:00",
+        "2026-12-13T20:07:00+05:00",
+        "2026-12-13T21:03:00+05:00",
+        "2026-12-13T21:59:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
