@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "motorway-defensive-driving",
   "createdAt": "2026-12-13T12:53:34.900688+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "motorway-defensive-driving",
     "title": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
@@ -2682,5 +2682,8 @@
     "2026-12-13T21:03:00+05:00",
     "2026-12-13T21:59:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
