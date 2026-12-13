@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "motorway-defensive-driving": {
+    title: "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+    excerpt:
+      "Practise 100 original questions on hazard awareness, safe following distance, vehicle control, breakdown response and responsible motorway decisions.",
+    category: "Subject Guide",
+    date: "2026-12-13",
+    readTime: "45 min",
+    content: null,
+    body: readImportedBlogBody("motorway-defensive-driving")
+  },
   "nat-ie-fluid-mechanics": {
     title: "100 Fluid Mechanics MCQs for NAT-IE-Style Practice",
     excerpt:
