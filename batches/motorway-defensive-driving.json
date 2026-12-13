@@ -1800,6 +1800,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        89,
+        20
+      ],
+      "count": 2,
+      "durationSeconds": 72,
+      "sha256": "eedf8530a4e75e7e76b87db35ab5f0638d5eb1a802e06371fd62d3acfabf09c5",
+      "manifest": {
+        "title": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+        "sourceTitle": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-13T12:53:34.576104+00:00",
+        "sourceContentHash": "1030ea18b9524102e9fa36cffad35a8749e691a16683687a74ee7d2eb1e78dec",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8512747723,
+          "sha": "e002730e873d7d78c9ca9ea91a9321ca561f14fd",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-13T12:53:34.576104+00:00",
+          "url": "https://mcqs-base-3kl77mcls-as-projects-10921176.vercel.app",
+          "publisherRunId": 49111418835
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 72,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is a key advantage of scanning mirrors and the road ahead in a regular pattern?",
+            "choices": [
+              "A. It helps maintain awareness of changing conditions around the vehicle",
+              "B. It makes visual attention unnecessary",
+              "C. It prevents other vehicles from changing lanes",
+              "D. It guarantees a hazard-free route"
+            ],
+            "correctIndex": 0,
+            "key": "e760be0b12f091ed031bf644eb8cfc16c25325070d3625fa78676c22c6c04b2b",
+            "sourceNumber": 89
+          },
+          {
+            "question": "What is the safest general response to a sudden queue ahead?",
+            "choices": [
+              "A. Brake progressively and watch for traffic behind",
+              "B. Swerve immediately into another lane",
+              "C. Accelerate to reach the queue first",
+              "D. Keep the same speed until very close"
+            ],
+            "correctIndex": 0,
+            "key": "e69c0c79ac2db8eb53a3bb015a5c65731a07308d2ec57ffa08254f745991509a",
+            "sourceNumber": 20
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 67,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            89,
+            20
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/motorway-defensive-driving-part-03-eedf8530a4e75e7e.mp4",
+        "videoSha256": "eedf8530a4e75e7e76b87db35ab5f0638d5eb1a802e06371fd62d3acfabf09c5",
+        "assetId": 874625149
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q89, 20 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 3/5 · Source questions 89, 20\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q89, 20 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 3/5 · Source questions 89, 20\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/motorway-defensive-driving\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q89, 20 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 3/5 · Source questions 89, 20\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/motorway-defensive-driving\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q89, 20 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 3/5 · Source questions 89, 20\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/motorway-defensive-driving\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
