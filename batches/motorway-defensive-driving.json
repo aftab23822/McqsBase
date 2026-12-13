@@ -2032,6 +2032,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        55,
+        90
+      ],
+      "count": 2,
+      "durationSeconds": 71,
+      "sha256": "7ce7ef6138468a0e1cc59bd270bcdeebe837a00f0379630ef186afab3a9e19a5",
+      "manifest": {
+        "title": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+        "sourceTitle": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-13T12:53:34.576104+00:00",
+        "sourceContentHash": "1030ea18b9524102e9fa36cffad35a8749e691a16683687a74ee7d2eb1e78dec",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8512747723,
+          "sha": "e002730e873d7d78c9ca9ea91a9321ca561f14fd",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-13T12:53:34.576104+00:00",
+          "url": "https://mcqs-base-3kl77mcls-as-projects-10921176.vercel.app",
+          "publisherRunId": 49111418835
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 71,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "You are driving in strong crosswinds. What should you do?",
+            "choices": [
+              "A. Keep a firm, controlled grip and be ready for lateral movement",
+              "B. Make repeated sharp steering corrections",
+              "C. Drive close beside a high-sided vehicle for shelter",
+              "D. Take both hands off the wheel"
+            ],
+            "correctIndex": 0,
+            "key": "69663a2abf3a82c47e135a7535faa3fee836099778939bd7de1f5c7c8281320a",
+            "sourceNumber": 55
+          },
+          {
+            "question": "What should you do if a warning sign shows a steep descent and you are driving a heavily loaded vehicle?",
+            "choices": [
+              "A. Reduce speed before the descent and use suitable vehicle control",
+              "B. Shift to neutral and coast",
+              "C. Accelerate before the slope",
+              "D. Follow another vehicle closely"
+            ],
+            "correctIndex": 0,
+            "key": "040fcd3db835336acefe7b866ca933ac3e66261d7d047c0eaba1819238353565",
+            "sourceNumber": 90
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 32,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 55,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 58,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 66,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            55,
+            90
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/motorway-defensive-driving-part-04-7ce7ef6138468a0e.mp4",
+        "videoSha256": "7ce7ef6138468a0e1cc59bd270bcdeebe837a00f0379630ef186afab3a9e19a5",
+        "assetId": 874628065
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q55, 90 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 4/5 · Source questions 55, 90\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q55, 90 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 4/5 · Source questions 55, 90\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/motorway-defensive-driving\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q55, 90 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 4/5 · Source questions 55, 90\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/motorway-defensive-driving\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q55, 90 | 100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+          "text": "Part 4/5 · Source questions 55, 90\n100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/motorway-defensive-driving\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/motorway-defensive-driving",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
