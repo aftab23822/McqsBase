@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "motorway-defensive-driving",
   "createdAt": "2026-12-13T12:53:34.900688+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "motorway-defensive-driving",
     "title": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
@@ -2498,5 +2498,81 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "motorway-defensive-driving",
+    "sourceUrl": "https://www.mcqsbase.com/blog/motorway-defensive-driving",
+    "sourceTitle": "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
+    "sourceContentHash": "1030ea18b9524102e9fa36cffad35a8749e691a16683687a74ee7d2eb1e78dec",
+    "productionDeployment": {
+      "id": 8512747723,
+      "sha": "e002730e873d7d78c9ca9ea91a9321ca561f14fd",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-13T12:53:34.576104+00:00",
+      "url": "https://mcqs-base-3kl77mcls-as-projects-10921176.vercel.app",
+      "publisherRunId": 49111418835
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          74,
+          45
+        ],
+        "count": 2,
+        "durationSeconds": 73,
+        "sha256": "ec53519a8923023ee37bd35f113181c486479f100923f6083850b457fe204963"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          5,
+          28
+        ],
+        "count": 2,
+        "durationSeconds": 72,
+        "sha256": "35725b020680d76e4ccfc78ac063c14ff61561cbe74bebb2e138cd203d4503b0"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          89,
+          20
+        ],
+        "count": 2,
+        "durationSeconds": 72,
+        "sha256": "eedf8530a4e75e7e76b87db35ab5f0638d5eb1a802e06371fd62d3acfabf09c5"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          55,
+          90
+        ],
+        "count": 2,
+        "durationSeconds": 71,
+        "sha256": "7ce7ef6138468a0e1cc59bd270bcdeebe837a00f0379630ef186afab3a9e19a5"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          80,
+          29
+        ],
+        "count": 2,
+        "durationSeconds": 75,
+        "sha256": "3323f596833fe96d4f3f572a1cea4cf678ff7294f69cf0c3f6297aab2d91a414"
+      }
+    ]
+  }
 }
