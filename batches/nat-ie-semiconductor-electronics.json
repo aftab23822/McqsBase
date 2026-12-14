@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-semiconductor-electronics",
   "createdAt": "2026-12-14T13:35:14.682583+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ie-semiconductor-electronics",
     "title": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-14T18:56:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-14T19:42:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-14T20:28:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-14T21:14:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-14T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "a70419b45aa605404e0595c5a66189a9f394f347f672efd13e3b387391dbcf3b"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-14T18:56:00+05:00",
+    "2026-12-14T19:42:00+05:00",
+    "2026-12-14T20:28:00+05:00",
+    "2026-12-14T21:14:00+05:00",
+    "2026-12-14T22:00:00+05:00"
+  ],
+  "provider": "direct"
 }
