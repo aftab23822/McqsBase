@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ie-semiconductor-electronics": {
+    title: "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+    excerpt:
+      "Practise semiconductor fundamentals, diodes, transistors, amplifiers, operational amplifiers, and digital logic with 100 original questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-14",
+    readTime: "29 min",
+    content: null,
+    body: readImportedBlogBody("nat-ie-semiconductor-electronics")
+  },
   "motorway-defensive-driving": {
     title: "100 Motorway Defensive Driving MCQs for Pakistan Police Test Practice",
     excerpt:
