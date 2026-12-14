@@ -1620,10 +1620,9 @@
       "scheduledAt": "2026-12-14T18:56:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "uncertain",
-          "attemptedAt": "2026-12-14T13:40:41.866699+00:00",
-          "scheduledAt": "2026-12-14T18:56:00+05:00",
-          "postId": "1889361745393908"
+          "status": "PUBLISHED",
+          "postId": "1889361745393908",
+          "scheduledAt": "2026-12-14T18:56:00+05:00"
         }
       }
     },
