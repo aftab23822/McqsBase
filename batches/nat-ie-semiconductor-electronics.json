@@ -1617,6 +1617,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        9,
+        87,
+        17
+      ],
+      "count": 3,
+      "durationSeconds": 85,
+      "sha256": "8ec17506d538e7de7b13e207259a6f0406e229fbcc3c4ce7b9e42477dfd219f1",
+      "manifest": {
+        "title": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-14T13:35:14.339676+00:00",
+        "sourceContentHash": "8facb26d7225bea418de5b83646091a09a52921283342fc485f33aad63ec6b53",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8536618080,
+          "sha": "c5a73c68038d63142283afa505fc6dbb9419354e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-14T13:35:14.339676+00:00",
+          "url": "https://mcqs-base-negdp6klh-as-projects-10921176.vercel.app",
+          "publisherRunId": 49297044687
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 85,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What forms near the interface of a PN junction when it is created?",
+            "choices": [
+              "A depletion region",
+              "A conducting copper layer",
+              "A vacuum gap",
+              "A magnetic domain"
+            ],
+            "correctIndex": 0,
+            "key": "32356882910485d994a01ba229da42e5669fb849368ee7e499409be8dc53945d",
+            "sourceNumber": 9
+          },
+          {
+            "question": "A sequential logic circuit differs from a combinational circuit because it can depend on:",
+            "choices": [
+              "Stored state as well as current inputs",
+              "Current inputs only in every case",
+              "Resistance alone",
+              "The colour of its components"
+            ],
+            "correctIndex": 0,
+            "key": "cb4a59066641ef31c1b99ca67bdcd12f8ebd4cc9b15ff7fd2bc8584e74f81ed8",
+            "sourceNumber": 87
+          },
+          {
+            "question": "What is the main function of a rectifier?",
+            "choices": [
+              "Convert AC into pulsating DC",
+              "Convert DC into sound",
+              "Increase frequency without changing voltage",
+              "Store charge indefinitely"
+            ],
+            "correctIndex": 0,
+            "key": "5df2b7085282fe55ec6279b794f55bf560a927e7cff059debd578c080561d8d6",
+            "sourceNumber": 17
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 16,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 19,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 23,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 46,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 52,
+            "duration": 19,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 74,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 80,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            9,
+            87,
+            17
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-semiconductor-electronics-part-02-8ec17506d538e7de.mp4",
+        "videoSha256": "8ec17506d538e7de7b13e207259a6f0406e229fbcc3c4ce7b9e42477dfd219f1",
+        "assetId": 879860107
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q9, 87, 17 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 9, 87, 17\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q9, 87, 17 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 9, 87, 17\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q9, 87, 17 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 9, 87, 17\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q9, 87, 17 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 9, 87, 17\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
