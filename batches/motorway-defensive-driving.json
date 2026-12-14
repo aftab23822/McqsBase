@@ -2745,6 +2745,6 @@
   "blockedNetworks": {
     "tiktok": "TikTok public posting awaits TikTok app review."
   },
-  "lastError": "part 1 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 2 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 3 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 4 facebook: facebook HTTP 500: An unknown error occurred; part 4 instagram: slot missed; part 5 facebook: facebook HTTP 500: An unknown error occurred; part 5 instagram: slot missed",
+  "lastError": "part 1 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 2 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 3 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 4 instagram: Missed its slot by more than six hours; not posted late.; part 5 instagram: Missed its slot by more than six hours; not posted late.",
   "attentionReported": true
 }
