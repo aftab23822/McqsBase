@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-semiconductor-electronics",
   "createdAt": "2026-12-14T13:35:14.682583+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ie-semiconductor-electronics",
     "title": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
@@ -2743,5 +2743,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ie-semiconductor-electronics",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+    "sourceTitle": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+    "sourceContentHash": "8facb26d7225bea418de5b83646091a09a52921283342fc485f33aad63ec6b53",
+    "productionDeployment": {
+      "id": 8536618080,
+      "sha": "c5a73c68038d63142283afa505fc6dbb9419354e",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-14T13:35:14.339676+00:00",
+      "url": "https://mcqs-base-negdp6klh-as-projects-10921176.vercel.app",
+      "publisherRunId": 49297044687
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          22,
+          55,
+          75
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "54a0dd7bdf60c925d5138259d9ac008f0cebc4167d05c6b34db9885af70a48b7"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          9,
+          87,
+          17
+        ],
+        "count": 3,
+        "durationSeconds": 85,
+        "sha256": "8ec17506d538e7de7b13e207259a6f0406e229fbcc3c4ce7b9e42477dfd219f1"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          99,
+          77,
+          47
+        ],
+        "count": 3,
+        "durationSeconds": 76,
+        "sha256": "17b0d2010f218539a9709659fc471b8e5cdd2b766ff8229b73b6e2f5932dc237"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          39,
+          58,
+          15
+        ],
+        "count": 3,
+        "durationSeconds": 85,
+        "sha256": "4191a5d2b08fa9944cdeb46281702d07be9981e3c16767b9b35ff1c84436a7c1"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          74,
+          36,
+          95
+        ],
+        "count": 3,
+        "durationSeconds": 80,
+        "sha256": "a70419b45aa605404e0595c5a66189a9f394f347f672efd13e3b387391dbcf3b"
+      }
+    ]
+  }
 }
