@@ -1898,6 +1898,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        99,
+        77,
+        47
+      ],
+      "count": 3,
+      "durationSeconds": 76,
+      "sha256": "17b0d2010f218539a9709659fc471b8e5cdd2b766ff8229b73b6e2f5932dc237",
+      "manifest": {
+        "title": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-14T13:35:14.339676+00:00",
+        "sourceContentHash": "8facb26d7225bea418de5b83646091a09a52921283342fc485f33aad63ec6b53",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8536618080,
+          "sha": "c5a73c68038d63142283afa505fc6dbb9419354e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-14T13:35:14.339676+00:00",
+          "url": "https://mcqs-base-negdp6klh-as-projects-10921176.vercel.app",
+          "publisherRunId": 49297044687
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 76,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "If A = 1 and B = 0, what is the output of A NAND B?",
+            "choices": [
+              "0",
+              "1",
+              "A",
+              "Undefined"
+            ],
+            "correctIndex": 1,
+            "key": "2824dbf6eaec0fab81d741b10fe3d994ebe238079706dd88e8244cc779332f8f",
+            "sourceNumber": 99
+          },
+          {
+            "question": "What decimal value does the hexadecimal digit A represent?",
+            "choices": [
+              "8",
+              "9",
+              "10",
+              "11"
+            ],
+            "correctIndex": 2,
+            "key": "5cb20362b2a9369b0664a8134b52a61df4637baea4d50e8f4e17879eb2dc9ad4",
+            "sourceNumber": 77
+          },
+          {
+            "question": "Why does an insulated-gate MOSFET usually draw very little steady-state gate current?",
+            "choices": [
+              "Its gate is insulated from the channel",
+              "Its drain is disconnected internally",
+              "Its source contains no charge carriers",
+              "It has no electric field"
+            ],
+            "correctIndex": 0,
+            "key": "79522a676c65e4e887bd0ea5b3d81cd8e240a341e6fcc10922240feaac89b071",
+            "sourceNumber": 47
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 13,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 13,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 14,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 16,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 20,
+            "duration": 13,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 33,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 34,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 35,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 36,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 40,
+            "duration": 22,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 65,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 71,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            99,
+            77,
+            47
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-semiconductor-electronics-part-03-17b0d2010f218539.mp4",
+        "videoSha256": "17b0d2010f218539a9709659fc471b8e5cdd2b766ff8229b73b6e2f5932dc237",
+        "assetId": 879863229
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q99, 77, 47 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 3/5 · Source questions 99, 77, 47\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q99, 77, 47 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 3/5 · Source questions 99, 77, 47\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q99, 77, 47 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 3/5 · Source questions 99, 77, 47\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q99, 77, 47 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 3/5 · Source questions 99, 77, 47\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
