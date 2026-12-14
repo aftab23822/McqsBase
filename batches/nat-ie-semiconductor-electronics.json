@@ -2821,7 +2821,14 @@
           "format": "short"
         }
       },
-      "scheduledAt": "2026-12-14T22:00:00+05:00"
+      "scheduledAt": "2026-12-14T22:00:00+05:00",
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-14T13:40:41.866699+00:00",
+          "scheduledAt": "2026-12-14T22:00:00+05:00"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3,
