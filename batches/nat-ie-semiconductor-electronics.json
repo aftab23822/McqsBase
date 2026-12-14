@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nat-ie-semiconductor-electronics",
+  "createdAt": "2026-12-14T13:35:14.682583+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ie-semiconductor-electronics",
+    "title": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+    "url": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8536618080,
+      "sha": "c5a73c68038d63142283afa505fc6dbb9419354e",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-14T13:35:14.339676+00:00",
+      "url": "https://mcqs-base-negdp6klh-as-projects-10921176.vercel.app",
+      "publisherRunId": 49297044687
+    },
+    "fetchedAt": "2026-12-14T13:35:14.339676+00:00",
+    "contentHash": "8facb26d7225bea418de5b83646091a09a52921283342fc485f33aad63ec6b53",
+    "questions": [
+      {
+        "question": "How many valence electrons does a silicon atom have?",
+        "choices": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "key": "b95024d54e6576f82caf647162c2166371b3961824eb2faa706397b69ca834ad",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a pure, intrinsic semiconductor at thermal equilibrium, which carrier concentrations are equal?",
+        "choices": [
+          "Electrons and holes",
+          "Electrons and donor ions",
+          "Holes and acceptor ions",
+          "Protons and electrons"
+        ],
+        "key": "d734a03426cf8866a048b7ed631a212d23ec9dfac55c21df887c727cb0cb5a29",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Adding a donor impurity to silicon generally produces which type of semiconductor?",
+        "choices": [
+          "Intrinsic",
+          "N-type",
+          "P-type",
+          "Insulating"
+        ],
+        "key": "5b99764718e8925e2182426d2484b10b6a06287e1ab8b3f0b1d4bccef1fbce93",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "A trivalent impurity added to silicon usually acts as a:",
+        "choices": [
+          "Donor",
+          "Acceptor",
+          "Neutron source",
+          "Free-electron source"
+        ],
+        "key": "4241eecda0f64c199299786fcb864901cd9d5532c042d4487983809c2b5b7d70",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the majority carrier in an N-type semiconductor?",
+        "choices": [
+          "Holes",
+          "Electrons",
+          "Protons",
+          "Neutrons"
+        ],
+        "key": "3055eb1e7e2a0ee082a619146a3f0042e5391d7ac2eaa7257dd5a2b12bbe62c6",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the majority carrier in a P-type semiconductor?",
+        "choices": [
+          "Electrons",
+          "Holes",
+          "Protons",
+          "Donor ions"
+        ],
+        "key": "86658303a2e369aa23fe5c77034bfdd24090127b16845ccb88718ddf89baee35",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which impurity is pentavalent and commonly used as a donor in silicon?",
+        "choices": [
+          "Boron",
+          "Aluminium",
+          "Phosphorus",
+          "Gallium"
+        ],
+        "key": "baf0a8b028acacac3221fc933d012536c966e38d437916f50a99b276fdf9d85d",
+        "sourceNumber": 7,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which listed element is trivalent and commonly used as an acceptor in silicon?",
+        "choices": [
+          "Arsenic",
+          "Antimony",
+          "Phosphorus",
+          "Boron"
+        ],
+        "key": "152a1159db0fadc34b239ca9688c0a2db6761d57e36ef2c88bbc763c565f2ce4",
+        "sourceNumber": 8,
+        "correctIndex": 3
+      },
+      {
+        "question": "What forms near the interface of a PN junction when it is created?",
+        "choices": [
+          "A depletion region",
+          "A conducting copper layer",
+          "A vacuum gap",
+          "A magnetic domain"
+        ],
+        "key": "32356882910485d994a01ba229da42e5669fb849368ee7e499409be8dc53945d",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "The fixed ions in a PN-junction depletion region create a:",
+        "choices": [
+          "Barrier electric field",
+          "Free-electron beam",
+          "Metallic contact",
+          "Second power supply"
+        ],
+        "key": "9f5131fceaa16a28012eff40f21883670bd343c1470eb7363c7a22e823b6abab",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "For forward bias of a PN diode, which connection is correct?",
+        "choices": [
+          "P side to positive, N side to negative",
+          "P side to negative, N side to positive",
+          "Both sides to positive",
+          "Both sides to negative"
+        ],
+        "key": "ec539dbee44cc6ef030d0ccdfca5fcd9a0a1671b1277b94d30227dd2ad067f15",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "For reverse bias of a PN diode, which connection is correct?",
+        "choices": [
+          "P side to positive, N side to negative",
+          "P side to negative, N side to positive",
+          "Both sides to positive",
+          "Both sides to negative"
+        ],
+        "key": "2e56aac8cd060a86122377751a2ff0e0264154ff2c5facb44a8b27b8c5115f9a",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the ideal-diode model, a forward-biased diode behaves approximately like a:",
+        "choices": [
+          "Short circuit",
+          "Open circuit",
+          "Constant-current source",
+          "Capacitor only"
+        ],
+        "key": "ca3fd768c52afadd88991fa6a9c0dc57272633482541005ec05e44da87300cb7",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the ideal-diode model, a reverse-biased diode behaves approximately like an:",
+        "choices": [
+          "Open circuit",
+          "Short circuit",
+          "Ideal transformer",
+          "Voltage amplifier"
+        ],
+        "key": "a9de9a543853dd663f912ec31675969aab45587c23a7b915d0d11eb65ba3407d",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "A commonly used approximate forward drop for a silicon diode is:",
+        "choices": [
+          "0.1 V",
+          "0.3 V",
+          "0.7 V",
+          "2.0 V"
+        ],
+        "key": "26f41078153da1a0eb59454cd210838000586c22b4d563b31f7b29510c1584d8",
+        "sourceNumber": 15,
+        "correctIndex": 2
+      },
+      {
+        "question": "A commonly used approximate forward drop for a germanium diode is:",
+        "choices": [
+          "0.3 V",
+          "0.7 V",
+          "1.2 V",
+          "2.4 V"
+        ],
+        "key": "7c44aeadd063d80e15936e92bdf5b0c798803aad0700d1268b5383b59eee287d",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main function of a rectifier?",
+        "choices": [
+          "Convert AC into pulsating DC",
+          "Convert DC into sound",
+          "Increase frequency without changing voltage",
+          "Store charge indefinitely"
+        ],
+        "key": "5df2b7085282fe55ec6279b794f55bf560a927e7cff059debd578c080561d8d6",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many diodes are normally used in a basic half-wave rectifier?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "1e2a35a0eb93f558b9c8d47af08a63c4daa4fa5561680b2033db9db66bb14a05",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many diodes are used in a standard bridge rectifier?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "85db8d00ac14717245452e08347adf484e227c74b68def888afb7adb5706c00c",
+        "sourceNumber": 19,
+        "correctIndex": 3
+      },
+      {
+        "question": "What is one practical advantage of a bridge rectifier over a centre-tapped full-wave rectifier?",
+        "choices": [
+          "It does not require a centre-tapped transformer",
+          "It uses no diodes",
+          "It produces AC at its output",
+          "It eliminates the need for a load"
+        ],
+        "key": "15723cbf4382270cbcbd3a8f0b9ac834510290a763aeec70160e0776f6219c93",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "If the AC input frequency is 50 Hz, what is the ripple frequency of an ideal full-wave rectifier?",
+        "choices": [
+          "25 Hz",
+          "50 Hz",
+          "100 Hz",
+          "200 Hz"
+        ],
+        "key": "3c6f13563d673fd5663ff2f1b098932292708f8856cce1b4e2cd37535655db7c",
+        "sourceNumber": 21,
+        "correctIndex": 2
+      },
+      {
+        "question": "If the AC input frequency is 60 Hz, what is the ripple frequency of an ideal half-wave rectifier?",
+        "choices": [
+          "30 Hz",
+          "60 Hz",
+          "120 Hz",
+          "240 Hz"
+        ],
+        "key": "01809aedeec009fcb282c1ee687998ea6e802cd4d326c19ae1fa48fe4d04bbda",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "Where is a smoothing capacitor commonly connected in a simple rectifier power supply?",
+        "choices": [
+          "Across the load",
+          "In series with the transformer primary",
+          "Across the AC source only",
+          "In place of every diode"
+        ],
+        "key": "dff2aa18822bfcf5af85acb8c2bd3534251809277e802d580b3659b649cf3bb9",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "A Zener diode is commonly used for voltage regulation when operated in its:",
+        "choices": [
+          "Reverse-breakdown region",
+          "Forward cut-off region",
+          "Open-circuit region",
+          "Magnetic region"
+        ],
+        "key": "be87db1b5801ed2f40bac7ea99dd2b3d3658d7841faaa8d45a1aac64c855139f",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "A light-emitting diode normally emits light when it is:",
+        "choices": [
+          "Forward biased",
+          "Reverse biased below breakdown",
+          "Disconnected from a circuit",
+          "Used as a transformer"
+        ],
+        "key": "4523acbdfc670b304c4fed44b154b19c5f5acd7c0a805d04d552a133f807a276",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "A photodiode is commonly operated in reverse bias when used to detect light because light:",
+        "choices": [
+          "Changes its reverse current",
+          "Makes it act as a transformer",
+          "Stops all carrier motion",
+          "Turns it into an insulator"
+        ],
+        "key": "6e5392e5c8685dae7a8a863628a0104d1213c1f53a3a58c4b15f6bf145925c47",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "A solar cell primarily converts:",
+        "choices": [
+          "Light energy into electrical energy",
+          "Electrical energy into sound",
+          "Heat directly into magnetism",
+          "AC into mechanical energy"
+        ],
+        "key": "2760dc87501d6f400cc21e69485da11bc6573f2ebf292fec96d7c77b2be6711c",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "A varactor diode is mainly used as a voltage-controlled:",
+        "choices": [
+          "Capacitor",
+          "Resistor",
+          "Inductor",
+          "Battery"
+        ],
+        "key": "9929ba099546f973678e9f08c1dd2823c25f0aed67aca1e9d1106411a2638aaa",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "Compared with a conventional silicon PN diode, a Schottky diode typically has:",
+        "choices": [
+          "A lower forward voltage drop",
+          "A higher forward voltage drop in every case",
+          "No conducting state",
+          "A built-in light source"
+        ],
+        "key": "fd473895dfd7312d7e6187c3aaa0f6fe1040714359297a2910cc976c35294c39",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "Conventional current in an external circuit is defined as flowing in the direction:",
+        "choices": [
+          "Positive to negative",
+          "Negative to positive only",
+          "From the smaller atom to the larger atom",
+          "Opposite to every electric field"
+        ],
+        "key": "4592200df45ce517cbd34d577672c822877a9524610645e9aa16caf81c56c4d8",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "A silicon diode in series with a 1 kΩ resistor is connected to a 5 V supply, with the diode forward biased and modelled as a 0.7 V drop. Approximately what current flows?",
+        "choices": [
+          "0.7 mA",
+          "4.3 mA",
+          "5.0 mA",
+          "7.1 mA"
+        ],
+        "key": "54939996ebec09e0c5c19f3e79d9716e6b1963957cd4368a94dd5b9c9adc8499",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a basic diode clipper circuit, the main purpose of the diode is to:",
+        "choices": [
+          "Limit part of the output waveform",
+          "Store the entire input waveform",
+          "Change DC into AC",
+          "Increase the supply frequency"
+        ],
+        "key": "b7fda67b53d8844c145813b1999bacb790b54f7c376bbad5735df8f6dc25fbb8",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "A clamper circuit is primarily used to:",
+        "choices": [
+          "Shift a waveform's DC level",
+          "Remove every AC component",
+          "Amplify current using a transistor",
+          "Convert binary to decimal"
+        ],
+        "key": "bc1a06211a51a6f1ec79c8853785203910d0fe4c17d73288f65cd7f942198ad9",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is a current-limiting resistor commonly used in series with an LED?",
+        "choices": [
+          "To prevent excessive LED current",
+          "To make the LED reverse biased at all times",
+          "To generate the light",
+          "To convert light back into AC"
+        ],
+        "key": "d37084bc3e97d934c9691325de1f95fa8f4477d26d0afd9865bcf336b806c11f",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "A diode connected across a relay coil in reverse bias during normal operation is often used to:",
+        "choices": [
+          "Suppress the coil's inductive voltage spike",
+          "Increase the coil's resistance to infinity",
+          "Rectify the mains supply",
+          "Measure the coil's temperature"
+        ],
+        "key": "e52372c2fa3d3100c707323fdcc63f93f3407209120974e946956b7bbf68cc42",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "A silicon diode is modelled with a 0.7 V drop and carries 10 mA. What is the power dissipated in the diode?",
+        "choices": [
+          "0.7 mW",
+          "7 mW",
+          "70 mW",
+          "700 mW"
+        ],
+        "key": "3ef1c73d6eda201abe295b07f849b8b39cb7168b6fbe4d05b5953c9e7841c614",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "An NPN bipolar junction transistor has which layer sequence?",
+        "choices": [
+          "N-P-N",
+          "P-N-P",
+          "N-N-P",
+          "P-P-N"
+        ],
+        "key": "0fa59f0dd89266e4d32acf8e0a5289120fe1ac5c5b3df663b15c5a92e75f4684",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a silicon NPN transistor to operate in its forward-active region, which junction condition is normally used?",
+        "choices": [
+          "Base-emitter forward biased and base-collector reverse biased",
+          "Both junctions reverse biased",
+          "Both junctions open-circuited",
+          "Base-emitter reverse biased and base-collector forward biased"
+        ],
+        "key": "fdeed91dbac1358104b3c90aa595d5e177dd206bdcc5e3b6eb6516e7ec703ac1",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which BJT configuration is commonly used for voltage amplification and produces an inverted output?",
+        "choices": [
+          "Common emitter",
+          "Common collector",
+          "Common base with no supply",
+          "Open base"
+        ],
+        "key": "51883da593b316557dcc041853a64a323edb7d44a97c62eddb72a7448fb994ec",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "A BJT operating in cut-off is ideally treated as:",
+        "choices": [
+          "An open switch",
+          "A closed switch",
+          "A perfect battery",
+          "A variable capacitor only"
+        ],
+        "key": "e66b46505fe2560a50c45d516d26f3fbb2bb6d87524910aa46cb02185966f549",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "A BJT used as a saturated switch is ideally treated as:",
+        "choices": [
+          "A closed switch",
+          "An open switch",
+          "A constant-current source with zero current",
+          "A light sensor"
+        ],
+        "key": "fd715c82b308b635d93c2bba24c79fd5f4ccd062661c90af4abf55a011af651b",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "A transistor has collector current 12 mA and base current 0.2 mA. What is its current gain beta?",
+        "choices": [
+          "6",
+          "24",
+          "60",
+          "240"
+        ],
+        "key": "e43644ea713163c13ebf117094419a56a97a22006e137761e09ad4b11eef6bc2",
+        "sourceNumber": 42,
+        "correctIndex": 2
+      },
+      {
+        "question": "A transistor has collector current 4.8 mA and base current 0.2 mA. What is its emitter current?",
+        "choices": [
+          "4.6 mA",
+          "4.8 mA",
+          "5.0 mA",
+          "24 mA"
+        ],
+        "key": "f68546405235e7a06dc1506e1f0e0ecf13e2bddf473903bd6b3caa6d8edc3376",
+        "sourceNumber": 43,
+        "correctIndex": 2
+      },
+      {
+        "question": "A transistor has emitter current 10 mA and collector current 9.8 mA. What is its common-base current gain alpha?",
+        "choices": [
+          "0.02",
+          "0.20",
+          "0.98",
+          "1.02"
+        ],
+        "key": "1c6fc3f9cb9514d1e19e95bf56ac0aa79b4d784213617423f4fb87727ef334be",
+        "sourceNumber": 44,
+        "correctIndex": 2
+      },
+      {
+        "question": "A field-effect transistor is primarily controlled by the voltage applied to its:",
+        "choices": [
+          "Gate",
+          "Collector",
+          "Emitter",
+          "Heater"
+        ],
+        "key": "9fbe2d0054d0c21a8301e9d720457bef3bae75a6cde09f208f7bd6016baf4ff9",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best distinguishes a typical BJT from a typical FET?",
+        "choices": [
+          "A BJT is current-controlled; a FET is voltage-controlled",
+          "A BJT has no terminals; a FET has four",
+          "A BJT only works with AC; a FET only works with DC",
+          "A BJT is always an insulator; a FET is always a conductor"
+        ],
+        "key": "24cbdad9bb09386a1d18e3b619d3598fa221074271d455523ea1e2ab8f260138",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does an insulated-gate MOSFET usually draw very little steady-state gate current?",
+        "choices": [
+          "Its gate is insulated from the channel",
+          "Its drain is disconnected internally",
+          "Its source contains no charge carriers",
+          "It has no electric field"
+        ],
+        "key": "79522a676c65e4e887bd0ea5b3d81cd8e240a341e6fcc10922240feaac89b071",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A JFET gate-channel junction is normally operated in:",
+        "choices": [
+          "Reverse bias",
+          "Forward bias at all times",
+          "Breakdown at all times",
+          "Alternating short circuit"
+        ],
+        "key": "6ba2495b4199025af59ae6ec8c8417fc4a68b08b8754534fad51ded97717ce19",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "A MOSFET enhancement-mode device is normally described as being:",
+        "choices": [
+          "Off at zero gate-to-source voltage",
+          "On at every possible gate voltage",
+          "A diode with no gate",
+          "A device that cannot switch"
+        ],
+        "key": "9aab0468c3e396caa7b5a19795f0c9ac27b1af9cfce099b9a2faeb08ab1e6928",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the usual circuit-symbol convention, the emitter arrow of an NPN transistor points:",
+        "choices": [
+          "Outward",
+          "Inward",
+          "Toward the base only",
+          "Toward the collector only"
+        ],
+        "key": "24e578306426e7455701266d7a991fbbbaccdcbe1f85de871bbc9fefadfe09c7",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the usual circuit-symbol convention, the emitter arrow of a PNP transistor points:",
+        "choices": [
+          "Inward",
+          "Outward",
+          "Away from every terminal",
+          "Toward the collector only"
+        ],
+        "key": "09d145b2fe2fc64ccd6aa3599cb51c98f6ee362a2d408279ee647986ee686229",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a BJT amplifier, a small change in base current can control a larger change in:",
+        "choices": [
+          "Collector current",
+          "Crystal size",
+          "Supply frequency",
+          "Junction count"
+        ],
+        "key": "b6f241a79f38f574097874f4f239b466280034970ef0be7c520313dea3b35456",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "The quiescent point, or Q-point, of a transistor amplifier is its:",
+        "choices": [
+          "Operating point with no input signal",
+          "Maximum switching frequency",
+          "Physical mounting point",
+          "Point where the supply is disconnected"
+        ],
+        "key": "104aaaee7eecd6dd80da984a2844e9165e19ff70c4afe2c3579509ec4610a31f",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Voltage gain is calculated as:",
+        "choices": [
+          "Output voltage divided by input voltage",
+          "Input voltage divided by output current",
+          "Output current divided by input resistance",
+          "Supply voltage multiplied by frequency"
+        ],
+        "key": "7a531f7b4dde98cac4b4a33da723854b0cc96621961aa8cfa129abc55fac603e",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "For an amplifier with equal input and output impedances, a voltage gain of 10 corresponds approximately to:",
+        "choices": [
+          "10 dB",
+          "20 dB",
+          "40 dB",
+          "100 dB"
+        ],
+        "key": "9ed149259bd2919f490249dfe93f24a2c4d6afcb3cf6627cbc44d7dcc6014d99",
+        "sourceNumber": 55,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which transistor configuration is commonly used as a voltage buffer with voltage gain close to one?",
+        "choices": [
+          "Common collector",
+          "Common emitter",
+          "Common base with a reversed supply",
+          "Cut-off configuration"
+        ],
+        "key": "dc3b485224bfd9d2656efc8a7953c7bd26c5fe1c67bd43c493aa3c3505160655",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "A common-emitter amplifier normally causes an output phase shift of approximately:",
+        "choices": [
+          "0 degrees",
+          "90 degrees",
+          "180 degrees",
+          "360 degrees with no inversion"
+        ],
+        "key": "55c4a75338aa2ca01f5f34e93124c904154726b568faf0a54d5dbd95e22f4010",
+        "sourceNumber": 57,
+        "correctIndex": 2
+      },
+      {
+        "question": "In an amplifier, a coupling capacitor is commonly used to:",
+        "choices": [
+          "Pass AC while blocking DC between stages",
+          "Pass DC while blocking all AC",
+          "Replace the transistor",
+          "Set the semiconductor doping type"
+        ],
+        "key": "a3323bfb77a2ea1914226a257cd9aec49326e8f236b9feba46badbf191f27fca",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "An emitter-bypass capacitor is often added to a common-emitter amplifier to:",
+        "choices": [
+          "Increase AC gain by bypassing emitter resistance",
+          "Eliminate the power supply",
+          "Force the transistor into cut-off",
+          "Convert the output into digital data"
+        ],
+        "key": "4fd5815b53a07306fda68bbd3a4fcf0c7eb07eabb927d55255c7ad2a785b81a3",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "Negative feedback in an amplifier generally tends to:",
+        "choices": [
+          "Improve gain stability and reduce distortion",
+          "Make gain infinite in every circuit",
+          "Remove the need for a power supply",
+          "Guarantee oscillation"
+        ],
+        "key": "fc9234b85d3eab4ad8520fefc4229fe6023e5ee18f0b5e81de955e71879f9c93",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "An electronic oscillator commonly uses which kind of feedback to sustain a periodic signal?",
+        "choices": [
+          "Positive feedback",
+          "No feedback in any form",
+          "Only DC feedback",
+          "Mechanical feedback"
+        ],
+        "key": "2b0c08f8f05bb172e775105fb8271caa3ede0535dece5c2cbff82983402ca910",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "For sustained sinusoidal oscillation, the Barkhausen criterion requires the loop gain magnitude to be approximately:",
+        "choices": [
+          "Zero",
+          "One",
+          "Ten",
+          "Infinite"
+        ],
+        "key": "20827c582b6654af6d6337ae3f844026f5240cd10f962dbf75624af261928898",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "For an ideal operational amplifier, the input current at either input terminal is assumed to be:",
+        "choices": [
+          "Zero",
+          "Equal to the output current",
+          "Always one ampere",
+          "Infinite"
+        ],
+        "key": "ebd85750e34ff66ee97e0eae00524669821e7b4148bd06f1a74c68fd867440cc",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "The open-loop voltage gain of an ideal operational amplifier is assumed to be:",
+        "choices": [
+          "Zero",
+          "One",
+          "Infinite",
+          "Equal to its input resistance"
+        ],
+        "key": "5191edff658a5c72ee84a141b3244e295d608ec79e998988ea4f45de077957e5",
+        "sourceNumber": 64,
+        "correctIndex": 2
+      },
+      {
+        "question": "An ideal inverting amplifier has input resistance Rin and feedback resistance Rf. Its voltage gain is:",
+        "choices": [
+          "−Rf/Rin",
+          "1 + Rf/Rin",
+          "Rin/Rf",
+          "Rf + Rin"
+        ],
+        "key": "ee13dde4fa26d68f4b52fe50c6bc05aebc9bd5b570ca63c64867352449e29ccd",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "An ideal non-inverting amplifier uses feedback resistor Rf and resistor Rg to ground. Its voltage gain is:",
+        "choices": [
+          "1 + Rf/Rg",
+          "−Rf/Rg",
+          "Rg/Rf",
+          "1 − Rf/Rg"
+        ],
+        "key": "47c8d20219713dbc0077466e5aa80dec3b9a24b558f459d66beb007f27b016a6",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "An op-amp voltage follower has an output connected directly to its inverting input. Its ideal voltage gain is:",
+        "choices": [
+          "Zero",
+          "One",
+          "Ten",
+          "Infinite"
+        ],
+        "key": "9d820ff72b552e638cdb9f0e6a42baf78cb1943db9b392658c1597c10e3afa28",
+        "sourceNumber": 67,
+        "correctIndex": 1
+      },
+      {
+        "question": "In an ideal inverting op-amp with negative feedback and the non-inverting input grounded, the inverting input is approximately at:",
+        "choices": [
+          "Virtual ground",
+          "The positive supply rail",
+          "The negative supply rail",
+          "An infinite voltage"
+        ],
+        "key": "78c6c48ac25ee3de10a83f6a07c98375fb00e16d9892bb7a6bb640d9e90b6e5d",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "An op-amp used as a comparator primarily determines whether:",
+        "choices": [
+          "One input voltage is greater than the other",
+          "A capacitor has infinite capacitance",
+          "A transistor is made of silicon",
+          "An AC frequency equals zero"
+        ],
+        "key": "de4b9d17f10317eb03241071101da85629268012dfbfef961b1aa89245a42c94",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Slew rate specifies the maximum rate of change of an op-amp's:",
+        "choices": [
+          "Output voltage with time",
+          "Input resistance with temperature",
+          "Supply current with frequency only",
+          "Junction area with voltage"
+        ],
+        "key": "faea5de3b3db65879a706eb8a7dad4f6244d6b89af7485a452836031f40a8099",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "A high common-mode rejection ratio (CMRR) means an op-amp is better at rejecting:",
+        "choices": [
+          "Signals common to both inputs",
+          "A signal present only at the output",
+          "All differential input signals",
+          "Its own supply voltage"
+        ],
+        "key": "396bb3655b5c1140178058d0317f3d7d2ee4566933e2c5e7371bd983db87d1d1",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "An op-amp integrator is commonly formed using a capacitor in the:",
+        "choices": [
+          "Feedback path",
+          "Power-supply lead only",
+          "Non-inverting input lead to ground only",
+          "Transistor emitter"
+        ],
+        "key": "7aff0c5aa3938e3fe325bbb20a101828818cdaab2190ab84c0551b81b0c04a00",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a basic inverting op-amp differentiator, the capacitor is commonly placed at the:",
+        "choices": [
+          "Input path",
+          "Feedback path only",
+          "Positive supply terminal",
+          "Output load in place of a resistor"
+        ],
+        "key": "753618c56205e08013bd7bfcffea7e27f581ba0ca57c7711a06bb72980fc29e1",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "A binary number 1010₂ equals which decimal number?",
+        "choices": [
+          "8",
+          "9",
+          "10",
+          "12"
+        ],
+        "key": "24848f1de9a5a96b63e5e2f9419aed7cfb0880f53d4ec85ff03a6b8a9735e827",
+        "sourceNumber": 74,
+        "correctIndex": 2
+      },
+      {
+        "question": "A binary number 1111₂ equals which decimal number?",
+        "choices": [
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "key": "036539253746bb137299076043e822c8bb6400a6b66185331253ece9c5681b72",
+        "sourceNumber": 75,
+        "correctIndex": 3
+      },
+      {
+        "question": "A binary number 10000₂ equals which decimal number?",
+        "choices": [
+          "8",
+          "16",
+          "24",
+          "32"
+        ],
+        "key": "8ae430296431e9b30e470aabbf3dafe850a4592de6bcf205ee6b18f7d51cdbb3",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "What decimal value does the hexadecimal digit A represent?",
+        "choices": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "key": "5cb20362b2a9369b0664a8134b52a61df4637baea4d50e8f4e17879eb2dc9ad4",
+        "sourceNumber": 77,
+        "correctIndex": 2
+      },
+      {
+        "question": "For a two-input AND gate, when is the output 1?",
+        "choices": [
+          "Only when both inputs are 1",
+          "When either input is 1",
+          "Only when both inputs are 0",
+          "Whenever the inputs differ"
+        ],
+        "key": "e560d8df60ed351fdad0360a2eb68760afc457916987c7fd54852ea709bf1136",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a two-input OR gate, when is the output 1?",
+        "choices": [
+          "When at least one input is 1",
+          "Only when both inputs are 0",
+          "Only when both inputs are 1",
+          "Whenever the inputs differ"
+        ],
+        "key": "ff536517f530b8bc22777febad6275cb8af53de783115926a4145b8f8f3a3f07",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a NOT gate do to a binary input?",
+        "choices": [
+          "Inverts it",
+          "Adds one to it",
+          "Stores it permanently",
+          "Multiplies it by two"
+        ],
+        "key": "c1d3357b08092cd6e1ed209504d5c34deb1fb3d7cae72ee99dc0c2cc7ebeea79",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A two-input XOR gate outputs 1 when:",
+        "choices": [
+          "The inputs differ",
+          "Both inputs are 0",
+          "Both inputs are 1",
+          "Either input is disconnected"
+        ],
+        "key": "11bba0ab64a758a83dd9e400b04674f5ca1490b3458104596bdf9bf1820e72b2",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A NAND gate is equivalent to:",
+        "choices": [
+          "An AND gate followed by a NOT gate",
+          "An OR gate followed by a NOT gate",
+          "A NOT gate followed by an OR gate",
+          "Two XOR gates in series"
+        ],
+        "key": "36ffb7e1aa7994727de2ed15f3ba4e4087e5600b7d6fcaf985345604c73cc7e7",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A NOR gate is equivalent to:",
+        "choices": [
+          "An OR gate followed by a NOT gate",
+          "An AND gate followed by a NOT gate",
+          "A NOT gate followed by an AND gate",
+          "Two buffers in series"
+        ],
+        "key": "b1bf1e01e4e40510f1cfbac7c43a0341333c2ea70e61e5235724e6c5c54c3eab",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which expression is equivalent to NOT(A OR B)?",
+        "choices": [
+          "(NOT A) AND (NOT B)",
+          "(NOT A) OR (NOT B)",
+          "A AND B",
+          "A OR B"
+        ],
+        "key": "55287fe08ec7c11f619f55edfbfbd130852a23e2db615e4e01d0dd36391c59cb",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A flip-flop is a digital circuit commonly used to store:",
+        "choices": [
+          "One bit",
+          "One byte only",
+          "An analogue waveform continuously",
+          "A magnetic field only"
+        ],
+        "key": "ee8479da3db9ada0692490d5a51c30faec2ed915426e672e9bf9adfe8adf5d21",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "A combinational logic circuit's output depends primarily on:",
+        "choices": [
+          "Its current inputs",
+          "Its previous output only",
+          "A stored clock count only",
+          "Its physical age"
+        ],
+        "key": "5de99d227ed36c4e9cdf58a0bf03b4244377eebe06b9fd4ec2ca4171a91f3283",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sequential logic circuit differs from a combinational circuit because it can depend on:",
+        "choices": [
+          "Stored state as well as current inputs",
+          "Current inputs only in every case",
+          "Resistance alone",
+          "The colour of its components"
+        ],
+        "key": "cb4a59066641ef31c1b99ca67bdcd12f8ebd4cc9b15ff7fd2bc8584e74f81ed8",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a half adder, the sum output is produced by which gate?",
+        "choices": [
+          "XOR",
+          "AND",
+          "OR",
+          "NOR"
+        ],
+        "key": "33153445de2cdfa0df08b287e4115c770a953abca72c359a5fc4634ab9b1760e",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "A full adder accepts how many one-bit inputs, including carry-in?",
+        "choices": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "key": "26ca9f70c5e56a268b6969063784100edfa4ea83c3aaf33decb35bbeb1ed1042",
+        "sourceNumber": 89,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many select lines are needed for a 4-to-1 multiplexer?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "6a918ff8b3cea2ea338ccc546aa8ee22edf5a7d2b28c2b7a02f00b3830dda64f",
+        "sourceNumber": 90,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 2-to-4 decoder has how many output lines?",
+        "choices": [
+          "Two",
+          "Three",
+          "Four",
+          "Eight"
+        ],
+        "key": "363da71e489b88159b47e59d8c9c6a8d718038cc1ccb7f350bf00137f5423543",
+        "sourceNumber": 91,
+        "correctIndex": 2
+      },
+      {
+        "question": "For an ideal inverting amplifier, Rin = 2 kΩ and Rf = 10 kΩ. What is the voltage gain?",
+        "choices": [
+          "−5",
+          "−0.2",
+          "5",
+          "12"
+        ],
+        "key": "b97d7d8e7bc3f6c6759d799819dc93434528b87d829e988cc90212166511fe2d",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 1 kΩ resistor is connected to a 9 V source in series with a silicon diode modelled as a 0.7 V drop. What is the approximate current?",
+        "choices": [
+          "0.7 mA",
+          "8.3 mA",
+          "9.0 mA",
+          "12.9 mA"
+        ],
+        "key": "67f8543c4035e04e603f8cf3277233c0c67067f459a3fac57f4069e3369be1d8",
+        "sourceNumber": 93,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bridge rectifier is supplied by 50 Hz AC. What is the frequency of its full-wave output pulses?",
+        "choices": [
+          "25 Hz",
+          "50 Hz",
+          "100 Hz",
+          "150 Hz"
+        ],
+        "key": "b85e6e951f30fd15b726849fcf0a37815aac0be5b8811302393df4c2bc01f98a",
+        "sourceNumber": 94,
+        "correctIndex": 2
+      },
+      {
+        "question": "An ideal non-inverting amplifier has Rf = 9 kΩ and Rg = 1 kΩ. What is its voltage gain?",
+        "choices": [
+          "1",
+          "9",
+          "10",
+          "11"
+        ],
+        "key": "73bfd4daa1a886af65937151987a63aed7702c93157c250ac44d5d50738215a0",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "A common-emitter amplifier's collector voltage falls when its base drive increases. This behavior explains which property?",
+        "choices": [
+          "Output inversion",
+          "Unity voltage gain",
+          "Zero collector current",
+          "Reverse rectification"
+        ],
+        "key": "d136512f3873073e22503e0609933370cc84862ce48cb28cde176bb916910c39",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "A transistor has beta = 50 and base current = 40 μA in the active region. What is its approximate collector current?",
+        "choices": [
+          "0.8 mA",
+          "2.0 mA",
+          "4.0 mA",
+          "50 mA"
+        ],
+        "key": "a914bfb19b84d5a99b3f858bf4f96765ba36d09f2b2195b24de8f8cdc529c25a",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 4-to-1 multiplexer has two select inputs. How many possible select combinations are there?",
+        "choices": [
+          "Two",
+          "Four",
+          "Six",
+          "Eight"
+        ],
+        "key": "1b77bafd6cc773c410bccaa48d5808f531fb38e28ce3349a524834330066c792",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "If A = 1 and B = 0, what is the output of A NAND B?",
+        "choices": [
+          "0",
+          "1",
+          "A",
+          "Undefined"
+        ],
+        "key": "2824dbf6eaec0fab81d741b10fe3d994ebe238079706dd88e8244cc779332f8f",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      },
+      {
+        "question": "If A = 0 and B = 1, what is the output of A XOR B?",
+        "choices": [
+          "0",
+          "1",
+          "2",
+          "Undefined"
+        ],
+        "key": "458ab83b2c29435a31bac1aff49d360118fdb01dfef71a1606f42c98f0c6625e",
+        "sourceNumber": 100,
+        "correctIndex": 1
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "8c7ae247313cd7fd9873c67e3d13b75f293983948cdb28d1f43a0b131d9e4de5",
+      "sourceQuestionNumbers": [
+        22,
+        55,
+        75,
+        9,
+        87,
+        17,
+        99,
+        77,
+        47,
+        39,
+        58,
+        15,
+        74,
+        36,
+        95,
+        27,
+        94,
+        48,
+        61,
+        1,
+        69,
+        29,
+        89,
+        13,
+        54,
+        21,
+        86,
+        12,
+        49,
+        65,
+        93,
+        56,
+        5,
+        28,
+        71,
+        31,
+        78,
+        59,
+        97,
+        20,
+        68,
+        83,
+        60,
+        3,
+        37,
+        2,
+        73,
+        46,
+        92,
+        40,
+        64,
+        24,
+        43,
+        82,
+        14,
+        8,
+        50,
+        62,
+        96,
+        30,
+        42,
+        76,
+        90,
+        38,
+        7,
+        57,
+        100,
+        67,
+        32,
+        10,
+        72,
+        45,
+        85,
+        11,
+        35,
+        26,
+        79,
+        16,
+        52,
+        81,
+        23,
+        53,
+        4,
+        70,
+        88,
+        33,
+        18,
+        98,
+        51,
+        63,
+        19,
+        80,
+        25,
+        91,
+        44,
+        84,
+        41,
+        66,
+        6,
+        34
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
