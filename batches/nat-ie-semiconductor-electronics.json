@@ -1924,6 +1924,10 @@
           "status": "QUEUE",
           "postId": "1726188438858116",
           "scheduledAt": "2026-12-14T19:42:00+05:00"
+        },
+        "tiktok": {
+          "status": "held",
+          "reason": "TikTok public posting awaits TikTok app review."
         }
       }
     },
