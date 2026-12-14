@@ -1596,6 +1596,16 @@
       ],
       "published": 8,
       "verifiedPublications": 7
+    },
+    "nat-ie-semiconductor-electronics": {
+      "status": "rendering",
+      "ledger": "batches/nat-ie-semiconductor-electronics.json",
+      "createdAt": "2026-12-14T13:35:14.682583+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
