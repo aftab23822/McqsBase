@@ -1336,6 +1336,288 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        22,
+        55,
+        75
+      ],
+      "count": 3,
+      "durationSeconds": 79,
+      "sha256": "54a0dd7bdf60c925d5138259d9ac008f0cebc4167d05c6b34db9885af70a48b7",
+      "manifest": {
+        "title": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-14T13:35:14.339676+00:00",
+        "sourceContentHash": "8facb26d7225bea418de5b83646091a09a52921283342fc485f33aad63ec6b53",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8536618080,
+          "sha": "c5a73c68038d63142283afa505fc6dbb9419354e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-14T13:35:14.339676+00:00",
+          "url": "https://mcqs-base-negdp6klh-as-projects-10921176.vercel.app",
+          "publisherRunId": 49297044687
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 79,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "If the AC input frequency is 60 Hz, what is the ripple frequency of an ideal half-wave rectifier?",
+            "choices": [
+              "30 Hz",
+              "60 Hz",
+              "120 Hz",
+              "240 Hz"
+            ],
+            "correctIndex": 1,
+            "key": "01809aedeec009fcb282c1ee687998ea6e802cd4d326c19ae1fa48fe4d04bbda",
+            "sourceNumber": 22
+          },
+          {
+            "question": "For an amplifier with equal input and output impedances, a voltage gain of 10 corresponds approximately to:",
+            "choices": [
+              "10 dB",
+              "20 dB",
+              "40 dB",
+              "100 dB"
+            ],
+            "correctIndex": 1,
+            "key": "9ed149259bd2919f490249dfe93f24a2c4d6afcb3cf6627cbc44d7dcc6014d99",
+            "sourceNumber": 55
+          },
+          {
+            "question": "A binary number 1111₂ equals which decimal number?",
+            "choices": [
+              "12",
+              "13",
+              "14",
+              "15"
+            ],
+            "correctIndex": 3,
+            "key": "036539253746bb137299076043e822c8bb6400a6b66185331253ece9c5681b72",
+            "sourceNumber": 75
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 19,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 49,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 53,
+            "duration": 14,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 70,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 74,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            22,
+            55,
+            75
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-semiconductor-electronics-part-01-54a0dd7bdf60c925.mp4",
+        "videoSha256": "54a0dd7bdf60c925d5138259d9ac008f0cebc4167d05c6b34db9885af70a48b7",
+        "assetId": 879856832
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q22, 55, 75 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 22, 55, 75\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q22, 55, 75 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 22, 55, 75\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q22, 55, 75 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 22, 55, 75\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q22, 55, 75 | 100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 22, 55, 75\n100 Semiconductor Electronics MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-semiconductor-electronics",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
