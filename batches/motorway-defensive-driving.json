@@ -2381,6 +2381,10 @@
           "publicUrlVerified": false,
           "verification": "provider-post-url",
           "providerError": null
+        },
+        "instagram": {
+          "status": "ERROR",
+          "providerError": "Missed its slot by more than six hours; not posted late."
         }
       }
     },
