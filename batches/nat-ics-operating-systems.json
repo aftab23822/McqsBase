@@ -2264,6 +2264,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        20,
+        44
+      ],
+      "count": 2,
+      "durationSeconds": 65,
+      "sha256": "455914a2a7dc48b6a80e7af2075eb0dd94c384fda9606948c6b4da724a65d4ec",
+      "manifest": {
+        "title": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-15T19:14:42.524020+00:00",
+        "sourceContentHash": "6292eb026844a3776987f707d7836d6249d95fd74a073573583aeec952f11810",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8578172906,
+          "sha": "e249a62423aba5e8c70a14c0628cbe141fada59e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-15T19:14:42.524020+00:00",
+          "url": "https://mcqs-base-hn3p4df0w-as-projects-10921176.vercel.app",
+          "publisherRunId": 49623508106
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 65,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Three processes arrive together with CPU burst times of 4, 2, and 3 time units. Under non-preemptive FCFS in that order, what is the waiting time of the second process?",
+            "choices": [
+              "2 time units",
+              "4 time units",
+              "6 time units",
+              "9 time units"
+            ],
+            "correctIndex": 1,
+            "key": "e863f042c800e72c466dbae2d091910416fe45506f01017e59d436b63aa6f63c",
+            "sourceNumber": 20
+          },
+          {
+            "question": "What information does a page table commonly provide?",
+            "choices": [
+              "The mapping from virtual pages to physical frames",
+              "The order of words in a text document",
+              "The CPU burst time of every process",
+              "The physical dimensions of the computer"
+            ],
+            "correctIndex": 0,
+            "key": "87db1a18afaed81ce838b34b7d4b8ee939d2813aefa0ae067de2fcf9f1774699",
+            "sourceNumber": 44
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 30,
+            "duration": 21,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 53,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 54,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            20,
+            44
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-operating-systems-part-05-455914a2a7dc48b6.mp4",
+        "videoSha256": "455914a2a7dc48b6a80e7af2075eb0dd94c384fda9606948c6b4da724a65d4ec",
+        "assetId": 886726042
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q20, 44 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 20, 44\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q20, 44 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 20, 44\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q20, 44 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 20, 44\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q20, 44 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 20, 44\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
