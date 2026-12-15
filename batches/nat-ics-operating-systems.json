@@ -1568,6 +1568,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        86,
+        16
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "7a5af1e4f687281f3926ebbcfa46f4df7f69d75f9f5cf362f35724f24b82acf3",
+      "manifest": {
+        "title": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-15T19:14:42.524020+00:00",
+        "sourceContentHash": "6292eb026844a3776987f707d7836d6249d95fd74a073573583aeec952f11810",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8578172906,
+          "sha": "e249a62423aba5e8c70a14c0628cbe141fada59e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-15T19:14:42.524020+00:00",
+          "url": "https://mcqs-base-hn3p4df0w-as-projects-10921176.vercel.app",
+          "publisherRunId": 49623508106
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is buffering in input/output operations?",
+            "choices": [
+              "Temporarily holding data while it is transferred between components",
+              "Permanently deleting data after every read",
+              "Changing a process's state to terminated",
+              "Replacing a file name with a physical address"
+            ],
+            "correctIndex": 0,
+            "key": "400731b7b6ae8506624cd929ab3651c6b9ed722057204750466946e47db1a1e4",
+            "sourceNumber": 86
+          },
+          {
+            "question": "What is a race condition?",
+            "choices": [
+              "A result that depends on the timing or order of concurrent operations",
+              "A process that always wins the CPU",
+              "A technique for compressing a file",
+              "A failure caused only by slow network cables"
+            ],
+            "correctIndex": 0,
+            "key": "6ab3a7a76ee46cea07441a688f72d833827c8ef71beb9b7cee6f6ae132968b2d",
+            "sourceNumber": 16
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 33,
+            "duration": 21,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 54,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 55,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 57,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            86,
+            16
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-operating-systems-part-02-7a5af1e4f687281f.mp4",
+        "videoSha256": "7a5af1e4f687281f3926ebbcfa46f4df7f69d75f9f5cf362f35724f24b82acf3",
+        "assetId": 886719839
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q86, 16 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 86, 16\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q86, 16 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 86, 16\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q86, 16 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 86, 16\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q86, 16 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 86, 16\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
