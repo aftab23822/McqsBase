@@ -1614,6 +1614,16 @@
       ],
       "published": 10,
       "verifiedPublications": 9
+    },
+    "nat-ics-operating-systems": {
+      "status": "rendering",
+      "ledger": "batches/nat-ics-operating-systems.json",
+      "createdAt": "2026-12-15T19:14:42.755747+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
