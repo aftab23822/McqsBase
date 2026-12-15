@@ -1800,6 +1800,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        60,
+        68
+      ],
+      "count": 2,
+      "durationSeconds": 71,
+      "sha256": "f713545ce1043cede825ac8ca400ce5efacba47f3baa082fefc4999542066c4c",
+      "manifest": {
+        "title": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-15T19:14:42.524020+00:00",
+        "sourceContentHash": "6292eb026844a3776987f707d7836d6249d95fd74a073573583aeec952f11810",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8578172906,
+          "sha": "e249a62423aba5e8c70a14c0628cbe141fada59e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-15T19:14:42.524020+00:00",
+          "url": "https://mcqs-base-hn3p4df0w-as-projects-10921176.vercel.app",
+          "publisherRunId": 49623508106
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 71,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What does a memory-protection bit associated with a page commonly help control?",
+            "choices": [
+              "Whether a process may read, write, or execute that page",
+              "How many CPU cores a process owns",
+              "The process's file name",
+              "The page's position in the ready queue"
+            ],
+            "correctIndex": 0,
+            "key": "850c11e800bd63b406087b53f0b8a8785c21b7f97a085974e799bd9d252df6d9",
+            "sourceNumber": 60
+          },
+          {
+            "question": "What does the hold-and-wait condition mean in deadlock analysis?",
+            "choices": [
+              "A process holds at least one resource while waiting for another.",
+              "A process releases every resource before requesting any.",
+              "A resource is never assigned to a process.",
+              "A process waits only for the CPU and holds nothing."
+            ],
+            "correctIndex": 0,
+            "key": "dede3f22e43724c37392a82003ca53460a2ce7b0560185022cb02695fa3f3d7b",
+            "sourceNumber": 68
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 32,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 66,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            60,
+            68
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-operating-systems-part-03-f713545ce1043ced.mp4",
+        "videoSha256": "f713545ce1043cede825ac8ca400ce5efacba47f3baa082fefc4999542066c4c",
+        "assetId": 886721849
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q60, 68 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 60, 68\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q60, 68 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 60, 68\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q60, 68 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 60, 68\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q60, 68 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 60, 68\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
