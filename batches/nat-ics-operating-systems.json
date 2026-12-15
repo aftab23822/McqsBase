@@ -1336,6 +1336,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        65,
+        27
+      ],
+      "count": 2,
+      "durationSeconds": 72,
+      "sha256": "6a92048d1340a4a2c0e4c2db59928f4fd7d639db0fd50022f5714273d5ba73f0",
+      "manifest": {
+        "title": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-15T19:14:42.524020+00:00",
+        "sourceContentHash": "6292eb026844a3776987f707d7836d6249d95fd74a073573583aeec952f11810",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8578172906,
+          "sha": "e249a62423aba5e8c70a14c0628cbe141fada59e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-15T19:14:42.524020+00:00",
+          "url": "https://mcqs-base-hn3p4df0w-as-projects-10921176.vercel.app",
+          "publisherRunId": 49623508106
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 72,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is the usual effect of a signal operation on a semaphore?",
+            "choices": [
+              "It indicates that a resource or event has become available and may wake a waiter.",
+              "It always terminates every waiting process.",
+              "It deletes the semaphore from memory.",
+              "It changes a process into a file."
+            ],
+            "correctIndex": 0,
+            "key": "570f441c9704540f06d1383dd4dc98ec218d82917ba109cf8ddc04bcfee41546",
+            "sourceNumber": 65
+          },
+          {
+            "question": "What is a possible disadvantage of choosing an extremely small time quantum in round-robin scheduling?",
+            "choices": [
+              "More time may be spent on context switches.",
+              "Processes can no longer be interrupted.",
+              "The ready queue must contain only one process.",
+              "CPU bursts become longer."
+            ],
+            "correctIndex": 0,
+            "key": "8bc897fcd34564f5a97f84430022b40dcc49b77d15e6b9eb1612782e6e03b466",
+            "sourceNumber": 27
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 34,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 61,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 67,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            65,
+            27
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-operating-systems-part-01-6a92048d1340a4a2.mp4",
+        "videoSha256": "6a92048d1340a4a2c0e4c2db59928f4fd7d639db0fd50022f5714273d5ba73f0",
+        "assetId": 886717761
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q65, 27 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 1/5 · Source questions 65, 27\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q65, 27 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 1/5 · Source questions 65, 27\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q65, 27 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 1/5 · Source questions 65, 27\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q65, 27 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 1/5 · Source questions 65, 27\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
