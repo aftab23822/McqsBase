@@ -2032,6 +2032,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        33,
+        83
+      ],
+      "count": 2,
+      "durationSeconds": 73,
+      "sha256": "c760e656af84c2c8cb695cde83f211336226cc80e653baa0864e1c6760c0084e",
+      "manifest": {
+        "title": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-15T19:14:42.524020+00:00",
+        "sourceContentHash": "6292eb026844a3776987f707d7836d6249d95fd74a073573583aeec952f11810",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8578172906,
+          "sha": "e249a62423aba5e8c70a14c0628cbe141fada59e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-15T19:14:42.524020+00:00",
+          "url": "https://mcqs-base-hn3p4df0w-as-projects-10921176.vercel.app",
+          "publisherRunId": 49623508106
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which pattern most closely describes an I/O-bound process?",
+            "choices": [
+              "Frequent waits for input or output compared with its computation time",
+              "Continuous CPU computation with no device use",
+              "A process that has already terminated",
+              "A process that cannot be placed in memory"
+            ],
+            "correctIndex": 0,
+            "key": "480e8c3af8a65a84cafabd66d59dbc0581bd1faf4666d6d735b64618065ec1a6",
+            "sourceNumber": 33
+          },
+          {
+            "question": "What is the purpose of a file allocation method?",
+            "choices": [
+              "To determine how a file's data blocks are placed and located on storage",
+              "To choose which process receives the CPU next",
+              "To set the size of a virtual address",
+              "To synchronize two threads"
+            ],
+            "correctIndex": 0,
+            "key": "a66b5c010922d699beec70faf915bfa45c58457cd0555f9de050ffbc99bec684",
+            "sourceNumber": 83
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            33,
+            83
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-operating-systems-part-04-c760e656af84c2c8.mp4",
+        "videoSha256": "c760e656af84c2c8cb695cde83f211336226cc80e653baa0864e1c6760c0084e",
+        "assetId": 886723986
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q33, 83 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 33, 83\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q33, 83 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 33, 83\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q33, 83 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 33, 83\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q33, 83 | 100 Operating Systems MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 33, 83\n100 Operating Systems MCQs for NAT-ICS-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-operating-systems\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
