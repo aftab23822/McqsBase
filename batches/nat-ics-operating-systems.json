@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ics-operating-systems",
   "createdAt": "2026-12-15T19:14:42.755747+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ics-operating-systems",
     "title": "100 Operating Systems MCQs for NAT-ICS-Style Practice",
@@ -1567,7 +1567,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-16T10:00:00+05:00"
     },
     {
       "part": 2,
@@ -1799,7 +1800,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-16T13:00:00+05:00"
     },
     {
       "part": 3,
@@ -2031,7 +2033,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-16T16:00:00+05:00"
     },
     {
       "part": 4,
@@ -2263,7 +2266,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-16T19:00:00+05:00"
     },
     {
       "part": 5,
@@ -2495,7 +2499,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-operating-systems",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-16T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2574,5 +2579,13 @@
         "sha256": "455914a2a7dc48b6a80e7af2075eb0dd94c384fda9606948c6b4da724a65d4ec"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-16T10:00:00+05:00",
+    "2026-12-16T13:00:00+05:00",
+    "2026-12-16T16:00:00+05:00",
+    "2026-12-16T19:00:00+05:00",
+    "2026-12-16T22:00:00+05:00"
+  ],
+  "provider": "direct"
 }
