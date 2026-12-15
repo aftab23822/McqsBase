@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ics-operating-systems": {
+    title: "100 Operating Systems MCQs for NAT-ICS-Style Practice",
+    excerpt:
+      "Practise operating-system concepts through 100 original MCQs covering processes, scheduling, memory, concurrency, and file systems, with concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-16",
+    readTime: "38 min",
+    content: null,
+    body: readImportedBlogBody("nat-ics-operating-systems")
+  },
   "nat-ie-semiconductor-electronics": {
     title: "100 Semiconductor Electronics MCQs for NAT-IE-Style Practice",
     excerpt:
