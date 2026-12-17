@@ -1568,6 +1568,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        76,
+        33
+      ],
+      "count": 2,
+      "durationSeconds": 74,
+      "sha256": "976b7a69fe41db46524bc7b6a3ca771860e5fc40a4c301c41c82593a6e9a8778",
+      "manifest": {
+        "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceTitle": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-17T05:29:01.460094+00:00",
+        "sourceContentHash": "659ae2826581ac87a765b1e9365080e64e96928d154a1c2dc5916cd93419e3d1",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8622963785,
+          "sha": "49a1dec1ddc4b976c26557c33b2b320b261f47b4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-17T05:29:01.460094+00:00",
+          "url": "https://mcqs-base-7h0p7y9fo-as-projects-10921176.vercel.app",
+          "publisherRunId": 49983133295
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 74,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "In the standard long-run model of monopolistic competition, a firm may operate with excess capacity. What does this mean?",
+            "choices": [
+              "It produces less than the output that minimises average total cost",
+              "It cannot cover any variable cost",
+              "It produces at the minimum possible price",
+              "It has no fixed inputs"
+            ],
+            "correctIndex": 0,
+            "key": "20029509d95d203673eafb66857db4cd7a34dba80103f1330f82cfafcd81413b",
+            "sourceNumber": 76
+          },
+          {
+            "question": "Demand for a product increases while its supply curve stays unchanged. What is the usual effect on equilibrium?",
+            "choices": [
+              "Equilibrium price and quantity both rise",
+              "Equilibrium price and quantity both fall",
+              "Price rises but quantity falls",
+              "Price falls but quantity rises"
+            ],
+            "correctIndex": 0,
+            "key": "f1a225f154e44d2e7753c1e8a882a5369536bc6fefc3aa9dd3943e582e4e6656",
+            "sourceNumber": 33
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 26,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 29,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 37,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 63,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 69,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            76,
+            33
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICOM",
+          "#Accounting",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-icom-microeconomics-part-02-976b7a69fe41db46.mp4",
+        "videoSha256": "976b7a69fe41db46524bc7b6a3ca771860e5fc40a4c301c41c82593a6e9a8778",
+        "assetId": 894183904
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q76, 33 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 2/5 · Source questions 76, 33\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q76, 33 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 2/5 · Source questions 76, 33\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q76, 33 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 2/5 · Source questions 76, 33\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q76, 33 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 2/5 · Source questions 76, 33\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
