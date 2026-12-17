@@ -2032,6 +2032,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        49,
+        35
+      ],
+      "count": 2,
+      "durationSeconds": 64,
+      "sha256": "763855844ee5e4052df0d3f3bc311dc4dadd8d8246961821c8c05cb1471d181b",
+      "manifest": {
+        "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceTitle": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-17T05:29:01.460094+00:00",
+        "sourceContentHash": "659ae2826581ac87a765b1e9365080e64e96928d154a1c2dc5916cd93419e3d1",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8622963785,
+          "sha": "49a1dec1ddc4b976c26557c33b2b320b261f47b4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-17T05:29:01.460094+00:00",
+          "url": "https://mcqs-base-7h0p7y9fo-as-projects-10921176.vercel.app",
+          "publisherRunId": 49983133295
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 64,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A buyer is willing to pay up to Rs 500 for a product but pays Rs 380. What is the buyer's consumer surplus?",
+            "choices": [
+              "Rs 120",
+              "Rs 380",
+              "Rs 500",
+              "Rs 880"
+            ],
+            "correctIndex": 0,
+            "key": "a35d0d11d3e7a2bd7fd9f26182e024026fa1dde12568edee3a4be1cb569b39c2",
+            "sourceNumber": 49
+          },
+          {
+            "question": "Demand and supply both increase for the same product. Which equilibrium change is certain in the standard model?",
+            "choices": [
+              "Equilibrium quantity rises",
+              "Equilibrium price rises",
+              "Equilibrium price falls",
+              "Equilibrium quantity falls"
+            ],
+            "correctIndex": 0,
+            "key": "e011f2353a33a5e12abae8cccd5d80a09c30136c3c51884fa100283506c0c3a8",
+            "sourceNumber": 35
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 30,
+            "duration": 21,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 53,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 54,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 59,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            49,
+            35
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICOM",
+          "#Accounting",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-icom-microeconomics-part-04-763855844ee5e405.mp4",
+        "videoSha256": "763855844ee5e4052df0d3f3bc311dc4dadd8d8246961821c8c05cb1471d181b",
+        "assetId": 894190467
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q49, 35 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 49, 35\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q49, 35 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 49, 35\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q49, 35 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 49, 35\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q49, 35 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 49, 35\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
