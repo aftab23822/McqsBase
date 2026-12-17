@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-icom-microeconomics": {
+    title: "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+    excerpt:
+      "Practise core microeconomics concepts through 100 original questions on demand, supply, elasticity, costs, market structures and market intervention, each with an explanation.",
+    category: "Subject Guide",
+    date: "2026-12-17",
+    readTime: "40 min",
+    content: null,
+    body: readImportedBlogBody("nat-icom-microeconomics")
+  },
   "nat-ics-operating-systems": {
     title: "100 Operating Systems MCQs for NAT-ICS-Style Practice",
     excerpt:
