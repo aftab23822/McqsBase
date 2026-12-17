@@ -1336,6 +1336,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        17,
+        81
+      ],
+      "count": 2,
+      "durationSeconds": 71,
+      "sha256": "611c8668c3e473ac236010070e4f451e63422804173e4262f28a967decdce9fb",
+      "manifest": {
+        "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceTitle": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-17T05:29:01.460094+00:00",
+        "sourceContentHash": "659ae2826581ac87a765b1e9365080e64e96928d154a1c2dc5916cd93419e3d1",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8622963785,
+          "sha": "49a1dec1ddc4b976c26557c33b2b320b261f47b4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-17T05:29:01.460094+00:00",
+          "url": "https://mcqs-base-7h0p7y9fo-as-projects-10921176.vercel.app",
+          "publisherRunId": 49983133295
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 71,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A sudden increase in the number of buyers enters a market. What is the usual effect on market demand?",
+            "choices": [
+              "It shifts right",
+              "It shifts left",
+              "It becomes the supply curve",
+              "It does not change under any circumstances"
+            ],
+            "correctIndex": 0,
+            "key": "b82d175bebd7ac52c483fb324d9220cd9eb9819a9ccfe2d708ea4941b084334a",
+            "sourceNumber": 17
+          },
+          {
+            "question": "A per-unit tax is imposed on sellers. In the standard supply-and-demand model, what happens to the price buyers pay and the price sellers keep after tax?",
+            "choices": [
+              "The buyer price can exceed the seller's after-tax price",
+              "The seller's after-tax price must exceed the buyer price",
+              "Both prices must remain identical to the original price",
+              "The tax is automatically paid only by buyers"
+            ],
+            "correctIndex": 0,
+            "key": "d78a42474733f2782aece4aef1cd439b0fab76bd210d6183ff44431d38bc1934",
+            "sourceNumber": 81
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 29,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 66,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            17,
+            81
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICOM",
+          "#Accounting",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-icom-microeconomics-part-01-611c8668c3e473ac.mp4",
+        "videoSha256": "611c8668c3e473ac236010070e4f451e63422804173e4262f28a967decdce9fb",
+        "assetId": 894180054
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q17, 81 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 1/5 · Source questions 17, 81\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q17, 81 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 1/5 · Source questions 17, 81\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q17, 81 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 1/5 · Source questions 17, 81\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q17, 81 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 1/5 · Source questions 17, 81\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
