@@ -1849,7 +1849,8 @@
           "scheduledAt": "2026-12-17T13:38:00+05:00",
           "url": null,
           "publicUrlVerified": false,
-          "verification": "provider-post-url"
+          "verification": "provider-post-url",
+          "providerError": null
         }
       }
     },
