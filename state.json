@@ -1634,11 +1634,13 @@
       "verifiedPublications": 10
     },
     "nat-icom-microeconomics": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/nat-icom-microeconomics.json",
       "createdAt": "2026-12-17T05:29:01.847893+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-17T10:51:00+05:00",
         "2026-12-17T13:38:00+05:00",
