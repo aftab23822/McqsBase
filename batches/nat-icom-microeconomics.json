@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nat-icom-microeconomics",
+  "createdAt": "2026-12-17T05:29:01.847893+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-icom-microeconomics",
+    "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+    "url": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8622963785,
+      "sha": "49a1dec1ddc4b976c26557c33b2b320b261f47b4",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-17T05:29:01.460094+00:00",
+      "url": "https://mcqs-base-7h0p7y9fo-as-projects-10921176.vercel.app",
+      "publisherRunId": 49983133295
+    },
+    "fetchedAt": "2026-12-17T05:29:01.460094+00:00",
+    "contentHash": "659ae2826581ac87a765b1e9365080e64e96928d154a1c2dc5916cd93419e3d1",
+    "questions": [
+      {
+        "question": "Why do economists study how people allocate resources?",
+        "choices": [
+          "Resources are scarce relative to wants",
+          "Every resource has an unlimited supply",
+          "All wants can be satisfied at no cost",
+          "Prices never influence choices"
+        ],
+        "key": "8d6b947fde9f9ba3e3a04fce13b34b9c6eb1a8540c7a3dcc5e8ffac1600c7ee7",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "A student spends an evening studying instead of working a paid shift. What is the opportunity cost of studying?",
+        "choices": [
+          "The value of the next-best alternative given up",
+          "The student's total tuition fees",
+          "The price of every activity the student could possibly do",
+          "The money already spent on textbooks"
+        ],
+        "key": "510b59c7606504828ecfc6c37389c09d0098f6ab9049f2ff3955218fd3bd9468",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement is normative rather than positive?",
+        "choices": [
+          "A price increase usually reduces quantity demanded, other things equal",
+          "The shop sold 40 notebooks yesterday",
+          "The government should make essential medicines cheaper",
+          "A tax raises the seller's cost per unit when the seller remits it"
+        ],
+        "key": "4ded67d45be14f1cfcbc95e784f0cd84afbc49c5f685d3cb2c869df5ff1f230c",
+        "sourceNumber": 3,
+        "correctIndex": 2
+      },
+      {
+        "question": "In the phrase ceteris paribus, what is assumed?",
+        "choices": [
+          "Other relevant factors are held constant",
+          "Every price is held at zero",
+          "Consumers have identical incomes",
+          "Supply is always equal to demand"
+        ],
+        "key": "90812dcf03e2e45c85910dfaa219960d45a58448eb8ed5bf00acda77d778d73c",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which item is most clearly an economic good?",
+        "choices": [
+          "A bottled drink sold for a price",
+          "An unlimited supply of free sunshine",
+          "An imaginary object with no use",
+          "A wish that requires no resources"
+        ],
+        "key": "2b6c4cd8246dfe931990e0723c2802583541fe857c93f6fb7505e529589c075f",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "A factory considers producing one additional unit. Which comparison is most relevant to a marginal decision?",
+        "choices": [
+          "The extra benefit against the extra cost",
+          "Total revenue against last year's total revenue only",
+          "Average cost against the firm's opening balance",
+          "Fixed cost against the number of customers"
+        ],
+        "key": "37e6902e827e04270388482bd8308e6bb4f58776fdd3b8768705c7ea97ac730a",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "A production point lies inside a production possibilities curve. What does this generally indicate?",
+        "choices": [
+          "Some productive resources are not being fully used",
+          "The economy is producing beyond its current capacity",
+          "Every resource is being used at maximum efficiency",
+          "The economy has no opportunity cost"
+        ],
+        "key": "836fe059f649cb49d4b3b051f5fb2e54a39aac953cb783fbdf8823242cbb468a",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "What can cause an economy's production possibilities curve to shift outward?",
+        "choices": [
+          "An improvement in productive technology",
+          "A temporary movement of workers between existing jobs",
+          "A rise in the price of one consumer good",
+          "A fall in demand with no resource or technology change"
+        ],
+        "key": "309e423327763011109dd00a21b90aed264fadff7dce71793e49ad4ba4d63513",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is a production possibilities curve often bowed outward from the origin?",
+        "choices": [
+          "Resources are not equally suited to producing every good",
+          "All resources can switch uses without any cost",
+          "The economy has no scarce resources",
+          "The opportunity cost of every extra unit must be zero"
+        ],
+        "key": "75ab833a60a2efef169b1ae0fca4713790ab9bebc33f83b80e4d970d00c5922a",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bakery concentrates on bread while another shop specialises in cakes, then they trade. What is a potential benefit of this specialisation?",
+        "choices": [
+          "Each producer can focus on a task it performs relatively efficiently",
+          "Trade removes every production cost",
+          "Specialisation guarantees identical incomes",
+          "Each producer no longer faces scarcity"
+        ],
+        "key": "f98346ae488fec180a3a130e7a0072461b8c1847634be6ed22de203ac994eb32",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "According to the law of demand, what happens to quantity demanded when a good's price falls, other things equal?",
+        "choices": [
+          "It generally rises",
+          "It generally falls",
+          "It must remain unchanged",
+          "It becomes equal to supply"
+        ],
+        "key": "a2bcb21df6b90519a4b9bde9c54fc467afeb13dc6a8cb0703ec8cfbf88f1ad2f",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "A café lowers the price of its tea, and customers buy more tea. On a standard demand graph, what has happened?",
+        "choices": [
+          "There has been a movement along the demand curve",
+          "The demand curve has necessarily shifted right",
+          "The supply curve has shifted left",
+          "The market equilibrium has ceased to exist"
+        ],
+        "key": "6d403e439f4e5497a71d9c7d04a9067f2fd06b5e69a421bcdc2814a549fe9d10",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "If tea and coffee are substitutes, what is the likely effect of a rise in the price of coffee on demand for tea?",
+        "choices": [
+          "Demand for tea increases",
+          "Demand for tea decreases",
+          "Supply of tea necessarily decreases",
+          "Quantity demanded of tea must become zero"
+        ],
+        "key": "164d8983c735a6e3c5bc1ff8b7598cc110c623f92b8bfe30f8beca924133d68b",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "If printers and their ink cartridges are complements, what is the likely effect of a rise in printer prices on demand for cartridges?",
+        "choices": [
+          "Demand for cartridges decreases",
+          "Demand for cartridges increases",
+          "Supply of cartridges necessarily increases",
+          "The price of cartridges must fall to zero"
+        ],
+        "key": "d92f8fda11d24af9846755adbf6048371ad9563bc62c2bcddc5e162723577dc2",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "Assuming a normal good, what is the likely effect of higher consumer income on its demand?",
+        "choices": [
+          "Demand increases",
+          "Demand decreases",
+          "Supply decreases by definition",
+          "Quantity demanded becomes fixed"
+        ],
+        "key": "8e0f011559ce18f740a75b799ea6971b0838ef5a10b85f97377341cc3cf85c32",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "A household buys more low-cost instant noodles when its income falls. In this example, instant noodles act as which type of good?",
+        "choices": [
+          "An inferior good",
+          "A normal good",
+          "A public good",
+          "A complementary input"
+        ],
+        "key": "56b53801d0cfbec83309a124fa3bfe461589cea26c89719d59d029ecef681ddd",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sudden increase in the number of buyers enters a market. What is the usual effect on market demand?",
+        "choices": [
+          "It shifts right",
+          "It shifts left",
+          "It becomes the supply curve",
+          "It does not change under any circumstances"
+        ],
+        "key": "b82d175bebd7ac52c483fb324d9220cd9eb9819a9ccfe2d708ea4941b084334a",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "If buyers expect the price of a good to be higher next month, what may happen to current demand?",
+        "choices": [
+          "Current demand may increase as buyers purchase earlier",
+          "Current demand must decrease",
+          "Current supply must shift right",
+          "Current demand cannot respond to expectations"
+        ],
+        "key": "00575a6152e8af6a27b2c9e73ae41de111d17d31551d42a3655a96d149b6bf36",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a demand schedule show?",
+        "choices": [
+          "Quantities buyers are willing and able to purchase at different prices",
+          "Costs sellers incur at different output levels",
+          "The number of firms at each wage rate",
+          "The maximum output possible from each machine"
+        ],
+        "key": "f382bdad9dc68baea50db0a8414fa2b2d92b05d57319b2949525056941019d3f",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "At a given price, two buyers demand 6 and 9 units of a good. What is their combined market quantity demanded?",
+        "choices": [
+          "15 units",
+          "3 units",
+          "54 units",
+          "9 units"
+        ],
+        "key": "b6aacf69fff1db9bae5f1e84217452a2f6f0adc6fde9e657ee4b5e18f916c0ff",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "According to the law of supply, what generally happens to quantity supplied when a good's price rises, other things equal?",
+        "choices": [
+          "It rises",
+          "It falls",
+          "It must be unchanged",
+          "It becomes equal to demand at every price"
+        ],
+        "key": "f554e2f52b73f498c5af68d93323572c7d2a823d406f67ddb3b21e1cc0c5957f",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rise in the cost of flour makes bread production more expensive. What is the likely effect on the supply of bread?",
+        "choices": [
+          "Supply decreases",
+          "Supply increases",
+          "Demand for bread necessarily decreases",
+          "Quantity supplied rises at every bread price"
+        ],
+        "key": "5214c699e4296ce14025b4cfbddcf64d0653074a0a9f80715d9184793a35598c",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "A new machine lets a firm make more units using the same inputs. What is the likely effect on the product's supply?",
+        "choices": [
+          "Supply increases",
+          "Supply decreases",
+          "Demand necessarily becomes perfectly inelastic",
+          "The market price must double"
+        ],
+        "key": "c3cc78a2bc54cb6e4988079fc09f2009c5711f45263f65f9874f0f84f5edc98d",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "A per-unit tax raises the cost of supplying a product. With other factors unchanged, which way does its supply curve shift?",
+        "choices": [
+          "Left",
+          "Right",
+          "It does not shift, but demand moves left",
+          "It becomes vertical"
+        ],
+        "key": "a5f2a1e40e2ea079605213c5d00e305480444462821b531eef3f7ecaec50e0d6",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "A government subsidy lowers producers' cost per unit. What is the usual effect on supply?",
+        "choices": [
+          "Supply increases",
+          "Supply decreases",
+          "Demand necessarily shifts left",
+          "Quantity supplied must be zero"
+        ],
+        "key": "933504012231ab51a53058a88000ebf02ca7b996f59416176d8e7ee8562695d7",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "More firms begin producing a product, with their output added to existing firms' output. What happens to market supply?",
+        "choices": [
+          "It increases",
+          "It decreases",
+          "It becomes market demand",
+          "It stays fixed by definition"
+        ],
+        "key": "8d807c6403f200aaf2c72a26d896f68e38153e950fbafcf2ce17a027cf34e650",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rise in a product's own price causes sellers to offer more units, while costs and technology are unchanged. What is this?",
+        "choices": [
+          "A movement along the supply curve",
+          "A leftward shift of the supply curve",
+          "A rightward shift of the demand curve",
+          "A change in production technology"
+        ],
+        "key": "75b12bf24acc33b27e201f99a12f09b8b3904f5e4cb00f05a04a8f287255a05a",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "If sellers expect a higher price for a storable product next month, what may happen to current supply?",
+        "choices": [
+          "Some sellers may hold back stock, reducing current supply",
+          "Current supply must increase",
+          "Current demand must become zero",
+          "Production costs automatically fall"
+        ],
+        "key": "2ad0f44df5068cf60c1509e96335b01d68d62ba0c50556e646aa81c5e64ee3fc",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "A price ceiling is legally set below the market equilibrium price. If it is enforced, what is the likely result?",
+        "choices": [
+          "A shortage",
+          "A surplus",
+          "An unchanged equilibrium quantity in every case",
+          "An outward shift of both curves"
+        ],
+        "key": "304c245937c862cd70061bd6feaa508b9fa20a465eaea0b038fc6d186be11f3c",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "A price floor is legally set above the market equilibrium price. If it is enforced, what is the likely result?",
+        "choices": [
+          "A surplus",
+          "A shortage",
+          "A demand curve shift right",
+          "A supply curve shift left by definition"
+        ],
+        "key": "d5cea04b4d4d73103a30c8e3a248552f557e45d6d00d4f4cab3c1ea204cd4efc",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a competitive market, the equilibrium price is the price at which:",
+        "choices": [
+          "Quantity demanded equals quantity supplied",
+          "Demand is zero",
+          "Every producer earns the same profit",
+          "The highest possible price is charged"
+        ],
+        "key": "9f64589de6a7bc21c084dc8696c1116a871720dd9f71b79ca3243d451cb3035b",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "At the current price, buyers want 120 units but sellers offer 90 units. What is the market condition?",
+        "choices": [
+          "A shortage of 30 units",
+          "A surplus of 30 units",
+          "Equilibrium with 210 units traded",
+          "A shortage of 90 units"
+        ],
+        "key": "3c9064a790dcede532383b9d98ee962d66edf534847ed92185f82b2d7bbcbcb2",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "Demand for a product increases while its supply curve stays unchanged. What is the usual effect on equilibrium?",
+        "choices": [
+          "Equilibrium price and quantity both rise",
+          "Equilibrium price and quantity both fall",
+          "Price rises but quantity falls",
+          "Price falls but quantity rises"
+        ],
+        "key": "f1a225f154e44d2e7753c1e8a882a5369536bc6fefc3aa9dd3943e582e4e6656",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Supply increases while the demand curve stays unchanged. What is the usual effect on equilibrium?",
+        "choices": [
+          "Equilibrium price falls and quantity rises",
+          "Equilibrium price rises and quantity falls",
+          "Both price and quantity fall",
+          "Both price and quantity rise"
+        ],
+        "key": "212e848bb58978edd16e24bbe9f2b52dd63f10acf00025801419573fa369a2ec",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "Demand and supply both increase for the same product. Which equilibrium change is certain in the standard model?",
+        "choices": [
+          "Equilibrium quantity rises",
+          "Equilibrium price rises",
+          "Equilibrium price falls",
+          "Equilibrium quantity falls"
+        ],
+        "key": "e011f2353a33a5e12abae8cccd5d80a09c30136c3c51884fa100283506c0c3a8",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Price rises from Rs 10 to Rs 12 and quantity demanded falls from 100 to 80 units. Using the midpoint method, what is the approximate absolute price elasticity of demand?",
+        "choices": [
+          "1.22",
+          "0.50",
+          "0.82",
+          "2.20"
+        ],
+        "key": "43ea614db97471798d39ab1d0cd555ca0739ae8133ace731c6f5e252196cfd96",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "If the absolute price elasticity of demand is 1.6, demand is described as:",
+        "choices": [
+          "Elastic",
+          "Inelastic",
+          "Unit elastic",
+          "Perfectly inelastic"
+        ],
+        "key": "d87d2c544e8103e7277b160443af6c6eeeed359acbc9142b739c0b6a2f9f9c75",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "Demand for a product is inelastic over the relevant range. If its price rises, what usually happens to total revenue?",
+        "choices": [
+          "Total revenue rises",
+          "Total revenue falls",
+          "Total revenue must remain unchanged",
+          "Total revenue becomes zero"
+        ],
+        "key": "acd9200792af1ffd7ded81ec8307ed5f1a18731857ea9f395a57184ce06c4565",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "At a point where the absolute price elasticity of demand equals 1, demand is:",
+        "choices": [
+          "Unit elastic",
+          "Perfectly elastic",
+          "Perfectly inelastic",
+          "Necessarily upward sloping"
+        ],
+        "key": "1d81da27c941b4cf1db6baa558642e58e5ac7cf890f59ee1cffc96c1ef3966e2",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using the midpoint method, price rises from Rs 20 to Rs 24 while quantity demanded falls from 50 to 40 units. What is the approximate absolute elasticity?",
+        "choices": [
+          "1.22",
+          "0.82",
+          "2.00",
+          "0.20"
+        ],
+        "key": "427ae28733df06c55e016df11ff110dd707755a8e68074fbf61e18de7e1f51c1",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "A perfectly inelastic demand curve is represented as which shape on a standard graph with price vertical and quantity horizontal?",
+        "choices": [
+          "A vertical line",
+          "A horizontal line",
+          "A downward-sloping straight line",
+          "An upward-sloping curve"
+        ],
+        "key": "bc65a84767a2459f06910185138fcc5cd112a52cc48635a9c071d3d1808ba6bd",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which factor generally makes demand for a product more price elastic?",
+        "choices": [
+          "The availability of close substitutes",
+          "The absence of any alternative uses",
+          "A very short adjustment period in every case",
+          "A fixed quantity required regardless of price"
+        ],
+        "key": "6bc11681508f213315097cdb208dfebe047dee8aa629cc65929d2aacc951338f",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why may demand be more price elastic over a longer period than over a very short period?",
+        "choices": [
+          "Consumers have more time to find alternatives or adjust their habits",
+          "All prices become fixed over time",
+          "Substitutes disappear as time passes",
+          "Income necessarily falls over time"
+        ],
+        "key": "a4b2c4c58cb652aaff7dc610d0a0414d17810dfde71e1b5a8582cfd0b6686528",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "A good has a positive income elasticity of demand. What does that indicate?",
+        "choices": [
+          "It is a normal good",
+          "It is necessarily an inferior good",
+          "Its supply is perfectly elastic",
+          "Its price is below its production cost"
+        ],
+        "key": "f13d490ca370e0a0adbe498843aaf1bbf60a076781828ad11c5d2184a7027ca4",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "The cross-price elasticity of demand between two goods is positive. What relationship does this usually indicate?",
+        "choices": [
+          "The goods are substitutes",
+          "The goods are complements",
+          "Both goods are public goods",
+          "One good is necessarily an input in producing the other"
+        ],
+        "key": "9514d5660c8a06eec15872834bf6352abbe4c1223daa1335ff7b5f323eb6915c",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "The cross-price elasticity of demand between two goods is negative. What relationship does this usually indicate?",
+        "choices": [
+          "The goods are complements",
+          "The goods are substitutes",
+          "The goods are unrelated in every respect",
+          "Both goods have perfectly elastic supply"
+        ],
+        "key": "f07ad01456eb51132bc0b210dcf5f638f0e058bcd7f10ad7b6ed5c4b91d8f112",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is the supply of a product often more elastic in the long run than in the short run?",
+        "choices": [
+          "Firms have more time to adjust capacity and inputs",
+          "Production inputs become irrelevant",
+          "Prices stop affecting production decisions",
+          "The number of firms must fall to one"
+        ],
+        "key": "859c97cbd504ebf71c1e9a7d2815cec69f6aafc4e0bf6b1739f9e5a68fcf2eba",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A demand curve is given by Q = 120 − 2P. At P = 30, what is the absolute point price elasticity of demand?",
+        "choices": [
+          "1",
+          "0.5",
+          "2",
+          "30"
+        ],
+        "key": "29c92453950334c97b8277545cf677ce10491c7e2b75326b29b36a81e29e7167",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "A buyer is willing to pay up to Rs 500 for a product but pays Rs 380. What is the buyer's consumer surplus?",
+        "choices": [
+          "Rs 120",
+          "Rs 380",
+          "Rs 500",
+          "Rs 880"
+        ],
+        "key": "a35d0d11d3e7a2bd7fd9f26182e024026fa1dde12568edee3a4be1cb569b39c2",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "A seller is willing to supply one unit for at least Rs 200 and receives Rs 260. What is the seller's producer surplus on that unit?",
+        "choices": [
+          "Rs 60",
+          "Rs 200",
+          "Rs 260",
+          "Rs 460"
+        ],
+        "key": "5a220e0d88ad8a11cfdce59f5cb25e2664c55d49c70d3ead8edc43e17c3ba5e8",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a simple competitive-market model without external effects, total surplus is:",
+        "choices": [
+          "Consumer surplus plus producer surplus",
+          "Consumer surplus minus producer surplus",
+          "Price multiplied by the number of firms only",
+          "Fixed cost plus variable cost"
+        ],
+        "key": "90a7f5bbd674f3033aa3e6aa32abdc330302ec929c548902d264d7e225e122f6",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "A factory's production creates smoke that harms nearby residents, but the factory does not pay for that harm. This is an example of:",
+        "choices": [
+          "A negative externality",
+          "A positive externality",
+          "Consumer surplus",
+          "A price ceiling"
+        ],
+        "key": "47ce1e28922fb0c92caef9a9dc9f9f5776d7e47dd93b943d058ae0b74eccc107",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "When production creates an unpriced negative external cost, what is the usual market outcome compared with the socially efficient output?",
+        "choices": [
+          "Market output is too high",
+          "Market output is too low",
+          "Market output must be zero",
+          "Market output is efficient by definition"
+        ],
+        "key": "2f3d302fa547b4dc1571af2c72f8f79d529a735c7d87178f988a37fbbc8501f3",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pair of characteristics defines a public good in the standard economic model?",
+        "choices": [
+          "Non-rival and non-excludable",
+          "Rival and excludable",
+          "Non-rival and excludable only",
+          "Rival and non-excludable only"
+        ],
+        "key": "0c9e9a4fde5ee97b77f966c4ce41bc3aed7f3a2abe28455080c7b7ea65b4cd58",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "A fish stock in open water is difficult to restrict access to, but one fisher's catch leaves fewer fish for others. This resource is:",
+        "choices": [
+          "A common resource",
+          "A pure public good",
+          "A private good",
+          "A natural monopoly"
+        ],
+        "key": "de8e993e9ce0d1d36978d4b15308ce1b3cc08ae80463af492c27860fe9884424",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm's fixed cost is Rs 800 per day. If output changes from 10 units to 15 units while the fixed cost stays unchanged, what happens to total fixed cost?",
+        "choices": [
+          "It remains Rs 800",
+          "It rises to Rs 1,200",
+          "It falls to Rs 533.33",
+          "It becomes zero"
+        ],
+        "key": "994fc0ed6daa6d3416bf9fb53d5d93b7a71f3d849fd203e5319bac7d4c118507",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm makes 5 units at a total variable cost of Rs 300. What is its average variable cost?",
+        "choices": [
+          "Rs 60 per unit",
+          "Rs 300 per unit",
+          "Rs 295 per unit",
+          "Rs 1,500 per unit"
+        ],
+        "key": "6cbb2a82479027826d5a439413f1abaf66cd733b5775ad1d4890b69c48a87ff3",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm's total fixed cost is Rs 500 and total variable cost is Rs 900. What is its total cost?",
+        "choices": [
+          "Rs 1,400",
+          "Rs 900",
+          "Rs 500",
+          "Rs 400"
+        ],
+        "key": "abeaf92e1c9c4a711c5beb0d2d8f90bdb8c0117bec28382662f1a933554c9349",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "Total cost rises from Rs 1,000 to Rs 1,180 when output rises from 20 to 25 units. What is the marginal cost per additional unit over this change?",
+        "choices": [
+          "Rs 36",
+          "Rs 180",
+          "Rs 47.20",
+          "Rs 20"
+        ],
+        "key": "53d6e694374722d6793c2e732dd9cddd9e0b0c4a3cec10dd295a6996b2f7b091",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "As output increases while total fixed cost stays constant, what generally happens to average fixed cost?",
+        "choices": [
+          "It falls",
+          "It rises",
+          "It stays equal to total fixed cost",
+          "It becomes the marginal cost"
+        ],
+        "key": "9c741af454853f1f1f79bb6a582309718ae791b5fb8fa44fdc3b0167679b8cd8",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a typical U-shaped average variable cost curve, where does the marginal cost curve cross it?",
+        "choices": [
+          "At the minimum point of average variable cost",
+          "At the maximum point of average variable cost",
+          "Only where output is zero",
+          "It never intersects average variable cost"
+        ],
+        "key": "1f389948b9062e4c7f66663980bccb638ff74e61b77f1c78986cc9682024e9d9",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm has total cost of Rs 2,400 at an output of 60 units. What is its average total cost?",
+        "choices": [
+          "Rs 40 per unit",
+          "Rs 60 per unit",
+          "Rs 2,340 per unit",
+          "Rs 144,000 per unit"
+        ],
+        "key": "3ec821661f1cabf1ed121f740e2a102e8264c42d807a673943b087636ed3d351",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the short run, why can a firm face diminishing marginal returns when it adds more workers?",
+        "choices": [
+          "At least one input is fixed, so extra workers eventually have less of that input to work with",
+          "All inputs are unlimited and variable",
+          "The firm's selling price must fall to zero",
+          "Workers automatically become less skilled"
+        ],
+        "key": "9d4c6a5f57224a5e82f4f5a88035732cd60904ae5a447625203686a0adcd0b2d",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "An entrepreneur's accounting profit is Rs 100,000, but the value of the entrepreneur's best forgone alternative use of time and capital is Rs 30,000. What is economic profit?",
+        "choices": [
+          "Rs 70,000",
+          "Rs 100,000",
+          "Rs 130,000",
+          "Rs 30,000"
+        ],
+        "key": "c91b07ff94de6352e1715354a46ad31bdcda48e26d1c8eba5e2ebd03cdaa6cd5",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best distinguishes accounting profit from economic profit?",
+        "choices": [
+          "Economic profit also subtracts implicit opportunity costs",
+          "Accounting profit subtracts every possible forgone alternative",
+          "Economic profit never subtracts explicit costs",
+          "The two measures are always identical"
+        ],
+        "key": "cd60b7b70b4d55b9878d879aa0951a27cf5485c2fb6d35cc7f37c8b1be8f6c8c",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the short run, a firm should generally shut down temporarily if the market price is below its average variable cost. Why?",
+        "choices": [
+          "Revenue cannot cover the variable cost of producing",
+          "The firm can then avoid every fixed cost",
+          "The firm must be earning positive economic profit",
+          "Its demand curve has become perfectly elastic"
+        ],
+        "key": "f40b782d34a85a1dcbbdb42ae6a634f7940a88ef8469d477d3862fc234ccbe22",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm's market price is equal to its average total cost at its chosen output. What is its economic profit?",
+        "choices": [
+          "Zero",
+          "Positive",
+          "Negative",
+          "Equal to total fixed cost"
+        ],
+        "key": "d8df7c2bcd65949d683cd92ddc9ab1e3a998e25646887f2342fdd8936fefaab9",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm in perfect competition is usually described as a price taker because:",
+        "choices": [
+          "Its individual output is too small to determine the market price",
+          "It is the only seller in the market",
+          "It sets any price without losing customers",
+          "Its products are always unique"
+        ],
+        "key": "0896fe48079df0f351d3f63785bef985025d869b90e90488b97a878bac1fd880",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the standard long-run model of perfect competition, what economic profit do firms tend toward when entry and exit are possible?",
+        "choices": [
+          "Zero economic profit",
+          "An unlimited positive economic profit",
+          "A permanent loss for every firm",
+          "Profit equal to total revenue"
+        ],
+        "key": "d1ff852381006453bfa0f3effab9297b81f8f550e14a697895eb3ec527d2d8b3",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature most directly supports a firm's ability to act as a monopoly?",
+        "choices": [
+          "A significant barrier that prevents competing sellers from entering",
+          "A large number of identical sellers",
+          "Free entry with no control over price",
+          "A product that every seller must price identically by law"
+        ],
+        "key": "188285c2710a1b0055c2590fb2ce8639c7b252b568992aee9ba1fdc5e370cc51",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a monopolist facing a downward-sloping demand curve, marginal revenue is generally below price. Why?",
+        "choices": [
+          "Selling an extra unit usually requires lowering the price on earlier units too",
+          "The firm has no customers",
+          "Its fixed cost is always greater than revenue",
+          "Demand is perfectly horizontal"
+        ],
+        "key": "16dd287e39ac6bb95a0aab8cc0515dfe3f16bcbe0b0fdba5679b0fe50a185a2c",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Under what condition can a seller potentially practise price discrimination between customer groups?",
+        "choices": [
+          "It can separate groups and limit resale between them",
+          "Every buyer must have identical willingness to pay",
+          "The product must be free to all buyers",
+          "Resale must be costless and unrestricted"
+        ],
+        "key": "39c04cad7afb02a9ccfd8c826f6bc1c74b37782bb0cad2537bc17041a2ea7159",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a key feature of an oligopoly?",
+        "choices": [
+          "Each major firm's decisions can affect the others",
+          "There is always exactly one seller",
+          "There are infinitely many tiny sellers of an identical product",
+          "Firms never consider rivals' actions"
+        ],
+        "key": "e4f0444028051af9273f075aee49b33d14e4d88c029346aed88299ce07a25269",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a cartel?",
+        "choices": [
+          "A group of firms coordinating decisions to restrict competition",
+          "A legal maximum price set below equilibrium",
+          "A market with only household producers",
+          "A tax collected from consumers at purchase"
+        ],
+        "key": "715e884f4dd3083a2171e6423046d49b245271dc676a5a48bc739e9cf23f2a53",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which combination describes monopolistic competition?",
+        "choices": [
+          "Many firms selling differentiated products with relatively open entry",
+          "One seller with no substitutes and no barriers",
+          "Many firms selling identical products with no differentiation",
+          "Two firms legally required to fix one common price"
+        ],
+        "key": "0e5640d9fa0a8d745093eb148badb8ccd149e7224bee26f622f2e7850d0919b4",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the standard long-run model of monopolistic competition, a firm may operate with excess capacity. What does this mean?",
+        "choices": [
+          "It produces less than the output that minimises average total cost",
+          "It cannot cover any variable cost",
+          "It produces at the minimum possible price",
+          "It has no fixed inputs"
+        ],
+        "key": "20029509d95d203673eafb66857db4cd7a34dba80103f1330f82cfafcd81413b",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm chooses output to maximise profit. What is the standard marginal decision rule?",
+        "choices": [
+          "Produce where marginal revenue equals marginal cost, subject to relevant constraints",
+          "Produce where total revenue is zero",
+          "Set average fixed cost equal to price in every market",
+          "Choose the greatest possible output regardless of cost"
+        ],
+        "key": "7736bb066fd483e65f81b60a1409a11668fc4ea943b88d750b1175f443d81e73",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a perfectly competitive firm that produces at a positive output, which relationship holds at its profit-maximising output?",
+        "choices": [
+          "Price equals marginal revenue and marginal revenue equals marginal cost",
+          "Price must be below average variable cost",
+          "Marginal revenue must equal total fixed cost",
+          "Price must equal total revenue"
+        ],
+        "key": "728bb691b870fd3a28f5a2bfcd01e6c8b68df19f290c6381d2775d9c9542ccce",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does a monopolist generally not have a single supply curve that maps each market price to one quantity supplied independently of demand?",
+        "choices": [
+          "Its chosen output depends on both demand and marginal cost",
+          "It has no production costs",
+          "It must supply the same quantity at every price",
+          "Its demand curve is always vertical"
+        ],
+        "key": "06873c584ce7b3720559a81f11d21e7578698eff5efb883b422315c25afc80bc",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "A natural monopoly can arise when:",
+        "choices": [
+          "One firm can serve the market at lower average cost than multiple firms over the relevant output range",
+          "Every firm has an identical fixed cost of zero",
+          "Consumers have no demand for the product",
+          "Entry is free and production has no scale economies"
+        ],
+        "key": "5b29327b3dcb44b25e645a226564d8e1b17c462a568268379216c0f6312cbf3c",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A per-unit tax is imposed on sellers. In the standard supply-and-demand model, what happens to the price buyers pay and the price sellers keep after tax?",
+        "choices": [
+          "The buyer price can exceed the seller's after-tax price",
+          "The seller's after-tax price must exceed the buyer price",
+          "Both prices must remain identical to the original price",
+          "The tax is automatically paid only by buyers"
+        ],
+        "key": "d78a42474733f2782aece4aef1cd439b0fab76bd210d6183ff44431d38bc1934",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tax is imposed on a market. Which side of the market tends to bear more of its economic burden?",
+        "choices": [
+          "The side that is less responsive to price changes",
+          "The side that is more responsive to price changes",
+          "The side named in the tax law in every case",
+          "The side with more firms in every case"
+        ],
+        "key": "82debb76488f66783720b4ad6339b42243ccccd0b08eda3e3d9357087620908f",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the usual competitive-market model, what effect can a tax have on mutually beneficial trades?",
+        "choices": [
+          "It can reduce trade and create deadweight loss",
+          "It must increase every buyer's surplus",
+          "It eliminates all production costs",
+          "It makes demand perfectly elastic"
+        ],
+        "key": "23ae2aa4d4ed1194287816961d3820e85bd92aead15d84d04c4b62955d047f49",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A binding quota limits sales to fewer units than the free-market equilibrium quantity. What is one likely effect?",
+        "choices": [
+          "It restricts quantity traded",
+          "It guarantees a lower market price",
+          "It shifts demand right by definition",
+          "It removes scarcity from the market"
+        ],
+        "key": "0b96d053a977f73793024705821483288d0400b190f038da984e59988fc8541b",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A minimum wage is set above the equilibrium wage in a simple competitive labour-market model. What is the likely result?",
+        "choices": [
+          "Quantity of labour supplied exceeds quantity of labour demanded",
+          "Quantity of labour demanded exceeds quantity supplied",
+          "The wage falls below the legal minimum",
+          "Labour demand becomes perfectly inelastic"
+        ],
+        "key": "ddf238414d52ba207def7251c2307c73765384fcae5d1cfce00c3216dc95b7d7",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rent ceiling is set below the equilibrium rent and enforced. In the standard model, what is the likely result?",
+        "choices": [
+          "Quantity demanded of rental housing exceeds quantity supplied",
+          "Quantity supplied necessarily exceeds quantity demanded",
+          "The equilibrium rent rises by legal definition",
+          "The housing supply curve shifts right"
+        ],
+        "key": "7d5248957dfd7b24d36b576ac8b050c76e87b3b7cdc494a8be422dc8f2a217a6",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A worker produces 24 units in a day with three workers and 30 units with four workers. What is the marginal product of the fourth worker?",
+        "choices": [
+          "6 units",
+          "7.5 units",
+          "30 units",
+          "54 units"
+        ],
+        "key": "e88b36a36094045045f4a9ef9bf302277feba14670787d31e2a40fcf12d2254a",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm adds workers while its machines and workspace remain fixed. The marginal product of additional workers eventually falls. This illustrates:",
+        "choices": [
+          "Diminishing marginal returns",
+          "Increasing demand",
+          "A rise in average fixed cost",
+          "Perfect price discrimination"
+        ],
+        "key": "18dbdebfec081b7f484528ca97ed2366d8c58529312b80831935f3836706c20e",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm's total product rises from 40 units to 52 units when it hires one additional worker. What is the marginal product of that worker?",
+        "choices": [
+          "12 units",
+          "40 units",
+          "52 units",
+          "92 units"
+        ],
+        "key": "296f4d3852979339646c3ac161b4022da0ed6ef4d587aeb2bddc660c98375967",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "A business doubles all its inputs and its output more than doubles. This is an example of:",
+        "choices": [
+          "Increasing returns to scale",
+          "Constant returns to scale",
+          "Decreasing returns to scale",
+          "Diminishing marginal utility"
+        ],
+        "key": "4a8408fbf7d36d1b76b8e879f278e42290c1ecd89184fdc27d7aecb9a9f84a83",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A business doubles all its inputs and its output also doubles. This is an example of:",
+        "choices": [
+          "Constant returns to scale",
+          "Increasing returns to scale",
+          "Decreasing returns to scale",
+          "A negative externality"
+        ],
+        "key": "0830b76e9705347da479d38b04cd128bfb9c909613808125bcb92a340c55d1e9",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "A business doubles all its inputs but its output rises by less than double. This is an example of:",
+        "choices": [
+          "Decreasing returns to scale",
+          "Increasing returns to scale",
+          "Constant returns to scale",
+          "Perfectly elastic supply"
+        ],
+        "key": "8a6e1c115ee5b86a1214eae1878444ad8aecc1fc5b061bf887163be0d16d8f0b",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does labour productivity commonly measure?",
+        "choices": [
+          "Output per worker or per unit of labour input",
+          "Total wages divided by the number of firms",
+          "Fixed cost per machine only",
+          "The number of products consumers want"
+        ],
+        "key": "03420ac19039bfaa62cb0f7104aa2eff5f909c023ec9f6f8fbc0ef36d12b6078",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is demand for a factor of production, such as labour, called derived demand?",
+        "choices": [
+          "The factor is demanded because it helps produce goods or services consumers value",
+          "The factor has no connection to output",
+          "Its demand is determined only by its own price",
+          "It is demanded only by government agencies"
+        ],
+        "key": "ea7635e158d67de4b6e50b4f342fe952bbd8538e8e030ab8df2e2d1e711e17ee",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A worker's pay is Rs 1,000 per day. In a simple competitive labour market, what is the opportunity cost to the employer of using that worker for another day?",
+        "choices": [
+          "The Rs 1,000 wage for that day",
+          "The worker's total lifetime earnings",
+          "The firm's total fixed cost",
+          "The product's market demand"
+        ],
+        "key": "e8c3000137597c97b43b261ed791ccecf081bec4c4ac8f05f25acc79ecf50b2b",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "A buyer cannot tell whether a used product is high or low quality, while the seller knows its condition. This is an example of:",
+        "choices": [
+          "Asymmetric information",
+          "Perfect information",
+          "A price floor",
+          "Constant returns to scale"
+        ],
+        "key": "97fc09d40f38ab34819a9054fd6575d5f82be82242f815b14cdde31f00f1c24c",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "Before a transaction, a seller has more information about product quality than buyers. If that information difference discourages buyers from distinguishing quality, what problem may arise?",
+        "choices": [
+          "Adverse selection",
+          "Moral hazard",
+          "Diminishing marginal cost",
+          "A market surplus caused by a price floor"
+        ],
+        "key": "df339d69457b54275e567f84a1b24ee670a149a6732d7c2f93b9cc64a58305d7",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "After insurance coverage begins, a customer takes less care because some costs of risky behaviour are covered. This is an example of:",
+        "choices": [
+          "Moral hazard",
+          "Adverse selection",
+          "Consumer surplus",
+          "A positive income elasticity"
+        ],
+        "key": "8295a4f98e6e6644b7c3debbc67483c10fe8bc6928a4555c071bb8a842b15cf8",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Household income rises by 10%, and the quantity demanded of a good rises by 5%. What is the good’s income elasticity of demand, using these percentage changes?",
+        "choices": [
+          "0.5",
+          "2",
+          "−0.5",
+          "−2"
+        ],
+        "key": "d604b9a74fc02d1986efbb1083d3f825798516a70d76164400a2359b0d9537e6",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "A firm can make two products together at a lower total cost than making each product separately. What is this cost advantage called?",
+        "choices": [
+          "Economies of scope",
+          "Economies of scale",
+          "Diminishing marginal returns",
+          "A sunk cost"
+        ],
+        "key": "d1ada5deec98db5e4deb3cdb78bba99a230db88f292e12fb6c8e6d7d4f5bff71",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "2a88fd009f8e52f0caad2e430cb338c0ce644c2edc51faf1077b6ad5478be1aa",
+      "sourceQuestionNumbers": [
+        17,
+        81,
+        76,
+        33,
+        56,
+        2,
+        49,
+        35,
+        93,
+        78,
+        51,
+        92,
+        30,
+        65,
+        16,
+        22,
+        45,
+        88,
+        62,
+        10,
+        28,
+        58,
+        14,
+        80,
+        91,
+        66,
+        5,
+        26,
+        48,
+        87,
+        84,
+        73,
+        44,
+        25,
+        9,
+        83,
+        74,
+        12,
+        54,
+        29,
+        43,
+        20,
+        21,
+        97,
+        61,
+        98,
+        34,
+        18,
+        63,
+        50,
+        100,
+        41,
+        75,
+        27,
+        1,
+        47,
+        24,
+        67,
+        94,
+        11,
+        85,
+        57,
+        72,
+        8,
+        38,
+        95,
+        59,
+        69,
+        39,
+        7,
+        82,
+        79,
+        15,
+        42,
+        36,
+        4,
+        70,
+        86,
+        37,
+        46,
+        71,
+        31,
+        99,
+        55,
+        3,
+        32,
+        13,
+        77,
+        89,
+        53,
+        52,
+        96,
+        23,
+        19,
+        64,
+        68,
+        60,
+        40,
+        90,
+        6
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
