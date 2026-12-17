@@ -1800,6 +1800,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        56,
+        2
+      ],
+      "count": 2,
+      "durationSeconds": 72,
+      "sha256": "33d582f5044d14c9198b67fe782dc9983ba4031f2eb96af714c40e364e451dfa",
+      "manifest": {
+        "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceTitle": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-17T05:29:01.460094+00:00",
+        "sourceContentHash": "659ae2826581ac87a765b1e9365080e64e96928d154a1c2dc5916cd93419e3d1",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8622963785,
+          "sha": "49a1dec1ddc4b976c26557c33b2b320b261f47b4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-17T05:29:01.460094+00:00",
+          "url": "https://mcqs-base-7h0p7y9fo-as-projects-10921176.vercel.app",
+          "publisherRunId": 49983133295
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 72,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A firm's fixed cost is Rs 800 per day. If output changes from 10 units to 15 units while the fixed cost stays unchanged, what happens to total fixed cost?",
+            "choices": [
+              "It remains Rs 800",
+              "It rises to Rs 1,200",
+              "It falls to Rs 533.33",
+              "It becomes zero"
+            ],
+            "correctIndex": 0,
+            "key": "994fc0ed6daa6d3416bf9fb53d5d93b7a71f3d849fd203e5319bac7d4c118507",
+            "sourceNumber": 56
+          },
+          {
+            "question": "A student spends an evening studying instead of working a paid shift. What is the opportunity cost of studying?",
+            "choices": [
+              "The value of the next-best alternative given up",
+              "The student's total tuition fees",
+              "The price of every activity the student could possibly do",
+              "The money already spent on textbooks"
+            ],
+            "correctIndex": 0,
+            "key": "510b59c7606504828ecfc6c37389c09d0098f6ab9049f2ff3955218fd3bd9468",
+            "sourceNumber": 2
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 27,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 29,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 30,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 61,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 67,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            56,
+            2
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICOM",
+          "#Accounting",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-icom-microeconomics-part-03-33d582f5044d14c9.mp4",
+        "videoSha256": "33d582f5044d14c9198b67fe782dc9983ba4031f2eb96af714c40e364e451dfa",
+        "assetId": 894187680
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q56, 2 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 3/5 · Source questions 56, 2\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q56, 2 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 3/5 · Source questions 56, 2\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q56, 2 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 3/5 · Source questions 56, 2\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q56, 2 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 3/5 · Source questions 56, 2\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
