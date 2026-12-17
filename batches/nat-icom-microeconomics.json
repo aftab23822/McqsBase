@@ -1590,10 +1590,13 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
-          "attemptedAt": "2026-12-17T06:59:57.241562+00:00",
+          "status": "PUBLISHED",
+          "postId": "18363962755171778",
+          "containerId": "18162394831524316",
+          "url": "https://www.instagram.com/reel/DhCl4KjJKE-/",
           "scheduledAt": "2026-12-17T10:51:00+05:00",
-          "containerId": "18162394831524316"
+          "publicUrlVerified": true,
+          "verification": "provider-post-url"
         }
       }
     },
