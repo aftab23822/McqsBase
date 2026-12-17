@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-icom-microeconomics",
   "createdAt": "2026-12-17T05:29:01.847893+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-icom-microeconomics",
     "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
@@ -1567,7 +1567,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-17T10:51:00+05:00"
     },
     {
       "part": 2,
@@ -1799,7 +1800,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-17T13:38:00+05:00"
     },
     {
       "part": 3,
@@ -2031,7 +2033,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-17T16:25:00+05:00"
     },
     {
       "part": 4,
@@ -2263,7 +2266,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-17T19:12:00+05:00"
     },
     {
       "part": 5,
@@ -2495,7 +2499,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-17T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2574,5 +2579,13 @@
         "sha256": "d0ba901ab018fc339bcdc3d3867e7216dbdcb9d9833e8112f7a0cbbda33a9c08"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-17T10:51:00+05:00",
+    "2026-12-17T13:38:00+05:00",
+    "2026-12-17T16:25:00+05:00",
+    "2026-12-17T19:12:00+05:00",
+    "2026-12-17T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
