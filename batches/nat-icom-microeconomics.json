@@ -2264,6 +2264,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        93,
+        78
+      ],
+      "count": 2,
+      "durationSeconds": 73,
+      "sha256": "d0ba901ab018fc339bcdc3d3867e7216dbdcb9d9833e8112f7a0cbbda33a9c08",
+      "manifest": {
+        "title": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceTitle": "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-17T05:29:01.460094+00:00",
+        "sourceContentHash": "659ae2826581ac87a765b1e9365080e64e96928d154a1c2dc5916cd93419e3d1",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8622963785,
+          "sha": "49a1dec1ddc4b976c26557c33b2b320b261f47b4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-17T05:29:01.460094+00:00",
+          "url": "https://mcqs-base-7h0p7y9fo-as-projects-10921176.vercel.app",
+          "publisherRunId": 49983133295
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What does labour productivity commonly measure?",
+            "choices": [
+              "Output per worker or per unit of labour input",
+              "Total wages divided by the number of firms",
+              "Fixed cost per machine only",
+              "The number of products consumers want"
+            ],
+            "correctIndex": 0,
+            "key": "03420ac19039bfaa62cb0f7104aa2eff5f909c023ec9f6f8fbc0ef36d12b6078",
+            "sourceNumber": 93
+          },
+          {
+            "question": "For a perfectly competitive firm that produces at a positive output, which relationship holds at its profit-maximising output?",
+            "choices": [
+              "Price equals marginal revenue and marginal revenue equals marginal cost",
+              "Price must be below average variable cost",
+              "Marginal revenue must equal total fixed cost",
+              "Price must equal total revenue"
+            ],
+            "correctIndex": 0,
+            "key": "728bb691b870fd3a28f5a2bfcd01e6c8b68df19f290c6381d2775d9c9542ccce",
+            "sourceNumber": 78
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 29,
+            "duration": 27,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 9,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            93,
+            78
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICOM",
+          "#Accounting",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-icom-microeconomics-part-05-d0ba901ab018fc33.mp4",
+        "videoSha256": "d0ba901ab018fc339bcdc3d3867e7216dbdcb9d9833e8112f7a0cbbda33a9c08",
+        "assetId": 894193730
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q93, 78 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 5/5 · Source questions 93, 78\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q93, 78 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 5/5 · Source questions 93, 78\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q93, 78 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 5/5 · Source questions 93, 78\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q93, 78 | 100 Microeconomics MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 5/5 · Source questions 93, 78\n100 Microeconomics MCQs for NAT-ICOM-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-microeconomics\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-microeconomics",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
