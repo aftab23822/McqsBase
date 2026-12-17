@@ -2366,10 +2366,13 @@
       "scheduledAt": "2026-12-17T19:12:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "postId": "29659504017004859",
           "scheduledAt": "2026-12-17T19:12:00+05:00",
-          "providerError": null
+          "providerError": null,
+          "url": "https://www.facebook.com/reel/29659504017004859/",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url"
         },
         "tiktok": {
           "status": "held",
