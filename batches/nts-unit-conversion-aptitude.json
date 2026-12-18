@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-unit-conversion-aptitude",
   "createdAt": "2026-12-18T04:55:49.963442+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nts-unit-conversion-aptitude",
     "title": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
@@ -2743,5 +2743,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nts-unit-conversion-aptitude",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+    "sourceTitle": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+    "sourceContentHash": "2cf68d1c98d43c3f8da468d3e30c8f115ff7c7de06ac06172659afd72ef9c384",
+    "productionDeployment": {
+      "id": 8654158549,
+      "sha": "8eee8397120660e5a0b08b67989ca97c791a4fff",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-18T04:55:49.603789+00:00",
+      "url": "https://mcqs-base-h66bdwigq-as-projects-10921176.vercel.app",
+      "publisherRunId": 50227409557
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          97,
+          59,
+          23
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "8fc6bfd6720160db0ede2d0e26a314efc4c363427b4fba5dedafc04f92b8085c"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          14,
+          74,
+          55
+        ],
+        "count": 3,
+        "durationSeconds": 80,
+        "sha256": "18cad2b92cff04ace537acc3a4524e6128ca0e0f93a2b533d6dd162611956402"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          25,
+          69,
+          6
+        ],
+        "count": 3,
+        "durationSeconds": 82,
+        "sha256": "da2e41899b635f8691003195a60a3e940dc7f27bbd17c404059b01027c07079d"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          94,
+          49,
+          22
+        ],
+        "count": 3,
+        "durationSeconds": 80,
+        "sha256": "73ab4908bc5683b085aa580e992654aec6c985c7b6e68ac16f7e7ebd1d320eb9"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          18,
+          100,
+          67
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "5197bfb820e8a0fd726ef56469980214a216c1a2d4751dac7b684107b4a4dba1"
+      }
+    ]
+  }
 }
