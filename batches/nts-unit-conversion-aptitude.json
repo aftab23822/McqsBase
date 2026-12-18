@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-unit-conversion-aptitude",
   "createdAt": "2026-12-18T04:55:49.963442+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nts-unit-conversion-aptitude",
     "title": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
@@ -2932,5 +2932,8 @@
     "2026-12-18T19:03:00+05:00",
     "2026-12-18T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
