@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nts-unit-conversion-aptitude",
+  "createdAt": "2026-12-18T04:55:49.963442+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nts-unit-conversion-aptitude",
+    "title": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+    "url": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8654158549,
+      "sha": "8eee8397120660e5a0b08b67989ca97c791a4fff",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-18T04:55:49.603789+00:00",
+      "url": "https://mcqs-base-h66bdwigq-as-projects-10921176.vercel.app",
+      "publisherRunId": 50227409557
+    },
+    "fetchedAt": "2026-12-18T04:55:49.603789+00:00",
+    "contentHash": "2cf68d1c98d43c3f8da468d3e30c8f115ff7c7de06ac06172659afd72ef9c384",
+    "questions": [
+      {
+        "question": "How many metres are in 3.6 kilometres?",
+        "choices": [
+          "36 m",
+          "360 m",
+          "3,600 m",
+          "36,000 m"
+        ],
+        "key": "858efc59bfd7edcf5633bfdfc9e7a655101478d92293c729e4328cfd8541fa8c",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 0.42 metres to centimetres.",
+        "choices": [
+          "4.2 cm",
+          "42 cm",
+          "420 cm",
+          "4,200 cm"
+        ],
+        "key": "1e4d729570f199864c636feaacb2d0ae4e467968b16537bd943a1a5cba7ce05e",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many grams are in 2.75 kilograms?",
+        "choices": [
+          "27.5 g",
+          "275 g",
+          "2,750 g",
+          "27,500 g"
+        ],
+        "key": "fd049fc1ab8c7493a504bbb289dd1510ac053fb6f4067ad7b498a86852bad358",
+        "sourceNumber": 3,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 680 milligrams to grams.",
+        "choices": [
+          "0.068 g",
+          "0.68 g",
+          "6.8 g",
+          "68 g"
+        ],
+        "key": "8fbd3009f1d81f84ad47a5359b84ac1630387ce20404306b52f628e613d37f7e",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many millilitres are in 1.8 litres?",
+        "choices": [
+          "18 mL",
+          "180 mL",
+          "1,800 mL",
+          "18,000 mL"
+        ],
+        "key": "129fedb481164960098285afa006d0ca42ebcc561512b193d5c54ee4999a41ea",
+        "sourceNumber": 5,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 3,250 millilitres to litres.",
+        "choices": [
+          "0.325 L",
+          "3.25 L",
+          "32.5 L",
+          "325 L"
+        ],
+        "key": "582bc585a792ad6020f3a07ca88a60d504c473ab27520c67c26d01425383b98a",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many millimetres are in 0.07 metres?",
+        "choices": [
+          "0.7 mm",
+          "7 mm",
+          "70 mm",
+          "700 mm"
+        ],
+        "key": "14b93b7d90917780ae75ee5f56a78bc144463ea94422c2e4e1b8be32a22638c7",
+        "sourceNumber": 7,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 8,400 centimetres to metres.",
+        "choices": [
+          "8.4 m",
+          "84 m",
+          "840 m",
+          "8,400 m"
+        ],
+        "key": "397b0b463eaa632789492bffb3b28e5a7dee75fe29a3012f096fd4386c8fcb01",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many kilograms are in 45,000 grams?",
+        "choices": [
+          "0.45 kg",
+          "4.5 kg",
+          "45 kg",
+          "450 kg"
+        ],
+        "key": "d698149de265961558963fda8fc2c52b7769bfb4d89f5ff1fa13d53ad2ae202a",
+        "sourceNumber": 9,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 0.006 tonnes to kilograms. Use 1 tonne = 1,000 kg.",
+        "choices": [
+          "0.6 kg",
+          "6 kg",
+          "60 kg",
+          "600 kg"
+        ],
+        "key": "210606a631de8bc39a0d854e428711af3bcd8f6a48525eb7ac467b2b8d7b0e0b",
+        "sourceNumber": 10,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many seconds are in 12 minutes?",
+        "choices": [
+          "72 s",
+          "120 s",
+          "720 s",
+          "7,200 s"
+        ],
+        "key": "aeaf00bddcf939fc9132408f2a7dc84cf5478e491e379b917a923d41d7f05ee8",
+        "sourceNumber": 11,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 2.5 hours to minutes.",
+        "choices": [
+          "25 min",
+          "125 min",
+          "150 min",
+          "250 min"
+        ],
+        "key": "b7b06355cac28aaed9145e5118df1ba5eb419305fe652cf7ef5926636c62e9d7",
+        "sourceNumber": 12,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many hours are in 3 days and 5 hours?",
+        "choices": [
+          "53 h",
+          "72 h",
+          "77 h",
+          "305 h"
+        ],
+        "key": "27750b239b3a95260d257fff8ffb9c6241fdf3ccf2fed8114b344d1bfea8056c",
+        "sourceNumber": 13,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 5,400 seconds to minutes.",
+        "choices": [
+          "9 min",
+          "54 min",
+          "90 min",
+          "900 min"
+        ],
+        "key": "8b3d711bd52847f3ff2d9ec5a7fce14204c0652f3dbd46ae0389dc23f2eedda7",
+        "sourceNumber": 14,
+        "correctIndex": 2
+      },
+      {
+        "question": "A duration is 2 hours 35 minutes. How many minutes is that?",
+        "choices": [
+          "155 min",
+          "235 min",
+          "255 min",
+          "2,035 min"
+        ],
+        "key": "b83e3edd8c539048ec3dab261faf5a8882e3aa02bdfb51841e5f47e9aaffff72",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many days are in 4 weeks and 3 days?",
+        "choices": [
+          "28 days",
+          "31 days",
+          "43 days",
+          "49 days"
+        ],
+        "key": "87c94567d57fdfe2b98486b33a3519459c4c400fe3fb5c5fcd7c4b6184bad789",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 90 minutes to hours.",
+        "choices": [
+          "0.9 h",
+          "1.5 h",
+          "9 h",
+          "15 h"
+        ],
+        "key": "263e24c93bbd5f0d4d1a08544ca296398adb4e6532a892eb8548681b73e00258",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many seconds are in 1 hour 15 minutes?",
+        "choices": [
+          "4,500 s",
+          "4,800 s",
+          "5,400 s",
+          "75,000 s"
+        ],
+        "key": "200f78ce2baddc88a7530c9aa791b5d5315ba4fc9fcb3d8e904787c931556c13",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Convert 2.4 square metres to square centimetres.",
+        "choices": [
+          "240 cm²",
+          "2,400 cm²",
+          "24,000 cm²",
+          "240,000 cm²"
+        ],
+        "key": "a081303d70b132bad0c791147d9b958f67808e913e817601cd9da0f4ced92a7d",
+        "sourceNumber": 19,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many square metres are in 75,000 square centimetres?",
+        "choices": [
+          "0.75 m²",
+          "7.5 m²",
+          "75 m²",
+          "750 m²"
+        ],
+        "key": "8c5db31eb786f4f5f2e1e37989cde0b390764619883a2ed86ad4907bb2076708",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 3 hectares to square metres. Use 1 hectare = 10,000 m².",
+        "choices": [
+          "300 m²",
+          "3,000 m²",
+          "30,000 m²",
+          "300,000 m²"
+        ],
+        "key": "73b69728d068ffe2878712bf9ddf205815e3768a2b09e80688c5caf049e51a3b",
+        "sourceNumber": 21,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many hectares are in 85,000 square metres?",
+        "choices": [
+          "0.85 ha",
+          "8.5 ha",
+          "85 ha",
+          "850 ha"
+        ],
+        "key": "d97b46d362b686f7e46a965417e20740bc43d6cf79cbdd47780e38bc5675688a",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 0.6 square kilometres to hectares. Use 1 km² = 100 ha.",
+        "choices": [
+          "6 ha",
+          "60 ha",
+          "600 ha",
+          "6,000 ha"
+        ],
+        "key": "3c3a63ec6cc5fdae4e1bc0b871efb7c04b472d49df52c639a6de8384ba230de4",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many square millimetres are in 4 square centimetres?",
+        "choices": [
+          "40 mm²",
+          "400 mm²",
+          "4,000 mm²",
+          "40,000 mm²"
+        ],
+        "key": "63079f843d2ede8eb850a76534d61738b5d7e8350af87a7211efaabb0d60dbad",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 18,000 square millimetres to square centimetres.",
+        "choices": [
+          "18 cm²",
+          "180 cm²",
+          "1,800 cm²",
+          "18,000 cm²"
+        ],
+        "key": "da444890ff3cd11cffbbda350b84a16e3a135acd08ec8495a80f2a3980d87477",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "A rectangular floor is 4 m long and 250 cm wide. What is its area in square metres?",
+        "choices": [
+          "1 m²",
+          "10 m²",
+          "100 m²",
+          "1,000 m²"
+        ],
+        "key": "15796d0217b9b7275cce5f011c3a4ba4b6670ebd91fa59b5c73a25f4e78ed880",
+        "sourceNumber": 26,
+        "correctIndex": 1
+      },
+      {
+        "question": "A rectangular garden measures 12 m by 8 m. What is its area in square centimetres?",
+        "choices": [
+          "9,600 cm²",
+          "96,000 cm²",
+          "960,000 cm²",
+          "9,600,000 cm²"
+        ],
+        "key": "10c05a8033a2f01c0ab58e4877b258cd723a46586cebdd9b38400920c4a02a7c",
+        "sourceNumber": 27,
+        "correctIndex": 2
+      },
+      {
+        "question": "A square tile has sides of 30 cm. What is its area in square metres?",
+        "choices": [
+          "0.009 m²",
+          "0.09 m²",
+          "0.9 m²",
+          "9 m²"
+        ],
+        "key": "0986a269d6253b97850ae260d060600f0fc0f7ce96097dd57be21981e8a43920",
+        "sourceNumber": 28,
+        "correctIndex": 1
+      },
+      {
+        "question": "A plot has an area of 2,500 m². What is this area in hectares?",
+        "choices": [
+          "0.025 ha",
+          "0.25 ha",
+          "2.5 ha",
+          "25 ha"
+        ],
+        "key": "7555de9f1ceedbb4054528e186d8cfe6135f2718e6f59fb5bc143e84e1f81603",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 0.003 cubic metres to litres. Use 1 m³ = 1,000 L.",
+        "choices": [
+          "0.3 L",
+          "3 L",
+          "30 L",
+          "300 L"
+        ],
+        "key": "9e19e1668f47ee665b353b2332c4a3006a9b15a2476b9cd40885b501704cdd17",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many litres are in 2.75 cubic metres?",
+        "choices": [
+          "275 L",
+          "2,750 L",
+          "27,500 L",
+          "275,000 L"
+        ],
+        "key": "7860e7c7d5092d0f883c7a46b689fb088b7c84b55edcfbc501d595ff2a00d850",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 450 cubic centimetres to millilitres. Use 1 cm³ = 1 mL.",
+        "choices": [
+          "45 mL",
+          "450 mL",
+          "4,500 mL",
+          "45,000 mL"
+        ],
+        "key": "638a1dd0bddca133dd1d030de065b820359bdaaff098abc59ee4ad457d6114ed",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many cubic centimetres are in 0.8 cubic metres?",
+        "choices": [
+          "80,000 cm³",
+          "800,000 cm³",
+          "8,000,000 cm³",
+          "80,000,000 cm³"
+        ],
+        "key": "31d9da016c570d952e561495ebc4d14c871ea0749ece8c1ad07726c796cc91ee",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 6,000 cubic centimetres to cubic metres.",
+        "choices": [
+          "0.0006 m³",
+          "0.006 m³",
+          "0.06 m³",
+          "0.6 m³"
+        ],
+        "key": "58d182dc4c87d2c4a3b0af02178a0bbc0886cd3fdc774e79651ef0d2651222b6",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "A box measures 0.5 m by 0.4 m by 0.2 m. What is its volume in cubic metres?",
+        "choices": [
+          "0.04 m³",
+          "0.4 m³",
+          "4 m³",
+          "40 m³"
+        ],
+        "key": "27b3741d1e4f4d73a091e9c8b8461e7a72ffa55b02419caa7e0fd6d2f71fd99c",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tank holds 2.4 m³ of water. How many litres is that?",
+        "choices": [
+          "240 L",
+          "2,400 L",
+          "24,000 L",
+          "240,000 L"
+        ],
+        "key": "bf9df854ffd72d8368dfef1f428c45115add8e1a6fd27515104b99e890537009",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "A container holds 3,600 mL. How many cubic centimetres is this?",
+        "choices": [
+          "36 cm³",
+          "360 cm³",
+          "3,600 cm³",
+          "36,000 cm³"
+        ],
+        "key": "9ff7b7aada9576e45a1ab244744765570c72d2cb87103b1ff6acff5db485782e",
+        "sourceNumber": 37,
+        "correctIndex": 2
+      },
+      {
+        "question": "Convert 1.25 litres to cubic centimetres. Use 1 L = 1,000 cm³.",
+        "choices": [
+          "125 cm³",
+          "1,250 cm³",
+          "12,500 cm³",
+          "125,000 cm³"
+        ],
+        "key": "5ee1d729e984f1e3f238a2f2aadd3479face14714c4f48cd892803720d44011b",
+        "sourceNumber": 38,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vehicle travels 72 km/h. What is its speed in metres per second?",
+        "choices": [
+          "12 m/s",
+          "20 m/s",
+          "25.92 m/s",
+          "72 m/s"
+        ],
+        "key": "0df82183e3ba28b45c10de5e993a60829093a551bceacb8fcc75de43fa461b4b",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "Convert 15 m/s to kilometres per hour.",
+        "choices": [
+          "4.17 km/h",
+          "27 km/h",
+          "54 km/h",
+          "150 km/h"
+        ],
+        "key": "efd735b5baf1c449db903ea87487357e60552172880d51c969c3aa8d7b8214d3",
+        "sourceNumber": 40,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cyclist travels 18 kilometres in 45 minutes. What is the average speed in kilometres per hour?",
+        "choices": [
+          "18 km/h",
+          "24 km/h",
+          "30 km/h",
+          "45 km/h"
+        ],
+        "key": "f1c55030b12f0b8e0911b6e5bfd23cbaa2bb992fa0450bdf723d0b0b5508ff42",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "A car moves at 60 km/h for 2.5 hours. How far does it travel?",
+        "choices": [
+          "24 km",
+          "120 km",
+          "150 km",
+          "180 km"
+        ],
+        "key": "3618b7512b8ee9ad6da8cf9936629ee4d165ec252c1feee4cc2380b6fe6f2da4",
+        "sourceNumber": 42,
+        "correctIndex": 2
+      },
+      {
+        "question": "A runner covers 800 metres in 4 minutes. What is the average speed in metres per second?",
+        "choices": [
+          "2 m/s",
+          "3.33 m/s",
+          "4 m/s",
+          "200 m/s"
+        ],
+        "key": "92eb6b27d5c03f951cf53cf2c2d7c90ddcf4f762a1b6c13ed2ca3ed6756f28e6",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bus covers 135 km in 3 hours. What is its average speed in metres per second?",
+        "choices": [
+          "12.5 m/s",
+          "15 m/s",
+          "45 m/s",
+          "75 m/s"
+        ],
+        "key": "71a70d578e9b6b66ca05f81d3f3738bba94298552239cace8da0348018c58d3c",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "At 5 m/s, how far does a person travel in 2 minutes?",
+        "choices": [
+          "10 m",
+          "150 m",
+          "600 m",
+          "1,200 m"
+        ],
+        "key": "833bfab54e04c091bf9b2a3456ea2a786cefb54f7461f3260184e3f150b8bdbe",
+        "sourceNumber": 45,
+        "correctIndex": 2
+      },
+      {
+        "question": "A train travels at 90 km/h. How long does it take to cover 45 km?",
+        "choices": [
+          "15 min",
+          "30 min",
+          "45 min",
+          "90 min"
+        ],
+        "key": "4d81930324d24d5ffeba560ee973c0d0b87561fa931764cc8f007ceab60fa0d6",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "A machine fills 240 bottles in 6 minutes. What is its rate in bottles per second?",
+        "choices": [
+          "0.67 bottles/s",
+          "4 bottles/s",
+          "40 bottles/s",
+          "1,440 bottles/s"
+        ],
+        "key": "d0a5dbc6239a372275f1c44e2a9497ebc97e75cb1a7756b4c2687e1b0b89738c",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tap releases 12 litres in 3 minutes. What is the flow rate in litres per minute?",
+        "choices": [
+          "0.25 L/min",
+          "4 L/min",
+          "9 L/min",
+          "36 L/min"
+        ],
+        "key": "b473b141ed0b1b22aba3cf9b0cfd1e49af3b99ac9abe6325658f233306dad3ed",
+        "sourceNumber": 48,
+        "correctIndex": 1
+      },
+      {
+        "question": "A worker assembles 18 parts in 2.5 hours. At the same rate, how many parts are assembled in 5 hours?",
+        "choices": [
+          "18 parts",
+          "30 parts",
+          "36 parts",
+          "45 parts"
+        ],
+        "key": "eb14fd09c3117d3ec400a75b84837e28d6261268a0aa05de78379e1705c9dcbf",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "A printer produces 45 pages in 3 minutes. How many pages does it produce in 8 minutes at the same rate?",
+        "choices": [
+          "90 pages",
+          "120 pages",
+          "135 pages",
+          "360 pages"
+        ],
+        "key": "1577d72912666b2ab7495cdf79f0ae37c593dedd45b4cb1c784deeb388ad0d19",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "A car uses 8 litres of fuel to travel 100 km. How much fuel does it use for 250 km at the same rate?",
+        "choices": [
+          "16 L",
+          "20 L",
+          "25 L",
+          "32 L"
+        ],
+        "key": "b53dcbc7a2d4d920ee24795a98ca61d0b3e54105a081d404aa016e3d8a03b304",
+        "sourceNumber": 51,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pump moves 1,500 litres in 25 minutes. What is its rate in litres per hour?",
+        "choices": [
+          "60 L/h",
+          "900 L/h",
+          "3,600 L/h",
+          "37,500 L/h"
+        ],
+        "key": "1f9ad878207855cc57acc465d27eb6b7539c46cb2c2a180544b8de49ad10bc93",
+        "sourceNumber": 52,
+        "correctIndex": 2
+      },
+      {
+        "question": "A vehicle travels 240 km using 20 litres of fuel. How many kilometres does it travel per litre?",
+        "choices": [
+          "8 km/L",
+          "10 km/L",
+          "12 km/L",
+          "20 km/L"
+        ],
+        "key": "76ec56638f03538cd23ffa609f1ccd01a75ffecbfa3e9893272fc414110189da",
+        "sourceNumber": 53,
+        "correctIndex": 2
+      },
+      {
+        "question": "A recipe uses 300 g of flour for 12 biscuits. How much flour is needed for 30 biscuits at the same ratio?",
+        "choices": [
+          "600 g",
+          "720 g",
+          "750 g",
+          "900 g"
+        ],
+        "key": "1321baf91d67228098a268030a99005525ecc9b4a13f81635dbcb7c749ca9388",
+        "sourceNumber": 54,
+        "correctIndex": 2
+      },
+      {
+        "question": "A pipe supplies 0.5 cubic metres of water per hour. How many litres does it supply in 4 hours?",
+        "choices": [
+          "200 L",
+          "500 L",
+          "2,000 L",
+          "4,000 L"
+        ],
+        "key": "1af96f257dbeca68914c4585966f8df05753230863529375e0c6ef003f16a80f",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "A delivery route is 7.5 km long. How many metres is the route?",
+        "choices": [
+          "75 m",
+          "750 m",
+          "7,500 m",
+          "75,000 m"
+        ],
+        "key": "2a53f462dd3414c6d0412c0fa80f8ab3fde90549d40fcdade42a05547322b01a",
+        "sourceNumber": 56,
+        "correctIndex": 2
+      },
+      {
+        "question": "A parcel has a mass of 1.35 kg. What is its mass in grams?",
+        "choices": [
+          "13.5 g",
+          "135 g",
+          "1,350 g",
+          "13,500 g"
+        ],
+        "key": "be7e543c08c540062d6f0f89489a297ac1fd5f2d22e822bb15c0843c3747f5af",
+        "sourceNumber": 57,
+        "correctIndex": 2
+      },
+      {
+        "question": "A bottle contains 0.075 litres. How many millilitres does it contain?",
+        "choices": [
+          "0.75 mL",
+          "7.5 mL",
+          "75 mL",
+          "750 mL"
+        ],
+        "key": "9a64a77a4b462cc4bc8e017f67c8f5962e48f120206cd3fceea712513e0656cf",
+        "sourceNumber": 58,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 1.2-kilometre walking path is marked in metres. What is its length?",
+        "choices": [
+          "12 m",
+          "120 m",
+          "1,200 m",
+          "12,000 m"
+        ],
+        "key": "16ccab2393c2a868974d47a99b084a873cdb0ad1e9acc7b0d60176c626a7ab21",
+        "sourceNumber": 59,
+        "correctIndex": 2
+      },
+      {
+        "question": "A wire is 2.4 metres long. How many centimetres long is it?",
+        "choices": [
+          "24 cm",
+          "240 cm",
+          "2,400 cm",
+          "24,000 cm"
+        ],
+        "key": "9172134ca31a6166a50c561032888a625bf0ac88cf790d976836d58978363e1c",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "A medicine container holds 0.6 L. What is this capacity in millilitres?",
+        "choices": [
+          "6 mL",
+          "60 mL",
+          "600 mL",
+          "6,000 mL"
+        ],
+        "key": "556b74d98abfe9647b1d5d123d110b0300a763afa9ec532d82bed6b5074ead9c",
+        "sourceNumber": 61,
+        "correctIndex": 2
+      },
+      {
+        "question": "A parcel weighs 2,400 g. What is its mass in kilograms?",
+        "choices": [
+          "0.24 kg",
+          "2.4 kg",
+          "24 kg",
+          "240 kg"
+        ],
+        "key": "24e84d8828ff3b2be2a98e8f0dda6d5c5ba5d2cc7b9c740e03e0b6a3696279e6",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "A classroom is 9 m long. How long is it in millimetres?",
+        "choices": [
+          "90 mm",
+          "900 mm",
+          "9,000 mm",
+          "90,000 mm"
+        ],
+        "key": "44f7a45d3afa73c991a4874559d22226d7067d84d0755ea6b0813880283827d4",
+        "sourceNumber": 63,
+        "correctIndex": 2
+      },
+      {
+        "question": "A runner completes a 5-kilometre course in 25 minutes. What is the average pace in minutes per kilometre?",
+        "choices": [
+          "4 min/km",
+          "5 min/km",
+          "20 min/km",
+          "125 min/km"
+        ],
+        "key": "429e0a12596a678c1b615fc7558b891f1f613b44d430a1222d0cc7944f2ea2e4",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "A worker completes 360 units in 4 hours. What is the production rate per minute?",
+        "choices": [
+          "0.75 units/min",
+          "1.5 units/min",
+          "90 units/min",
+          "240 units/min"
+        ],
+        "key": "531eda79c7e218bdc0811d21465b35e3cba1bf7eb94ab25555aa34db8eafeff6",
+        "sourceNumber": 65,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bus travels 12 km in 20 minutes. What is its average speed in km/h?",
+        "choices": [
+          "24 km/h",
+          "36 km/h",
+          "40 km/h",
+          "60 km/h"
+        ],
+        "key": "bdf90ebe20be25d976311c373fb083254e1e520c9e02ce4db79df6b772abb1e5",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cyclist's speed is 6 metres per second. How far does the cyclist travel in 5 minutes?",
+        "choices": [
+          "30 m",
+          "300 m",
+          "1,800 m",
+          "3,000 m"
+        ],
+        "key": "81f12b5181d798f9a591adef7e90c5ff0bf4fa13a22948ae2b6faedca408c3c9",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "A vehicle travels 150 km in 2 hours 30 minutes. What is its average speed in km/h?",
+        "choices": [
+          "50 km/h",
+          "60 km/h",
+          "75 km/h",
+          "90 km/h"
+        ],
+        "key": "d9525eb3dd09f351e0afb3affcefa5ecb333d3bb7766bf7df94eae4e783a4f2a",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "A train moves at 25 m/s. How many kilometres does it travel in 8 minutes?",
+        "choices": [
+          "2 km",
+          "8 km",
+          "12 km",
+          "20 km"
+        ],
+        "key": "00e6ffe139d8975b4862f2360571937c467d96e4e7df14e7e8737f676ae5c606",
+        "sourceNumber": 69,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 4 km/h, how long does it take to walk 10 km?",
+        "choices": [
+          "1.5 h",
+          "2 h",
+          "2.5 h",
+          "4 h"
+        ],
+        "key": "d1caca71f0bb51794cbe5c8b000ef36f15f535be96d8ec465e46558aa9ac2c6a",
+        "sourceNumber": 70,
+        "correctIndex": 2
+      },
+      {
+        "question": "A machine produces 72 items in 18 minutes. How many items does it produce per hour at the same rate?",
+        "choices": [
+          "180 items",
+          "216 items",
+          "240 items",
+          "288 items"
+        ],
+        "key": "e0e13b0ff51e35692450723755d750181dd9cdd5927638305fa05a10d920d40d",
+        "sourceNumber": 71,
+        "correctIndex": 2
+      },
+      {
+        "question": "A tank loses 15 litres of water in 5 minutes. At the same rate, how much water is lost in 40 minutes?",
+        "choices": [
+          "60 L",
+          "90 L",
+          "120 L",
+          "150 L"
+        ],
+        "key": "166a4080df70b5a1666161543fb1bf40c8db63dabb2d6219d42f4c0278498f70",
+        "sourceNumber": 72,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 2.4-kilogram bag is divided equally into 6 portions. What is the mass of each portion in grams?",
+        "choices": [
+          "40 g",
+          "240 g",
+          "400 g",
+          "1,440 g"
+        ],
+        "key": "bef2c02b6d59202144a8affe3396b1c4fb4f332c816c3bae94ff93ce25aac324",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 5.4-litre container is poured equally into 9 bottles. What volume goes into each bottle in millilitres?",
+        "choices": [
+          "60 mL",
+          "600 mL",
+          "900 mL",
+          "6,000 mL"
+        ],
+        "key": "59feb05ea237a2fa139407ce06ea51245027fffe523492cdf033549e46409dfc",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 2.5-metre ribbon is cut into pieces of 25 centimetres each. How many pieces are made?",
+        "choices": [
+          "5",
+          "10",
+          "25",
+          "100"
+        ],
+        "key": "ade67fbdabeccc40d937c194ee0247919415c2f172e30364fd24976a8c0c966c",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A rectangular sheet measures 80 cm by 50 cm. What is its area in square metres?",
+        "choices": [
+          "0.04 m²",
+          "0.4 m²",
+          "4 m²",
+          "40 m²"
+        ],
+        "key": "dbcb8e05dca9c40ba9e6fbfb8a22a11f154c8c2e7f14a718580f59d5adcf216f",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cube has edges of 20 cm. What is its volume in litres?",
+        "choices": [
+          "0.08 L",
+          "0.8 L",
+          "8 L",
+          "80 L"
+        ],
+        "key": "b60806f5e35a1eb42c428051deb148dae9c7f6230c9fb8212f06c894db2e57f9",
+        "sourceNumber": 77,
+        "correctIndex": 2
+      },
+      {
+        "question": "A rectangular tank measures 2 m by 1.5 m by 1 m. What is its volume in litres?",
+        "choices": [
+          "300 L",
+          "1,500 L",
+          "3,000 L",
+          "30,000 L"
+        ],
+        "key": "3cad00d599d50f0333126d6bf4f5f3b0ef6d3cc6e1056ea1dc3b31c6f2e6680c",
+        "sourceNumber": 78,
+        "correctIndex": 2
+      },
+      {
+        "question": "A map scale is 1 cm represents 5 km. What actual distance does 7 cm represent?",
+        "choices": [
+          "12 km",
+          "30 km",
+          "35 km",
+          "70 km"
+        ],
+        "key": "aec4af9c078d36c4057a4abd68c9afccf9430801c2f73295ab68ecc758c8b33d",
+        "sourceNumber": 79,
+        "correctIndex": 2
+      },
+      {
+        "question": "On a map, 4 cm represents 12 km. What actual distance does 1 cm represent?",
+        "choices": [
+          "0.3 km",
+          "3 km",
+          "8 km",
+          "48 km"
+        ],
+        "key": "83407e996ee47c89f3425b0c7d5fc4aced9cd08602c31b10885b7cdc69162d59",
+        "sourceNumber": 80,
+        "correctIndex": 1
+      },
+      {
+        "question": "A model uses a scale of 1:50. If a wall is 6 cm long on the model, what is its actual length in metres?",
+        "choices": [
+          "0.3 m",
+          "3 m",
+          "30 m",
+          "300 m"
+        ],
+        "key": "4f4424c2d8422b2d1288585c27c1a60cebcb39cb6a6b58d3e70efb0f8db856da",
+        "sourceNumber": 81,
+        "correctIndex": 1
+      },
+      {
+        "question": "A map distance of 2.5 cm represents 10 km. What map length represents 26 km?",
+        "choices": [
+          "5.2 cm",
+          "6.5 cm",
+          "10.4 cm",
+          "26 cm"
+        ],
+        "key": "d60b8fb392602adea1c854941ecce24ff28af1068cb07de9cd61cc689ba1ab10",
+        "sourceNumber": 82,
+        "correctIndex": 1
+      },
+      {
+        "question": "A plan uses a scale of 1:200. A room measures 4 cm by 3 cm on the plan. What is its actual area in square metres?",
+        "choices": [
+          "24 m²",
+          "48 m²",
+          "96 m²",
+          "4,800 m²"
+        ],
+        "key": "067545ceb88a22a74ab129f640603a67eb1673e8080aab2ae0cec8ce186297c7",
+        "sourceNumber": 83,
+        "correctIndex": 1
+      },
+      {
+        "question": "A liquid has a mass of 1.2 kg and a volume of 800 mL. What is its density in grams per millilitre?",
+        "choices": [
+          "0.15 g/mL",
+          "1.5 g/mL",
+          "6.67 g/mL",
+          "15 g/mL"
+        ],
+        "key": "97a8fe087f9e57faebcf405742f358e35aa816b7d558ddb05ba157eee63af2dc",
+        "sourceNumber": 84,
+        "correctIndex": 1
+      },
+      {
+        "question": "A material has a density of 2.5 g/cm³ and a volume of 40 cm³. What is its mass in grams?",
+        "choices": [
+          "16 g",
+          "42.5 g",
+          "100 g",
+          "1,000 g"
+        ],
+        "key": "50c83c144b56be0fa4bd7311cdb8d1201b6efe7e8657f31c4e27101a31e3ad68",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 540-gram object has a volume of 200 cm³. What is its density in g/cm³?",
+        "choices": [
+          "0.37 g/cm³",
+          "2.7 g/cm³",
+          "27 g/cm³",
+          "340 g/cm³"
+        ],
+        "key": "f277e3f76990aa1f07f62ffbe450ed1cfa6b6c748d751dbc8b92efcfb6021889",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vehicle covers 48 km using 4 litres of fuel. What is its fuel efficiency in kilometres per litre?",
+        "choices": [
+          "8 km/L",
+          "12 km/L",
+          "16 km/L",
+          "192 km/L"
+        ],
+        "key": "c7ae6de5390f7f837f217f8aa8cb25123fd91f2d328d26f805f27b3474b8835d",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "A printer uses 250 mL of ink to print 500 pages. At the same rate, how much ink is used for 1,200 pages?",
+        "choices": [
+          "300 mL",
+          "500 mL",
+          "600 mL",
+          "750 mL"
+        ],
+        "key": "0df1f72fdac6e1ebcb757d0eb93c3bab70a275a7d0fb095b648120eab639f4e8",
+        "sourceNumber": 88,
+        "correctIndex": 2
+      },
+      {
+        "question": "A worker earns 1,800 rupees for 6 hours of work. What is the hourly rate?",
+        "choices": [
+          "30 rupees/h",
+          "300 rupees/h",
+          "600 rupees/h",
+          "10,800 rupees/h"
+        ],
+        "key": "0b42d1aab53de579741d0bc5767eae0b3947cd1d6c55c12def986eb582900af8",
+        "sourceNumber": 89,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 750-metre cable is divided into equal 15-metre sections. How many sections are produced?",
+        "choices": [
+          "5",
+          "15",
+          "50",
+          "500"
+        ],
+        "key": "8957acc6a546d30d12f0562aaef63987a8048ff9547a053da58ce544b41b62a5",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "A tank contains 18 litres of water. How many 250-millilitre cups can be filled completely?",
+        "choices": [
+          "18",
+          "45",
+          "72",
+          "180"
+        ],
+        "key": "5e755449501f30c27ae43f0b3c6ec48266bc4a385892aa820818d653db1c6f89",
+        "sourceNumber": 91,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 3-kilometre route is divided into 12 equal sections. What is the length of each section in metres?",
+        "choices": [
+          "25 m",
+          "250 m",
+          "360 m",
+          "2,500 m"
+        ],
+        "key": "478ddc5b4b5c8c1cc817b9b628fe9e8d0546284fe52f66cc9538c86c89a76394",
+        "sourceNumber": 92,
+        "correctIndex": 1
+      },
+      {
+        "question": "A field covers 1.2 hectares. What is its area in square metres?",
+        "choices": [
+          "120 m²",
+          "1,200 m²",
+          "12,000 m²",
+          "120,000 m²"
+        ],
+        "key": "56e13bf408eef7f57be7d331b4a1f019fc5825054946704003b0f1e74f3225cf",
+        "sourceNumber": 93,
+        "correctIndex": 2
+      },
+      {
+        "question": "A square plot has sides of 50 m. What is its area in hectares?",
+        "choices": [
+          "0.025 ha",
+          "0.25 ha",
+          "2.5 ha",
+          "25 ha"
+        ],
+        "key": "cacf0cbd90d3a3769eb95fd20543518342e261ce292a6813ad2a32d5afe7d50a",
+        "sourceNumber": 94,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many square metres are in 0.04 square kilometres?",
+        "choices": [
+          "400 m²",
+          "4,000 m²",
+          "40,000 m²",
+          "400,000 m²"
+        ],
+        "key": "4518832c7ecea1a1bb8c3b750fbe038f05122dffffd013197a7b57028fe6e304",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "A rectangular panel measures 1.2 m by 75 cm. What is its area in square metres?",
+        "choices": [
+          "0.09 m²",
+          "0.9 m²",
+          "9 m²",
+          "90 m²"
+        ],
+        "key": "274fb6d6e45b693a7eee48495632d5dc5482bcdbedf8eca223f8ff201e6dc820",
+        "sourceNumber": 96,
+        "correctIndex": 1
+      },
+      {
+        "question": "A block measures 30 cm by 20 cm by 10 cm. What is its volume in litres?",
+        "choices": [
+          "0.6 L",
+          "6 L",
+          "60 L",
+          "600 L"
+        ],
+        "key": "1bf589f6fa459e1fdb873fca4bd252e876289cfefb5091b7abb3351122843d8b",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 0.25 m³ container is filled with liquid. What volume is this in millilitres?",
+        "choices": [
+          "25,000 mL",
+          "250,000 mL",
+          "2,500,000 mL",
+          "25,000,000 mL"
+        ],
+        "key": "a34306f808b075efcc09fc21d654f24d10f3999110e1589eb06d0f5c9abb9368",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "A journey of 360 km takes 4 hours 30 minutes. What is the average speed in km/h?",
+        "choices": [
+          "72 km/h",
+          "80 km/h",
+          "90 km/h",
+          "120 km/h"
+        ],
+        "key": "ded4b23e748ac84859a7bb5428caa28f3671e59188d26792bf7a35fd488bddc1",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 12 m/s, how many minutes does it take to travel 3.6 km?",
+        "choices": [
+          "3 min",
+          "5 min",
+          "12 min",
+          "50 min"
+        ],
+        "key": "ace93a4879a9a2d08c9abb992495993bccbd04692d7864752a462c46ca77bc67",
+        "sourceNumber": 100,
+        "correctIndex": 1
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "7babf78142dc780ec68ed7e37963d4dce75bfbd33f04d8a4d5c14675f32f86e2",
+      "sourceQuestionNumbers": [
+        97,
+        59,
+        23,
+        14,
+        74,
+        55,
+        25,
+        69,
+        6,
+        94,
+        49,
+        22,
+        18,
+        100,
+        67,
+        81,
+        60,
+        38,
+        13,
+        68,
+        65,
+        86,
+        58,
+        11,
+        29,
+        4,
+        42,
+        72,
+        34,
+        99,
+        26,
+        71,
+        54,
+        87,
+        1,
+        21,
+        50,
+        66,
+        2,
+        89,
+        82,
+        57,
+        70,
+        37,
+        5,
+        27,
+        15,
+        46,
+        75,
+        95,
+        64,
+        8,
+        85,
+        33,
+        43,
+        92,
+        78,
+        47,
+        28,
+        7,
+        52,
+        79,
+        88,
+        40,
+        10,
+        44,
+        9,
+        91,
+        61,
+        31,
+        3,
+        39,
+        98,
+        63,
+        56,
+        17,
+        45,
+        35,
+        80,
+        90,
+        16,
+        32,
+        51,
+        83,
+        62,
+        36,
+        77,
+        93,
+        41,
+        12,
+        19,
+        73,
+        24,
+        84,
+        48,
+        53,
+        96,
+        76,
+        20,
+        30
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
