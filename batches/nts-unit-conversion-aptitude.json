@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-unit-conversion-aptitude",
   "createdAt": "2026-12-18T04:55:49.963442+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nts-unit-conversion-aptitude",
     "title": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-18T10:18:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-18T13:13:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-18T16:08:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-18T19:03:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-18T21:58:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "5197bfb820e8a0fd726ef56469980214a216c1a2d4751dac7b684107b4a4dba1"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-18T10:18:00+05:00",
+    "2026-12-18T13:13:00+05:00",
+    "2026-12-18T16:08:00+05:00",
+    "2026-12-18T19:03:00+05:00",
+    "2026-12-18T21:58:00+05:00"
+  ],
+  "provider": "direct"
 }
