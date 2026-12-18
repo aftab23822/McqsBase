@@ -1918,7 +1918,14 @@
           "format": "short"
         }
       },
-      "scheduledAt": "2026-12-18T13:13:00+05:00"
+      "scheduledAt": "2026-12-18T13:13:00+05:00",
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-18T05:02:07.987583+00:00",
+          "scheduledAt": "2026-12-18T13:13:00+05:00"
+        }
+      }
     },
     {
       "part": 3,
