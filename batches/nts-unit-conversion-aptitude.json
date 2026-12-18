@@ -1898,6 +1898,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        25,
+        69,
+        6
+      ],
+      "count": 3,
+      "durationSeconds": 82,
+      "sha256": "da2e41899b635f8691003195a60a3e940dc7f27bbd17c404059b01027c07079d",
+      "manifest": {
+        "title": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+        "sourceTitle": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-18T04:55:49.603789+00:00",
+        "sourceContentHash": "2cf68d1c98d43c3f8da468d3e30c8f115ff7c7de06ac06172659afd72ef9c384",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8654158549,
+          "sha": "8eee8397120660e5a0b08b67989ca97c791a4fff",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-18T04:55:49.603789+00:00",
+          "url": "https://mcqs-base-h66bdwigq-as-projects-10921176.vercel.app",
+          "publisherRunId": 50227409557
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 82,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Convert 18,000 square millimetres to square centimetres.",
+            "choices": [
+              "18 cm²",
+              "180 cm²",
+              "1,800 cm²",
+              "18,000 cm²"
+            ],
+            "correctIndex": 1,
+            "key": "da444890ff3cd11cffbbda350b84a16e3a135acd08ec8495a80f2a3980d87477",
+            "sourceNumber": 25
+          },
+          {
+            "question": "A train moves at 25 m/s. How many kilometres does it travel in 8 minutes?",
+            "choices": [
+              "2 km",
+              "8 km",
+              "12 km",
+              "20 km"
+            ],
+            "correctIndex": 2,
+            "key": "00e6ffe139d8975b4862f2360571937c467d96e4e7df14e7e8737f676ae5c606",
+            "sourceNumber": 69
+          },
+          {
+            "question": "Convert 3,250 millilitres to litres.",
+            "choices": [
+              "0.325 L",
+              "3.25 L",
+              "32.5 L",
+              "325 L"
+            ],
+            "correctIndex": 1,
+            "key": "582bc585a792ad6020f3a07ca88a60d504c473ab27520c67c26d01425383b98a",
+            "sourceNumber": 6
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 47,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 51,
+            "duration": 18,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 72,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 77,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            25,
+            69,
+            6
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MathQuiz",
+          "#QuantitativeAptitude",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-unit-conversion-aptitude-part-03-da2e41899b635f86.mp4",
+        "videoSha256": "da2e41899b635f8691003195a60a3e940dc7f27bbd17c404059b01027c07079d",
+        "assetId": 899430041
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q25, 69, 6 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 3/5 · Source questions 25, 69, 6\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q25, 69, 6 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 3/5 · Source questions 25, 69, 6\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q25, 69, 6 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 3/5 · Source questions 25, 69, 6\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q25, 69, 6 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 3/5 · Source questions 25, 69, 6\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
