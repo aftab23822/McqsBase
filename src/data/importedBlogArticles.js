@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nts-unit-conversion-aptitude": {
+    title: "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+    excerpt:
+      "Practise metric conversions, time and speed calculations, measurement scales, and everyday rates with 100 original questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-18",
+    readTime: "26 min",
+    content: null,
+    body: readImportedBlogBody("nts-unit-conversion-aptitude")
+  },
   "nat-icom-microeconomics": {
     title: "100 Microeconomics MCQs for NAT-ICOM-Style Practice",
     excerpt:
