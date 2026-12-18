@@ -2179,6 +2179,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        94,
+        49,
+        22
+      ],
+      "count": 3,
+      "durationSeconds": 80,
+      "sha256": "73ab4908bc5683b085aa580e992654aec6c985c7b6e68ac16f7e7ebd1d320eb9",
+      "manifest": {
+        "title": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+        "sourceTitle": "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-18T04:55:49.603789+00:00",
+        "sourceContentHash": "2cf68d1c98d43c3f8da468d3e30c8f115ff7c7de06ac06172659afd72ef9c384",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8654158549,
+          "sha": "8eee8397120660e5a0b08b67989ca97c791a4fff",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-18T04:55:49.603789+00:00",
+          "url": "https://mcqs-base-h66bdwigq-as-projects-10921176.vercel.app",
+          "publisherRunId": 50227409557
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 80,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A square plot has sides of 50 m. What is its area in hectares?",
+            "choices": [
+              "0.025 ha",
+              "0.25 ha",
+              "2.5 ha",
+              "25 ha"
+            ],
+            "correctIndex": 1,
+            "key": "cacf0cbd90d3a3769eb95fd20543518342e261ce292a6813ad2a32d5afe7d50a",
+            "sourceNumber": 94
+          },
+          {
+            "question": "A worker assembles 18 parts in 2.5 hours. At the same rate, how many parts are assembled in 5 hours?",
+            "choices": [
+              "18 parts",
+              "30 parts",
+              "36 parts",
+              "45 parts"
+            ],
+            "correctIndex": 2,
+            "key": "eb14fd09c3117d3ec400a75b84837e28d6261268a0aa05de78379e1705c9dcbf",
+            "sourceNumber": 49
+          },
+          {
+            "question": "How many hectares are in 85,000 square metres?",
+            "choices": [
+              "0.85 ha",
+              "8.5 ha",
+              "85 ha",
+              "850 ha"
+            ],
+            "correctIndex": 1,
+            "key": "d97b46d362b686f7e46a965417e20740bc43d6cf79cbdd47780e38bc5675688a",
+            "sourceNumber": 22
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 18,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 21,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 19,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 48,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 52,
+            "duration": 16,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 71,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 75,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            94,
+            49,
+            22
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MathQuiz",
+          "#QuantitativeAptitude",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-unit-conversion-aptitude-part-04-73ab4908bc5683b0.mp4",
+        "videoSha256": "73ab4908bc5683b085aa580e992654aec6c985c7b6e68ac16f7e7ebd1d320eb9",
+        "assetId": 899432759
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q94, 49, 22 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 4/5 · Source questions 94, 49, 22\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q94, 49, 22 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 4/5 · Source questions 94, 49, 22\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q94, 49, 22 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 4/5 · Source questions 94, 49, 22\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q94, 49, 22 | 100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
+          "text": "Part 4/5 · Source questions 94, 49, 22\n100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MathQuiz #QuantitativeAptitude #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MathQuiz",
+            "#QuantitativeAptitude",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-unit-conversion-aptitude",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
