@@ -1617,6 +1617,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        44,
+        79,
+        27
+      ],
+      "count": 3,
+      "durationSeconds": 88,
+      "sha256": "8d8bca43bfb800c262e954a7021f28d84cb70253621d25e0edb6272afd9bdad3",
+      "manifest": {
+        "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-19T04:46:23.838541+00:00",
+        "sourceContentHash": "1e786e283a6f80b3fd2235f6bf6c16a0dafedf7c429b61a458cfd4a3473fce8a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8681570462,
+          "sha": "18ab95a590656223d02dde73103f6a41b70c957f",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-19T04:46:23.838541+00:00",
+          "url": "https://mcqs-base-jwnb55zcr-as-projects-10921176.vercel.app",
+          "publisherRunId": 50444485963
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 88,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "An undirected graph with 4 vertices has an edge between every pair of distinct vertices. How many edges does it have?",
+            "choices": [
+              "4",
+              "5",
+              "6",
+              "8"
+            ],
+            "correctIndex": 2,
+            "key": "1f3f00b8d4ac366a9ecfaae9b6e5ec1a451ad808cbbe030c533526eabfef5c6a",
+            "sourceNumber": 44
+          },
+          {
+            "question": "A binary search tree stores distinct keys. If the current key is 12 and the search key is 7, which subtree should a standard search inspect next?",
+            "choices": [
+              "Left subtree",
+              "Right subtree",
+              "Both subtrees simultaneously",
+              "Neither subtree"
+            ],
+            "correctIndex": 0,
+            "key": "4eaf3f1f16ed966d38c42dbb86d48f9ebaaa943bdf1a8b72f7e336fbaf1f85e1",
+            "sourceNumber": 79
+          },
+          {
+            "question": "Which statement describes a complete binary tree?",
+            "choices": [
+              "Every level is full except possibly the last, which is filled from left to right",
+              "Every node has exactly two children",
+              "Every leaf has the same key",
+              "The tree has no left children"
+            ],
+            "correctIndex": 0,
+            "key": "4c58a3801990f6706bd969dcaf6e16dfba927a0220f2291d16b1d1b4fe81b22b",
+            "sourceNumber": 27
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 16,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 19,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 23,
+            "duration": 21,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 47,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 51,
+            "duration": 21,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 75,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 83,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            44,
+            79,
+            27
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-data-structures-algorithms-part-02-8d8bca43bfb800c2.mp4",
+        "videoSha256": "8d8bca43bfb800c262e954a7021f28d84cb70253621d25e0edb6272afd9bdad3",
+        "assetId": 904446735
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q44, 79, 27 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 44, 79, 27\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q44, 79, 27 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 44, 79, 27\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q44, 79, 27 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 44, 79, 27\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q44, 79, 27 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 2/5 · Source questions 44, 79, 27\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
