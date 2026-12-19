@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nat-ics-data-structures-algorithms",
+  "createdAt": "2026-12-19T04:46:24.105900+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ics-data-structures-algorithms",
+    "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+    "url": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8681570462,
+      "sha": "18ab95a590656223d02dde73103f6a41b70c957f",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-19T04:46:23.838541+00:00",
+      "url": "https://mcqs-base-jwnb55zcr-as-projects-10921176.vercel.app",
+      "publisherRunId": 50444485963
+    },
+    "fetchedAt": "2026-12-19T04:46:23.838541+00:00",
+    "contentHash": "1e786e283a6f80b3fd2235f6bf6c16a0dafedf7c429b61a458cfd4a3473fce8a",
+    "questions": [
+      {
+        "question": "An array uses zero-based indexing and contains 8 elements. What is the index of its last element?",
+        "choices": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "key": "4d13a5dcd6d862b6ec90fc67fa29c9b0bfe10cb22d04ae8409f000dcb6547be3",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which property most directly allows constant-time access to an array element by index?",
+        "choices": [
+          "Elements are stored in contiguous memory locations",
+          "Each element stores a pointer to the next element",
+          "The array is always sorted",
+          "Every element has a unique value"
+        ],
+        "key": "b3bfadf7133b5f01ce3d51678e420b67980a8244d8d1f807a40567f0f78f0a70",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the worst-case time complexity of searching for a value in an unsorted array of n elements?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "key": "6d91f57c88748cd3493b3c444e0569894b5be03c2cb5d61f8a32ed219d4495ea",
+        "sourceNumber": 3,
+        "correctIndex": 2
+      },
+      {
+        "question": "Inserting an element at the beginning of a full-length array that has no spare capacity generally requires what time in the worst case?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "bd75234926b95cce0faa7d8ec7c4526faf42828de9595214ade3f69a8a9e31f6",
+        "sourceNumber": 4,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which statement best describes a node in a singly linked list?",
+        "choices": [
+          "It stores data and a link to the next node",
+          "It stores data and links to both neighbouring nodes",
+          "It stores only an array index",
+          "It must have exactly two child nodes"
+        ],
+        "key": "c2f46a85962c09cbb762879646e03cc267257ef884f945a0d55688023a71503d",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which principle governs removal from a stack?",
+        "choices": [
+          "First in, first out",
+          "Last in, first out",
+          "Smallest value first",
+          "Random item first"
+        ],
+        "key": "ff08f8c955038fcc4f94a759c9b5231bc5fec4ab9fdba6aa41e3959f3cafbded",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which principle governs removal from a standard queue?",
+        "choices": [
+          "Last in, first out",
+          "First in, first out",
+          "Largest value first",
+          "Lowest index first"
+        ],
+        "key": "3b58e7502d42313fd52054f8cbbfd4f4ce68f2e32932f8cea64f8ada4c70a212",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "A stack is initially empty. The operations are push(4), push(9), pop(). What value is returned by pop()?",
+        "choices": [
+          "4",
+          "9",
+          "13",
+          "The stack is empty"
+        ],
+        "key": "58377e12761214cd1924ebd15dfcfe6b76a8159650cb2a7c795acd0f52954f1f",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which data structure is most directly suited to checking whether parentheses are properly nested?",
+        "choices": [
+          "Stack",
+          "Queue",
+          "Unsorted array only",
+          "Graph adjacency matrix"
+        ],
+        "key": "001364e2f7193aa24b8c994ced07eec7f08d5d00a8439633520dc97d29877c96",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Evaluate the postfix expression 5 2 + 3 *.",
+        "choices": [
+          "11",
+          "15",
+          "21",
+          "25"
+        ],
+        "key": "ae57b25d19bd6d582795eb29d7191f54460e0c9ac135e3f84e474578d2dbb056",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a doubly linked list, what additional link does each node usually contain compared with a singly linked list?",
+        "choices": [
+          "A link to the previous node",
+          "A link to every node in the list",
+          "A second copy of its data",
+          "A link to the root of a tree"
+        ],
+        "key": "0fe32e2d14e09eb43c591ed8527f435ffb40d9d5d5cfa85364309de438e9fe7f",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "If a singly linked list has only a head pointer and no tail pointer, what is the worst-case time to append a node?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "key": "099925c29623b1374423899df330220de6fbd7215cfc652434009cdee3b03589",
+        "sourceNumber": 12,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which operation on a linked list can be completed in O(1) time when a pointer to the node immediately before the insertion point is already available?",
+        "choices": [
+          "Insert a node after that pointer",
+          "Find the list's largest value",
+          "Search for a value not specified in advance",
+          "Sort all nodes"
+        ],
+        "key": "abe534cff23b5cd8d41573f054ed928fa9e477759c065584db32fb7056444786",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a queue's front usually identify?",
+        "choices": [
+          "The next item to be removed",
+          "The most recently inserted item",
+          "The item with the greatest value",
+          "The queue's memory capacity"
+        ],
+        "key": "9a9ba81cda226efe5cc57b5672505d8df18c9e5707aca0f531eaa221971a6e6f",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "A circular queue has capacity 5 and uses all five slots. How many items can it hold?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "It depends on item values"
+        ],
+        "key": "973c6c8d6e3a95da3fc5d08aee0cd233d875c2d5bff6370040fd5b2264e72ef5",
+        "sourceNumber": 15,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which condition describes an empty stack in a typical array implementation using a top index initialized to -1?",
+        "choices": [
+          "top = -1",
+          "top = 0",
+          "top = capacity",
+          "top = capacity - 1"
+        ],
+        "key": "52c1b2b610d9e3bc92ce118b0085dace16ebb23d2bbd36569d36116d7d24633d",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a rooted tree, what is a leaf node?",
+        "choices": [
+          "A node with no children",
+          "The node with the greatest key",
+          "A node that must have two children",
+          "The root's immediate parent"
+        ],
+        "key": "a0f6d5f7e5867505a5648893b6116949d25afb987a45cf8f529098db0c9a8c1a",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a binary tree, what is the maximum number of children a node can have?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "Any number"
+        ],
+        "key": "5a3fa579f1e131b5c35c996bf773d77d82239b722ae3367c8d2b7473eb5779f7",
+        "sourceNumber": 18,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a binary tree, which traversal visits the root before its left and right subtrees?",
+        "choices": [
+          "Inorder",
+          "Preorder",
+          "Postorder",
+          "Level order"
+        ],
+        "key": "6ddbcc1b11db2075ac2219287bf61a75a79ffa02bfa40e1bcbe575980df732ae",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a binary tree, which traversal visits the left subtree, then the root, then the right subtree?",
+        "choices": [
+          "Preorder",
+          "Inorder",
+          "Postorder",
+          "Level order"
+        ],
+        "key": "0ddd48b2c770e5b3a97b1adcaebc40a98422999d45dfdb3af215a6de8263e0bc",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "For a binary tree, which traversal visits the root after both subtrees?",
+        "choices": [
+          "Preorder",
+          "Inorder",
+          "Postorder",
+          "Level order"
+        ],
+        "key": "c821b8476eec05811b9f86793e6f825a34a3850f86ee8cfb88218051834b557f",
+        "sourceNumber": 21,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a binary search tree with distinct keys, where are keys smaller than a node's key placed?",
+        "choices": [
+          "In its left subtree",
+          "In its right subtree",
+          "Only at leaf nodes",
+          "In a separate queue"
+        ],
+        "key": "af06c6c5eab2f332d1479c16aab00ab045d4e83f75c49a6dc7482cdc5ffc4c74",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "What order results from an inorder traversal of a binary search tree containing distinct keys?",
+        "choices": [
+          "Ascending key order",
+          "Descending key order",
+          "Insertion order",
+          "Level order"
+        ],
+        "key": "db6846a30111f5f3042998a6d3d586a95407c19c3a4269cce9152b2b8cd09359",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "A binary tree has 7 nodes. What is the maximum possible number of leaves if the tree is allowed to be any binary tree?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "7"
+        ],
+        "key": "1cf4864ecb483b2a47a3dee823b38caf1a90f580c0abd41d0061458b038f66de",
+        "sourceNumber": 24,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a binary tree, the root is at depth 0. What is the depth of a node reached by following three edges from the root?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "It cannot be determined"
+        ],
+        "key": "39a905f3e104140abaf3c65549cb3b69f8455e9b7d3329f2b9e5adf3a34cd144",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the height of a one-node tree if height is defined as the number of edges on the longest path from the root to a leaf?",
+        "choices": [
+          "0",
+          "1",
+          "2",
+          "It is undefined"
+        ],
+        "key": "dd07c9a83d026461c90a0000451c872ac88bf80c5d92d7afe5e55bbbd274f3f4",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement describes a complete binary tree?",
+        "choices": [
+          "Every level is full except possibly the last, which is filled from left to right",
+          "Every node has exactly two children",
+          "Every leaf has the same key",
+          "The tree has no left children"
+        ],
+        "key": "4c58a3801990f6706bd969dcaf6e16dfba927a0220f2291d16b1d1b4fe81b22b",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a max-heap, how does a parent value compare with the values of its children?",
+        "choices": [
+          "It is greater than or equal to each child",
+          "It is less than or equal to each child",
+          "It is always equal to both children",
+          "It is unrelated to its children"
+        ],
+        "key": "0d33efb0591677f9fcd4a1d94053ebb3b9afa6c12505be3849b8bf6f68112cc8",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which item is at the root of a min-heap?",
+        "choices": [
+          "A smallest value in the heap",
+          "A largest value in the heap",
+          "The value inserted first in every case",
+          "The median value"
+        ],
+        "key": "3cf6758f01859e9fd39da865d29798ecbc3667b11f529cfceeb83cd8eb67ba22",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the worst-case time complexity of inserting an item into a binary heap containing n items?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "key": "091e225efab24d24f77ce7698645cfa6694371f8885ab1ac1e1e349a99994758",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the worst-case time complexity of removing the root from a binary heap?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "638bd0a6cffcdbf3483efb0f14c5e667d6a53cb01541bf36305285c053b96f50",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the main purpose of a hash function in a hash table?",
+        "choices": [
+          "To map a key to a table location",
+          "To sort all keys automatically",
+          "To guarantee that keys are unique",
+          "To convert every key into a tree"
+        ],
+        "key": "403696e40383b9c22ff78f5c7c7e16c7b8223fbc187b682831d3d96779bc16d0",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a hash table, what is a collision?",
+        "choices": [
+          "Two different keys map to the same table location",
+          "A key is removed from the table",
+          "The table has no empty slot",
+          "Two keys have identical stored values"
+        ],
+        "key": "afdb1e5c172792e74e321ebe519e76faf31d4ca8e580cf4a038497d39cdc9175",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which method handles hash-table collisions by storing multiple entries in a bucket structure at the same index?",
+        "choices": [
+          "Separate chaining",
+          "Binary search",
+          "Heap sorting",
+          "Depth-first search"
+        ],
+        "key": "e726b525dd1732ee6236df56c51cc5869542fdc10aa4c259a8eb847a9e9414fe",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the load factor of a hash table with 12 stored entries and 16 table slots?",
+        "choices": [
+          "0.25",
+          "0.50",
+          "0.75",
+          "1.33"
+        ],
+        "key": "0e4595dec6aa2b0ffc64053783acfaa2768298928b910ae0699ebbcaa7382df2",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which statement about a graph is correct?",
+        "choices": [
+          "It consists of vertices and edges",
+          "It must have exactly one root",
+          "It must contain no cycles",
+          "Every vertex must have two children"
+        ],
+        "key": "5452d4dbc0abe1d9812a02e7ba816085874ceaa31b9f33488332702a54435a7b",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "In an undirected graph, what does the degree of a vertex count?",
+        "choices": [
+          "The number of edges incident to it",
+          "The number of vertices in the graph",
+          "The length of the shortest path to the root",
+          "The number of cycles in the graph"
+        ],
+        "key": "342464614cedc0e615bee2684494ac60df7ca7b35f6292aa3d926ee340256c00",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which graph representation uses a two-dimensional table to record whether pairs of vertices are connected?",
+        "choices": [
+          "Adjacency matrix",
+          "Stack",
+          "Binary heap",
+          "Linked-list traversal"
+        ],
+        "key": "334e4e340d69e30591df606b6cd739284ecb0beff7f1ecb28ad55fd063d96bb8",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a sparse graph, which representation often uses less space than an adjacency matrix?",
+        "choices": [
+          "Adjacency list",
+          "A complete binary tree",
+          "A sorted array of all possible vertex pairs",
+          "A stack of vertex labels"
+        ],
+        "key": "0069039d6569380f0b7d18e00c446c6135d50ba50a08a0deb722f5dc97358b9a",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which search method typically uses a queue to visit a graph level by level?",
+        "choices": [
+          "Breadth-first search",
+          "Depth-first search",
+          "Binary search",
+          "Insertion sort"
+        ],
+        "key": "5ed35e3fd5ef7acc3f1bff11953b203c351febc93811f52f0876ba51a6977247",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which search method is commonly implemented with a stack or recursion?",
+        "choices": [
+          "Breadth-first search",
+          "Depth-first search",
+          "Linear search",
+          "Selection sort"
+        ],
+        "key": "40c51f781d63879fd91e153b1958edac8fff6d70348cda8519ebff4728b5a5a7",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "In an unweighted graph, which method finds a path with the fewest edges from a starting vertex, if a path exists?",
+        "choices": [
+          "Breadth-first search",
+          "Depth-first search",
+          "Heap sort",
+          "Binary search"
+        ],
+        "key": "9305b630e003426bb16ee0462bb8fb1bdf128250043862f56450c4d4c4762c1b",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a path in a graph?",
+        "choices": [
+          "A sequence of vertices connected by edges",
+          "A list of sorted vertex labels",
+          "A vertex with no incident edges",
+          "A table of all possible hash values"
+        ],
+        "key": "3847213a6e7d03dbdf46c6409df7815b8c2ec65952837e02c48db6a4b7a6eb38",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "An undirected graph with 4 vertices has an edge between every pair of distinct vertices. How many edges does it have?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "8"
+        ],
+        "key": "1f3f00b8d4ac366a9ecfaae9b6e5ec1a451ad808cbbe030c533526eabfef5c6a",
+        "sourceNumber": 44,
+        "correctIndex": 2
+      },
+      {
+        "question": "In a directed graph, an edge from vertex A to vertex B does not by itself imply which edge exists?",
+        "choices": [
+          "An edge from B to A",
+          "An edge from A to B",
+          "A directed connection",
+          "A possible path from A to B"
+        ],
+        "key": "c8df66096c82cbe77cf67208708246bd09ef3b7b93c123323540344692ff0df2",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "A graph traversal starts at a vertex with two unvisited neighbours. What information is needed to determine a single exact traversal order?",
+        "choices": [
+          "The rule for choosing between neighbours",
+          "Only the number of vertices",
+          "Only the graph's name",
+          "The graph's average degree"
+        ],
+        "key": "8aa98c7ccf023b0e5225e1d204e4fb7a6d4750477eb3515fdb5d5757d8cffecb",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "What requirement must hold before ordinary binary search is correctly applied to an array?",
+        "choices": [
+          "The array must be sorted",
+          "The array must contain only positive values",
+          "The array must have an even length",
+          "The array must have no repeated values"
+        ],
+        "key": "6b767e37664397495e4dde1dfdc7b00316351e5273e481e285c79a38a58be4c0",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A binary search checks the middle element of a sorted range and then keeps only one half. What is its worst-case time complexity?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "50914eb3102b7e7793c65f65c8b2a7187089f6ef1cf6470becc539c1175f4736",
+        "sourceNumber": 48,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the worst-case time complexity of linear search in an array of n items?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "key": "43b6be42842672cd49f5dcb117e1046bdbfaa8cab19001182262b1b52196544c",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which sorting method repeatedly selects the smallest remaining item and places it next in the sorted section?",
+        "choices": [
+          "Selection sort",
+          "Merge sort",
+          "Heap sort",
+          "Counting sort"
+        ],
+        "key": "2e8d89eb81441e054b40e6876df495d59a6dd9665db29ec7d2fa73e71a0db634",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the worst-case time complexity of selection sort on n items?",
+        "choices": [
+          "O(log n)",
+          "O(n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "787b01f52090b1cc2581402c4c26ee6a7f961300e3742e5ed0ea7e167ffcdb9b",
+        "sourceNumber": 51,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which sorting method divides a list into smaller parts, sorts them, and merges the sorted parts?",
+        "choices": [
+          "Merge sort",
+          "Selection sort",
+          "Linear search",
+          "Breadth-first search"
+        ],
+        "key": "e450e7fed29da18a1ccb2038fe45b13996fe054ed787bf2f908a16c2704ee88c",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the usual worst-case time complexity of merge sort on n items?",
+        "choices": [
+          "O(log n)",
+          "O(n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "b99dd9df28d85b9631442176f4af2f9ae42a04ac0d2eed137f6d02a3d33a95b2",
+        "sourceNumber": 53,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which statement about a stable sorting algorithm is correct?",
+        "choices": [
+          "It preserves the relative order of equal-key items",
+          "It always runs in O(n) time",
+          "It uses no additional memory",
+          "It always sorts in descending order"
+        ],
+        "key": "bdd4060ddab77f856d84457d1631ef9c4dcafdd26733660bcfc93e48ee87e25b",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the average-case time complexity of quicksort when pivots divide the data reasonably well?",
+        "choices": [
+          "O(log n)",
+          "O(n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "935dabb587cb65e57703386d92ce31e2ccb9d8649908aa76e10126572858f290",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the worst-case time complexity of quicksort when each pivot repeatedly produces a partition of size n−1 and 0?",
+        "choices": [
+          "O(log n)",
+          "O(n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "c5688005f376ffe416f376812aaec49461fc36357f96333c670e3577e64f0c31",
+        "sourceNumber": 56,
+        "correctIndex": 3
+      },
+      {
+        "question": "For an algorithm with time complexity O(n), what happens to its work when the input size is doubled, approximately, for sufficiently large n?",
+        "choices": [
+          "It stays about the same",
+          "It roughly doubles",
+          "It roughly quadruples",
+          "It becomes logarithmic"
+        ],
+        "key": "4cc3d7bc9f8b6a1dad12732cd2e7b3f7fdd660a8bd5ae259388aac783544c82a",
+        "sourceNumber": 57,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which complexity grows more slowly as n becomes large?",
+        "choices": [
+          "O(n²)",
+          "O(n log n)",
+          "O(2ⁿ)",
+          "O(n!)"
+        ],
+        "key": "a87f43666a3af5997bf6df47aba4bad3fc1e980f52fe135dd1d01e3a5f19f19b",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "A loop runs once for each of n input items and performs constant work per item. What is its time complexity?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "840b7681b4265335254b474bab073ab28cd0422cbd5fb8df6c3a4e425dd5dbd4",
+        "sourceNumber": 59,
+        "correctIndex": 2
+      },
+      {
+        "question": "Two nested loops each run n times, and the inner loop performs constant work. What is the overall time complexity?",
+        "choices": [
+          "O(1)",
+          "O(n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "ddbe140fe9dd344d8ef4d1f9a40a380d773f4ba0b5a4f2024bb6e66b89200796",
+        "sourceNumber": 60,
+        "correctIndex": 3
+      },
+      {
+        "question": "An algorithm performs one pass through n items and then another pass through n items. What is its overall time complexity?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "3eaf0016fce6b9ef675ca8dffeedc437d281ffa7476850ed026e97a466982a62",
+        "sourceNumber": 61,
+        "correctIndex": 2
+      },
+      {
+        "question": "If an algorithm stores one additional value for each of n input items, what is the extra space complexity?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "c18d24dfd1f32c416d50c6f21cdf1f90bf0d7e03733779020eed1754f59abf3b",
+        "sourceNumber": 62,
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Big-O notation primarily describe?",
+        "choices": [
+          "An asymptotic upper bound on growth",
+          "The exact running time in seconds",
+          "The programming language used",
+          "The number of output values only"
+        ],
+        "key": "6a0fe6454047095405d3771ed41f4d6fc25292452734e0ed3c65815504765a77",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "An algorithm takes O(1) time for a particular operation. What does this mean?",
+        "choices": [
+          "The operation takes exactly one second",
+          "Its time does not grow with input size asymptotically",
+          "It can process only one item",
+          "Its memory use must be O(1)"
+        ],
+        "key": "39e3f72bfbcea36bb7ef8a9c8254eb9202062f3bbe2d2f9537baa2a474fe1873",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "A recursive function calls itself once on an input of size n−1 and does constant extra work per call. What is its time complexity if it stops at size 1?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "523ff32076dde5c213038c357418e675c2a5347c955b9060f8e064b1243176ae",
+        "sourceNumber": 65,
+        "correctIndex": 2
+      },
+      {
+        "question": "A balanced binary search tree has n nodes. What is the typical search time when the tree remains balanced?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "f84223a6892a4fb681aa16b33260a2f53f266b35864652de0a562b0c8d7bb1b5",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the worst-case search time in a binary search tree that has become a chain of n nodes?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "key": "9c24d4cd3e5a15ed69c956beff84dccdacceef97f663405aca6ab2e06b709e97",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which structure is most suitable for repeatedly retrieving the largest value while also allowing values to be added?",
+        "choices": [
+          "Max-heap",
+          "FIFO queue",
+          "Singly linked list with no ordering",
+          "Adjacency matrix"
+        ],
+        "key": "abc202060383147fafce0fd6be6f2f91f3f29380fa389abf68fb04260c841a6e",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A queue receives items A, then B, then C. If no item is removed before these insertions, which is removed first?",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "The item with the longest name"
+        ],
+        "key": "a67d998470ef6f787e1442ecfd5b63768357d7587843b6e8a02feafd2f160738",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "A stack receives pushes in the order 2, 5, 8. If two pop operations are performed, what value is returned by the second pop?",
+        "choices": [
+          "2",
+          "5",
+          "8",
+          "The stack is empty"
+        ],
+        "key": "c3502275f22be568d1a764dbcc21af5c6f23ab55145344e700bf3f22ef50138a",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "In an array-based stack, the top index is 2 and indexing begins at 0. How many items are currently stored?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "It cannot be determined"
+        ],
+        "key": "c7d88daff360fcffb354f0b51a9fcc0b83e66380ee9c9ebfd229d22cbd25e2d8",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which structure is commonly used to manage function calls and their return locations during program execution?",
+        "choices": [
+          "Call stack",
+          "Adjacency list",
+          "Circular queue",
+          "Hash table only"
+        ],
+        "key": "19c181746b1d2b22b9192d0b1c3245b978f9376320d47732070158cc68928d12",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which data structure is most appropriate for processing tasks in the order they arrive?",
+        "choices": [
+          "Queue",
+          "Stack",
+          "Max-heap",
+          "Binary search tree"
+        ],
+        "key": "53eb922e986cc9ea06abd0114c8dfe29c698c54da899cc5fa012bd92ea84d2ec",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "A linked list contains nodes with values 3, 6, and 9 in that order. What value is reached after following two next links from the head?",
+        "choices": [
+          "3",
+          "6",
+          "9",
+          "No value"
+        ],
+        "key": "8d79db243759be3e36e5496d5f3f071af0d4bb10b4ed44abe99ece528eb71470",
+        "sourceNumber": 74,
+        "correctIndex": 2
+      },
+      {
+        "question": "For an array with n elements, what is the worst-case time complexity of deleting the element at index 0 while preserving the order of the remaining elements?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "00c2133364711bdbff0aa4c4e9864fc2f60ac1ebab1939008b57cd4c626d3b09",
+        "sourceNumber": 75,
+        "correctIndex": 2
+      },
+      {
+        "question": "A full binary tree is one in which every node has either zero or two children. If such a tree has 5 internal nodes, how many leaves does it have?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "10"
+        ],
+        "key": "d9c2a0d30708850bfade4dda80003ee75864b4aff23eb93f1b60eb5f91327621",
+        "sourceNumber": 76,
+        "correctIndex": 2
+      },
+      {
+        "question": "A binary tree is stored in an array using zero-based indexing, with the root at index 0. What is the index of the left child of the node at index i?",
+        "choices": [
+          "2i",
+          "2i + 1",
+          "2i + 2",
+          "i + 1"
+        ],
+        "key": "e15035230bf0d1d3515befdcbb93ecbb4c481d36f9196e4e19f3e71fbda01a23",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "Using the same zero-based array representation of a binary tree, what is the index of the right child of the node at index i?",
+        "choices": [
+          "2i",
+          "2i + 1",
+          "2i + 2",
+          "i − 1"
+        ],
+        "key": "6e622c0a4c16253ea46dff5f3ba03d8e437dc9a7c8a03537256e49aa48e8c7ed",
+        "sourceNumber": 78,
+        "correctIndex": 2
+      },
+      {
+        "question": "A binary search tree stores distinct keys. If the current key is 12 and the search key is 7, which subtree should a standard search inspect next?",
+        "choices": [
+          "Left subtree",
+          "Right subtree",
+          "Both subtrees simultaneously",
+          "Neither subtree"
+        ],
+        "key": "4eaf3f1f16ed966d38c42dbb86d48f9ebaaa943bdf1a8b72f7e336fbaf1f85e1",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a max-heap stored as an array, which element is at index 0?",
+        "choices": [
+          "A maximum value",
+          "A minimum value",
+          "The value inserted second",
+          "An arbitrary leaf value"
+        ],
+        "key": "ac6eb10d6c5967006db630114e9371c2a058b52e4977d6eb0a53ae4e21564021",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "An undirected graph has an edge between A and B. How many times is that edge represented in an adjacency list that stores neighbours for every vertex?",
+        "choices": [
+          "Once, under A only",
+          "Once, under B only",
+          "Twice, once under each endpoint",
+          "Four times"
+        ],
+        "key": "3368e633bb2049985049a3eb9795cc1df59fd0e027caff7cf7290541004cc58a",
+        "sourceNumber": 81,
+        "correctIndex": 2
+      },
+      {
+        "question": "A breadth-first search begins at vertex S. Which vertices are visited first: all vertices at distance 1 from S or a vertex at distance 3?",
+        "choices": [
+          "All reachable vertices at distance 1 are processed first",
+          "A distance-3 vertex is always processed first",
+          "The largest-labelled vertex is processed first",
+          "The graph's distance is irrelevant"
+        ],
+        "key": "225727c4ab3335aa6d553177694efc9b1eba25f8ee158b712c9121b182bdf22f",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A depth-first search reaches a vertex with no unvisited neighbours. What does it normally do next?",
+        "choices": [
+          "Backtracks to an earlier vertex",
+          "Restarts at the largest vertex automatically",
+          "Sorts the graph",
+          "Deletes the current vertex"
+        ],
+        "key": "b707d798fa8ef8d5671cdd43403597b181a59dce7ab62aa8aded01d32c223ed2",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which algorithm is designed to find the minimum spanning tree of a connected, weighted, undirected graph?",
+        "choices": [
+          "Kruskal's algorithm",
+          "Binary search",
+          "Insertion sort",
+          "Depth-limited array scan"
+        ],
+        "key": "85799b65f89174b94ce130794ad1b310d17d84d06cbf378e5138aa6ca085cb44",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which condition is required for a graph to have a spanning tree containing every vertex?",
+        "choices": [
+          "The graph must be connected",
+          "The graph must be directed",
+          "Every vertex must have degree 2",
+          "The graph must contain a cycle"
+        ],
+        "key": "330acad861476b92dd706ce142188802ba3f16899cbcf048ebb446fad00b62f4",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sorting algorithm compares adjacent items and swaps them when they are out of order. Which method does this describe most directly?",
+        "choices": [
+          "Bubble sort",
+          "Binary search",
+          "Merge sort",
+          "Breadth-first search"
+        ],
+        "key": "c992c8d1fe05a552c73f5264808f77bd9caa2f924047e25ca0e6901c3f56c43e",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the worst-case time complexity of bubble sort using the standard repeated-pass method?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n log n)",
+          "O(n²)"
+        ],
+        "key": "d4a3e44797cd3c2ca8501fa39b866c4e27df9c03d73fe00885d4ce0a272889fd",
+        "sourceNumber": 87,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which search method can locate a target in an unsorted array without first sorting it, by checking items one at a time?",
+        "choices": [
+          "Linear search",
+          "Binary search",
+          "Interpolation search",
+          "Tree traversal only"
+        ],
+        "key": "b5200488206484f315c6da2c1a29f15d59ec97cdd2fc584c4720fea4ab5c4a5c",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "An array has 16 sorted elements. In the worst case, how many times does binary search need to halve its candidate range to reduce it to one element?",
+        "choices": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "key": "bc044169f9a606274df5ed958f26f34dcad2ea47cb88804c642356ecf7fc8d70",
+        "sourceNumber": 89,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which operation is normally performed at the rear of a queue?",
+        "choices": [
+          "Enqueue",
+          "Dequeue",
+          "Pop",
+          "Peek at the stack top"
+        ],
+        "key": "d5d34cc7e15100f36aea522f319ab78d3507b4421264de39430f9a285d9a4792",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which operation removes the top item from a stack?",
+        "choices": [
+          "Push",
+          "Pop",
+          "Enqueue",
+          "Traverse"
+        ],
+        "key": "2e95dfe3d2fb9545a8a65a3c5ad6916990f0d10f904c5a9957d893dac198f093",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the result of evaluating the postfix expression 8 3 -?",
+        "choices": [
+          "5",
+          "-5",
+          "11",
+          "24"
+        ],
+        "key": "5cc1fd7144a1dc67fd03ebc020b040ae64d6755b8ddc940aa0cd4c84af8e1a23",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the result of evaluating the postfix expression 8 3 / using ordinary real-number division?",
+        "choices": [
+          "8/3",
+          "3/8",
+          "24",
+          "5"
+        ],
+        "key": "fe93e5a8109ca47426d1771599227cae7a51e4341b914c072b0ca437095f0982",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which data structure naturally supports undoing the most recent action before earlier actions?",
+        "choices": [
+          "Stack",
+          "Queue",
+          "Adjacency matrix",
+          "Min-heap"
+        ],
+        "key": "1ad753f0973d6de07566b62eab2a52ad21c26eb01d41def1055a3fb3c46f06f7",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "When a recursive algorithm makes one call on each smaller subproblem and must finish those calls before returning, what mechanism commonly stores the pending calls?",
+        "choices": [
+          "Call stack",
+          "Queue front",
+          "Hash bucket",
+          "Adjacency matrix"
+        ],
+        "key": "1950786a62b95f5df568c525ac24922a8ee3a7818bc62db4350b3b33bfec0691",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "If a hash table uses separate chaining, what is a sensible way to search for a key in its bucket?",
+        "choices": [
+          "Examine the entries stored in that bucket",
+          "Search every possible binary tree",
+          "Apply an inorder traversal to the table",
+          "Sort the entire program memory"
+        ],
+        "key": "d1496fbcb02b831ad30e44c733a6ad5fcca08907b96be046645c529fc0a83678",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the worst-case search time in a hash table if all n keys collide into one chain?",
+        "choices": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "key": "bf192b34241db36d7645007251ef2bf4d2ba624f089263dd82069627b5eb4fb8",
+        "sourceNumber": 97,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which statement correctly distinguishes a tree from a general graph?",
+        "choices": [
+          "A tree is connected and acyclic",
+          "A tree must contain a cycle",
+          "A graph always has exactly one fewer edge than vertices",
+          "A tree has no vertices"
+        ],
+        "key": "ce55ae36cddc7c09a0221e59de74d99886360a4ec4eced93de829bdcbc4de15a",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tree has 10 vertices. How many edges does it have?",
+        "choices": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "key": "b7cb0b1004f722b51543ea62d2c04535b9a094da1d80782d548212d4aed463b3",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement about a directed acyclic graph (DAG) is correct?",
+        "choices": [
+          "It is directed and has no directed cycles",
+          "It is undirected and must be complete",
+          "It has a cycle through every vertex",
+          "It contains no edges"
+        ],
+        "key": "0d01b36193b11ddc41475ed21cbd9ef5d8b5f7758cadf17bf822101c77f6cbb1",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "2856fba0a921ba23294daa6b579deb8f1c2de3bf9198c9b076445584a5f2b0ef",
+      "sourceQuestionNumbers": [
+        94,
+        7,
+        35,
+        44,
+        79,
+        27,
+        86,
+        61,
+        11,
+        55,
+        93,
+        15,
+        29,
+        80,
+        41,
+        13,
+        28,
+        95,
+        67,
+        49,
+        12,
+        52,
+        84,
+        31,
+        75,
+        47,
+        88,
+        40,
+        18,
+        78,
+        73,
+        22,
+        91,
+        14,
+        48,
+        42,
+        24,
+        97,
+        72,
+        8,
+        81,
+        30,
+        57,
+        71,
+        19,
+        65,
+        6,
+        33,
+        45,
+        90,
+        36,
+        4,
+        66,
+        53,
+        98,
+        21,
+        16,
+        87,
+        69,
+        58,
+        92,
+        43,
+        34,
+        10,
+        70,
+        26,
+        89,
+        63,
+        54,
+        3,
+        83,
+        68,
+        56,
+        1,
+        32,
+        23,
+        60,
+        100,
+        9,
+        74,
+        77,
+        5,
+        25,
+        96,
+        59,
+        64,
+        2,
+        99,
+        51,
+        37,
+        62,
+        39,
+        17,
+        85,
+        46,
+        20,
+        76,
+        50,
+        38,
+        82
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
