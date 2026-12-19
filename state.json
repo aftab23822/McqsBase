@@ -1670,11 +1670,13 @@
       "verifiedPublications": 10
     },
     "nat-ics-data-structures-algorithms": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/nat-ics-data-structures-algorithms.json",
       "createdAt": "2026-12-19T04:46:24.105900+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-19T10:07:00+05:00",
         "2026-12-19T13:05:00+05:00",
