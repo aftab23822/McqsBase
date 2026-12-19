@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ics-data-structures-algorithms",
   "createdAt": "2026-12-19T04:46:24.105900+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ics-data-structures-algorithms",
     "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-19T10:07:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-19T13:05:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-19T16:03:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-19T19:01:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-19T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "787ae814d085a51a151f690a4fd6f6bc47290147f818c1d21c56feee7da18a65"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-19T10:07:00+05:00",
+    "2026-12-19T13:05:00+05:00",
+    "2026-12-19T16:03:00+05:00",
+    "2026-12-19T19:01:00+05:00",
+    "2026-12-19T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
