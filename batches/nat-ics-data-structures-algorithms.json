@@ -2460,6 +2460,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        29,
+        80,
+        41
+      ],
+      "count": 3,
+      "durationSeconds": 76,
+      "sha256": "787ae814d085a51a151f690a4fd6f6bc47290147f818c1d21c56feee7da18a65",
+      "manifest": {
+        "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-19T04:46:23.838541+00:00",
+        "sourceContentHash": "1e786e283a6f80b3fd2235f6bf6c16a0dafedf7c429b61a458cfd4a3473fce8a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8681570462,
+          "sha": "18ab95a590656223d02dde73103f6a41b70c957f",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-19T04:46:23.838541+00:00",
+          "url": "https://mcqs-base-jwnb55zcr-as-projects-10921176.vercel.app",
+          "publisherRunId": 50444485963
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 76,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which item is at the root of a min-heap?",
+            "choices": [
+              "A smallest value in the heap",
+              "A largest value in the heap",
+              "The value inserted first in every case",
+              "The median value"
+            ],
+            "correctIndex": 0,
+            "key": "3cf6758f01859e9fd39da865d29798ecbc3667b11f529cfceeb83cd8eb67ba22",
+            "sourceNumber": 29
+          },
+          {
+            "question": "In a max-heap stored as an array, which element is at index 0?",
+            "choices": [
+              "A maximum value",
+              "A minimum value",
+              "The value inserted second",
+              "An arbitrary leaf value"
+            ],
+            "correctIndex": 0,
+            "key": "ac6eb10d6c5967006db630114e9371c2a058b52e4977d6eb0a53ae4e21564021",
+            "sourceNumber": 80
+          },
+          {
+            "question": "Which search method is commonly implemented with a stack or recursion?",
+            "choices": [
+              "Breadth-first search",
+              "Depth-first search",
+              "Linear search",
+              "Selection sort"
+            ],
+            "correctIndex": 1,
+            "key": "40c51f781d63879fd91e153b1958edac8fff6d70348cda8519ebff4728b5a5a7",
+            "sourceNumber": 41
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 17,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 20,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 25,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 45,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 49,
+            "duration": 15,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 67,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 71,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            29,
+            80,
+            41
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-data-structures-algorithms-part-05-787ae814d085a51a.mp4",
+        "videoSha256": "787ae814d085a51a151f690a4fd6f6bc47290147f818c1d21c56feee7da18a65",
+        "assetId": 904452311
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q29, 80, 41 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 29, 80, 41\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q29, 80, 41 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 29, 80, 41\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q29, 80, 41 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 29, 80, 41\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q29, 80, 41 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 5/5 · Source questions 29, 80, 41\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
