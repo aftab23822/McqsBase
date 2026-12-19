@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ics-data-structures-algorithms": {
+    title: "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+    excerpt:
+      "Practise core data structures and algorithm concepts with 100 original multiple-choice questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-19",
+    readTime: "32 min",
+    content: null,
+    body: readImportedBlogBody("nat-ics-data-structures-algorithms")
+  },
   "nts-unit-conversion-aptitude": {
     title: "100 Unit Conversion and Rate MCQs for NTS-Style Quantitative Practice",
     excerpt:
