@@ -2260,11 +2260,11 @@
           "reason": "TikTok public posting awaits TikTok app review."
         },
         "youtube": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "postId": "GJ4qe1Owjds",
           "scheduledAt": "2026-12-19T16:03:00+05:00",
-          "url": null,
-          "publicUrlVerified": false,
+          "url": "https://www.youtube.com/shorts/GJ4qe1Owjds",
+          "publicUrlVerified": true,
           "verification": "provider-post-url",
           "providerError": null
         },
