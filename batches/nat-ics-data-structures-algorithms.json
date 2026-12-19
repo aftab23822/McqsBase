@@ -2179,6 +2179,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        55,
+        93,
+        15
+      ],
+      "count": 3,
+      "durationSeconds": 81,
+      "sha256": "68301cae61af18f827687eabb952184f22ac7c61cd663ad473ad1f956b2b364d",
+      "manifest": {
+        "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-19T04:46:23.838541+00:00",
+        "sourceContentHash": "1e786e283a6f80b3fd2235f6bf6c16a0dafedf7c429b61a458cfd4a3473fce8a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8681570462,
+          "sha": "18ab95a590656223d02dde73103f6a41b70c957f",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-19T04:46:23.838541+00:00",
+          "url": "https://mcqs-base-jwnb55zcr-as-projects-10921176.vercel.app",
+          "publisherRunId": 50444485963
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 81,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is the average-case time complexity of quicksort when pivots divide the data reasonably well?",
+            "choices": [
+              "O(log n)",
+              "O(n)",
+              "O(n log n)",
+              "O(n²)"
+            ],
+            "correctIndex": 2,
+            "key": "935dabb587cb65e57703386d92ce31e2ccb9d8649908aa76e10126572858f290",
+            "sourceNumber": 55
+          },
+          {
+            "question": "What is the result of evaluating the postfix expression 8 3 / using ordinary real-number division?",
+            "choices": [
+              "8/3",
+              "3/8",
+              "24",
+              "5"
+            ],
+            "correctIndex": 0,
+            "key": "fe93e5a8109ca47426d1771599227cae7a51e4341b914c072b0ca437095f0982",
+            "sourceNumber": 93
+          },
+          {
+            "question": "A circular queue has capacity 5 and uses all five slots. How many items can it hold?",
+            "choices": [
+              "4",
+              "5",
+              "6",
+              "It depends on item values"
+            ],
+            "correctIndex": 1,
+            "key": "973c6c8d6e3a95da3fc5d08aee0cd233d875c2d5bff6370040fd5b2264e72ef5",
+            "sourceNumber": 15
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 48,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 52,
+            "duration": 17,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 72,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            55,
+            93,
+            15
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-data-structures-algorithms-part-04-68301cae61af18f8.mp4",
+        "videoSha256": "68301cae61af18f827687eabb952184f22ac7c61cd663ad473ad1f956b2b364d",
+        "assetId": 904450653
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q55, 93, 15 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 55, 93, 15\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q55, 93, 15 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 55, 93, 15\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q55, 93, 15 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 55, 93, 15\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q55, 93, 15 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 4/5 · Source questions 55, 93, 15\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
