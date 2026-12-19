@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ics-data-structures-algorithms",
   "createdAt": "2026-12-19T04:46:24.105900+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ics-data-structures-algorithms",
     "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
@@ -2743,5 +2743,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ics-data-structures-algorithms",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+    "sourceTitle": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+    "sourceContentHash": "1e786e283a6f80b3fd2235f6bf6c16a0dafedf7c429b61a458cfd4a3473fce8a",
+    "productionDeployment": {
+      "id": 8681570462,
+      "sha": "18ab95a590656223d02dde73103f6a41b70c957f",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-19T04:46:23.838541+00:00",
+      "url": "https://mcqs-base-jwnb55zcr-as-projects-10921176.vercel.app",
+      "publisherRunId": 50444485963
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          94,
+          7,
+          35
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "d7f9da76857ebc4d1c1d48986b4b37a40a983c0d3d5353beeed0bd78a6045461"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          44,
+          79,
+          27
+        ],
+        "count": 3,
+        "durationSeconds": 88,
+        "sha256": "8d8bca43bfb800c262e954a7021f28d84cb70253621d25e0edb6272afd9bdad3"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          86,
+          61,
+          11
+        ],
+        "count": 3,
+        "durationSeconds": 86,
+        "sha256": "296fa9700b1d33215e9d01dc7c808338fb06d1e1eabf612792d6c3ed24504315"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          55,
+          93,
+          15
+        ],
+        "count": 3,
+        "durationSeconds": 81,
+        "sha256": "68301cae61af18f827687eabb952184f22ac7c61cd663ad473ad1f956b2b364d"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          29,
+          80,
+          41
+        ],
+        "count": 3,
+        "durationSeconds": 76,
+        "sha256": "787ae814d085a51a151f690a4fd6f6bc47290147f818c1d21c56feee7da18a65"
+      }
+    ]
+  }
 }
