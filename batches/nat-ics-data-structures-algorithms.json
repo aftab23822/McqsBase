@@ -1898,6 +1898,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        86,
+        61,
+        11
+      ],
+      "count": 3,
+      "durationSeconds": 86,
+      "sha256": "296fa9700b1d33215e9d01dc7c808338fb06d1e1eabf612792d6c3ed24504315",
+      "manifest": {
+        "title": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceTitle": "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-19T04:46:23.838541+00:00",
+        "sourceContentHash": "1e786e283a6f80b3fd2235f6bf6c16a0dafedf7c429b61a458cfd4a3473fce8a",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8681570462,
+          "sha": "18ab95a590656223d02dde73103f6a41b70c957f",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-19T04:46:23.838541+00:00",
+          "url": "https://mcqs-base-jwnb55zcr-as-projects-10921176.vercel.app",
+          "publisherRunId": 50444485963
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 86,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A sorting algorithm compares adjacent items and swaps them when they are out of order. Which method does this describe most directly?",
+            "choices": [
+              "Bubble sort",
+              "Binary search",
+              "Merge sort",
+              "Breadth-first search"
+            ],
+            "correctIndex": 0,
+            "key": "c992c8d1fe05a552c73f5264808f77bd9caa2f924047e25ca0e6901c3f56c43e",
+            "sourceNumber": 86
+          },
+          {
+            "question": "An algorithm performs one pass through n items and then another pass through n items. What is its overall time complexity?",
+            "choices": [
+              "O(1)",
+              "O(log n)",
+              "O(n)",
+              "O(n²)"
+            ],
+            "correctIndex": 2,
+            "key": "3eaf0016fce6b9ef675ca8dffeedc437d281ffa7476850ed026e97a466982a62",
+            "sourceNumber": 61
+          },
+          {
+            "question": "In a doubly linked list, what additional link does each node usually contain compared with a singly linked list?",
+            "choices": [
+              "A link to the previous node",
+              "A link to every node in the list",
+              "A second copy of its data",
+              "A link to the root of a tree"
+            ],
+            "correctIndex": 0,
+            "key": "0fe32e2d14e09eb43c591ed8527f435ffb40d9d5d5cfa85364309de438e9fe7f",
+            "sourceNumber": 11
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 49,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 53,
+            "duration": 20,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 81,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            86,
+            61,
+            11
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICS",
+          "#ComputerScience",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ics-data-structures-algorithms-part-03-296fa9700b1d3321.mp4",
+        "videoSha256": "296fa9700b1d33215e9d01dc7c808338fb06d1e1eabf612792d6c3ed24504315",
+        "assetId": 904448788
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q86, 61, 11 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 86, 61, 11\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q86, 61, 11 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 86, 61, 11\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q86, 61, 11 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 86, 61, 11\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q86, 61, 11 | 100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
+          "text": "Part 3/5 · Source questions 86, 61, 11\n100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICS #ComputerScience #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICS",
+            "#ComputerScience",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ics-data-structures-algorithms",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
