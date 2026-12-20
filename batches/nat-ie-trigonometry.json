@@ -1627,6 +1627,11 @@
         "tiktok": {
           "status": "held",
           "reason": "TikTok public posting awaits TikTok app review."
+        },
+        "youtube": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-20T04:40:55.562691+00:00",
+          "scheduledAt": "2026-12-20T10:00:00+05:00"
         }
       }
     },
