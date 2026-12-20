@@ -1688,12 +1688,18 @@
       "verifiedPublications": 9
     },
     "nat-ie-trigonometry": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/nat-ie-trigonometry.json",
       "createdAt": "2026-12-20T04:35:16.298998+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-20T10:00:00+05:00",
+        "2026-12-20T13:00:00+05:00",
+        "2026-12-20T16:00:00+05:00",
+        "2026-12-20T19:00:00+05:00",
+        "2026-12-20T22:00:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
