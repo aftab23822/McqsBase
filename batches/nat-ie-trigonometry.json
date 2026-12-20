@@ -2766,5 +2766,6 @@
   "provider": "direct",
   "blockedNetworks": {
     "tiktok": "TikTok public posting awaits TikTok app review."
-  }
+  },
+  "lastError": "part 2 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
 }
