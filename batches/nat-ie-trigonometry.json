@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-trigonometry",
   "createdAt": "2026-12-20T04:35:16.298998+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ie-trigonometry",
     "title": "100 Trigonometry MCQs for NAT-IE-Style Practice",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-20T10:00:00+05:00"
     },
     {
       "part": 2,
@@ -1848,7 +1849,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-20T13:00:00+05:00"
     },
     {
       "part": 3,
@@ -2080,7 +2082,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-20T16:00:00+05:00"
     },
     {
       "part": 4,
@@ -2312,7 +2315,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-20T19:00:00+05:00"
     },
     {
       "part": 5,
@@ -2544,7 +2548,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-20T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2624,5 +2629,13 @@
         "sha256": "b1d55b6b6cbe6940d3b8bd2555ff40491c97c3ec017db7ea7df473380cfdf399"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-20T10:00:00+05:00",
+    "2026-12-20T13:00:00+05:00",
+    "2026-12-20T16:00:00+05:00",
+    "2026-12-20T19:00:00+05:00",
+    "2026-12-20T22:00:00+05:00"
+  ],
+  "provider": "direct"
 }
