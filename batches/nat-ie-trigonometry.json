@@ -1336,6 +1336,288 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        73,
+        16,
+        85
+      ],
+      "count": 3,
+      "durationSeconds": 84,
+      "sha256": "7d4c5a8a0a1eaf806cc6c00293775a7cb10211f3e61fc4087308b69eac03509b",
+      "manifest": {
+        "title": "100 Trigonometry MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Trigonometry MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-20T04:35:16.020940+00:00",
+        "sourceContentHash": "4d9fcd0d227a9b8bf7c9809bfd4cd87488ed2fa21bbcb3ef975d0bcdbc2b8f0c",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8698986005,
+          "sha": "73c12f72bc9754129d5a88baf04ff1cec8ec0ac1",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-20T04:35:16.020940+00:00",
+          "url": "https://mcqs-base-30w9dkjuk-as-projects-10921176.vercel.app",
+          "publisherRunId": 50580932551
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 84,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is the midline of y = 2sin x + 3?",
+            "choices": [
+              "y = 3",
+              "y = 2",
+              "y = 0",
+              "y = 5"
+            ],
+            "correctIndex": 0,
+            "key": "2fa7850481da41bbb35957c68d7a35901f879cf34cc843e24ab0ca006b7c33a0",
+            "sourceNumber": 73
+          },
+          {
+            "question": "Which identity is true for every real angle x?",
+            "choices": [
+              "sin²x + cos²x = 1",
+              "sin x + cos x = 1",
+              "tan²x + cos²x = 1",
+              "sin²x − cos²x = 1"
+            ],
+            "correctIndex": 0,
+            "key": "f2a307c41acec81fa281b379310c8bec3ace80aaefa6e5fc99d4bf21323449ad",
+            "sourceNumber": 16
+          },
+          {
+            "question": "In a triangle, a side of length 8 is opposite 30°. What is the side opposite 90°, using the sine rule?",
+            "choices": [
+              "16",
+              "8√3",
+              "12",
+              "4"
+            ],
+            "correctIndex": 0,
+            "key": "cfae3519e344c6994093605f7b0dda5bef8ecb27d7dd8eb6cde31c05c12208ad",
+            "sourceNumber": 85
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 16,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 19,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 23,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 48,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 54,
+            "duration": 18,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 75,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 79,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            73,
+            16,
+            85
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-trigonometry-part-01-7d4c5a8a0a1eaf80.mp4",
+        "videoSha256": "7d4c5a8a0a1eaf806cc6c00293775a7cb10211f3e61fc4087308b69eac03509b",
+        "assetId": 909050036
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q73, 16, 85 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 73, 16, 85\n100 Trigonometry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q73, 16, 85 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 73, 16, 85\n100 Trigonometry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-trigonometry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q73, 16, 85 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 73, 16, 85\n100 Trigonometry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-trigonometry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q73, 16, 85 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 1/5 · Source questions 73, 16, 85\n100 Trigonometry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-trigonometry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
