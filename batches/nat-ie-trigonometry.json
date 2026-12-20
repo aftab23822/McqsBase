@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-trigonometry",
   "createdAt": "2026-12-20T04:35:16.298998+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nat-ie-trigonometry",
     "title": "100 Trigonometry MCQs for NAT-IE-Style Practice",
@@ -2732,5 +2732,8 @@
     "2026-12-20T19:00:00+05:00",
     "2026-12-20T22:00:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
