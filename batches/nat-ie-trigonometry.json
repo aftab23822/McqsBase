@@ -1906,10 +1906,11 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
+          "status": "ERROR",
           "attemptedAt": "2026-12-20T08:33:44.749229+00:00",
           "scheduledAt": "2026-12-20T13:00:00+05:00",
-          "containerId": "18162668551524316"
+          "containerId": "18162668551524316",
+          "providerError": "instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
         }
       }
     },
