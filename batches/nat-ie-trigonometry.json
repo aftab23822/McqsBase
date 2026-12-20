@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-trigonometry",
   "createdAt": "2026-12-20T04:35:16.298998+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ie-trigonometry",
     "title": "100 Trigonometry MCQs for NAT-IE-Style Practice",
@@ -2547,5 +2547,82 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ie-trigonometry",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+    "sourceTitle": "100 Trigonometry MCQs for NAT-IE-Style Practice",
+    "sourceContentHash": "4d9fcd0d227a9b8bf7c9809bfd4cd87488ed2fa21bbcb3ef975d0bcdbc2b8f0c",
+    "productionDeployment": {
+      "id": 8698986005,
+      "sha": "73c12f72bc9754129d5a88baf04ff1cec8ec0ac1",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-20T04:35:16.020940+00:00",
+      "url": "https://mcqs-base-30w9dkjuk-as-projects-10921176.vercel.app",
+      "publisherRunId": 50580932551
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          73,
+          16,
+          85
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "7d4c5a8a0a1eaf806cc6c00293775a7cb10211f3e61fc4087308b69eac03509b"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          60,
+          28
+        ],
+        "count": 2,
+        "durationSeconds": 72,
+        "sha256": "5adc33a293b7e18f9d515736ca172fad5e3ceffdf90e609fe7a49243cdc3580f"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          84,
+          54
+        ],
+        "count": 2,
+        "durationSeconds": 70,
+        "sha256": "1e83260f879b0405702340f77508ab982c0a9bdece9cd0e463267056b01549f2"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          27,
+          8
+        ],
+        "count": 2,
+        "durationSeconds": 57,
+        "sha256": "fa543d1c967e5c25bfd3a6c077641dcaee43ac0fd82fe645a6f0668562237951"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          64,
+          13
+        ],
+        "count": 2,
+        "durationSeconds": 79,
+        "sha256": "b1d55b6b6cbe6940d3b8bd2555ff40491c97c3ec017db7ea7df473380cfdf399"
+      }
+    ]
+  }
 }
