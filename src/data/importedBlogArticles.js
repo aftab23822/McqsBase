@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ie-trigonometry": {
+    title: "100 Trigonometry MCQs for NAT-IE-Style Practice",
+    excerpt:
+      "Practise angle conversion, identities, trigonometric equations, graphs, and triangle applications with 100 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-20",
+    readTime: "25 min",
+    content: null,
+    body: readImportedBlogBody("nat-ie-trigonometry")
+  },
   "nat-ics-data-structures-algorithms": {
     title: "100 Data Structures and Algorithms MCQs for NAT-ICS-Style Practice",
     excerpt:
