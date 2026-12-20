@@ -1617,6 +1617,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        60,
+        28
+      ],
+      "count": 2,
+      "durationSeconds": 72,
+      "sha256": "5adc33a293b7e18f9d515736ca172fad5e3ceffdf90e609fe7a49243cdc3580f",
+      "manifest": {
+        "title": "100 Trigonometry MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "100 Trigonometry MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-20T04:35:16.020940+00:00",
+        "sourceContentHash": "4d9fcd0d227a9b8bf7c9809bfd4cd87488ed2fa21bbcb3ef975d0bcdbc2b8f0c",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8698986005,
+          "sha": "73c12f72bc9754129d5a88baf04ff1cec8ec0ac1",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-20T04:35:16.020940+00:00",
+          "url": "https://mcqs-base-30w9dkjuk-as-projects-10921176.vercel.app",
+          "publisherRunId": 50580932551
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 72,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Find all solutions of 2cos x + 1 = 0 for 0 ≤ x < 2π.",
+            "choices": [
+              "x = 2π/3, 4π/3",
+              "x = π/3, 5π/3",
+              "x = 2π/3, 5π/3",
+              "x = π/3, 4π/3"
+            ],
+            "correctIndex": 0,
+            "key": "4b30b09c4a3a32b25149d172b7434304090305dec1aee07741036be268f521ae",
+            "sourceNumber": 60
+          },
+          {
+            "question": "What is the exact value of cos 75°?",
+            "choices": [
+              "(√6 − √2)/4",
+              "(√6 + √2)/4",
+              "√3/2",
+              "1/2"
+            ],
+            "correctIndex": 0,
+            "key": "2bde7c8deb0cd2665b94dec54b589e6da20552b1524255c42debcc4a00b37a7e",
+            "sourceNumber": 28
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 27,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 29,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 30,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 37,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 67,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            60,
+            28
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-trigonometry-part-02-5adc33a293b7e18f.mp4",
+        "videoSha256": "5adc33a293b7e18f9d515736ca172fad5e3ceffdf90e609fe7a49243cdc3580f",
+        "assetId": 909051631
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q60, 28 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 60, 28\n100 Trigonometry MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q60, 28 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 60, 28\n100 Trigonometry MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-trigonometry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q60, 28 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 60, 28\n100 Trigonometry MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-trigonometry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q60, 28 | 100 Trigonometry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 60, 28\n100 Trigonometry MCQs for NAT-IE-Style Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-trigonometry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
