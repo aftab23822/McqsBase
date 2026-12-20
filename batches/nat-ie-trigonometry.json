@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nat-ie-trigonometry",
+  "createdAt": "2026-12-20T04:35:16.298998+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ie-trigonometry",
+    "title": "100 Trigonometry MCQs for NAT-IE-Style Practice",
+    "url": "https://www.mcqsbase.com/blog/nat-ie-trigonometry",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8698986005,
+      "sha": "73c12f72bc9754129d5a88baf04ff1cec8ec0ac1",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-20T04:35:16.020940+00:00",
+      "url": "https://mcqs-base-30w9dkjuk-as-projects-10921176.vercel.app",
+      "publisherRunId": 50580932551
+    },
+    "fetchedAt": "2026-12-20T04:35:16.020940+00:00",
+    "contentHash": "4d9fcd0d227a9b8bf7c9809bfd4cd87488ed2fa21bbcb3ef975d0bcdbc2b8f0c",
+    "questions": [
+      {
+        "question": "Convert 150° to radians.",
+        "choices": [
+          "5π/6",
+          "3π/4",
+          "2π/3",
+          "7π/6"
+        ],
+        "key": "2c95c3239f0182827d968be9aabb312e8c5cd27e6136b25c1361a7fa914b91b8",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "Convert 225° to radians.",
+        "choices": [
+          "5π/4",
+          "4π/3",
+          "7π/6",
+          "3π/4"
+        ],
+        "key": "9ea3c9120710c028ccde0e79c7429393a4c54ca672987d3fad4cd7ae493b0e8a",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Convert 7π/6 radians to degrees.",
+        "choices": [
+          "210°",
+          "200°",
+          "225°",
+          "240°"
+        ],
+        "key": "1fc48afa0827f9bcc426a0a377bbd042578c0e4fa79f451c96e8fb3a6c5daac4",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "Convert 3π/4 radians to degrees.",
+        "choices": [
+          "135°",
+          "120°",
+          "150°",
+          "225°"
+        ],
+        "key": "dc7732e258301cf38749edf5f96bbb1f295cc05506bfcd20a75cf33f1b24dc75",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is cot 45°?",
+        "choices": [
+          "1",
+          "0",
+          "√3",
+          "1/√3"
+        ],
+        "key": "f36efff711b4e4217d3697ba1bde81f18545563a9c3a7e2e24a09b6ada90197d",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is sin 30°?",
+        "choices": [
+          "1/2",
+          "√3/2",
+          "1",
+          "√2/2"
+        ],
+        "key": "8600c9a5af6658041960f94d95b6f292135edf0669a43bfa4924657387ad6252",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is tan 60°?",
+        "choices": [
+          "√3",
+          "1/√3",
+          "1",
+          "2"
+        ],
+        "key": "48acd339192e35a991297df859173a8542a6672006e612e393a70ce70c47e9cc",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is cos 120°?",
+        "choices": [
+          "−1/2",
+          "1/2",
+          "−√3/2",
+          "√3/2"
+        ],
+        "key": "ab2d8f99b3e83a1956c87d75f70f57a86795e17cd8f6502a8b5e6691f857b7dc",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is sin 210°?",
+        "choices": [
+          "−1/2",
+          "1/2",
+          "−√3/2",
+          "√3/2"
+        ],
+        "key": "5671aa5cd6d1167edf1602cce0cd86aa955f67588af116f21d563f4eeba3bd04",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is cos 330°?",
+        "choices": [
+          "√3/2",
+          "1/2",
+          "−√3/2",
+          "−1/2"
+        ],
+        "key": "ccee7b9bd38b0b6bced7d8bccd8b45055d0bd8f834150dad9dbbef5247d87f74",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is tan 135°?",
+        "choices": [
+          "−1",
+          "1",
+          "−√3",
+          "√3"
+        ],
+        "key": "e10b6faaf9ca244c9834a93786551f900980bfaf8608f8167c4af47eb66e1e53",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "In which quadrant is sine positive and cosine negative?",
+        "choices": [
+          "Quadrant II",
+          "Quadrant I",
+          "Quadrant III",
+          "Quadrant IV"
+        ],
+        "key": "f610d0bd2a15fcb61c2aca0cf09d903c9cced9ed7a2576305367e0eaff2ed13c",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the reference angle for 310°?",
+        "choices": [
+          "50°",
+          "40°",
+          "70°",
+          "130°"
+        ],
+        "key": "f53a6270b16657896657792c458495e3433ee06e5d7acf2871942e216ec408b2",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the positive coterminal angle between 0° and 360° for −45°?",
+        "choices": [
+          "315°",
+          "305°",
+          "45°",
+          "225°"
+        ],
+        "key": "75b09d95466d72779d5482c7ead3ed7208804042d60308cb5430e4bfbdddd6da",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many radians are in one complete turn?",
+        "choices": [
+          "2π",
+          "π",
+          "π/2",
+          "4π"
+        ],
+        "key": "f2714d5715531999404399b3e8a910ac167a4761a8ed1a0601022422a0e3bece",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which identity is true for every real angle x?",
+        "choices": [
+          "sin²x + cos²x = 1",
+          "sin x + cos x = 1",
+          "tan²x + cos²x = 1",
+          "sin²x − cos²x = 1"
+        ],
+        "key": "f2a307c41acec81fa281b379310c8bec3ace80aaefa6e5fc99d4bf21323449ad",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which identity expresses 1 + tan²x?",
+        "choices": [
+          "sec²x",
+          "csc²x",
+          "cot²x",
+          "sin²x"
+        ],
+        "key": "4fb1aab149657bcf987d7a558c6310a8463814f51aecf29b92c4ee0052f8bc9b",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which identity expresses 1 + cot²x?",
+        "choices": [
+          "csc²x",
+          "sec²x",
+          "tan²x",
+          "cos²x"
+        ],
+        "key": "5214cbf4bdf051a029faacfe07125a1f609d2db8e010e35319318741563ca057",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which quotient identity is correct wherever the denominator is nonzero?",
+        "choices": [
+          "tan x = sin x/cos x",
+          "tan x = cos x/sin x",
+          "tan x = 1/(sin x cos x)",
+          "tan x = sin x + cos x"
+        ],
+        "key": "2ea1f1a23e7b237b20e5b470a272de8e0e794b7bb150c56fd70e72f4d4056250",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is sec 60°?",
+        "choices": [
+          "2",
+          "1/2",
+          "√3",
+          "2/√3"
+        ],
+        "key": "934f4fc8e011701683685e4639890b21185abe77b9047435f4178873de56370c",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is csc 30°?",
+        "choices": [
+          "2",
+          "1/2",
+          "√3",
+          "2/√3"
+        ],
+        "key": "a04906aa454758ef0dce6a8cf98735ae2e0f15c5f5412288b6a40f101a9140ca",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "Evaluate sin²30° + cos²30°.",
+        "choices": [
+          "1",
+          "1/2",
+          "3/4",
+          "2"
+        ],
+        "key": "5cca2cc3f5dd731f4aab25d02bd42c95996388580b2d5414b304f93d366f4f49",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which expression equals (1 − cos 2x)/2?",
+        "choices": [
+          "sin²x",
+          "cos²x",
+          "tan²x",
+          "sin 2x"
+        ],
+        "key": "7d41d49c72b3911d6f006287d0b2ac4f23bb7e0241fe4e96df4573f59ea783a0",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which expression equals 1 − 2sin²x?",
+        "choices": [
+          "cos 2x",
+          "sin 2x",
+          "−cos 2x",
+          "1 + cos 2x"
+        ],
+        "key": "107388c21c07c6237b89c84ba960ecd6c5b67892ec6951321409bff1169ddbf3",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which expression equals sin 2x?",
+        "choices": [
+          "2sin x cos x",
+          "sin²x − cos²x",
+          "sin x + cos x",
+          "2sin²x"
+        ],
+        "key": "43648b20e1aca1b451cafc0c1bc7435a6d52694e8278206ce1f9c7a9813565ec",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "Evaluate tan(30° + 30°).",
+        "choices": [
+          "√3",
+          "1",
+          "1/√3",
+          "2"
+        ],
+        "key": "244dc954f77f4ac564e18223c8b2807eebd44107c2b919414cbd6d03e2d59640",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the exact value of sin 75°?",
+        "choices": [
+          "(√6 + √2)/4",
+          "(√6 − √2)/4",
+          "√3/2",
+          "1/2"
+        ],
+        "key": "5c071120a15276a06b68e31133337121b667b67b5ac1f36ad7ffed4cd0bec533",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the exact value of cos 75°?",
+        "choices": [
+          "(√6 − √2)/4",
+          "(√6 + √2)/4",
+          "√3/2",
+          "1/2"
+        ],
+        "key": "2bde7c8deb0cd2665b94dec54b589e6da20552b1524255c42debcc4a00b37a7e",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the exact value of sin 15°?",
+        "choices": [
+          "(√6 − √2)/4",
+          "(√6 + √2)/4",
+          "√2/2",
+          "1/2"
+        ],
+        "key": "d65a5b5520b2c45998627a2344984b25854919b01e78b41e40415948e15ab342",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the exact value of cos 15°?",
+        "choices": [
+          "(√6 + √2)/4",
+          "(√6 − √2)/4",
+          "√3/2",
+          "1/2"
+        ],
+        "key": "a8aef00158a95924e90ef51ce1e9fada94ac572badf794d576b4fc7f38082d55",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "If sin x = 3/5 and x is in quadrant I, what is cos x?",
+        "choices": [
+          "4/5",
+          "3/4",
+          "−4/5",
+          "5/4"
+        ],
+        "key": "e5c343a6b3723b276b776068cfec5c0257a50f18d626b62c8a0b507966263fc4",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "If cos x = −5/13 and x is in quadrant II, what is sin x?",
+        "choices": [
+          "12/13",
+          "−12/13",
+          "5/13",
+          "−5/13"
+        ],
+        "key": "7a57e3ad8129cb65f9e0828c9a22683df9fabb31375df995440242bf5445c383",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "If tan x = −3/4 and x is in quadrant IV, what is cos x?",
+        "choices": [
+          "4/5",
+          "3/5",
+          "−4/5",
+          "5/4"
+        ],
+        "key": "aa0b2249d9ec33092e8b76874cc544449551781099d658ad24606597f5e91473",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "If sin x = −8/17 and x is in quadrant III, what is cos x?",
+        "choices": [
+          "−15/17",
+          "15/17",
+          "−8/15",
+          "8/17"
+        ],
+        "key": "16e34214af328b7ae366d0fbb2cdbee3f043eb58da0d9aaa1f061109593219e5",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "If tan x = 5/12 and x is in quadrant I, what is sin x?",
+        "choices": [
+          "5/13",
+          "12/13",
+          "5/12",
+          "13/12"
+        ],
+        "key": "bdf2f2fe3c2ff589cdaa7183b11ef3cf894e30377175d6aad906849996f9d9d5",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "If sec x = −2 and x is in quadrant II, what is cos x?",
+        "choices": [
+          "−1/2",
+          "1/2",
+          "−2",
+          "2"
+        ],
+        "key": "4409117a67d1423cd40fc067ce5610a223723a39234d5dd0663d6e5ffd529818",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "If csc x = −5/3 and x is in quadrant IV, what is sin x?",
+        "choices": [
+          "−3/5",
+          "3/5",
+          "−5/3",
+          "5/3"
+        ],
+        "key": "df578c48215e583e13bd624f92db80f4b897572a45185b0259e52c1d428dcf20",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "If cot x = −7/24 and x is in quadrant II, what is sin x?",
+        "choices": [
+          "24/25",
+          "−24/25",
+          "7/25",
+          "−7/25"
+        ],
+        "key": "9e5936475d7d8b99a44faf85a5c253cf61d8735bfea3e16164a61d8725c9d1b9",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "For angles where cos x ≠ 0, simplify (sin x/cos x)cos x.",
+        "choices": [
+          "sin x",
+          "cos x",
+          "tan x",
+          "1"
+        ],
+        "key": "2703235ffe5aecf9f13b75f17f88e5a17f01a9dfe3837ad3b40e28e504b299b3",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where tan x is defined and nonzero, simplify (sec²x − 1)/tan²x.",
+        "choices": [
+          "1",
+          "tan²x",
+          "sec²x",
+          "0"
+        ],
+        "key": "fd53b0daca0b19f87131ddfa2c64a330bb84847d7057849cb2bb50f862a4ccca",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "For cos x ≠ 0, simplify (1 − sin²x)/cos x.",
+        "choices": [
+          "cos x",
+          "sin x",
+          "sec x",
+          "1"
+        ],
+        "key": "ef17fcec105cf68c5694f6d7dcb08554d085badf4c5b35d1bd4ef8b208aa29d3",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where sin x ≠ 0, simplify sin x/csc x.",
+        "choices": [
+          "sin²x",
+          "1",
+          "cos²x",
+          "csc²x"
+        ],
+        "key": "268b769147d9d0afca7eeb1d22103e22af6e91ac0c605b8ea97b0b5e96164236",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Simplify (1 − cos x)(1 + cos x).",
+        "choices": [
+          "sin²x",
+          "cos²x",
+          "1 + cos²x",
+          "sin x cos x"
+        ],
+        "key": "0d9d358108faeaf1e2a5038e24dcda7fb5da90aee19f4dea6683a13437cd8f2e",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where sin x cos x ≠ 0, what does tan x + cot x simplify to?",
+        "choices": [
+          "1/(sin x cos x)",
+          "sin x cos x",
+          "1",
+          "sec x + csc x"
+        ],
+        "key": "710314ebae69a19fcd2d1de9384de4b4b37480a8e46ff4e12d91ce902fe893a6",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where cos x ≠ 0, simplify (sec x + tan x)(sec x − tan x).",
+        "choices": [
+          "1",
+          "0",
+          "sec²x",
+          "tan²x"
+        ],
+        "key": "5f4176479cb7827c49eea4fed52dd7fa23aa3e2e45b074927c1e63b6e5127802",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where the expression is defined, simplify sin 2x/(1 + cos 2x).",
+        "choices": [
+          "tan x",
+          "cot x",
+          "sin x",
+          "cos x"
+        ],
+        "key": "d1552658c9209e548f39e914f9c5d80a19d6955fc05c979f36189336d778893f",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where cos x is defined, simplify 1/(1 + tan²x).",
+        "choices": [
+          "cos²x",
+          "sin²x",
+          "sec²x",
+          "1"
+        ],
+        "key": "907f8b3605d07a03e559974da11a15b53b54373a4fe80b29005e3b2a6712975b",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where cos x ≠ 0, simplify cos²x/(1 − sin²x).",
+        "choices": [
+          "1",
+          "cos²x",
+          "sin²x",
+          "sec²x"
+        ],
+        "key": "58fb3f903333e165ed6f2a16d447b897a45cd83515591617f8ef4872a360d67c",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where cos x ≠ 0, simplify sec²x cos²x.",
+        "choices": [
+          "1",
+          "cos²x",
+          "sec²x",
+          "tan²x"
+        ],
+        "key": "c3a14c2ffce1a8c079e9060d8e8fa38f615f721febd5c2279995c1158895fbf4",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin x = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 0, π",
+          "x = π/2, 3π/2",
+          "x = 0, 2π",
+          "x = π/2, π"
+        ],
+        "key": "0ee301dc472227fb73e814c698040cda6a06d888cb6174b93b715b5816c6e35c",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of cos x = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/2, 3π/2",
+          "x = 0, π",
+          "x = π/4, 5π/4",
+          "x = π, 2π"
+        ],
+        "key": "993aa3dcb102f20f6ca4579521321a933c80109034f1880d509c257dfaa80cbc",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of tan x = 1 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/4, 5π/4",
+          "x = π/4, 7π/4",
+          "x = 3π/4, 7π/4",
+          "x = π/2, 3π/2"
+        ],
+        "key": "d228d7fb6f2706f178702e81313ff1d8fdaeeef17b9440626fb58d209e1a751b",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin x = 1/2 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/6, 5π/6",
+          "x = π/6, 11π/6",
+          "x = π/3, 2π/3",
+          "x = 7π/6, 11π/6"
+        ],
+        "key": "172686ce5624ee6cb5e97df1e482a13e8d8c5c47c7493be5c65bd4782ea424f7",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of cos x = −√2/2 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 3π/4, 5π/4",
+          "x = π/4, 7π/4",
+          "x = 3π/4, 7π/4",
+          "x = 5π/4, 7π/4"
+        ],
+        "key": "1e2b98b37a7f196f3865327d0ebb4a2e6a72a7015f590b8144c7396b675e7fac",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of tan x = −√3 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 2π/3, 5π/3",
+          "x = π/3, 4π/3",
+          "x = 2π/3, 4π/3",
+          "x = π/3, 5π/3"
+        ],
+        "key": "547ea34b32d515c402c02469527229e1ca234b7550010b8a637954888ecc395c",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin 2x = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 0, π/2, π, 3π/2",
+          "x = 0, π",
+          "x = π/4, 3π/4, 5π/4, 7π/4",
+          "x = π/2, π, 3π/2, 2π"
+        ],
+        "key": "50eb4d1232e63b5e54c3196de4db33d1808bb6e5de4d2ea5b3d2af083909b82a",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of cos 2x = 1 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 0, π",
+          "x = 0, 2π",
+          "x = π/2, 3π/2",
+          "x = π/4, 5π/4"
+        ],
+        "key": "b124505ace5e43cfaf76a4e7ecb97357f84d659b31842b25f6fcae9b0df42f38",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin(x − π/6) = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/6, 7π/6",
+          "x = 0, π",
+          "x = π/3, 4π/3",
+          "x = 5π/6, 11π/6"
+        ],
+        "key": "1fb0b66e8329b149952caed911bed15d80cc5f93ed526fcda0cb93e9f023e6ed",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of 2sin x − 1 = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/6, 5π/6",
+          "x = π/3, 2π/3",
+          "x = 7π/6, 11π/6",
+          "x = π/6, 11π/6"
+        ],
+        "key": "49118ab7e5fd05316fd874f0ef9599639dc3c14d96f741eb7b1c1ff0385aac6a",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of 2cos x + 1 = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 2π/3, 4π/3",
+          "x = π/3, 5π/3",
+          "x = 2π/3, 5π/3",
+          "x = π/3, 4π/3"
+        ],
+        "key": "4b30b09c4a3a32b25149d172b7434304090305dec1aee07741036be268f521ae",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find the solution of tan(x/2) = 1 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/2",
+          "x = π/4",
+          "x = 3π/2",
+          "x = π"
+        ],
+        "key": "3df8fe5086a94d292c91dc7e4fe837db859fa12de32774d1a14eaa317e187d75",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin x = cos x for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/4, 5π/4",
+          "x = π/4, 7π/4",
+          "x = 3π/4, 5π/4",
+          "x = π/2, 3π/2"
+        ],
+        "key": "4e5c4af3b1a8b7470b192aafee972abf633878b39cf5eed94347cc62257244c5",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin x + cos x = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = 3π/4, 7π/4",
+          "x = π/4, 5π/4",
+          "x = π/2, 3π/2",
+          "x = 3π/4, 5π/4"
+        ],
+        "key": "573e431decd5f77c5d7ef62869bbc4a294d1c1ccd579d09cff1891967a837cd9",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of cos²x = 3/4 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/6, 5π/6, 7π/6, 11π/6",
+          "x = π/6, 11π/6",
+          "x = π/3, 2π/3, 4π/3, 5π/3",
+          "x = π/4, 3π/4, 5π/4, 7π/4"
+        ],
+        "key": "202ece72f8bbb8600f173d346e890089b67d94a8545c3b14de709efb31096b2f",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin x = sin(π/3) for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/3, 2π/3",
+          "x = π/3, 5π/3",
+          "x = 2π/3, 4π/3",
+          "x = π/6, 5π/6"
+        ],
+        "key": "4bf9c537c4daa735d17f6467154535c8471c2f62c1fd70fcd555c80fff05f0de",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of cos x = cos(π/4) for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/4, 7π/4",
+          "x = π/4, 3π/4",
+          "x = 3π/4, 5π/4",
+          "x = π/4, 5π/4"
+        ],
+        "key": "b3bb71141dd52ec50318e5b7c5ea5d68e7f80a367c12a47a6bb51766abe4c19e",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of sin 2x = √3/2 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/6, π/3, 7π/6, 4π/3",
+          "x = π/6, 5π/6",
+          "x = π/3, 2π/3, 4π/3, 5π/3",
+          "x = π/6, π/3, 5π/6, 7π/6"
+        ],
+        "key": "eaa78b5a2da33f0d0bd5546b58b9e79176d974075cbd64e77dc400dbb5a25222",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the period of y = sin(5x), with x measured in radians?",
+        "choices": [
+          "2π/5",
+          "5π",
+          "π/5",
+          "2π"
+        ],
+        "key": "2420d6d4e86f5f76cd564b409c0eedc849e33c57c0419d27aecfa7210d38c889",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the period of y = tan(3x), with x measured in radians?",
+        "choices": [
+          "π/3",
+          "2π/3",
+          "3π",
+          "π"
+        ],
+        "key": "eac45da8480bef6021e2280c4ccaee99509630ba23127d0f607742ac85b72445",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the maximum value of y = 4sin x?",
+        "choices": [
+          "4",
+          "1",
+          "−4",
+          "0"
+        ],
+        "key": "1da9b4e6a2ce997587575082272828feb9251d3ef0f999bc554f30a496ce8b44",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the range of y = 3cos x + 2?",
+        "choices": [
+          "[−1, 5]",
+          "[−3, 3]",
+          "[−2, 4]",
+          "[0, 5]"
+        ],
+        "key": "6b9417f9ab2623e63be0ac3f572669573bae2919060910d1a020d3fcb08daea3",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the amplitude of y = −5sin(2x)?",
+        "choices": [
+          "5",
+          "−5",
+          "2",
+          "10"
+        ],
+        "key": "32a0d8fe85d9ac7fbf57e49e3f1a4a27fefe087a3a4a57a1674421eef3d3a32a",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the midline of y = 2sin x + 3?",
+        "choices": [
+          "y = 3",
+          "y = 2",
+          "y = 0",
+          "y = 5"
+        ],
+        "key": "2fa7850481da41bbb35957c68d7a35901f879cf34cc843e24ab0ca006b7c33a0",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the period of y = cos(4x), with x measured in radians?",
+        "choices": [
+          "π/2",
+          "π/4",
+          "2π",
+          "4π"
+        ],
+        "key": "6febbc798e775c2d6fbaeee2437a2eed3700cb6969e7fe73e5d89b5a12a9aec4",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "In y = sin(x − π/3), what is the horizontal shift from y = sin x?",
+        "choices": [
+          "Right by π/3",
+          "Left by π/3",
+          "Right by π",
+          "No horizontal shift"
+        ],
+        "key": "eed893970426f81207d7efcf452fb8f5161e72b180f8a1195de9a7b960568317",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the amplitude of y = 2cos(3x)?",
+        "choices": [
+          "2",
+          "3",
+          "6",
+          "1/2"
+        ],
+        "key": "fc9d25435c661bc64980f239db85b7b34504fed6090772a45de13fac3af0f8cf",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the minimum value of y = −sin x?",
+        "choices": [
+          "−1",
+          "0",
+          "1",
+          "−2"
+        ],
+        "key": "e3374c72a8f59330b8ab5ddc8c58de718594a90c8a5baffabcf3ed779dece21d",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a right triangle, an angle has opposite side 7 and hypotenuse 25. What is the sine of the angle?",
+        "choices": [
+          "7/25",
+          "24/25",
+          "7/24",
+          "25/7"
+        ],
+        "key": "1350bf1c1360303a724ae22314696663fb2628433bca2c1e6b645fcd864f1a1a",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a right triangle, an angle has adjacent side 8 and hypotenuse 17. What is the cosine of the angle?",
+        "choices": [
+          "8/17",
+          "15/17",
+          "8/15",
+          "17/8"
+        ],
+        "key": "6937fab2008b27307f5b98bd0d400a1de8872ec8f78485d73aacb00dfa8ed8cd",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a right triangle, the sides opposite and adjacent to an angle are 9 and 12. What is the tangent of the angle?",
+        "choices": [
+          "3/4",
+          "4/3",
+          "3/5",
+          "12/15"
+        ],
+        "key": "bd8c4b8e0ecf823352160f9921e4c52d80fe85e853d21c23ec0fdb05f5d683c1",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A point is 12 m horizontally from the base of a vertical object. The angle of elevation to its top is 30°. How high is the object, assuming level ground?",
+        "choices": [
+          "4√3 m",
+          "12√3 m",
+          "6 m",
+          "24 m"
+        ],
+        "key": "4b416c80dbd6898f2d7dcc92ecceb514f5b17e5c31f7e46f605b5f414c0fa3a9",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vertical tower is 10 m high. On level ground, the angle of elevation to its top is 45°. How far is the observer from its base?",
+        "choices": [
+          "10 m",
+          "5√2 m",
+          "10√2 m",
+          "20 m"
+        ],
+        "key": "70a211e23ba207b75eed24e64d2744fea8b8043754838076c60910cba1598346",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "From a point on level ground, the angle of elevation to the top of a vertical pole is 60°. The point is 30 m from the pole's base. What is the pole's height?",
+        "choices": [
+          "30√3 m",
+          "10√3 m",
+          "15 m",
+          "60 m"
+        ],
+        "key": "7bd390c46992340883ec705296856d074c1910b2ff584198898a93e393bf4fc1",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two angles of a triangle are 52° and 61°. What is the third angle?",
+        "choices": [
+          "67°",
+          "57°",
+          "77°",
+          "119°"
+        ],
+        "key": "c3d52879d5d099548510cee2c42a20c0703155bbba17739177139cdee2522bef",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a triangle, a side of length 8 is opposite 30°. What is the side opposite 90°, using the sine rule?",
+        "choices": [
+          "16",
+          "8√3",
+          "12",
+          "4"
+        ],
+        "key": "cfae3519e344c6994093605f7b0dda5bef8ecb27d7dd8eb6cde31c05c12208ad",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "A right triangle has perpendicular legs of lengths 6 and 8. What is its hypotenuse?",
+        "choices": [
+          "10",
+          "12",
+          "14",
+          "48"
+        ],
+        "key": "d0889edd3b27355b8ab19d89c1b38a34495a144042a392679ea070124aacfe2a",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A right triangle has hypotenuse 13 and one leg 5. What is the other leg?",
+        "choices": [
+          "12",
+          "8",
+          "18",
+          "√194"
+        ],
+        "key": "cf41933f50c533df6c291a54a9a2c0a6f923cee78ab837ad6433e0cea0735bf6",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the area of a right triangle whose perpendicular legs are 9 cm and 12 cm?",
+        "choices": [
+          "54 cm²",
+          "108 cm²",
+          "21 cm²",
+          "42 cm²"
+        ],
+        "key": "cd9768059e30952a5c7217d63cfb5094d442981279b3f81556f819403da53d2b",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two sides of a triangle are 5 cm and 7 cm, and their included angle is 60°. What is the length of the opposite side?",
+        "choices": [
+          "√39 cm",
+          "√74 cm",
+          "6 cm",
+          "√49 cm"
+        ],
+        "key": "4779d4c3668def470cdce22d54be60e777084e3cb8109b2aa418bcad44580d7c",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two sides of a triangle are 5 cm and 6 cm, and their included angle is 60°. What is the length of the opposite side?",
+        "choices": [
+          "√31 cm",
+          "√61 cm",
+          "√41 cm",
+          "11 cm"
+        ],
+        "key": "65f758ccf620f40dca709f4ecd95cfe6dc24c51e95bada1f6eb88f4fc1f45aeb",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a triangle, a side of length 10 is opposite 30°. What is the side opposite 90°?",
+        "choices": [
+          "20",
+          "10√3",
+          "15",
+          "5"
+        ],
+        "key": "d0816f68e42ddcc14a128f9128c054d8d1e8194ebd232515bf117acbf57254c9",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "A circle has radius 7 cm. What is the arc length subtended by a central angle of 2π/7 radians?",
+        "choices": [
+          "2π cm",
+          "π cm",
+          "7π/2 cm",
+          "14π cm"
+        ],
+        "key": "54976728845bcb3e086f656355493efd87f6ca997c670138b956230438cbb7bd",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sector has radius 6 cm and central angle π/3 radians. What is its area?",
+        "choices": [
+          "6π cm²",
+          "3π cm²",
+          "12π cm²",
+          "36π cm²"
+        ],
+        "key": "f66cc3c1f3f644d5b1a5f62941318b3f042c2c0b0608940b4a0229071bef91c3",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "An object rotates at 120° per second. What is its angular speed in radians per second?",
+        "choices": [
+          "2π/3 rad/s",
+          "π/3 rad/s",
+          "3π/2 rad/s",
+          "2π rad/s"
+        ],
+        "key": "7dc3f136c46056dd926ed107c80a9776b3a94f3862fa4e3c06865b16d76bd428",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A point moves on a circle of radius 3 m with angular speed 5 rad/s. What is its linear speed?",
+        "choices": [
+          "15 m/s",
+          "8 m/s",
+          "5/3 m/s",
+          "25 m/s"
+        ],
+        "key": "fd21c32a01f6b3ed5b1bb26ad0051cc98b147fd6739dcf4105465de4b213ab98",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which angle in radians is equivalent to 90°?",
+        "choices": [
+          "π/2",
+          "π/3",
+          "2π/3",
+          "π"
+        ],
+        "key": "b33eab071dc25ce51f7a981049d22e503de45831502f07c92412599942abd425",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is cos 240°?",
+        "choices": [
+          "−1/2",
+          "1/2",
+          "−√3/2",
+          "√3/2"
+        ],
+        "key": "de54e3b92de59f92a78721b037850dcdf881a996d052cdae5ee3b1cc2e42a657",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "If sin x = 5/13 and x is in quadrant I, what is tan x?",
+        "choices": [
+          "5/12",
+          "12/5",
+          "5/13",
+          "13/12"
+        ],
+        "key": "a41ae14eb4c2941b3a62ef236695b060ee51a1283f19f411196d59bbc3f3056c",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two sides of a triangle have lengths 7 cm and 8 cm, with an included angle of 60°. What is the length of the third side?",
+        "choices": [
+          "√57 cm",
+          "√65 cm",
+          "√113 cm",
+          "15 cm"
+        ],
+        "key": "a12f0772b3af5093b1615a853d1588beb3f2b803c854aa2347d98139b5516948",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "Find all solutions of 2cos²x − 3cos x + 1 = 0 for 0 ≤ x < 2π.",
+        "choices": [
+          "x = π/3, 5π/3",
+          "x = 0, π/3, 5π/3",
+          "x = 0, π",
+          "x = 2π/3, 4π/3"
+        ],
+        "key": "3606cf8e5d8a71bc223878441d692ec2effeee4631f8d70c0010b32f5f997d8f",
+        "sourceNumber": 100,
+        "correctIndex": 1
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "e4542646a712f133bd3255f088cac5ae13b0b530abc1df5c74c01a60135bb606",
+      "sourceQuestionNumbers": [
+        73,
+        16,
+        85,
+        60,
+        28,
+        84,
+        54,
+        27,
+        8,
+        64,
+        13,
+        25,
+        83,
+        47,
+        74,
+        35,
+        59,
+        92,
+        71,
+        12,
+        36,
+        3,
+        91,
+        68,
+        41,
+        96,
+        53,
+        77,
+        37,
+        4,
+        45,
+        94,
+        20,
+        79,
+        22,
+        42,
+        31,
+        82,
+        9,
+        78,
+        58,
+        98,
+        19,
+        32,
+        75,
+        62,
+        24,
+        86,
+        5,
+        55,
+        49,
+        100,
+        80,
+        39,
+        17,
+        10,
+        87,
+        26,
+        57,
+        63,
+        70,
+        15,
+        52,
+        23,
+        95,
+        89,
+        72,
+        6,
+        51,
+        34,
+        56,
+        69,
+        99,
+        33,
+        7,
+        48,
+        11,
+        29,
+        88,
+        67,
+        46,
+        90,
+        2,
+        38,
+        61,
+        40,
+        50,
+        14,
+        93,
+        66,
+        97,
+        30,
+        44,
+        65,
+        18,
+        76,
+        81,
+        1,
+        43,
+        21
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
