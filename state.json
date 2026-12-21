@@ -1706,12 +1706,18 @@
       "verifiedPublications": 10
     },
     "nts-vocabulary-context": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/nts-vocabulary-context.json",
       "createdAt": "2026-12-21T05:00:58.867824+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-21T10:23:00+05:00",
+        "2026-12-21T13:17:00+05:00",
+        "2026-12-21T16:11:00+05:00",
+        "2026-12-21T19:05:00+05:00",
+        "2026-12-21T21:59:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
