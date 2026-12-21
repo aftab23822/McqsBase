@@ -2932,5 +2932,6 @@
   "blockedNetworks": {
     "tiktok": "TikTok public posting awaits TikTok app review."
   },
-  "lastError": "part 1 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 2 instagram: slot missed; part 3 instagram: slot missed; part 4 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 5 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+  "lastError": "part 1 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 2 instagram: slot missed; part 3 instagram: slot missed; part 4 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}; part 5 instagram: instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+  "attentionReported": true
 }
