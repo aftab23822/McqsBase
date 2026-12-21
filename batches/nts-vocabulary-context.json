@@ -1885,6 +1885,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        25,
+        63,
+        47
+      ],
+      "count": 3,
+      "durationSeconds": 85,
+      "sha256": "a3c3f813782902da38f7822958287676e8f5c6c2d978c1c2c2e752c8d722edc0",
+      "manifest": {
+        "title": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+        "sourceTitle": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-21T05:00:58.442554+00:00",
+        "sourceContentHash": "85fcaf2ae1fafb0b37953c62e43642bcc184603e518b18346fd068d7839b213f",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8717877508,
+          "sha": "5e9a21012290a82057b1379d8016c6a3cc96e65f",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-21T05:00:58.442554+00:00",
+          "url": "https://mcqs-base-mo1q0yna2-as-projects-10921176.vercel.app",
+          "publisherRunId": 50731366909
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 85,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "The repetitive data-entry task was tedious, and several workers found it difficult to stay focused.",
+            "choices": [
+              "boring and tiring",
+              "dangerous and urgent",
+              "short and simple",
+              "creative and rewarding"
+            ],
+            "correctIndex": 0,
+            "key": "9cd33f2c1215ff86c080432ab0289b9397d4cba2643015ff3044326a741610b0",
+            "sourceNumber": 25
+          },
+          {
+            "question": "The reporter tried to remain neutral and included statements from both sides of the dispute.",
+            "choices": [
+              "not supporting either side",
+              "unable to reach a conclusion",
+              "unaware of the disagreement",
+              "critical of both sides"
+            ],
+            "correctIndex": 0,
+            "key": "69508afcee0165f6c3c689ff875128e33d3433c3a7f5757700f07ea8470e98b2",
+            "sourceNumber": 63
+          },
+          {
+            "question": "The instructions were coherent, moving logically from preparation to the final steps.",
+            "choices": [
+              "logically connected",
+              "unusually brief",
+              "open to dispute",
+              "written by experts"
+            ],
+            "correctIndex": 0,
+            "key": "ab5ce9932c4490aa071a1acfaf14d91db0ae0c9013643fc7970e2e4e221506bd",
+            "sourceNumber": 47
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 49,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 54,
+            "duration": 18,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 75,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 80,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            25,
+            63,
+            47
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EnglishMCQs",
+          "#Vocabulary",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-vocabulary-context-part-03-a3c3f813782902da.mp4",
+        "videoSha256": "a3c3f813782902da38f7822958287676e8f5c6c2d978c1c2c2e752c8d722edc0",
+        "assetId": 914095179
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q25, 63, 47 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 25, 63, 47\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q25, 63, 47 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 25, 63, 47\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-vocabulary-context\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q25, 63, 47 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 25, 63, 47\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-vocabulary-context\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q25, 63, 47 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 25, 63, 47\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-vocabulary-context\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
