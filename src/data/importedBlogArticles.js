@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nts-vocabulary-context": {
+    title: "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+    excerpt:
+      "Practise choosing words by meaning and context with 99 original verbal MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-21",
+    readTime: "28 min",
+    content: null,
+    body: readImportedBlogBody("nts-vocabulary-context")
+  },
   "nat-ie-trigonometry": {
     title: "100 Trigonometry MCQs for NAT-IE-Style Practice",
     excerpt:
