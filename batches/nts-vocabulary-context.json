@@ -2829,6 +2829,11 @@
           "publicUrlVerified": false,
           "verification": "provider-post-url",
           "providerError": null
+        },
+        "instagram": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-21T17:15:00.794816+00:00",
+          "scheduledAt": "2026-12-21T21:59:00+05:00"
         }
       }
     }
