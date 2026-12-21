@@ -2447,6 +2447,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        58,
+        20
+      ],
+      "count": 2,
+      "durationSeconds": 61,
+      "sha256": "d044085e18dabc6ed4e294cc389689d0e45233ff355bed920cc001010ed692ee",
+      "manifest": {
+        "title": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+        "sourceTitle": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-21T05:00:58.442554+00:00",
+        "sourceContentHash": "85fcaf2ae1fafb0b37953c62e43642bcc184603e518b18346fd068d7839b213f",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8717877508,
+          "sha": "5e9a21012290a82057b1379d8016c6a3cc96e65f",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-21T05:00:58.442554+00:00",
+          "url": "https://mcqs-base-mo1q0yna2-as-projects-10921176.vercel.app",
+          "publisherRunId": 50731366909
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 61,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "The report was revised to remove ambiguous phrases that readers had interpreted in conflicting ways.",
+            "choices": [
+              "unclear or open to several meanings",
+              "incorrectly punctuated",
+              "too formal for its audience",
+              "unnecessarily emotional"
+            ],
+            "correctIndex": 0,
+            "key": "b43c06d85bf686909ce1993bdd8eb095826f129c3ff6ca4430f500524e822f14",
+            "sourceNumber": 58
+          },
+          {
+            "question": "The directions were vague, so several visitors reached different entrances by mistake.",
+            "choices": [
+              "not clearly expressed",
+              "carefully illustrated",
+              "strictly enforced",
+              "repeated word for word"
+            ],
+            "correctIndex": 0,
+            "key": "8fa539165b2c70a3b3983dac6dac7002ebb2be901ca2aced608f053c5582fad6",
+            "sourceNumber": 20
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 21,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 24,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 30,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 51,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 56,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            58,
+            20
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EnglishMCQs",
+          "#Vocabulary",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-vocabulary-context-part-05-d044085e18dabc6e.mp4",
+        "videoSha256": "d044085e18dabc6ed4e294cc389689d0e45233ff355bed920cc001010ed692ee",
+        "assetId": 914101686
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q58, 20 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 58, 20\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q58, 20 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 58, 20\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-vocabulary-context\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q58, 20 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 58, 20\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-vocabulary-context\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q58, 20 | 99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 58, 20\n99 NTS-Style Vocabulary-in-Context MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-vocabulary-context\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EnglishMCQs #Vocabulary #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EnglishMCQs",
+            "#Vocabulary",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
