@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nts-vocabulary-context",
+  "createdAt": "2026-12-21T05:00:58.867824+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nts-vocabulary-context",
+    "title": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/nts-vocabulary-context",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8717877508,
+      "sha": "5e9a21012290a82057b1379d8016c6a3cc96e65f",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-21T05:00:58.442554+00:00",
+      "url": "https://mcqs-base-mo1q0yna2-as-projects-10921176.vercel.app",
+      "publisherRunId": 50731366909
+    },
+    "fetchedAt": "2026-12-21T05:00:58.442554+00:00",
+    "contentHash": "85fcaf2ae1fafb0b37953c62e43642bcc184603e518b18346fd068d7839b213f",
+    "questions": [
+      {
+        "question": "The village had an abundant supply of clean water, so residents did not need to ration it.",
+        "choices": [
+          "plentiful",
+          "contaminated",
+          "uncertain",
+          "costly"
+        ],
+        "key": "4daeda3ed8cf724f3cb712e639636e5957465dbab50968e62cafe9e3e7d86cb4",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "Fresh fruit was scarce in the remote settlement, and the shop often had none to sell.",
+        "choices": [
+          "rare or limited",
+          "carefully arranged",
+          "widely advertised",
+          "fully ripe"
+        ],
+        "key": "209c737b1816841fd52e272fc692cd2b338fbbf47baed7ddb3053f50b921e5b1",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Although the team invited him to join, Hamid was reluctant and asked for more time to decide.",
+        "choices": [
+          "unwilling",
+          "eager",
+          "certain",
+          "unable"
+        ],
+        "key": "9c50968339095f525392d640065c7bd4f85b9daa4ae270e2f93be9869b47c0fc",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "The shaded waiting area helped alleviate the discomfort caused by the midday heat.",
+        "choices": [
+          "lessen",
+          "measure",
+          "hide",
+          "increase"
+        ],
+        "key": "1c5e437d8ac5f62c110476be81e291f08a97c44fa54b813d217f8061dcad77fa",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "The clerk checked every figure twice to ensure that the final total was accurate.",
+        "choices": [
+          "correct",
+          "approximate",
+          "impressive",
+          "recent"
+        ],
+        "key": "9f54edb8db9c8593035c32a124f418851a28ba3eee30a0b11f77b8475878920a",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "The glass ornament was fragile, so the shopkeeper wrapped it in several layers of paper.",
+        "choices": [
+          "easily broken",
+          "very expensive",
+          "unusually heavy",
+          "newly made"
+        ],
+        "key": "c56680cdbaa5d69dbc88d6849239924bd6691cb7782cf83c04914befe9e2cc08",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "The company plans to expand its workshop by adding two rooms and several workstations.",
+        "choices": [
+          "make larger",
+          "close permanently",
+          "move elsewhere",
+          "make quieter"
+        ],
+        "key": "9d9b7e663712f7a394b6bf0e098149fdbc0a608ccde7f4ad37189228b67e2384",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "The driver was cautious on the icy road and kept a wide distance from other vehicles.",
+        "choices": [
+          "careful to avoid danger",
+          "uninterested in the journey",
+          "eager to arrive quickly",
+          "confident about the weather"
+        ],
+        "key": "315d4739c2f998df8a3ff48e768880ffd589fe602e98f026746fd038e3b7c266",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "The office replaced its obsolete filing machine because it could no longer handle the new format.",
+        "choices": [
+          "outdated",
+          "portable",
+          "complicated",
+          "valuable"
+        ],
+        "key": "724df31e31667808e4076ed2d047ea037ef8386134723bfa507a5147c2984a1f",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instructions were transparent: every fee and condition was clearly listed.",
+        "choices": [
+          "open and clear",
+          "brief and informal",
+          "strict but fair",
+          "difficult to enforce"
+        ],
+        "key": "fc615e3f8afacd70b20db98e92163176bba231084abc34377ce6d522f1e283de",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "Because the audience had limited time, the speaker gave a concise summary rather than a long account.",
+        "choices": [
+          "brief but complete",
+          "confusingly technical",
+          "strongly emotional",
+          "repeated several times"
+        ],
+        "key": "3744fa01e340ec5ae943aa30e8558eeaf5a882fd10bd4237df51ab3398952a8c",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "Once the final deadline passed, submitting the form became impossible; the result was inevitable.",
+        "choices": [
+          "certain to happen",
+          "easy to avoid",
+          "difficult to explain",
+          "likely to be delayed"
+        ],
+        "key": "151987c23b55125605471e028856b497333f68232a762adaf4c883b01097e81d",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "The panel included members from both sides and judged each application impartially.",
+        "choices": [
+          "without favouring either side",
+          "according to personal preference",
+          "after a long delay",
+          "with limited information"
+        ],
+        "key": "c8c196ea9a8570161a3ae75135c4b7057bdc0abb620df4b897c7d97065dc8138",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "The usually friendly exchange became hostile when both speakers began making personal accusations.",
+        "choices": [
+          "unfriendly and aggressive",
+          "careful and respectful",
+          "brief and businesslike",
+          "uncertain and hesitant"
+        ],
+        "key": "cdd2aee62421da07cee696bb55f7e2534c04033c877b14dfa588b3a7d5b23e65",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "The builders chose durable tiles that would withstand years of heavy use.",
+        "choices": [
+          "long-lasting",
+          "light-coloured",
+          "easily replaced",
+          "locally produced"
+        ],
+        "key": "42069305bfa81bf8b0dfb86c2dbb0adebc89d9f9dc313b49f1729f2a997d7406",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "The new rule will prohibit smoking inside the building, although it permits smoking in the outdoor area.",
+        "choices": [
+          "forbid",
+          "encourage",
+          "monitor",
+          "delay"
+        ],
+        "key": "0551f262383c9d42337c5a9db4335404531a8deccd110f8780a81057c0400a28",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "The shopkeeper was generous, giving the stranded family food without asking for payment.",
+        "choices": [
+          "willing to give freely",
+          "eager to bargain",
+          "slow to respond",
+          "careful with instructions"
+        ],
+        "key": "93f6b60cfe89b32978af7bcfdf3c263963ca02cd89d3b6ddc5e8f64dc04d6dc0",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "The road closure is temporary; traffic is expected to return to its usual route after the repair.",
+        "choices": [
+          "lasting only for a limited time",
+          "impossible to predict",
+          "caused by poor planning",
+          "intended to reduce speed"
+        ],
+        "key": "ac9ba60049664d4cd2a23db09b498be84b00d926bb35595a60e268afeb0b5d96",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Please retain your receipt until the returned item has been refunded.",
+        "choices": [
+          "keep",
+          "copy",
+          "submit",
+          "discard"
+        ],
+        "key": "2eb6c3385ccf18cb40fcf538f39f6f790f9742c21f52fc503d5d146e7fff180c",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "The directions were vague, so several visitors reached different entrances by mistake.",
+        "choices": [
+          "not clearly expressed",
+          "carefully illustrated",
+          "strictly enforced",
+          "repeated word for word"
+        ],
+        "key": "8fa539165b2c70a3b3983dac6dac7002ebb2be901ca2aced608f053c5582fad6",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "It was evident from the wet footprints that someone had entered the room during the rain.",
+        "choices": [
+          "clear",
+          "unlikely",
+          "irrelevant",
+          "secret"
+        ],
+        "key": "187441a1f03dc7e3bb02ba7ebf1822a938648421f081fae2f1e6bce7e8ed2b48",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "Regular practice was beneficial: her accuracy improved and she made fewer careless errors.",
+        "choices": [
+          "helpful",
+          "expensive",
+          "unexpected",
+          "temporary"
+        ],
+        "key": "d0bc6a8c961c1bc1fde02b2eccc8107cb4f3595210f24878236e51158ea76ed6",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "As the battery lost charge, the brightness of the screen began to diminish.",
+        "choices": [
+          "decrease",
+          "flicker",
+          "spread",
+          "stabilize"
+        ],
+        "key": "6b4fb4019ccc86d067287923d125cc3a21be1b5c24b14c167c0d94029398a82b",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Before the workshop began, the participants had to assemble the desk from its separate parts.",
+        "choices": [
+          "put together",
+          "take apart",
+          "decorate",
+          "inspect"
+        ],
+        "key": "b99f3f98bd5676490563212815c49a6cb83dd48e0cb23b5c4b6dfd0426d36d36",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "The repetitive data-entry task was tedious, and several workers found it difficult to stay focused.",
+        "choices": [
+          "boring and tiring",
+          "dangerous and urgent",
+          "short and simple",
+          "creative and rewarding"
+        ],
+        "key": "9cd33f2c1215ff86c080432ab0289b9397d4cba2643015ff3044326a741610b0",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "The room had adequate seating for the twenty guests, though there were no spare chairs.",
+        "choices": [
+          "enough for the purpose",
+          "more than could be used",
+          "poorly arranged",
+          "unusually comfortable"
+        ],
+        "key": "a24f9c4f2d89dfad10b4c61f825867708728cc4da25bb95685d51f14d81a16eb",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "The witness refused to conceal any detail and described exactly what she had seen.",
+        "choices": [
+          "hide",
+          "correct",
+          "repeat",
+          "question"
+        ],
+        "key": "4f5065ec7fd05a61e8c4d1a8a660d669e1c4eb049c436d57524cd56debe20e6f",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "After reviewing the safety plan, the manager agreed to endorse it and recommend its adoption.",
+        "choices": [
+          "support publicly",
+          "rewrite completely",
+          "delay indefinitely",
+          "criticize privately"
+        ],
+        "key": "e267669da32596b77551722c2569cfd14887fb2c58d73aa67bf6aeea9c3be30a",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "The leaking pipe needed urgent attention because water was already reaching the electrical equipment.",
+        "choices": [
+          "requiring immediate action",
+          "easy to repair",
+          "unlikely to cause harm",
+          "scheduled for next month"
+        ],
+        "key": "4b8982f49a3b3a2f04f9d8d1524a40562cf614e74c483ebebff12590d51aba12",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instructions were ambiguous: one sentence could reasonably be understood in two different ways.",
+        "choices": [
+          "open to more than one interpretation",
+          "written in simple language",
+          "based on outdated information",
+          "too short to be useful"
+        ],
+        "key": "881e328ff47db4241b2be54a1403b4ac5217b84abc874437a548af41f6dcb2f2",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "The doctor advised the patient to abstain from strenuous exercise until the injury healed.",
+        "choices": [
+          "refrain",
+          "increase",
+          "schedule",
+          "observe"
+        ],
+        "key": "cc1b3ced83b5b19292f552ef3f9ef23707e1a5f0f22dfbf7f0476787485bccd2",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "The report was impartial because it examined evidence both for and against the proposed change.",
+        "choices": [
+          "unbiased",
+          "incomplete",
+          "overly cautious",
+          "unofficial"
+        ],
+        "key": "7ea4fc2be7f5cd552e167d289dd0d89e89a3c81e4694e9d13ddd536861b15740",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "The spare key is essential; without it, staff cannot open the storeroom when the main key is missing.",
+        "choices": [
+          "absolutely necessary",
+          "rarely requested",
+          "difficult to copy",
+          "recently purchased"
+        ],
+        "key": "12e234ba877788edf1d18fbd1e5c6d1bff5cbd91fd3c9449e5d722c6409898ac",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Although the first explanation sounded plausible, the missing measurements made it impossible to confirm.",
+        "choices": [
+          "seemingly reasonable",
+          "completely proven",
+          "highly unusual",
+          "poorly written"
+        ],
+        "key": "72d96a4863fb622501b55c24a066c8565df712eb64330fc4d7524cfcb6bcfccb",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "The revised schedule is feasible because the team has enough time, equipment, and staff to complete it.",
+        "choices": [
+          "practical to carry out",
+          "certain to fail",
+          "expensive to print",
+          "difficult to explain"
+        ],
+        "key": "a97da1432d9eff3a461ed55173bfc384853441bf2db23e72bbbdc02da6366e4a",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "The scientist repeated the test to verify that the surprising result was not caused by a recording error.",
+        "choices": [
+          "confirm",
+          "challenge",
+          "conceal",
+          "predict"
+        ],
+        "key": "5e4519deeeb2f32bc7137e6e029a1ee9c18843b0d7e1e7fb4e138884b8037a08",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "The unexpected road closure forced the bus to take a detour through the neighbouring town.",
+        "choices": [
+          "a longer alternative route",
+          "a short stop",
+          "a sudden breakdown",
+          "a change of driver"
+        ],
+        "key": "df7a1f2292b357261e134cea57b19e5e4148aa91f66dadafbc270e198191cb56",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "The negotiator remained calm and tried to mediate between the two groups rather than taking sides.",
+        "choices": [
+          "help them reach an agreement",
+          "make their disagreement public",
+          "decide which group was at fault",
+          "end the meeting immediately"
+        ],
+        "key": "827b201bdc14e7e74dac2a2d22aaedf865fda090d162714de486f211435ed2c4",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "The map is outdated; a newly built bridge and two closed roads do not appear on it.",
+        "choices": [
+          "no longer current",
+          "difficult to fold",
+          "drawn to scale",
+          "missing a title"
+        ],
+        "key": "a910deffb5afe67cc21ec352d087b3f24cb6fc16300a8a52f299ff7db2d2e3c1",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "The company will allocate one desk to each trainee so that everyone has a place to work.",
+        "choices": [
+          "assign",
+          "remove",
+          "repair",
+          "share"
+        ],
+        "key": "d89adc1f534671c27323a82a61f584784d9f6c2abe9b704a6267422a49fe0005",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "The editor removed redundant sentences because they repeated points already made in the article.",
+        "choices": [
+          "unnecessary through repetition",
+          "essential to the argument",
+          "difficult to understand",
+          "carefully researched"
+        ],
+        "key": "fe6952f0458ad0130bb8325c5bbbd771a3ff5b48d521ea63cd1903e90f306df5",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "The medicine can relieve the pain for a few hours, but it does not treat the underlying cause.",
+        "choices": [
+          "ease",
+          "measure",
+          "cause",
+          "prolong"
+        ],
+        "key": "1164ff2417fe85952d0b5a7282e0c4d1080e148a60a6076e714c53aca8c12181",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Despite the team's repeated efforts, the equipment remained intact and showed no sign of damage.",
+        "choices": [
+          "whole and undamaged",
+          "clean and polished",
+          "new and unused",
+          "securely locked"
+        ],
+        "key": "1963f4e26ed06787060e41515b9b1bc61764d6dd64b6bbbdf1eb5f0f136982cf",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "The museum's description of the event was accurate and free from exaggeration or bias.",
+        "choices": [
+          "objective",
+          "entertaining",
+          "brief",
+          "controversial"
+        ],
+        "key": "49b5a0971adb9d6a5edb943d16003f517a56742080e3d386606d8432d859859d",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instructions were explicit: they stated exactly where to sign and which documents to attach.",
+        "choices": [
+          "clearly and directly stated",
+          "suggested without explanation",
+          "written in a friendly tone",
+          "limited to one page"
+        ],
+        "key": "5e5fdca92ea5a237fbf3b61e38543fe91b19b461c03dee2e0f8b7b4127e13ad9",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "The two accounts were contradictory: one placed the meeting at noon and the other placed it at dusk.",
+        "choices": [
+          "in conflict with each other",
+          "equally detailed",
+          "difficult to remember",
+          "based on the same evidence"
+        ],
+        "key": "6d28479f5b8b338de7e7d09b3ddfc593e69bbc96fda37af1cc629a876428f0b7",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instructions were coherent, moving logically from preparation to the final steps.",
+        "choices": [
+          "logically connected",
+          "unusually brief",
+          "open to dispute",
+          "written by experts"
+        ],
+        "key": "ab5ce9932c4490aa071a1acfaf14d91db0ae0c9013643fc7970e2e4e221506bd",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "The committee asked for a concise proposal that presented the main points without unnecessary detail.",
+        "choices": [
+          "brief",
+          "persuasive",
+          "technical",
+          "confidential"
+        ],
+        "key": "390cd00aaf85ae3c5d61ca5086ae50b003df92b08c148cd29e70fa9383292372",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "The review was comprehensive: it covered every department and examined each stage of the process.",
+        "choices": [
+          "complete and wide-ranging",
+          "strongly critical",
+          "easy to read",
+          "based on personal opinion"
+        ],
+        "key": "b23d62d13d3f29818563e56765206f23aa9c7f235bbc752b91c9c1e81b0aedf1",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "The charity's funds are limited, so it must use them judiciously and avoid unnecessary spending.",
+        "choices": [
+          "wisely and carefully",
+          "quickly and secretly",
+          "equally among all requests",
+          "without keeping records"
+        ],
+        "key": "2d7f711e705ccb1b7be96b45410d7377b5c9acac2c312fa9c763fa7880b3f99f",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "Rather than guessing, the analyst made a tentative estimate and clearly labelled it as uncertain.",
+        "choices": [
+          "provisional",
+          "final",
+          "careless",
+          "excessive"
+        ],
+        "key": "1419793308388ceaed16710525ed7f784495ba6b0c1f12db37bf545bdcf17462",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "The manager said the missed delivery was an isolated incident, not a problem that happened regularly.",
+        "choices": [
+          "a single separate occurrence",
+          "a planned interruption",
+          "a widespread failure",
+          "a repeated warning"
+        ],
+        "key": "4b730e1a2872f69aa6041ffc75782307caa32c568d1ff26b55d853faaef30d70",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "The village's water supply was vulnerable to drought because it depended on one small reservoir.",
+        "choices": [
+          "at risk of being harmed",
+          "protected from change",
+          "easy to expand",
+          "unlikely to be used"
+        ],
+        "key": "dd717acf681eeec7fdfb82146724046cfc2b0cd768f2cbf297ead7d8a87b8c64",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "The auditor found a discrepancy between the amount recorded in the ledger and the amount in the receipt.",
+        "choices": [
+          "a difference that should be explained",
+          "a regular monthly payment",
+          "a mistake in spelling",
+          "a missing signature"
+        ],
+        "key": "333c76f65e6f151c3b08ffa2a679b528671d42e89043c9e366a2f1c0978e0814",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "The clinic provides a reliable service: patients can count on it to open at the stated hours.",
+        "choices": [
+          "dependable",
+          "unusually advanced",
+          "low-cost",
+          "widely advertised"
+        ],
+        "key": "f6e890dc4482c8663a19fa60d87d4a737ed3d46e8155dd1b602db64f79da0827",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "The coach used a practical example that learners could apply to a problem they might actually face.",
+        "choices": [
+          "relevant to real situations",
+          "based only on theory",
+          "difficult to verify",
+          "unrelated to the lesson"
+        ],
+        "key": "172ad20f4ea2180a32d1f110f0bbb700f52d03491103c3787240e70d3f297109",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "The guard remained vigilant during the night shift and noticed the gate opening at an unusual hour.",
+        "choices": [
+          "watchful and alert",
+          "tired and distracted",
+          "strictly silent",
+          "easily reassured"
+        ],
+        "key": "693c41569b9616dae7bac71b9c34fb8036ee4cfb296596a21f3e4894a9c6ce24",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "The report was revised to remove ambiguous phrases that readers had interpreted in conflicting ways.",
+        "choices": [
+          "unclear or open to several meanings",
+          "incorrectly punctuated",
+          "too formal for its audience",
+          "unnecessarily emotional"
+        ],
+        "key": "b43c06d85bf686909ce1993bdd8eb095826f129c3ff6ca4430f500524e822f14",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "The new system is compatible with the older printer, so both devices can work together.",
+        "choices": [
+          "able to function together",
+          "less expensive than",
+          "more powerful than",
+          "physically attached to"
+        ],
+        "key": "23f66d8f96205581b0033fc43649b727598bc8e4ce5a4a3d6634774423296d1e",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "The official gave a candid account of the mistake and did not try to make it sound less serious.",
+        "choices": [
+          "honest and direct",
+          "carefully rehearsed",
+          "unnecessarily detailed",
+          "uncertain and hesitant"
+        ],
+        "key": "04eccbdde16d0b2e42ecc8484c06980821632ea63de6c654d5354f8f22142224",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "The final paragraph was redundant because it repeated the conclusion in nearly identical words.",
+        "choices": [
+          "repetitive and unnecessary",
+          "essential to the meaning",
+          "difficult to translate",
+          "based on new evidence"
+        ],
+        "key": "eea02f0ea2ac62d6cb72c66356453624ea7191d17180ecdf9cf658c75bd2da66",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instructions were precise, naming the exact file, folder, and deadline.",
+        "choices": [
+          "exact and specific",
+          "short and informal",
+          "complicated and lengthy",
+          "general and flexible"
+        ],
+        "key": "96e1c03778270f0c4f5c5f641e23fd43e7478b6ea6bc97b891742aab94c7bb16",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "The reporter tried to remain neutral and included statements from both sides of the dispute.",
+        "choices": [
+          "not supporting either side",
+          "unable to reach a conclusion",
+          "unaware of the disagreement",
+          "critical of both sides"
+        ],
+        "key": "69508afcee0165f6c3c689ff875128e33d3433c3a7f5757700f07ea8470e98b2",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "A heavy storm is imminent, so the outdoor event will be moved indoors before the rain begins.",
+        "choices": [
+          "about to happen",
+          "unlikely to occur",
+          "already finished",
+          "difficult to describe"
+        ],
+        "key": "f3bc2301e88bf6571d4aa177e5873ab2a9f59c2cc04a79e35d612a340b00c033",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "The witness gave a credible explanation that matched the times shown on the security recording.",
+        "choices": [
+          "believable",
+          "incomplete",
+          "unusual",
+          "unimportant"
+        ],
+        "key": "04c51fc77bdd92996e703c3463fd5eddef0b6b7ec2460d97b96ad99396f43962",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Because the evidence was inconclusive, the panel could not determine which explanation was correct.",
+        "choices": [
+          "not decisive",
+          "carefully organized",
+          "secretly obtained",
+          "strongly persuasive"
+        ],
+        "key": "51eef87f58e672fb6852217ce23c650ee651e0587c0eed1cd7ad00eb26d1235c",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "The revised form is mandatory; applicants must complete it before their requests can be processed.",
+        "choices": [
+          "required",
+          "optional",
+          "recommended",
+          "temporary"
+        ],
+        "key": "33e7b81e101b7448155903e3845925d3d8d083f9c50bc6ba1094ba33a73e86b8",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "The technician was meticulous, checking each connection and recording every small adjustment.",
+        "choices": [
+          "very careful about details",
+          "quick to change plans",
+          "unwilling to follow rules",
+          "concerned mainly with cost"
+        ],
+        "key": "d7f0ce06403090ad502cfc81cf4b363156aed57593325527d341e1a90cbb1bf2",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "The sudden loss of electricity disrupted the interview, and the conversation had to stop for several minutes.",
+        "choices": [
+          "interrupted the normal progress",
+          "made the discussion more useful",
+          "changed the subject gradually",
+          "ended the interview permanently"
+        ],
+        "key": "77a9d07abe9abfbbe05dfc73c191545c3c45a72feeb049ce91925c24ed731dec",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "The officer chose to disclose the error immediately rather than conceal it from the supervisor.",
+        "choices": [
+          "reveal",
+          "correct",
+          "repeat",
+          "investigate"
+        ],
+        "key": "d0f8a7e9a4c9316cc0be04e7ffb73939150c77f2fc5db503e7498b8bf3386e10",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "The short break helped restore the team's morale after several difficult weeks.",
+        "choices": [
+          "confidence and enthusiasm",
+          "speed and efficiency",
+          "rules and procedures",
+          "size and membership"
+        ],
+        "key": "e8a53e412af1b0192c713001c831298ae5b7ff8ebe4fb14e8b7a2acea44bfb09",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "The supply of spare parts is finite, so the workshop must use them carefully until new stock arrives.",
+        "choices": [
+          "limited in amount",
+          "available without end",
+          "difficult to identify",
+          "unfit for repair"
+        ],
+        "key": "52e250c1d185460efc3c5d843ead0b1f7b0f90e82ab4706b94d2d4ce67880c4b",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "The speaker's argument was persuasive because it used clear evidence and addressed the audience's concerns.",
+        "choices": [
+          "convincing",
+          "entertaining",
+          "complicated",
+          "unexpected"
+        ],
+        "key": "23092eb8daa29c0717d12e588277d0ab467ae53a286affb7331a10334dfdec46",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "The team made a provisional booking, which it could confirm or cancel after checking the final dates.",
+        "choices": [
+          "temporary and not yet final",
+          "fully paid and unchangeable",
+          "unavailable to the team",
+          "made without permission"
+        ],
+        "key": "ea69208bc14d1a80651ce2d51714ed6fd7d8c036e042790c32ca01f06cc6dc87",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "The two departments reached a consensus after discussing the options and agreeing on one shared plan.",
+        "choices": [
+          "general agreement",
+          "a formal disagreement",
+          "a personal preference",
+          "a temporary pause"
+        ],
+        "key": "c118fd98673be55c36cc2b86171e6fda0db994d251e9351862702f632a22c277",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instructions were inconsistent: one section required a signature while another said it was unnecessary.",
+        "choices": [
+          "not in agreement with each other",
+          "too detailed to follow",
+          "written in a foreign language",
+          "unchanged over time"
+        ],
+        "key": "3c70c1fd054a34aae10b1e0e28a4d3e65156fc6de1fb54b06c847dc87ad141ad",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "The researcher cited a reliable source whose figures could be checked against the original records.",
+        "choices": [
+          "trustworthy",
+          "popular",
+          "recently published",
+          "easy to access"
+        ],
+        "key": "8652e0d76322d50b55b7ab6014b64b0eef1571bf1a6fed1e37cff88bbd74f710",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "The charity distributed blankets equitably, giving each household a fair share according to its needs.",
+        "choices": [
+          "fairly",
+          "rapidly",
+          "secretly",
+          "uniformly"
+        ],
+        "key": "4213eb3793af3a340a7ec6a5c03d957e11317ccd5fb80476bf7f6d8d806a98c1",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "The receptionist was courteous, greeting each visitor politely even when the waiting room was busy.",
+        "choices": [
+          "polite and respectful",
+          "quiet and reserved",
+          "quick and efficient",
+          "strict and demanding"
+        ],
+        "key": "dc8035c8edb8f14c23e1be3958c5ffc7a0efe0b495eeaf291bfb21794f1745a1",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "The plan is adaptable: if the weather changes, the activities can be moved indoors without difficulty.",
+        "choices": [
+          "able to be changed for new conditions",
+          "designed for one fixed situation",
+          "too complicated to explain",
+          "unlikely to be completed"
+        ],
+        "key": "e9e7d73309281c0869c4ca598bcd750f00e625d0fe4f53780c509bf9cfb7b04a",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "The road signs were conspicuous, making them easy to notice from a distance.",
+        "choices": [
+          "easy to see",
+          "difficult to understand",
+          "placed too close together",
+          "unnecessary for drivers"
+        ],
+        "key": "35c5072072e18e58f0b92b72d5afb724a81181a8a0ba12caaf7bd0bf11323519",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "The committee postponed its decision because more evidence was needed; the choice was deferred until next week.",
+        "choices": [
+          "delayed until a later time",
+          "rejected without discussion",
+          "made on behalf of someone",
+          "changed into a different choice"
+        ],
+        "key": "5413f661614a3d9d18c0dcbe9383f4420b452717fd13e3b4773e9af9fd55bbeb",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "The museum display is intended to preserve the documents so future visitors can examine them.",
+        "choices": [
+          "protect and keep in good condition",
+          "copy and distribute widely",
+          "translate into another language",
+          "remove from public access"
+        ],
+        "key": "d4ec3c168e3a4a8a490487854a9ea0a507c61b5fbe19296a8bae2289eeed780e",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "The supervisor gave a subtle hint rather than stating the answer directly, and only attentive listeners noticed it.",
+        "choices": [
+          "indirect and not immediately obvious",
+          "loud and difficult to ignore",
+          "incorrect but entertaining",
+          "formal and widely publicized"
+        ],
+        "key": "80b9ed4ca8feb42553daf6e625433be9d1dddbbea2c13cdb9e2ee7aa104e156a",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "The damaged bridge is unsafe, so pedestrians are prohibited from crossing it until repairs are complete.",
+        "choices": [
+          "not allowed",
+          "not expected",
+          "not prepared",
+          "not encouraged"
+        ],
+        "key": "8a6c5574e386b15379f6390d80248aab0e82402714dad076488f8953235884a7",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "The applicant's answer was relevant because it addressed the question instead of discussing an unrelated topic.",
+        "choices": [
+          "connected to the matter being discussed",
+          "correct in every detail",
+          "expressed in a formal style",
+          "supported by several examples"
+        ],
+        "key": "b28cd86849f84189d5971b690fba5c4e3d7602b9dd30afe34a98ccf275c83513",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "The results were preliminary; the researchers said that further testing was needed before drawing a firm conclusion.",
+        "choices": [
+          "early and not yet final",
+          "incorrect and unusable",
+          "complete and conclusive",
+          "unrelated to the study"
+        ],
+        "key": "bf47058a596e7daee505468fc6aece54f2595a864eff98fb4d61a844f55715e5",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "The team chose a sustainable method that could continue for years without exhausting local resources.",
+        "choices": [
+          "able to continue over the long term",
+          "cheap to begin but costly to maintain",
+          "dependent on frequent outside help",
+          "designed to produce a quick result"
+        ],
+        "key": "fe5609b79d1efa7abf24b8adcd943bf566a33920630cb2a9a4d4a2d571e879f7",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "The warning was explicit, stating that the laboratory must be evacuated if the alarm sounds.",
+        "choices": [
+          "clearly stated",
+          "quietly delivered",
+          "unlikely to be followed",
+          "open to interpretation"
+        ],
+        "key": "8b8ae8ec4639b11c6f783bf64a4931183a3ca797985f8acc202b34953f6b994a",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "The judge was impartial, considering the evidence from each party before reaching a decision.",
+        "choices": [
+          "fair and unbiased",
+          "strict and impatient",
+          "uncertain about the law",
+          "influenced by public opinion"
+        ],
+        "key": "94dd08d77c2edd7b2c498973da2995ebc9c90b1a57038f2e8dfbd0a1ccb0385f",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "The new policy is optional; employees may use the service, but they are not required to do so.",
+        "choices": [
+          "not compulsory",
+          "available only temporarily",
+          "strongly recommended",
+          "limited to managers"
+        ],
+        "key": "28d0dc8a2ce7f4cb1eb023e3f9bedf1b1ae01399fe748bca198d31109295abbb",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "The presenter summarized the complex proposal in a lucid explanation that all participants could follow.",
+        "choices": [
+          "clear and easy to understand",
+          "brief but incomplete",
+          "formal and impersonal",
+          "uncertain and hesitant"
+        ],
+        "key": "1cc23c2cd373cc8873d53c1311cbae6cd21057eadefb9885c6e9ebb2097fa9f2",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "The medicine should be stored in a cool, dry place because moisture can impair its effectiveness.",
+        "choices": [
+          "weaken or reduce",
+          "measure precisely",
+          "restore completely",
+          "protect from theft"
+        ],
+        "key": "fe15952d92cb7230f977ea766b00a0c892d42f9c96b0df0ef17e15a3b54e62b6",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "The residents were unanimous in supporting the repair, with every person present voting in favour.",
+        "choices": [
+          "in complete agreement",
+          "divided into equal groups",
+          "uncertain about the outcome",
+          "opposed to the proposal"
+        ],
+        "key": "4b7ea1d6eb35e48eb992f73d2c19bb468ba0915f60c58c16e2637e89d99a6f08",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "The instruction to 'submit it soon' was vague because it gave no date or precise time.",
+        "choices": [
+          "unclear and imprecise",
+          "strict and inflexible",
+          "unusually detailed",
+          "difficult to translate"
+        ],
+        "key": "8a5d0186463d03131640c6c8499c5f6034f94f983e8df0b0b3035348c5589127",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "The accountant reconciled the two statements by checking each entry until their totals matched.",
+        "choices": [
+          "made them agree",
+          "filed them separately",
+          "summarized them briefly",
+          "converted them into another format"
+        ],
+        "key": "0115f09449478cbd9ac7d84c3a95f10f2e1f480c8538b8e03ab4bfb7336b660f",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "The guide's account of the route was accurate, and every landmark matched what the travellers saw.",
+        "choices": [
+          "correct and precise",
+          "entertaining and lively",
+          "brief and incomplete",
+          "uncertain and cautious"
+        ],
+        "key": "263273ddc4b18d59b2c6fc2415db0e2ebc228015ea7bfb041c4452cba35f3e21",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "The teacher gave a hint to facilitate the discussion, making it easier for quieter students to contribute.",
+        "choices": [
+          "make easier",
+          "bring to an end",
+          "make more formal",
+          "delay until later"
+        ],
+        "key": "86477f4499216e4127531c258d413f4e778085f5d13fa0d04c42bdbd88930c42",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "The repair was minor: it required tightening one screw and did not involve replacing any parts.",
+        "choices": [
+          "small in scale",
+          "difficult to understand",
+          "important to the outcome",
+          "likely to happen again"
+        ],
+        "key": "2c24e4a70fa16c8638df31dd757f739c65af946d5b030033393c65e5b87a2729",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "de47f8da56e272ee48759da3b6f0d8bfb20463b714a8b60f851452c4e9acf97b",
+      "sourceQuestionNumbers": [
+        28,
+        50,
+        9,
+        75,
+        94,
+        84,
+        25,
+        63,
+        47,
+        19,
+        7,
+        78,
+        58,
+        20,
+        80,
+        52,
+        14,
+        36,
+        73,
+        88,
+        71,
+        83,
+        57,
+        18,
+        31,
+        22,
+        68,
+        10,
+        90,
+        51,
+        4,
+        44,
+        72,
+        96,
+        24,
+        12,
+        53,
+        99,
+        69,
+        33,
+        85,
+        3,
+        67,
+        40,
+        27,
+        60,
+        87,
+        32,
+        55,
+        6,
+        23,
+        61,
+        86,
+        13,
+        46,
+        93,
+        37,
+        11,
+        64,
+        49,
+        34,
+        59,
+        97,
+        16,
+        76,
+        81,
+        54,
+        65,
+        38,
+        17,
+        98,
+        1,
+        29,
+        79,
+        41,
+        48,
+        5,
+        26,
+        70,
+        92,
+        30,
+        56,
+        77,
+        82,
+        15,
+        42,
+        95,
+        21,
+        62,
+        8,
+        66,
+        2,
+        89,
+        43,
+        35,
+        45,
+        39,
+        74,
+        91
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
