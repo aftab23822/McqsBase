@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-vocabulary-context",
   "createdAt": "2026-12-21T05:00:58.867824+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nts-vocabulary-context",
     "title": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
@@ -2869,5 +2869,8 @@
     "2026-12-21T19:05:00+05:00",
     "2026-12-21T21:59:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
