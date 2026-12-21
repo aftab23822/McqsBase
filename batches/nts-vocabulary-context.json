@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-vocabulary-context",
   "createdAt": "2026-12-21T05:00:58.867824+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nts-vocabulary-context",
     "title": "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
@@ -1603,7 +1603,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-21T10:23:00+05:00"
     },
     {
       "part": 2,
@@ -1884,7 +1885,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-21T13:17:00+05:00"
     },
     {
       "part": 3,
@@ -2165,7 +2167,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-21T16:11:00+05:00"
     },
     {
       "part": 4,
@@ -2446,7 +2449,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-21T19:05:00+05:00"
     },
     {
       "part": 5,
@@ -2678,7 +2682,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-vocabulary-context",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-21T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2761,5 +2766,13 @@
         "sha256": "d044085e18dabc6ed4e294cc389689d0e45233ff355bed920cc001010ed692ee"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-21T10:23:00+05:00",
+    "2026-12-21T13:17:00+05:00",
+    "2026-12-21T16:11:00+05:00",
+    "2026-12-21T19:05:00+05:00",
+    "2026-12-21T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
