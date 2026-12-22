@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "mdcat-microbiology-immunity": {
+    title: "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+    excerpt:
+      "Practise core microbiology and immune-response concepts with 100 original multiple-choice questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-22",
+    readTime: "34 min",
+    content: null,
+    body: readImportedBlogBody("mdcat-microbiology-immunity")
+  },
   "nts-vocabulary-context": {
     title: "99 NTS-Style Vocabulary-in-Context MCQs with Explanations",
     excerpt:
