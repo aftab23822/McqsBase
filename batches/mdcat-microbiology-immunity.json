@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-microbiology-immunity",
   "createdAt": "2026-12-22T06:19:34.548292+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "mdcat-microbiology-immunity",
     "title": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
@@ -2596,5 +2596,83 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "mdcat-microbiology-immunity",
+    "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+    "sourceTitle": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+    "sourceContentHash": "d50f0811692d4b28fc734f8012c7d609f5261e3c9a8d66c19fab9b46d0c71bd9",
+    "productionDeployment": {
+      "id": 8749560981,
+      "sha": "1271128c0b82fec8ff6d795f5198d8a610726404",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-22T06:19:34.127733+00:00",
+      "url": "https://mcqs-base-bo4ahjlwm-as-projects-10921176.vercel.app",
+      "publisherRunId": 50987900970
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          34,
+          77
+        ],
+        "count": 2,
+        "durationSeconds": 71,
+        "sha256": "39351553750baedb868abc2fd6947183cd2d1373c8989960840d8d5988474cda"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          19,
+          81
+        ],
+        "count": 2,
+        "durationSeconds": 68,
+        "sha256": "f229dcd04f667abffa770fd15bb5a129fdb822bf45664862b9f59c16cdf03f37"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          50,
+          45,
+          17
+        ],
+        "count": 3,
+        "durationSeconds": 81,
+        "sha256": "a633c3a706481e73333dc4d9cb339458e7a4b6b9cee955d177e29543e343ada3"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          32,
+          96
+        ],
+        "count": 2,
+        "durationSeconds": 66,
+        "sha256": "d355301d940f975ff0c7c640b93828cd6ab215751b43ed7e7b9166263a640e3e"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          72,
+          23,
+          5
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "8f54e5d78cff247fc191047aa8bdf6d76c3f5bfea5fe76af7a12b87d6b13dd1a"
+      }
+    ]
+  }
 }
