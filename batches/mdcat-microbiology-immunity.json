@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-microbiology-immunity",
   "createdAt": "2026-12-22T06:19:34.548292+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "mdcat-microbiology-immunity",
     "title": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
@@ -2782,5 +2782,8 @@
     "2026-12-22T19:24:00+05:00",
     "2026-12-22T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
