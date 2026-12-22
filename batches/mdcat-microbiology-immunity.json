@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "mdcat-microbiology-immunity",
+  "createdAt": "2026-12-22T06:19:34.548292+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "mdcat-microbiology-immunity",
+    "title": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8749560981,
+      "sha": "1271128c0b82fec8ff6d795f5198d8a610726404",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-22T06:19:34.127733+00:00",
+      "url": "https://mcqs-base-bo4ahjlwm-as-projects-10921176.vercel.app",
+      "publisherRunId": 50987900970
+    },
+    "fetchedAt": "2026-12-22T06:19:34.127733+00:00",
+    "contentHash": "d50f0811692d4b28fc734f8012c7d609f5261e3c9a8d66c19fab9b46d0c71bd9",
+    "questions": [
+      {
+        "question": "Which feature is present in a typical bacterial cell but absent from a virus particle?",
+        "choices": [
+          "A membrane-bound nucleus",
+          "A cellular cytoplasm containing ribosomes",
+          "A protein coat",
+          "Genetic material"
+        ],
+        "key": "f8b8045a7f5c026e74cbe9587032632b9ef5b9a6f9de14ca1f6a9031f4203e04",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bacterial cell has a cell wall containing peptidoglycan. Which broad group does this identify?",
+        "choices": [
+          "Bacteria",
+          "Viruses",
+          "Fungi",
+          "Protozoa"
+        ],
+        "key": "830806fb8559c09ff3ce3f2055bd99058d03846bad1c7077178ff6b83c6ad404",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main role of a bacterial capsule when one is present?",
+        "choices": [
+          "Making ATP by photosynthesis",
+          "Helping the cell resist drying and evade phagocytosis",
+          "Producing ribosomal subunits",
+          "Separating DNA into chromosomes"
+        ],
+        "key": "f82e05134161e8db71e12bb5c6c441728b9552572eab3d098dd0d0396241a2fd",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bacterium moves using a long, rotating protein structure. What is this structure?",
+        "choices": [
+          "Pilus",
+          "Flagellum",
+          "Capsule",
+          "Endospore"
+        ],
+        "key": "eb91906f0c80784a621509255a44f42d8179180c8485ebe25378695505c6a79a",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which bacterial structure is most directly involved in protein synthesis?",
+        "choices": [
+          "Ribosome",
+          "Capsule",
+          "Cell wall",
+          "Flagellum"
+        ],
+        "key": "bb60bd2070881fcfb201ad801a8d333df55e06429a4adb0e6ca0ca09fe26137a",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterium's circular DNA lies in a region not surrounded by a membrane. What is that region called?",
+        "choices": [
+          "Nucleoid",
+          "Nucleolus",
+          "Mitochondrion",
+          "Golgi body"
+        ],
+        "key": "5b708961358dc5bcb441ab155190cc7c6931a6ed924185f1a366750eda463fdc",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes a plasmid?",
+        "choices": [
+          "A small DNA molecule that can replicate separately from the main chromosome",
+          "A membrane-bound bacterial organelle",
+          "A protein shell surrounding a virus",
+          "A type of bacterial ribosome"
+        ],
+        "key": "6e488b43b9ec1152a3901d18c25745a238d032e8bd5c0b38c59e2b7596a2627b",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the primary role of a bacterial endospore?",
+        "choices": [
+          "Reproduction by budding",
+          "Survival through unfavorable conditions",
+          "Rapid movement toward nutrients",
+          "Protein secretion"
+        ],
+        "key": "4b18dbc5ebc3c6fd2017af0389f0b79da8c227c4a0979c01f2825a69a52eafe0",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bacterium stains purple after Gram staining. What does this usually indicate?",
+        "choices": [
+          "It retained the crystal-violet stain because of its wall structure",
+          "It has no cell wall",
+          "It contains chitin in its cell wall",
+          "It is necessarily resistant to every antibiotic"
+        ],
+        "key": "da120e3c2e570cb2213813f9f3826c3a40c85cc92a849459e2f5be00bf634476",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why do Gram-negative bacteria usually appear pink after Gram staining?",
+        "choices": [
+          "They take up the counterstain after losing the primary stain",
+          "They contain no genetic material",
+          "Their walls are made only of cellulose",
+          "They produce a purple capsule"
+        ],
+        "key": "2f98075b22b166fa6e3096b77a43cbc6af5981e9c01538f0854f0728c61c7f6e",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about a virus is most accurate?",
+        "choices": [
+          "It reproduces independently in nutrient broth",
+          "It requires a host cell to make new virus particles",
+          "It is a prokaryotic cell",
+          "It always contains both DNA and RNA"
+        ],
+        "key": "d9608dd350510d811e26eeae27233c20c24b5234a9586d6251fd266353e15c7d",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the protein coat surrounding a virus genome called?",
+        "choices": [
+          "Capsid",
+          "Capsule",
+          "Cell wall",
+          "Nucleoid"
+        ],
+        "key": "4b63ccbf308d5a2ae02c5ab129b27fce16ae32804d6da4dd227eb987fb3e802a",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "An enveloped virus acquires its outer membrane mainly from which source?",
+        "choices": [
+          "A host-cell membrane",
+          "A bacterial peptidoglycan layer",
+          "A fungal cell wall",
+          "A viral ribosome"
+        ],
+        "key": "e712c806141622418c9800d80b025af6719d3f53d5a0fe662f43b9d8b4634a4e",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which type of genetic material may occur in a virus?",
+        "choices": [
+          "DNA or RNA",
+          "DNA and RNA in every virus",
+          "Only circular DNA",
+          "Only double-stranded RNA"
+        ],
+        "key": "06c26d3b245796fc6ac1c98cca79a2bdf571acf8dd36b36b9e17eb044dcc5202",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which organism is a fungus rather than a bacterium?",
+        "choices": [
+          "A yeast cell with a nucleus",
+          "A rod-shaped cell with peptidoglycan",
+          "A virus with an RNA genome",
+          "A bacterium with a capsule"
+        ],
+        "key": "f228a60f96899c5103b0b11e69ea64b3886630a5dfe81293ff13b9bbbbde8056",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature distinguishes a eukaryotic fungal cell from a typical bacterial cell?",
+        "choices": [
+          "A membrane-bound nucleus",
+          "A plasma membrane",
+          "Genetic material",
+          "Ribosomes"
+        ],
+        "key": "38e30ff7e0543905f864aed9ee0e6093a7ad64caffa1bf92412556bcac9ed6b3",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which wall material is characteristic of fungi?",
+        "choices": [
+          "Chitin",
+          "Peptidoglycan",
+          "Pseudomurein in all fungi",
+          "Cellulose in every fungal species"
+        ],
+        "key": "562ee4dec8f68b5230a9def1129487bda63d3eb846d71045fb4f37c0e80191dd",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterium has a spiral shape. Which shape term best fits it?",
+        "choices": [
+          "Bacillus",
+          "Coccus",
+          "Spirillum",
+          "Diplococcus"
+        ],
+        "key": "928b6e3bb0677e8b323a9e148e502a60dcf3d603e7d861fd4acdf07cf7108418",
+        "sourceNumber": 18,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which arrangement is described by the term diplococcus?",
+        "choices": [
+          "Pairs of spherical bacterial cells",
+          "Chains of rod-shaped cells",
+          "Clusters of spiral cells",
+          "Single elongated fungal cells"
+        ],
+        "key": "8f99398a2dbaaa01d0282e9fda81096abb2d183096ea611c700773a52d57b502",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterial culture is transferred to fresh nutrient medium. During which phase do cells adjust before rapid division?",
+        "choices": [
+          "Lag phase",
+          "Log phase",
+          "Stationary phase",
+          "Death phase"
+        ],
+        "key": "da545a988bbe1d977c8c8aab79851b7fdda558d79c140d832c53b5b6c2e9c8bc",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "When does a bacterial population typically increase most rapidly in a closed culture?",
+        "choices": [
+          "Lag phase",
+          "Exponential phase",
+          "Stationary phase",
+          "Death phase"
+        ],
+        "key": "fee583312c76433aaa88b74472ce07972d1cb8755df52218b3df67938bcba57f",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a closed culture, births and deaths become roughly balanced. Which phase is occurring?",
+        "choices": [
+          "Lag phase",
+          "Exponential phase",
+          "Stationary phase",
+          "Initial adaptation phase"
+        ],
+        "key": "0182017858138e93c4cf9177f7cb6e82fdfab796fbbf59710d4c0b248cc47b68",
+        "sourceNumber": 22,
+        "correctIndex": 2
+      },
+      {
+        "question": "A culture has more dying cells than newly formed cells. Which growth-curve phase does this describe?",
+        "choices": [
+          "Lag phase",
+          "Exponential phase",
+          "Stationary phase",
+          "Death phase"
+        ],
+        "key": "5962fff609319ef08acd390e74ba904d4d8f2050b83e7bd038ed0c3e5c3a2c77",
+        "sourceNumber": 23,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which condition is generally most favorable for enzyme activity in a bacterial species adapted to human tissues?",
+        "choices": [
+          "A temperature near 37°C",
+          "A temperature of 0°C",
+          "A temperature of 100°C",
+          "Any temperature, because enzymes are unaffected"
+        ],
+        "key": "cab729c525e93b5fb0ee980d1dfbbec2a2d115f6bb7a0bbaac703eabe5e49e31",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterium grows best at a pH close to 7. It is best described as what kind of organism?",
+        "choices": [
+          "Neutrophile",
+          "Extreme acidophile",
+          "Extreme alkaliphile",
+          "Obligate halophile"
+        ],
+        "key": "d05d6cbcc903ce7bf8a0fbac0216bd98cb8ad0e8dccf521501c35c37b2dd9ae0",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterial species grows only when oxygen is available. What is it called?",
+        "choices": [
+          "Obligate aerobe",
+          "Obligate anaerobe",
+          "Facultative anaerobe",
+          "Aerotolerant anaerobe"
+        ],
+        "key": "446bcbf4c23f2873967f9bde84a9bbb9cfd37299f1318b7dc4703c98f6c48a4f",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "A microbe grows without oxygen but can also use oxygen when it is available. Which term applies?",
+        "choices": [
+          "Obligate aerobe",
+          "Obligate anaerobe",
+          "Facultative anaerobe",
+          "Microaerophile"
+        ],
+        "key": "21dc141664cdfb85350cd334146cac2cd1a992767f4b4ccdf125245025ff7102",
+        "sourceNumber": 27,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which organism is most likely to be harmed by exposure to oxygen?",
+        "choices": [
+          "Obligate anaerobe",
+          "Obligate aerobe",
+          "Facultative anaerobe",
+          "Microaerophile"
+        ],
+        "key": "dfd41c9e73840f98cb440dd0a4263201d22a65b8bbe7f20e54680c5e448f3d6d",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a selective culture medium do?",
+        "choices": [
+          "Favors the growth of some microbes while inhibiting others",
+          "Makes every microbe grow at the same rate",
+          "Kills all microbes while preserving their DNA",
+          "Measures antibody concentration directly"
+        ],
+        "key": "e40b57e91b2f2bd0ac7ebd57bdb0fac6c770c0681c84d25e3d177e6d817cc635",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main purpose of a differential culture medium?",
+        "choices": [
+          "To distinguish organisms by visible biochemical reactions",
+          "To sterilize a specimen",
+          "To measure body temperature",
+          "To prevent all microbial growth"
+        ],
+        "key": "40ac4454b4f72449ce50f1fd8c6d77a6974589c45de77dae2a675426a21b82ea",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which method is most suitable for sterilizing heat-stable culture media in a laboratory?",
+        "choices": [
+          "Autoclaving with pressurized steam",
+          "Wiping with a dry cloth",
+          "Brief exposure to room light",
+          "Refrigeration"
+        ],
+        "key": "10fcdce034118b52b469c15268e013a29987d999a802070ea08020e95a2fb3c8",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does sterilization aim to accomplish?",
+        "choices": [
+          "Destroy or remove all forms of microbial life, including resistant forms",
+          "Reduce microbes on a surface but leave some alive",
+          "Kill only viruses",
+          "Slow microbial growth without killing cells"
+        ],
+        "key": "e82ca34daef23a5214c8d7eb25d0ea3311d34e1d613c5b3264a16d4cd03484f3",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "A disinfectant is applied to a nonliving work surface. What is its intended general role?",
+        "choices": [
+          "Reduce or destroy many harmful microbes on the surface",
+          "Create antibodies in the surface",
+          "Treat an infection inside the body",
+          "Guarantee destruction of every endospore in every use"
+        ],
+        "key": "e16841fa050dda3b79773220acb49864b76ed7484c6159be0881ce9faac77413",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is an antiseptic generally chosen over a surface disinfectant for skin?",
+        "choices": [
+          "Antiseptics are formulated for use on living tissue",
+          "Antiseptics sterilize skin permanently",
+          "Disinfectants cannot affect microbes",
+          "Skin has no living cells"
+        ],
+        "key": "30d217f9570dec2f0f39a3225e208c1d1f801b863029275a30a48d771464aa12",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which approach is especially useful for reducing microbes on heat-sensitive liquids?",
+        "choices": [
+          "Membrane filtration",
+          "Autoclaving at a high temperature",
+          "Dry-heat incineration",
+          "Boiling the liquid for several hours"
+        ],
+        "key": "0ed812e5668341cd4fad57cfa2edc13a5e1959cb9bfa8b3931900ecfa9eefa35",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Pasteurization primarily aims to do what?",
+        "choices": [
+          "Reduce harmful microbes and spoilage organisms in a food or drink",
+          "Make a product permanently sterile in every case",
+          "Convert bacteria into harmless fungi",
+          "Remove all water from a liquid"
+        ],
+        "key": "594a0ddd2ca5af27f9ff3db29413de64d8037b074f396ce2ad9e32c929d722c4",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does refrigeration usually slow microbial growth rather than sterilize food?",
+        "choices": [
+          "Low temperature slows many cellular reactions but does not eliminate all microbes",
+          "Cold instantly breaks every microbial DNA molecule",
+          "All microbes die at refrigerator temperatures",
+          "Refrigeration removes every nutrient from food"
+        ],
+        "key": "1a5ec45811296277e1a5bf10b53e82f691c20a0f80a5d6e20bb0718727b6c697",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterial cell becomes resistant after a random DNA change. What is the direct source of the new variant?",
+        "choices": [
+          "Mutation",
+          "Binary fission alone",
+          "Phagocytosis",
+          "Antibody secretion"
+        ],
+        "key": "f71544c3d04ff11711f38078a8dd3c48281880230f94fcb4da05c829ce44d746",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterium receives a resistance plasmid through direct cell-to-cell contact. Which process is this?",
+        "choices": [
+          "Conjugation",
+          "Transformation",
+          "Transduction",
+          "Translation"
+        ],
+        "key": "a115954bdb18ce902f1a036b4dc2bdb11238f5bb8d4428407d6582a26629b869",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterium takes up free DNA from its surroundings. Which process has occurred?",
+        "choices": [
+          "Conjugation",
+          "Transformation",
+          "Transduction",
+          "Transcription"
+        ],
+        "key": "c50bf546199a1f97ca6387ca3cbfeac232443597c51a82f8b9e2ccbaeaa69a90",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bacteriophage transfers bacterial DNA from one cell to another. What is this process called?",
+        "choices": [
+          "Transformation",
+          "Conjugation",
+          "Transduction",
+          "Replication"
+        ],
+        "key": "fdbf8a31d8388989468e68cfb138d5d11cdad6cf44ea8b1dd8d833127e8a4c97",
+        "sourceNumber": 41,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which statement correctly distinguishes transcription from translation?",
+        "choices": [
+          "Transcription makes RNA from DNA; translation uses RNA to make protein",
+          "Transcription makes protein from RNA; translation copies DNA",
+          "Both terms mean DNA replication",
+          "Translation makes DNA from protein"
+        ],
+        "key": "bb827eee7b875e942d636af9eeff44047b265e6f736862fd6ac59edb3a9fe1e9",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why can a mutation in a bacterial target protein reduce the effect of an antibiotic?",
+        "choices": [
+          "The drug may bind less effectively to the altered target",
+          "The mutation turns the bacterium into a virus",
+          "The target protein becomes a human antibody",
+          "The drug automatically disappears from the environment"
+        ],
+        "key": "03451ed2032ff185167254b2666d8c3f1aa58d8c9ad07e4dccdd2090527ca123",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterium produces an enzyme that inactivates an antibiotic. Which resistance mechanism is illustrated?",
+        "choices": [
+          "Drug inactivation",
+          "Increased drug uptake",
+          "Loss of all cell walls",
+          "Enhanced antibody production"
+        ],
+        "key": "217329d76b3012c35e48f8f518dc088d9931e9c55f0bd50730300a05decce389",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterial membrane protein pumps a medicine out of the cell. What resistance mechanism is operating?",
+        "choices": [
+          "Efflux",
+          "Drug-target amplification only",
+          "Transformation",
+          "Capsule staining"
+        ],
+        "key": "ea7a0768ce795d34eba3164faf33eadd77757f92d6a5160446907237f0812ef5",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is an antibiotic inappropriate for treating an infection caused only by a virus?",
+        "choices": [
+          "Antibiotics target bacterial processes that viruses lack",
+          "Viruses have peptidoglycan walls",
+          "Antibiotics always strengthen viral replication",
+          "Viruses are larger than bacterial cells"
+        ],
+        "key": "f314995751f10c970e2fafff83c95089a8a31a0f11eecb1f1db761e46353569e",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "A drug blocks bacterial peptidoglycan synthesis. Which structure is it directly disrupting?",
+        "choices": [
+          "Cell wall",
+          "Nucleoid",
+          "Capsid",
+          "Mitochondrion"
+        ],
+        "key": "e9d8192a41ee4c2e43374130f64423e2f143fe47a9f3712224b7e11e8df65b57",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "A drug selectively blocks bacterial ribosomes. Which process is most directly impaired?",
+        "choices": [
+          "Protein synthesis",
+          "Peptidoglycan breakdown",
+          "Viral envelope formation in every host cell",
+          "DNA uptake from the environment"
+        ],
+        "key": "58da946d7c289efbb497957f9d69d80f6ffce2356010b6f51053a635dc96725c",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main purpose of combining an antibiotic with a sensitivity test in a laboratory?",
+        "choices": [
+          "To assess which tested antibiotics inhibit the isolated bacterium",
+          "To identify the patient's blood group",
+          "To prove that every antibiotic will work in the body",
+          "To measure viral genome length"
+        ],
+        "key": "d6ea39f0dae5386fd253cd05dd2bd9deb5c1330c4981d95324cdf16f18efcc6c",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which immune defense is present from birth and responds rapidly without recognizing one specific pathogen first?",
+        "choices": [
+          "Innate immunity",
+          "Adaptive immunity",
+          "Immunological memory",
+          "Antibody class switching"
+        ],
+        "key": "f4bd15e658eea788ce271cb90dfac42c0afc055e653b442ecdd6b56934fe8acc",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which is an example of a physical first-line defense against infection?",
+        "choices": [
+          "Intact skin",
+          "Memory B cell",
+          "Antibody-secreting plasma cell",
+          "Cytotoxic T cell"
+        ],
+        "key": "41d46a24ed2c76b6ae766a420c2c666ea0bd879314a63dcfae712a00fe649362",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "Mucus in the respiratory tract helps protect the body mainly by doing what?",
+        "choices": [
+          "Trapping particles and microbes for removal",
+          "Producing bacterial peptidoglycan",
+          "Turning viruses into antibodies",
+          "Replacing all white blood cells"
+        ],
+        "key": "bac20573fadb0172b38800aece657a1b7a98e74859575c891e79aad2334197b8",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cells can engulf microbes and digest them?",
+        "choices": [
+          "Phagocytes",
+          "Red blood cells",
+          "Platelets",
+          "Mature sperm cells"
+        ],
+        "key": "00e4ec6283582dead1d96604488d4a32afa5243e7af0440ac0bcc2bcb3a76f2b",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cell type can mature into an antibody-secreting plasma cell?",
+        "choices": [
+          "B lymphocyte",
+          "Neutrophil",
+          "Red blood cell",
+          "Platelet"
+        ],
+        "key": "3f2d768f2707c9441710199a1a2d143b3a3b6450795230c77b7da0c93f3a1e4b",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the principal role of antibodies?",
+        "choices": [
+          "Bind specific antigens",
+          "Digest every pathogen directly",
+          "Produce red blood cells",
+          "Replicate viral genomes"
+        ],
+        "key": "b9ddbbcee783a6faa721c28e4e8c15f57ed9cbc8ec49119ebb07a80694e473fb",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "A pathogen surface molecule triggers a specific immune response. What is that molecule called?",
+        "choices": [
+          "Antigen",
+          "Antibiotic",
+          "Antiseptic",
+          "Enzyme substrate"
+        ],
+        "key": "927f5a0671862a53da5f21808f935f1d9e8e96bcdc4e1d032ceba76b8150c95f",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "A toxin is bound by an antibody so it cannot attach to host cells. What antibody action is illustrated?",
+        "choices": [
+          "Neutralization",
+          "Transduction",
+          "Conjugation",
+          "Opsonization only"
+        ],
+        "key": "8afd291bd40d22b559b3a6982fc947daaa849229b8c6302c12d84102b8bf849f",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "An antibody coats a bacterium and makes it easier for a phagocyte to engulf. What is this effect called?",
+        "choices": [
+          "Opsonization",
+          "Replication",
+          "Transformation",
+          "Lysis by mutation"
+        ],
+        "key": "6139c9fa86b3ae2a276bd9b45fca31259e65614a2500e70499b81b7e4b099b02",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cells are chiefly responsible for killing infected host cells in a targeted adaptive response?",
+        "choices": [
+          "Cytotoxic T cells",
+          "B cells that secrete antibodies only",
+          "Red blood cells",
+          "Platelets"
+        ],
+        "key": "df03a3c0868c75172e45215f884fe69426a75ee27032c17c13706464e8fb7a31",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the role of helper T cells in many adaptive immune responses?",
+        "choices": [
+          "Coordinate responses by signaling to other immune cells",
+          "Carry oxygen to tissues",
+          "Make peptidoglycan",
+          "Replace the skin barrier"
+        ],
+        "key": "2a31912c0da90da2febb5fd9bafba050c44dd13d9c0fc6999cd59763c5055735",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is a secondary response to the same antigen often faster than the primary response?",
+        "choices": [
+          "Memory cells formed earlier respond more rapidly",
+          "The antigen becomes a bacterial cell",
+          "All antibodies remain permanently at a maximum level",
+          "Innate immunity changes into a virus"
+        ],
+        "key": "e16006cd229f759a508fba5bd89743bd16bfc5164a12a99441a4c69033eebc34",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vaccine exposes the immune system to an antigen in a controlled way. What is the intended adaptive benefit?",
+        "choices": [
+          "Formation of immune memory without relying on the disease itself",
+          "Permanent removal of every microbe from the environment",
+          "Immediate replacement of all innate defenses",
+          "Direct destruction of all future pathogens by the vaccine"
+        ],
+        "key": "a42a39928cc7c5d46736f250c1d9d4f27967776bcdcad37724b43db1a0f6f947",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which type of immunity results when a person receives ready-made antibodies from another source?",
+        "choices": [
+          "Passive immunity",
+          "Active immunity",
+          "Innate immunity only",
+          "Autoimmunity"
+        ],
+        "key": "f95972dc571bb12771d465bf3a0aef9973fe5a74d8a1afcfad4ce0aa9da0234e",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which example produces active immunity?",
+        "choices": [
+          "The person's immune system makes antibodies after vaccination",
+          "Ready-made antibodies are injected",
+          "Antibodies cross the placenta from a parent",
+          "Antibody-containing serum is transferred"
+        ],
+        "key": "7f79d8fd81ee7b3eb67aa92e3d5d09f62e110229dddfb569362a8eb947a995c8",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does passive antibody protection usually fade over time?",
+        "choices": [
+          "Transferred antibodies are broken down and are not continually replaced by the recipient's memory response",
+          "The antibodies become bacteria",
+          "Passive immunity permanently deletes B cells",
+          "The immune system stops containing blood"
+        ],
+        "key": "97631166b2af7ed465172253706bccd976a816dcf944a4deafbb2050b1b8dc9f",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which immunoglobulin class is most abundant in blood serum in a typical adult?",
+        "choices": [
+          "IgG",
+          "IgE",
+          "IgD",
+          "IgA"
+        ],
+        "key": "3333a4977ce03282ddff08f29c6e0e5639f6d3247344c8f3a1b4094d6896161d",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which antibody class is especially important in many mucosal secretions, such as saliva?",
+        "choices": [
+          "IgA",
+          "IgE",
+          "IgD",
+          "IgM"
+        ],
+        "key": "4e673846a04a2367ab61a3c715be5fa101dbcae614d36a7a56149de3ca474731",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which antibody class is commonly the first produced in a primary response to a new antigen?",
+        "choices": [
+          "IgM",
+          "IgG",
+          "IgE",
+          "IgD"
+        ],
+        "key": "5647cf36f0c43aad5c0e57cce8ebf75a051a55c3bfae0233fb18fc5437ddf115",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which antibody class is most closely associated with immediate allergic reactions?",
+        "choices": [
+          "IgE",
+          "IgA",
+          "IgD",
+          "IgM"
+        ],
+        "key": "ed5fd14c530f77ab4a525b129d0056214b44bcfe4e627f99be0c07e5f0385815",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "An immune system mistakenly attacks the body's own tissues. What is this type of response called?",
+        "choices": [
+          "Autoimmunity",
+          "Passive immunity",
+          "Opsonization",
+          "Immunization"
+        ],
+        "key": "4fceeb4597ebbff3888f1f6c6e7967586f5bfcebd7fb1d264c07fc03339427f0",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which immune cells release histamine during many immediate allergic reactions?",
+        "choices": [
+          "Mast cells",
+          "Red blood cells",
+          "Bacterial cells",
+          "Platelets only"
+        ],
+        "key": "2e2cda7f480fcc0cbee94a07696457579b6965100ff1edb8bfedcc85ab6b3632",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Inflammation at a minor injury can increase local warmth and redness. What is a principal cause of these signs?",
+        "choices": [
+          "Increased local blood flow",
+          "A sudden loss of all tissue blood vessels",
+          "Conversion of skin cells into bacteria",
+          "A drop in local circulation to zero"
+        ],
+        "key": "672a9dd95e2901b28aa711e894a4b89dc6c0b41ac206878026ab939354c24d5c",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which protein group can help mark microbes and promote their destruction as part of innate defense?",
+        "choices": [
+          "Complement proteins",
+          "Hemoglobin proteins",
+          "Collagen fibers only",
+          "Digestive amylase only"
+        ],
+        "key": "ffd5bfaa93cc3b3add5d188a8ee475d3db251789fdc143eee28168209e853fac",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person has a low neutrophil count. Which defense is most directly reduced?",
+        "choices": [
+          "Rapid phagocytic defense against many microbes",
+          "Antibody production by plasma cells only",
+          "Oxygen transport by red blood cells",
+          "Formation of bacterial capsules"
+        ],
+        "key": "745e5c755f1570cc255c3d9fd3a1e2ace4ae5fc0638abedc0fca4df052e24a3b",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sample is collected from the site of a suspected bacterial infection before treatment. Why can proper collection matter?",
+        "choices": [
+          "Contamination or poor sampling can misrepresent the organism causing infection",
+          "It changes the patient's genes to resist bacteria",
+          "It guarantees that every antibiotic is effective",
+          "It makes viruses grow on bacterial media"
+        ],
+        "key": "73e33ae0bc6ce706668ddfbf82ec30e77350c030e5db8e15d240bab666fefd2f",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "A culture plate shows several colony types after a sample was collected from a normally sterile site. What is a reasonable initial interpretation?",
+        "choices": [
+          "Consider contamination or a mixed infection and interpret with collection context",
+          "Assume all colonies are the same species",
+          "Conclude that no microbes are present",
+          "Conclude that the patient has a viral infection"
+        ],
+        "key": "16518b08ed43efca65559142eea1a0163d2eccd833cca95600185d11ea4ee98b",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a bacterial colony on solid medium usually represent?",
+        "choices": [
+          "Growth from one cell or a small group of cells under suitable conditions",
+          "A single virus particle visible to the naked eye",
+          "A complete human immune system",
+          "A collection of antibodies only"
+        ],
+        "key": "aaf8286cfb2d32b2af9665e9315fdf0e62da8a8ad8e31b596cc96b5dbf6bb64f",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why are control samples useful in a laboratory test?",
+        "choices": [
+          "They help determine whether the test procedure is functioning as expected",
+          "They guarantee that the result supports the expected answer",
+          "They eliminate the need for sample handling",
+          "They make every result positive"
+        ],
+        "key": "5f28bf436d20468aeefde30fcc5c345d45388f494ed06328a03214395894961e",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a basic antigen-antibody test, what does a positive reaction generally indicate?",
+        "choices": [
+          "The target being tested for was detected under the test conditions",
+          "The patient is guaranteed to be immune for life",
+          "The sample contains no proteins",
+          "The result proves the pathogen is alive"
+        ],
+        "key": "5a87d8e923b5100f631b89d748ccc4d21696b8b7585c7c084534a4470229a632",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why can a negative test result fail to rule out infection in every case?",
+        "choices": [
+          "The target may be below the detection limit or the specimen may be poorly timed or collected",
+          "Negative results always mean the sample contains antibodies",
+          "All tests detect every infection at every stage",
+          "A negative result changes bacteria into fungi"
+        ],
+        "key": "3e7861e6ee6bfc24271436c1ae86d3be2571303230924d9524d6e43341ba66cd",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A handwashing step is performed before handling a specimen. What is its main infection-control purpose?",
+        "choices": [
+          "Reduce transient microbes and lower the chance of transmission",
+          "Sterilize the hands permanently",
+          "Create antibodies on the skin surface",
+          "Destroy every endospore in all circumstances"
+        ],
+        "key": "1c3ce2daa07b0c4c8d3c960fbb964f3748a8d2819eb81687397f096246228d2b",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why should sterile equipment remain protected until use?",
+        "choices": [
+          "Contact with unsterile surfaces can introduce microbes",
+          "Sterile items attract only viruses",
+          "Exposure to air always creates new bacteria spontaneously",
+          "Protection changes equipment into an antiseptic"
+        ],
+        "key": "0a8c44be8e08285d93b7f3e8d6fee6713fc22a78753051784c95bad0862fd4c3",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A respiratory infection spreads when a person inhales infectious particles expelled by another person. Which route is involved?",
+        "choices": [
+          "Respiratory transmission",
+          "Vector-borne transmission",
+          "Blood transfusion only",
+          "Fecal-oral transmission only"
+        ],
+        "key": "a9a9ad991bc37fc728865436da1f9d76cffd5080532a8db1fd6fb99e907bc34b",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A pathogen is transmitted through contaminated food and then enters via the digestive tract. Which route best describes this?",
+        "choices": [
+          "Fecal-oral transmission",
+          "Vector-borne transmission",
+          "Skin-to-skin transmission only",
+          "Vertical transmission"
+        ],
+        "key": "afd31ed28e09e091b7499e857023a692cd5b4158574223e9c2eb148ccb11a633",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A mosquito carries a pathogen from one host to another. What is the mosquito's role?",
+        "choices": [
+          "Biological or mechanical vector, depending on the pathogen's relationship with it",
+          "Antibody",
+          "Bacterial endospore",
+          "Antibiotic"
+        ],
+        "key": "2676210af6c62e6cb4f201127c186c4f80908917b8044e475d4a98955583da77",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a reservoir of infection?",
+        "choices": [
+          "A habitat or host in which an infectious agent normally lives or persists",
+          "A medicine that blocks bacterial ribosomes",
+          "A type of antibody-producing cell",
+          "A sterile laboratory container"
+        ],
+        "key": "ba4b1dcaec67fdaa9a8de39570044cd81eb1cf21ee2c65659caf1c43a718a23a",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best distinguishes infection from disease?",
+        "choices": [
+          "Infection is microbial entry or presence; disease involves harmful effects or impaired function",
+          "They always mean exactly the same thing",
+          "Disease occurs only when viruses are present",
+          "Infection means the immune system has no response"
+        ],
+        "key": "1608c402fdedfa8605786413887d5b85455e96ed4a56ed33bfa86d57ffc62466",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person carries a pathogen without noticeable symptoms and can transmit it. Which description fits?",
+        "choices": [
+          "Asymptomatic carrier",
+          "Sterile host",
+          "Antibiotic-resistant virus by definition",
+          "Endospore"
+        ],
+        "key": "3c296389f2c33ced9bebd4d9c486fcde6d8af94eb0b1e68d78675e2ec1f537b1",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why can a virus be difficult to grow on ordinary nutrient agar?",
+        "choices": [
+          "It needs living host-cell machinery to replicate",
+          "It has a peptidoglycan wall that agar dissolves",
+          "It cannot contain genetic material",
+          "It is a type of fungus"
+        ],
+        "key": "487e7426ea11605f94ce0f1efc828077ebb3dce6d295ea710bf36234aa1562dd",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "A virus attaches to a matching receptor on a host cell before entering. What does this illustrate?",
+        "choices": [
+          "Specificity in host-cell recognition",
+          "Bacterial conjugation",
+          "Fungal budding",
+          "Sterilization"
+        ],
+        "key": "1c14874bbec235966b389c05ca8b83ebb39a2087f7c4e87aede5cda31e0feba6",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacteriophage infects a bacterial cell and directs it to make phage components before cell lysis. Which broad cycle is described?",
+        "choices": [
+          "Lytic cycle",
+          "Lysogenic cycle only",
+          "Binary fission of a bacterium",
+          "Fungal spore formation"
+        ],
+        "key": "ee483489771b7a48dcf7b4c113d526557a1b43f0ff5b59f2f6e0f06f5069778d",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "A phage genome becomes integrated into bacterial DNA and is copied with it without immediately lysing the cell. Which cycle is involved?",
+        "choices": [
+          "Lysogenic cycle",
+          "Lytic cycle",
+          "Stationary growth phase",
+          "Conjugation"
+        ],
+        "key": "0af06e77e8f17bd5474a22b703b65d661bfa32c563784a0a6aabd005638f1b66",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which process produces two genetically similar daughter cells in typical bacterial reproduction?",
+        "choices": [
+          "Binary fission",
+          "Meiosis",
+          "Fertilization",
+          "Budding of a virus"
+        ],
+        "key": "cf87d8a8e9c91220ca32946defbc53cdfaecbe8aa1b3eab3bb224636a2ec993c",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bacterial culture doubles from 100 cells to 200 cells in one generation. What has happened to the population during that generation?",
+        "choices": [
+          "It has doubled",
+          "It has increased by 50%",
+          "It has tripled",
+          "It has remained constant"
+        ],
+        "key": "ef953c57b7b80dcdcfd33fe4be96532e5ac3e69860f32bc67aa098ceac070d11",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A culture begins with 200 cells and doubles once. How many cells are present after that generation, assuming all divide?",
+        "choices": [
+          "100",
+          "200",
+          "400",
+          "800"
+        ],
+        "key": "c19ce7be42bf3fd131fdbe600a9b953324ea95e16ee2274d35d71f9ff950ccc4",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "A culture of 50 bacteria doubles every generation. How many cells are expected after three generations if all cells divide and none die?",
+        "choices": [
+          "150",
+          "200",
+          "400",
+          "800"
+        ],
+        "key": "9f0b4e0345867177cd26efbd17e1fde9b371d20dd8edc2a8957ec0716fbf8f0e",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "A disinfectant is tested against microbes on a surface. Which factor can change its effectiveness?",
+        "choices": [
+          "Contact time and concentration",
+          "The alphabetic order of its label",
+          "The color of the laboratory notebook",
+          "The observer's preferred answer"
+        ],
+        "key": "997499ae79405f2daae7aa679d75b22d53c1c9f4f2b76d62ba52af9ac1aab5c7",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "In an acid-fast stain, certain bacteria retain the red dye even after treatment with acid-alcohol. Which cell-wall feature best explains this property?",
+        "choices": [
+          "A thick layer of peptidoglycan",
+          "A high content of mycolic acids",
+          "An outer membrane rich in lipopolysaccharide",
+          "A wall made primarily of chitin"
+        ],
+        "key": "03dca3d9664ec798b5cda9cb2c045f2d060c13335b4a3497eb55a66f85e35d97",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pathogen-specific antibody test is negative early in an illness, but PCR detects the pathogen's genetic material in the patient's sample. Which interpretation is most appropriate?",
+        "choices": [
+          "PCR detects the pathogen's nucleic acid, which may be present before a detectable antibody response develops.",
+          "PCR detects antibodies that the patient has not yet produced.",
+          "The negative antibody result proves the PCR result is contamination.",
+          "PCR shows that the pathogen is alive and actively multiplying in every case."
+        ],
+        "key": "2ebe3f2f4727d5b161d7aa5dffb7467c92c4fbcda0cb2594e993019cdbd93d72",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "Bacteria persist on a medical catheter within a biofilm despite exposure to an antibiotic that inhibits their growth in free-floating cells. Which feature can help explain this reduced susceptibility?",
+        "choices": [
+          "The biofilm matrix and slow-growing cells can limit antibiotic access and reduce drug effectiveness.",
+          "Biofilm bacteria have no genetic material for antibiotics to target.",
+          "The biofilm converts every antibiotic into a vaccine antigen.",
+          "Bacteria in biofilms are necessarily resistant because each cell has acquired a mutation."
+        ],
+        "key": "bee579d59a15209e495f016dbf0d2395de5e8ae71b36fc2d13dff2c6df58d1d7",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "9970c64033a85d9fec6bbb517ac99483db12f434586252a222980a15637d0fc2",
+      "sourceQuestionNumbers": [
+        34,
+        77,
+        19,
+        81,
+        50,
+        45,
+        17,
+        32,
+        96,
+        72,
+        23,
+        5,
+        43,
+        69,
+        100,
+        11,
+        61,
+        54,
+        84,
+        27,
+        2,
+        24,
+        48,
+        86,
+        63,
+        7,
+        26,
+        57,
+        66,
+        88,
+        58,
+        21,
+        20,
+        76,
+        85,
+        44,
+        14,
+        65,
+        25,
+        99,
+        98,
+        1,
+        36,
+        78,
+        51,
+        75,
+        52,
+        8,
+        95,
+        35,
+        37,
+        42,
+        16,
+        91,
+        68,
+        80,
+        28,
+        47,
+        83,
+        4,
+        41,
+        9,
+        94,
+        62,
+        22,
+        15,
+        92,
+        59,
+        73,
+        40,
+        29,
+        46,
+        3,
+        74,
+        97,
+        82,
+        10,
+        39,
+        55,
+        67,
+        53,
+        13,
+        70,
+        90,
+        31,
+        38,
+        71,
+        6,
+        89,
+        60,
+        79,
+        56,
+        87,
+        30,
+        18,
+        12,
+        33,
+        93,
+        49,
+        64
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
