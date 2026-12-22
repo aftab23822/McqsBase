@@ -2313,6 +2313,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        72,
+        23,
+        5
+      ],
+      "count": 3,
+      "durationSeconds": 84,
+      "sha256": "8f54e5d78cff247fc191047aa8bdf6d76c3f5bfea5fe76af7a12b87d6b13dd1a",
+      "manifest": {
+        "title": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+        "sourceTitle": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-22T06:19:34.127733+00:00",
+        "sourceContentHash": "d50f0811692d4b28fc734f8012c7d609f5261e3c9a8d66c19fab9b46d0c71bd9",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8749560981,
+          "sha": "1271128c0b82fec8ff6d795f5198d8a610726404",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-22T06:19:34.127733+00:00",
+          "url": "https://mcqs-base-bo4ahjlwm-as-projects-10921176.vercel.app",
+          "publisherRunId": 50987900970
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 84,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Inflammation at a minor injury can increase local warmth and redness. What is a principal cause of these signs?",
+            "choices": [
+              "Increased local blood flow",
+              "A sudden loss of all tissue blood vessels",
+              "Conversion of skin cells into bacteria",
+              "A drop in local circulation to zero"
+            ],
+            "correctIndex": 0,
+            "key": "672a9dd95e2901b28aa711e894a4b89dc6c0b41ac206878026ab939354c24d5c",
+            "sourceNumber": 72
+          },
+          {
+            "question": "A culture has more dying cells than newly formed cells. Which growth-curve phase does this describe?",
+            "choices": [
+              "Lag phase",
+              "Exponential phase",
+              "Stationary phase",
+              "Death phase"
+            ],
+            "correctIndex": 3,
+            "key": "5962fff609319ef08acd390e74ba904d4d8f2050b83e7bd038ed0c3e5c3a2c77",
+            "sourceNumber": 23
+          },
+          {
+            "question": "Which bacterial structure is most directly involved in protein synthesis?",
+            "choices": [
+              "Ribosome",
+              "Capsule",
+              "Cell wall",
+              "Flagellum"
+            ],
+            "correctIndex": 0,
+            "key": "bb60bd2070881fcfb201ad801a8d333df55e06429a4adb0e6ca0ca09fe26137a",
+            "sourceNumber": 5
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 32,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 53,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 57,
+            "duration": 15,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 75,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 79,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            72,
+            23,
+            5
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-microbiology-immunity-part-05-8f54e5d78cff247f.mp4",
+        "videoSha256": "8f54e5d78cff247fc191047aa8bdf6d76c3f5bfea5fe76af7a12b87d6b13dd1a",
+        "assetId": 919959687
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q72, 23, 5 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 72, 23, 5\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q72, 23, 5 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 72, 23, 5\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q72, 23, 5 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 72, 23, 5\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q72, 23, 5 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 72, 23, 5\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
