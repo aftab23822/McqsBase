@@ -1722,6 +1722,16 @@
       ],
       "published": 10,
       "verifiedPublications": 9
+    },
+    "mdcat-microbiology-immunity": {
+      "status": "rendering",
+      "ledger": "batches/mdcat-microbiology-immunity.json",
+      "createdAt": "2026-12-22T06:19:34.548292+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
