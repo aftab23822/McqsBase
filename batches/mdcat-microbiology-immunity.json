@@ -1336,6 +1336,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        34,
+        77
+      ],
+      "count": 2,
+      "durationSeconds": 71,
+      "sha256": "39351553750baedb868abc2fd6947183cd2d1373c8989960840d8d5988474cda",
+      "manifest": {
+        "title": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+        "sourceTitle": "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-22T06:19:34.127733+00:00",
+        "sourceContentHash": "d50f0811692d4b28fc734f8012c7d609f5261e3c9a8d66c19fab9b46d0c71bd9",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8749560981,
+          "sha": "1271128c0b82fec8ff6d795f5198d8a610726404",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-22T06:19:34.127733+00:00",
+          "url": "https://mcqs-base-bo4ahjlwm-as-projects-10921176.vercel.app",
+          "publisherRunId": 50987900970
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 71,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Why is an antiseptic generally chosen over a surface disinfectant for skin?",
+            "choices": [
+              "Antiseptics are formulated for use on living tissue",
+              "Antiseptics sterilize skin permanently",
+              "Disinfectants cannot affect microbes",
+              "Skin has no living cells"
+            ],
+            "correctIndex": 0,
+            "key": "30d217f9570dec2f0f39a3225e208c1d1f801b863029275a30a48d771464aa12",
+            "sourceNumber": 34
+          },
+          {
+            "question": "What does a bacterial colony on solid medium usually represent?",
+            "choices": [
+              "Growth from one cell or a small group of cells under suitable conditions",
+              "A single virus particle visible to the naked eye",
+              "A complete human immune system",
+              "A collection of antibodies only"
+            ],
+            "correctIndex": 0,
+            "key": "aaf8286cfb2d32b2af9665e9315fdf0e62da8a8ad8e31b596cc96b5dbf6bb64f",
+            "sourceNumber": 77
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 32,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 55,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 58,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 66,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            34,
+            77
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-microbiology-immunity-part-01-39351553750baedb.mp4",
+        "videoSha256": "39351553750baedb868abc2fd6947183cd2d1373c8989960840d8d5988474cda",
+        "assetId": 919944617
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q34, 77 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 34, 77\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q34, 77 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 34, 77\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q34, 77 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 34, 77\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q34, 77 | 100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 34, 77\n100 MDCAT-Style Microbiology and Immunity MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
