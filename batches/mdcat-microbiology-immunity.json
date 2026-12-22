@@ -1855,10 +1855,13 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
-          "attemptedAt": "2026-12-22T11:41:59.716106+00:00",
+          "status": "PUBLISHED",
+          "postId": "18194191351417512",
+          "containerId": "18162856084524316",
+          "url": "https://www.instagram.com/reel/DhP-OqsNb2W/",
           "scheduledAt": "2026-12-22T14:16:00+05:00",
-          "containerId": "18162856084524316"
+          "publicUrlVerified": true,
+          "verification": "provider-post-url"
         }
       }
     },
