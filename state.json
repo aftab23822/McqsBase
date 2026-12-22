@@ -1724,11 +1724,13 @@
       "verifiedPublications": 9
     },
     "mdcat-microbiology-immunity": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/mdcat-microbiology-immunity.json",
       "createdAt": "2026-12-22T06:19:34.548292+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-microbiology-immunity",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-22T11:42:00+05:00",
         "2026-12-22T14:16:00+05:00",
