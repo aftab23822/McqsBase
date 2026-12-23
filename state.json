@@ -1742,12 +1742,18 @@
       "verifiedPublications": 10
     },
     "clock-calendar-aptitude": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/clock-calendar-aptitude.json",
       "createdAt": "2026-12-23T05:40:13.889985+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-23T11:02:00+05:00",
+        "2026-12-23T13:46:00+05:00",
+        "2026-12-23T16:30:00+05:00",
+        "2026-12-23T19:14:00+05:00",
+        "2026-12-23T21:58:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
