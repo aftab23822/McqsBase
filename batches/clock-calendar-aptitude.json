@@ -2179,6 +2179,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        97,
+        36
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "844652b137e815ba9d5fde1b13033ea5791586438c4242e06c49c53f278cb0a1",
+      "manifest": {
+        "title": "100 Clock and Calendar Aptitude MCQs with Explanations",
+        "sourceTitle": "100 Clock and Calendar Aptitude MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-23T05:40:13.587176+00:00",
+        "sourceContentHash": "ab78f284c0ce6d08562b97b8f3a85142ea4551e6a8b1c8521316877be1c087aa",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8781877078,
+          "sha": "334ea84937a03da3a8ce86110972d83ff426d7bc",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-23T05:40:13.587176+00:00",
+          "url": "https://mcqs-base-7fuhoj51e-as-projects-10921176.vercel.app",
+          "publisherRunId": 51257312379
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A clock is correct at 1:00 p.m. and loses 2 minutes per actual hour. What does it show at 5:00 p.m. actual time?",
+            "choices": [
+              "4:48 p.m.",
+              "4:52 p.m.",
+              "4:56 p.m.",
+              "5:08 p.m."
+            ],
+            "correctIndex": 1,
+            "key": "455c818078b01570e63968e53b0e86420ccd833f574d87c4cb3521b04f5d72cf",
+            "sourceNumber": 97
+          },
+          {
+            "question": "A clock is 10 minutes fast at 2:00 p.m. What time is it when that clock shows 5:00 p.m., assuming its error stays constant?",
+            "choices": [
+              "4:40 p.m.",
+              "4:50 p.m.",
+              "5:00 p.m.",
+              "5:10 p.m."
+            ],
+            "correctIndex": 1,
+            "key": "17bc0e9d7efdca761ae26358efba847a0c580992c5a645f7b9a1dfc1d4a88e28",
+            "sourceNumber": 36
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 24,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 27,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 32,
+            "duration": 25,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            97,
+            36
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/clock-calendar-aptitude-part-04-844652b137e815ba.mp4",
+        "videoSha256": "844652b137e815ba9d5fde1b13033ea5791586438c4242e06c49c53f278cb0a1",
+        "assetId": 926048748
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q97, 36 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 97, 36\n100 Clock and Calendar Aptitude MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q97, 36 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 97, 36\n100 Clock and Calendar Aptitude MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q97, 36 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 97, 36\n100 Clock and Calendar Aptitude MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q97, 36 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 4/5 · Source questions 97, 36\n100 Clock and Calendar Aptitude MCQs with Explanations\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
