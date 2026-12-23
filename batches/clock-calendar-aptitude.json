@@ -2245,10 +2245,13 @@
       "scheduledAt": "2026-12-23T16:30:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "postId": "2533171397208625",
           "scheduledAt": "2026-12-23T16:30:00+05:00",
-          "providerError": null
+          "providerError": null,
+          "url": "https://www.facebook.com/reel/2533171397208625/",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url"
         },
         "tiktok": {
           "status": "held",
