@@ -1623,6 +1623,10 @@
           "status": "PUBLISHED",
           "postId": "1872096730502902",
           "scheduledAt": "2026-12-23T11:02:00+05:00"
+        },
+        "tiktok": {
+          "status": "held",
+          "reason": "TikTok public posting awaits TikTok app review."
         }
       }
     },
