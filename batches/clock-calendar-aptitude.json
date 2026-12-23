@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "clock-calendar-aptitude",
   "createdAt": "2026-12-23T05:40:13.889985+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "clock-calendar-aptitude",
     "title": "100 Clock and Calendar Aptitude MCQs with Explanations",
@@ -2694,5 +2694,85 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "clock-calendar-aptitude",
+    "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+    "sourceTitle": "100 Clock and Calendar Aptitude MCQs with Explanations",
+    "sourceContentHash": "ab78f284c0ce6d08562b97b8f3a85142ea4551e6a8b1c8521316877be1c087aa",
+    "productionDeployment": {
+      "id": 8781877078,
+      "sha": "334ea84937a03da3a8ce86110972d83ff426d7bc",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-23T05:40:13.587176+00:00",
+      "url": "https://mcqs-base-7fuhoj51e-as-projects-10921176.vercel.app",
+      "publisherRunId": 51257312379
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          47,
+          75,
+          83
+        ],
+        "count": 3,
+        "durationSeconds": 78,
+        "sha256": "8c0596042c7e5212db03db3d02aa6ac0e1bf56eaf4b45b9754259ae30bdf14ba"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          17,
+          24,
+          13
+        ],
+        "count": 3,
+        "durationSeconds": 83,
+        "sha256": "c4e6f43a35b3d4425d1dccdfbe094f31b95732505b02a2b6e48833e7d12258a8"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          37,
+          70,
+          55
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "9ec5d4346eb684207de04cfeca46a32e2ddca287adccefbb6d06921fed9e799a"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          97,
+          36
+        ],
+        "count": 2,
+        "durationSeconds": 70,
+        "sha256": "844652b137e815ba9d5fde1b13033ea5791586438c4242e06c49c53f278cb0a1"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          64,
+          89,
+          4
+        ],
+        "count": 3,
+        "durationSeconds": 75,
+        "sha256": "6ace7784afba2acbd8d332aaa0b7a0046c839ee5d24f4f36bfe7ba961867ee0e"
+      }
+    ]
+  }
 }
