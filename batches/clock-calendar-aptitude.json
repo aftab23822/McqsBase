@@ -1336,6 +1336,288 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        47,
+        75,
+        83
+      ],
+      "count": 3,
+      "durationSeconds": 78,
+      "sha256": "8c0596042c7e5212db03db3d02aa6ac0e1bf56eaf4b45b9754259ae30bdf14ba",
+      "manifest": {
+        "title": "100 Clock and Calendar Aptitude MCQs with Explanations",
+        "sourceTitle": "100 Clock and Calendar Aptitude MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-23T05:40:13.587176+00:00",
+        "sourceContentHash": "ab78f284c0ce6d08562b97b8f3a85142ea4551e6a8b1c8521316877be1c087aa",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8781877078,
+          "sha": "334ea84937a03da3a8ce86110972d83ff426d7bc",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-23T05:40:13.587176+00:00",
+          "url": "https://mcqs-base-7fuhoj51e-as-projects-10921176.vercel.app",
+          "publisherRunId": 51257312379
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 78,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "How many degrees does the hour hand move in 30 minutes?",
+            "choices": [
+              "10°",
+              "15°",
+              "20°",
+              "30°"
+            ],
+            "correctIndex": 1,
+            "key": "02a90886d18d37a78080b8fc2d08b099dffb461e85777591e4d906644eeaa444",
+            "sourceNumber": 47
+          },
+          {
+            "question": "What is the smaller angle between the hands at 12:30?",
+            "choices": [
+              "150°",
+              "165°",
+              "180°",
+              "195°"
+            ],
+            "correctIndex": 1,
+            "key": "494240e04d0a1077643bc46bd23dbb830769baf4bfac853744cea97da6682731",
+            "sourceNumber": 75
+          },
+          {
+            "question": "How many degrees does the minute hand turn in 25 minutes?",
+            "choices": [
+              "120°",
+              "135°",
+              "150°",
+              "180°"
+            ],
+            "correctIndex": 2,
+            "key": "80a31bc2f1497cdb21deb00da080151cf328e516095fdb7e8669567c6c8286c5",
+            "sourceNumber": 83
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 15,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 18,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 22,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 40,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 41,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 43,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 48,
+            "duration": 17,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 73,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            47,
+            75,
+            83
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/clock-calendar-aptitude-part-01-8c0596042c7e5212.mp4",
+        "videoSha256": "8c0596042c7e5212db03db3d02aa6ac0e1bf56eaf4b45b9754259ae30bdf14ba",
+        "assetId": 926040961
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q47, 75, 83 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 47, 75, 83\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q47, 75, 83 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 47, 75, 83\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q47, 75, 83 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 47, 75, 83\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q47, 75, 83 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 47, 75, 83\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
