@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "clock-calendar-aptitude": {
+    title: "100 Clock and Calendar Aptitude MCQs with Explanations",
+    excerpt:
+      "Practise clock-hand angles, timekeeping errors, weekday shifts, and Gregorian calendar rules with 100 original aptitude questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-23",
+    readTime: "28 min",
+    content: null,
+    body: readImportedBlogBody("clock-calendar-aptitude")
+  },
   "mdcat-microbiology-immunity": {
     title: "100 MDCAT-Style Microbiology and Immunity MCQs with Explanations",
     excerpt:
