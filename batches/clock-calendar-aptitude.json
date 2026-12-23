@@ -2775,10 +2775,9 @@
       "scheduledAt": "2026-12-23T21:58:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "uncertain",
-          "attemptedAt": "2026-12-23T05:46:28.549357+00:00",
-          "scheduledAt": "2026-12-23T21:58:00+05:00",
-          "postId": "1902723174493370"
+          "status": "QUEUE",
+          "postId": "1902723174493370",
+          "scheduledAt": "2026-12-23T21:58:00+05:00"
         }
       }
     }
