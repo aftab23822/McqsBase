@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "clock-calendar-aptitude",
+  "createdAt": "2026-12-23T05:40:13.889985+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "clock-calendar-aptitude",
+    "title": "100 Clock and Calendar Aptitude MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8781877078,
+      "sha": "334ea84937a03da3a8ce86110972d83ff426d7bc",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-23T05:40:13.587176+00:00",
+      "url": "https://mcqs-base-7fuhoj51e-as-projects-10921176.vercel.app",
+      "publisherRunId": 51257312379
+    },
+    "fetchedAt": "2026-12-23T05:40:13.587176+00:00",
+    "contentHash": "ab78f284c0ce6d08562b97b8f3a85142ea4551e6a8b1c8521316877be1c087aa",
+    "questions": [
+      {
+        "question": "What is the smaller angle between the hands at 3:00?",
+        "choices": [
+          "60°",
+          "90°",
+          "120°",
+          "180°"
+        ],
+        "key": "2a691f4e99c3fbe7b8e408e8ace98cb0c963711ee87280ac9c9b03c11ed5c376",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 6:00?",
+        "choices": [
+          "90°",
+          "120°",
+          "150°",
+          "180°"
+        ],
+        "key": "05a29201e6e8ee80bdcc119201e4f250476076cbef7ce23181e42155e2b8e820",
+        "sourceNumber": 2,
+        "correctIndex": 3
+      },
+      {
+        "question": "What is the smaller angle between the hands at 2:20?",
+        "choices": [
+          "40°",
+          "50°",
+          "60°",
+          "70°"
+        ],
+        "key": "9a514e1cffb2c190012a37c7f3013441d04c51f467e0f428550fa9abbb2a3429",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 4:30?",
+        "choices": [
+          "30°",
+          "45°",
+          "60°",
+          "75°"
+        ],
+        "key": "3c7ded8e423eb45be1a84d22650fd6dee64756a780c51fcaab0fb07bbc5df513",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 5:20?",
+        "choices": [
+          "30°",
+          "40°",
+          "50°",
+          "60°"
+        ],
+        "key": "b1a9913e28ac43cecfe5eee6bb3e5c9957b633f8449e225994f69520e77f650c",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 7:10?",
+        "choices": [
+          "145°",
+          "150°",
+          "155°",
+          "160°"
+        ],
+        "key": "74e0160837e7b815b7b6695c659d35c85debcb4c9c3264aefb96ae418a80c413",
+        "sourceNumber": 6,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 1:40?",
+        "choices": [
+          "160°",
+          "165°",
+          "170°",
+          "175°"
+        ],
+        "key": "b465ac15eb7b58a7a9ba14dd958b301473f8725460befbb3212c5f3bb006c634",
+        "sourceNumber": 7,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 9:15?",
+        "choices": [
+          "165°",
+          "170°",
+          "172.5°",
+          "180°"
+        ],
+        "key": "1808c41e16e639ea1f2cc4924d8137057550570ebca21d248d59e3fd0d4f8e50",
+        "sourceNumber": 8,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 10:10?",
+        "choices": [
+          "105°",
+          "110°",
+          "115°",
+          "120°"
+        ],
+        "key": "ee259f092a1648568f90d1331419352207187c223f338c83b9470381df5fd46e",
+        "sourceNumber": 9,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 12:25?",
+        "choices": [
+          "132.5°",
+          "135°",
+          "137.5°",
+          "142.5°"
+        ],
+        "key": "3811e418db451c5c1a7a1601c4f0d81ad87e733cb8a773e2be9821b5f24b484d",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 8:20?",
+        "choices": [
+          "120°",
+          "125°",
+          "130°",
+          "140°"
+        ],
+        "key": "0f653588a31c91a6d92fac2cb340547100d5ff0654748b5dc09e428e886ec71f",
+        "sourceNumber": 11,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 11:50?",
+        "choices": [
+          "45°",
+          "50°",
+          "55°",
+          "60°"
+        ],
+        "key": "19298eb3315ad5ca42ca886320a08b50896fac67af3acbd88fc11f28245512f5",
+        "sourceNumber": 12,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 12:40?",
+        "choices": [
+          "130°",
+          "135°",
+          "140°",
+          "145°"
+        ],
+        "key": "139000e3a656c6673117f8e40e208e6f30995edeb0b892a71737828a9a59f227",
+        "sourceNumber": 13,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 9:40?",
+        "choices": [
+          "40°",
+          "45°",
+          "50°",
+          "55°"
+        ],
+        "key": "b4c5c2a8cef3bd57a365c35f317bebdc6ab1d1869541c6a4e040a8eeef7c587c",
+        "sourceNumber": 14,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 4:50?",
+        "choices": [
+          "145°",
+          "150°",
+          "155°",
+          "160°"
+        ],
+        "key": "63949c1cb5f0e1eca42008dc3060906876be51f552f3f2ea4a61b13f146f4f7f",
+        "sourceNumber": 15,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 6:20?",
+        "choices": [
+          "60°",
+          "65°",
+          "70°",
+          "80°"
+        ],
+        "key": "990c3b370f899f09f3c4959887abd8cbf008cd508b4a1311c672d69ade613202",
+        "sourceNumber": 16,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 1:10?",
+        "choices": [
+          "20°",
+          "25°",
+          "30°",
+          "35°"
+        ],
+        "key": "bfcb89a6c00cc170465bd0cc8c6cf7f5624f04ec545c01073995cafe60d02de6",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 2:45?",
+        "choices": [
+          "165°",
+          "170°",
+          "172.5°",
+          "177.5°"
+        ],
+        "key": "c33131130f3ed6502923d02990cb1a709fef24098bb0a9ad85d17b1387fa3ee2",
+        "sourceNumber": 18,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 10:30?",
+        "choices": [
+          "120°",
+          "125°",
+          "130°",
+          "135°"
+        ],
+        "key": "4febf4578ec78beaac2ee5f43d770ee299d855480b345b6954555ea28e6318b9",
+        "sourceNumber": 19,
+        "correctIndex": 3
+      },
+      {
+        "question": "What is the smaller angle between the hands at 7:35?",
+        "choices": [
+          "12.5°",
+          "17.5°",
+          "22.5°",
+          "27.5°"
+        ],
+        "key": "df747712c25e423ea2abcf771e5a8f97e63a54c81e79eafee6218dcdc22b1b26",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes after 4:00 do the hands first coincide?",
+        "choices": [
+          "20 10/11 minutes",
+          "21 9/11 minutes",
+          "22 minutes",
+          "24 6/11 minutes"
+        ],
+        "key": "91f2f9f3d2ce611bea9704b94aa778ff2d3bb0368d2b20932206b87324ce9604",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes after 7:00 do the hands first form a straight line?",
+        "choices": [
+          "9 1/11 minutes",
+          "10 10/11 minutes",
+          "12 minutes",
+          "16 4/11 minutes"
+        ],
+        "key": "ec7da8896eaea6ab9bc3ac72687a603c756ede789265b6f18e7990bccaae0d65",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes after 5:00 do the hands first coincide?",
+        "choices": [
+          "25 5/11 minutes",
+          "26 4/11 minutes",
+          "27 3/11 minutes",
+          "28 minutes"
+        ],
+        "key": "b0e73bfa5f59b24ae121b092aa241dd5d9ee5443aac210c001345fb39701bb68",
+        "sourceNumber": 23,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many minutes after 2:00 do the hands next form a right angle?",
+        "choices": [
+          "16 4/11 minutes",
+          "22 minutes",
+          "27 3/11 minutes",
+          "32 8/11 minutes"
+        ],
+        "key": "f1737aee69cc7a0ab053446ef5194cd0264d83862122bdaa13a4b28ccc5c5527",
+        "sourceNumber": 24,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the relative angular speed of the minute hand compared with the hour hand?",
+        "choices": [
+          "5 degrees per minute",
+          "5.5 degrees per minute",
+          "6 degrees per minute",
+          "6.5 degrees per minute"
+        ],
+        "key": "ebf39f897a2e7ba5ebc51a845ec010c753134a4620437048bcef21553b6cd48c",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "How far does the minute hand move in 12 minutes?",
+        "choices": [
+          "60°",
+          "66°",
+          "72°",
+          "84°"
+        ],
+        "key": "540e89bda5d37de73e1aa7f301c01a425a1684fce72882c5af9240a77bb22c9c",
+        "sourceNumber": 26,
+        "correctIndex": 2
+      },
+      {
+        "question": "How long does the minute hand take to move through 90°?",
+        "choices": [
+          "10 minutes",
+          "12 minutes",
+          "15 minutes",
+          "18 minutes"
+        ],
+        "key": "bc45cf1724cdb00379230acaf4085aea84aec978b882991e1da2cdffcb1b766d",
+        "sourceNumber": 27,
+        "correctIndex": 2
+      },
+      {
+        "question": "How far does the hour hand move in 2 hours?",
+        "choices": [
+          "30°",
+          "45°",
+          "60°",
+          "90°"
+        ],
+        "key": "3bca155bbf361dc58e3c9a9cdf13469f4fa90e814e20b065b603212dc55a107b",
+        "sourceNumber": 28,
+        "correctIndex": 2
+      },
+      {
+        "question": "How far does the hour hand move in 2 hours and 40 minutes?",
+        "choices": [
+          "70°",
+          "75°",
+          "80°",
+          "85°"
+        ],
+        "key": "db73389cd14780fefd259dae105a095df8d6de2db92023ae5acf58ae88f82657",
+        "sourceNumber": 29,
+        "correctIndex": 2
+      },
+      {
+        "question": "A standard analog clock shows 4:35. What time appears in its mirror?",
+        "choices": [
+          "7:15",
+          "7:25",
+          "8:25",
+          "8:35"
+        ],
+        "key": "3cdcca717faa8b2fa1a581c73cb446ca0637354a5b5b0e7ccc3448702d9a0b52",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "A standard analog clock shows 2:20. What time appears in its mirror?",
+        "choices": [
+          "9:20",
+          "9:40",
+          "10:40",
+          "10:50"
+        ],
+        "key": "da9c4c70792aa9400aceebafab9079cebe85322e4894c094e0fe286172842ea4",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock is correct at noon and loses 4 minutes for every actual hour. What time will it show after 6 actual hours?",
+        "choices": [
+          "5:24 p.m.",
+          "5:36 p.m.",
+          "5:40 p.m.",
+          "6:24 p.m."
+        ],
+        "key": "14974a99d6e87857f76db9460f2d4deac272002cf12e6e7fbef6814930101837",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock is correct at 8:00 a.m. and gains 3 minutes per actual hour. What will it show after 8 actual hours?",
+        "choices": [
+          "3:24 p.m.",
+          "3:36 p.m.",
+          "4:00 p.m.",
+          "4:24 p.m."
+        ],
+        "key": "ce8c19a6d3655353ff0a2d8ba4e5a72d1e5a05ce1445646703344eb23bb97980",
+        "sourceNumber": 33,
+        "correctIndex": 3
+      },
+      {
+        "question": "A clock loses 2 minutes per actual hour. If it is set correctly at 12:00 noon, what will it show after 15 actual hours?",
+        "choices": [
+          "2:30 a.m.",
+          "2:45 a.m.",
+          "3:00 a.m.",
+          "3:30 a.m."
+        ],
+        "key": "015cbbbc2557bf5841f9ff90193a004134f14c00002fe8832056fbc174f1f33e",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "A clock gains 5 minutes for every 2 actual hours. If correct at 6:00 a.m., what does it show after 12 actual hours?",
+        "choices": [
+          "5:30 p.m.",
+          "6:00 p.m.",
+          "6:30 p.m.",
+          "7:00 p.m."
+        ],
+        "key": "c776887dcec72046e0e4ad09f509a364641d98a5e223538cad8ef84036baf7e7",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock is 10 minutes fast at 2:00 p.m. What time is it when that clock shows 5:00 p.m., assuming its error stays constant?",
+        "choices": [
+          "4:40 p.m.",
+          "4:50 p.m.",
+          "5:00 p.m.",
+          "5:10 p.m."
+        ],
+        "key": "17bc0e9d7efdca761ae26358efba847a0c580992c5a645f7b9a1dfc1d4a88e28",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock is 7 minutes slow. What actual time corresponds to a display of 9:00 a.m.?",
+        "choices": [
+          "8:53 a.m.",
+          "8:57 a.m.",
+          "9:07 a.m.",
+          "9:17 a.m."
+        ],
+        "key": "940b7f29251787ac524a2ba5198e1e682bc6e82cdcd3641bf940a64d486a90f2",
+        "sourceNumber": 37,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock gains 2 minutes every actual hour. It is correct at 10:00 a.m. What does it show at 1:00 p.m. actual time?",
+        "choices": [
+          "1:02 p.m.",
+          "1:04 p.m.",
+          "1:06 p.m.",
+          "1:10 p.m."
+        ],
+        "key": "2c6cfc97f123561454f2862784352dce7346353f700e6e1df6a4ac94491c0f1e",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock loses 3 minutes every actual hour. It is correct at 9:00 a.m. What does it show at 1:00 p.m. actual time?",
+        "choices": [
+          "12:42 p.m.",
+          "12:48 p.m.",
+          "12:51 p.m.",
+          "12:57 p.m."
+        ],
+        "key": "056fcb109076b39343ae533707c49ccbdda5e34f8558c681359756eefbf7de5a",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock shows 8:00 when the actual time is 7:52. How many minutes fast is the clock?",
+        "choices": [
+          "6 minutes",
+          "8 minutes",
+          "10 minutes",
+          "12 minutes"
+        ],
+        "key": "f4eb882293f12bfb5c6499e1be92a249d64e9fbd01388b6a33e9ac818a4d91d8",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock shows 11:45 when the actual time is 11:53. How many minutes slow is it?",
+        "choices": [
+          "6 minutes",
+          "8 minutes",
+          "10 minutes",
+          "12 minutes"
+        ],
+        "key": "b048ba60ba49d449c71691a21aac356a0e0703238bd3a685b7d71aa3dd3ddcc8",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "At what time after 12:00 do the hands first coincide?",
+        "choices": [
+          "5 5/11 minutes after 12",
+          "6 minutes after 12",
+          "10 10/11 minutes after 12",
+          "12 minutes after 12"
+        ],
+        "key": "8a89c00d10928758400fb06bee29720b4930200f7ff666489cc3d9af8e9b15e1",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many times do the hands of a standard analog clock coincide in a 12-hour period, not counting the starting instant at 12:00?",
+        "choices": [
+          "10 times",
+          "11 times",
+          "12 times",
+          "13 times"
+        ],
+        "key": "038f18ff087fe2210590ea459d59c947ebe81d35ed2a136f8a43afa4003c3e02",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes elapse between successive coincidences of the clock hands?",
+        "choices": [
+          "60 minutes",
+          "65 5/11 minutes",
+          "66 minutes",
+          "72 minutes"
+        ],
+        "key": "974767e9cbbdf4fe81330ae4a1e3845f0af9a95cbe6dd35b8b3ad6db3d734e70",
+        "sourceNumber": 44,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 3:00, what is the angular separation between the hands if measured in the clockwise direction from the hour hand to the minute hand?",
+        "choices": [
+          "90°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "key": "846f4fd9d19de3e9b4c36970c3dcbdef1ce8b9847f0b0bd59e9d62df385bdfbb",
+        "sourceNumber": 45,
+        "correctIndex": 2
+      },
+      {
+        "question": "What fraction of a full revolution does the minute hand complete in 20 minutes?",
+        "choices": [
+          "1/6",
+          "1/3",
+          "1/2",
+          "2/3"
+        ],
+        "key": "85c35fa954971907da53708204799a144945950cc25a026df3f2c5dc6d3ae6e5",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many degrees does the hour hand move in 30 minutes?",
+        "choices": [
+          "10°",
+          "15°",
+          "20°",
+          "30°"
+        ],
+        "key": "02a90886d18d37a78080b8fc2d08b099dffb461e85777591e4d906644eeaa444",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 1:30, what is the smaller angle between the hands?",
+        "choices": [
+          "120°",
+          "125°",
+          "135°",
+          "150°"
+        ],
+        "key": "c0369d429c4501273449ca01bd762cd0c423cbec841ef058abe51ccddcb1d17d",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 3:20, what is the smaller angle between the hands?",
+        "choices": [
+          "10°",
+          "15°",
+          "20°",
+          "25°"
+        ],
+        "key": "db2e70d2ba8b28e78e448af6db3f86610da1e3369dac9b24c12833c14cbdee19",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 8:00, what is the smaller angle between the hands?",
+        "choices": [
+          "100°",
+          "110°",
+          "120°",
+          "130°"
+        ],
+        "key": "0ef6ceb0b4b04e129fe650c1c9e518b4daff1089a1b019e30800d1d28f09ab2a",
+        "sourceNumber": 50,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock face is divided into 12 equal hour intervals. How many degrees separate adjacent hour marks?",
+        "choices": [
+          "15°",
+          "20°",
+          "30°",
+          "45°"
+        ],
+        "key": "75d70e500ff1fedf4681e876e9b45973e7cce4ac1b291833ca16880b58139e25",
+        "sourceNumber": 51,
+        "correctIndex": 2
+      },
+      {
+        "question": "At what time between 1:00 and 2:00 do the hands coincide?",
+        "choices": [
+          "5 5/11 minutes after 1",
+          "10 10/11 minutes after 1",
+          "16 4/11 minutes after 1",
+          "21 9/11 minutes after 1"
+        ],
+        "key": "b585d22cda0716f35e91692613547fd5a35970ccb568ebc2adf4f5cfa59b8c3e",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many minutes after 6:00 do the hands first form a right angle?",
+        "choices": [
+          "16 4/11 minutes",
+          "21 9/11 minutes",
+          "27 3/11 minutes",
+          "32 8/11 minutes"
+        ],
+        "key": "68336e2dfc4f02f995889bba3fef1ade439723d7fc6db99673ed93e5ab682b1d",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many minutes after 12:00 do the hands first form a 90° angle?",
+        "choices": [
+          "12 minutes",
+          "15 minutes",
+          "16 4/11 minutes",
+          "18 minutes"
+        ],
+        "key": "4301af316ba38d096b0814c40ba4c7876cff8b273141e9825e6a43a03a840450",
+        "sourceNumber": 54,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 5:10, what is the smaller angle between the hands?",
+        "choices": [
+          "85°",
+          "90°",
+          "95°",
+          "100°"
+        ],
+        "key": "7d9415e055202256c15417715f3ea93b17f07a0ec006c3f1512e196e2c6071e1",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock is correct at 12:00 and gains 1 minute per actual hour. What time does it display after 24 actual hours?",
+        "choices": [
+          "12:12 p.m. the next day",
+          "12:24 p.m. the next day",
+          "1:00 p.m. the next day",
+          "1:24 p.m. the next day"
+        ],
+        "key": "6a3d44e33debd8e67e450ad777c90fb2c6282c152eab338d9161fd0d1b9a92a3",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock loses 5 minutes per actual hour. Starting correctly at 2:00 p.m., what does it display after 4 actual hours?",
+        "choices": [
+          "5:20 p.m.",
+          "5:40 p.m.",
+          "6:00 p.m.",
+          "6:20 p.m."
+        ],
+        "key": "bb35a736196b8867712929a32dc83da7292c10a3f127194e16bf52d464595080",
+        "sourceNumber": 57,
+        "correctIndex": 1
+      },
+      {
+        "question": "If a clock shows 4:15 and is 12 minutes fast, what is the actual time?",
+        "choices": [
+          "4:03",
+          "4:12",
+          "4:27",
+          "4:35"
+        ],
+        "key": "4e4e760c389edba44d76f5d1efb7c45f01eda685f48d73420c1ff646d3958f02",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "If a clock shows 7:08 and is 9 minutes slow, what is the actual time?",
+        "choices": [
+          "6:59",
+          "7:08",
+          "7:17",
+          "7:19"
+        ],
+        "key": "4e5782fc953e7dfcae391c93c2ef80f93362ed48368ea1d7dc5872880e0248b0",
+        "sourceNumber": 59,
+        "correctIndex": 2
+      },
+      {
+        "question": "The minute hand is at 12 and the hour hand is at 4. What is the smaller angle between them?",
+        "choices": [
+          "90°",
+          "100°",
+          "120°",
+          "150°"
+        ],
+        "key": "6e9bdbd44d02c20aab8828c22916b5f020f693e517e0d940f2db20892d968ad6",
+        "sourceNumber": 60,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many minutes does the minute hand take to travel from the 2 mark to the 8 mark clockwise?",
+        "choices": [
+          "20 minutes",
+          "25 minutes",
+          "30 minutes",
+          "35 minutes"
+        ],
+        "key": "befd4ae5956d0a5222ef9fc032e1ac919aa8804ef8daa3b8e773d10a55193167",
+        "sourceNumber": 61,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock is correct at 1:00 p.m. and gains 10 minutes in 5 actual hours. What does it show at 6:00 p.m. actual time?",
+        "choices": [
+          "6:02 p.m.",
+          "6:05 p.m.",
+          "6:10 p.m.",
+          "6:15 p.m."
+        ],
+        "key": "57ed75d30ef2931f24007b62cc397d6fac56a3f534d94bbdbcffc1ca0d080d7b",
+        "sourceNumber": 62,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock loses 6 minutes over 3 actual hours. How many minutes does it lose per actual hour?",
+        "choices": [
+          "1 minute",
+          "2 minutes",
+          "3 minutes",
+          "6 minutes"
+        ],
+        "key": "fd2baa2ddd8d3b7a767f6d20fb75e2aaa278e4082e2b5f69e23a1400d0b13cc9",
+        "sourceNumber": 63,
+        "correctIndex": 1
+      },
+      {
+        "question": "What time is 45 minutes after 10:35?",
+        "choices": [
+          "11:10",
+          "11:15",
+          "11:20",
+          "11:25"
+        ],
+        "key": "2e007a42c9b39d225bf7744891ba55d9b62b97725c87b97772c15e19e2b6a49b",
+        "sourceNumber": 64,
+        "correctIndex": 2
+      },
+      {
+        "question": "What time is 35 minutes before 12:10?",
+        "choices": [
+          "11:25",
+          "11:35",
+          "11:45",
+          "11:55"
+        ],
+        "key": "e781c978483794e172eda72631e42baece804f95b6b2978a7e0e5c52d53d1130",
+        "sourceNumber": 65,
+        "correctIndex": 1
+      },
+      {
+        "question": "If it is 2:40, how many minutes remain until 3:00?",
+        "choices": [
+          "15",
+          "20",
+          "25",
+          "30"
+        ],
+        "key": "66f95b6da7be27768f8e57ac2b4f10ede81ed0f531a2051644989379c9d241dd",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 4:00, how many degrees has the hour hand moved clockwise from 12?",
+        "choices": [
+          "90°",
+          "100°",
+          "120°",
+          "150°"
+        ],
+        "key": "0e943b2d90bd88b5f434abf79836daa176984765d7a4b68318165f986159e82c",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 2:15, how far has the hour hand moved clockwise from 12?",
+        "choices": [
+          "60°",
+          "63.5°",
+          "67.5°",
+          "75°"
+        ],
+        "key": "9661a045bb3eea21dc77bf81e8c9cd3a5d82f8f3d0995638aa1e4f9496ff1b05",
+        "sourceNumber": 68,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 10:45, what is the smaller angle between the hands?",
+        "choices": [
+          "127.5°",
+          "135°",
+          "142.5°",
+          "150°"
+        ],
+        "key": "208c43412d4dea6a7f800d8a27f2778a64a4eee64d2394c8e78a31ac2a6acffa",
+        "sourceNumber": 69,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock face has 60 minute divisions. How many degrees apart are two adjacent minute divisions?",
+        "choices": [
+          "5°",
+          "6°",
+          "10°",
+          "12°"
+        ],
+        "key": "b96df699d1c4761a4f3e91d3079dd28008b41341c3ca26af97984c66d67c2922",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many minutes after 8:00 do the hands first coincide?",
+        "choices": [
+          "38 2/11 minutes",
+          "40 minutes",
+          "43 7/11 minutes",
+          "48 minutes"
+        ],
+        "key": "e77f822d6cca71debdce4295054c9854f102e41fb916edc9088cb3bf8da1e860",
+        "sourceNumber": 71,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock is 5 minutes fast at 9:00 a.m. and its error does not change. What actual time corresponds to a display of 12:30 p.m.?",
+        "choices": [
+          "12:20 p.m.",
+          "12:25 p.m.",
+          "12:30 p.m.",
+          "12:35 p.m."
+        ],
+        "key": "24f5743944a0d6f4f898784a2ba6688958aef63c5cda5ca515a381890650d67e",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clock is correct at 7:00 a.m. and gains 4 minutes every 2 actual hours. What does it show at 1:00 p.m. actual time?",
+        "choices": [
+          "1:08 p.m.",
+          "1:10 p.m.",
+          "1:12 p.m.",
+          "1:16 p.m."
+        ],
+        "key": "6e1754a2faf6c875c1b16d6872d8cf28fe09d28e53d9ae701556b5a2462466d1",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock is correct at 10:00 a.m. and loses 3 minutes every 2 actual hours. What does it show at 4:00 p.m. actual time?",
+        "choices": [
+          "3:51 p.m.",
+          "3:54 p.m.",
+          "3:57 p.m.",
+          "4:03 p.m."
+        ],
+        "key": "240b7013f7396ae196ccd3fb6a7cf6c63b58dcc85d740c125484106777ecdea9",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the smaller angle between the hands at 12:30?",
+        "choices": [
+          "150°",
+          "165°",
+          "180°",
+          "195°"
+        ],
+        "key": "494240e04d0a1077643bc46bd23dbb830769baf4bfac853744cea97da6682731",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 2:10?",
+        "choices": [
+          "5°",
+          "10°",
+          "15°",
+          "20°"
+        ],
+        "key": "5454c9afe6dfda190653162dbd5d65448691a58e52b547b5581c3f2a5437f9e8",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the smaller angle between the hands at 11:20?",
+        "choices": [
+          "120°",
+          "125°",
+          "130°",
+          "140°"
+        ],
+        "key": "df6b9087d5b1855e605f3c5f233c45a1dd41680c2fc8fd03695c3965dfb6007d",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "A clock is correct at 5:00 a.m. It gains 2 minutes per actual hour. What time does it show after 10 actual hours?",
+        "choices": [
+          "2:10 p.m.",
+          "2:20 p.m.",
+          "3:00 p.m.",
+          "3:20 p.m."
+        ],
+        "key": "641c8613d9a6c05c7a8830f0e439a5005b6d8073b5989ad45e9b8b62b9374a27",
+        "sourceNumber": 78,
+        "correctIndex": 3
+      },
+      {
+        "question": "A clock loses 1 minute per actual hour. It is set correctly at 6:00 a.m. What does it show after 9 actual hours?",
+        "choices": [
+          "2:45 p.m.",
+          "2:51 p.m.",
+          "2:55 p.m.",
+          "3:09 p.m."
+        ],
+        "key": "31de5141d9da3daaabb52d66a5e30864e6fdff139677b7994eca7d99511d24d7",
+        "sourceNumber": 79,
+        "correctIndex": 1
+      },
+      {
+        "question": "If the minute hand points at 9, how many minutes past the hour is it?",
+        "choices": [
+          "15",
+          "30",
+          "45",
+          "50"
+        ],
+        "key": "aa57151b9ec52411f0e775e8a7fdf2436403e29126b2f0e97e29a540f9c55e9b",
+        "sourceNumber": 80,
+        "correctIndex": 2
+      },
+      {
+        "question": "If the hour hand is exactly at 7 and the minute hand is exactly at 12, what time is shown?",
+        "choices": [
+          "7:00",
+          "7:05",
+          "12:35",
+          "12:07"
+        ],
+        "key": "b73fb572f43a7d88908d833408e6fdffe973153e8569641ee75d121855d2e8d6",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "If a clock shows 6:20 and is 15 minutes slow, what is the actual time?",
+        "choices": [
+          "6:05",
+          "6:20",
+          "6:35",
+          "6:45"
+        ],
+        "key": "47302c65e3314b41c52a122f04477adbed71dc811a5f80e7318d686b058d34cf",
+        "sourceNumber": 82,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many degrees does the minute hand turn in 25 minutes?",
+        "choices": [
+          "120°",
+          "135°",
+          "150°",
+          "180°"
+        ],
+        "key": "80a31bc2f1497cdb21deb00da080151cf328e516095fdb7e8669567c6c8286c5",
+        "sourceNumber": 83,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the smaller angle between the hands at 8:30?",
+        "choices": [
+          "65°",
+          "70°",
+          "75°",
+          "90°"
+        ],
+        "key": "120f7f675f49cfbd8d78fa7ff67b58222e751a1d91913182a767f769fd68201a",
+        "sourceNumber": 84,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many minutes after 9:00 do the hands first coincide?",
+        "choices": [
+          "43 7/11 minutes",
+          "45 minutes",
+          "49 1/11 minutes",
+          "54 6/11 minutes"
+        ],
+        "key": "dfb2edeb5ff263ecf40386102e36cfbe6a830fb1c2cf87f632a27adb763a1ddb",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 1:50, what is the smaller angle between the hands?",
+        "choices": [
+          "105°",
+          "110°",
+          "115°",
+          "120°"
+        ],
+        "key": "0e4b093d6d4119b94b6deab5d23bf79e316f276ffdd0f6c554534edf6a73c4a1",
+        "sourceNumber": 86,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock face is divided into 12 equal hour sectors. What is the angle covered by three sectors?",
+        "choices": [
+          "60°",
+          "75°",
+          "90°",
+          "120°"
+        ],
+        "key": "b92a7ad91865d70d0dd35515a926a72501c36a2e1e06b3833749aeee225011be",
+        "sourceNumber": 87,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 6:45, what is the smaller angle between the hands?",
+        "choices": [
+          "52.5°",
+          "60°",
+          "67.5°",
+          "75°"
+        ],
+        "key": "67d9acf31189017b985d770effa1b74da8983637df654f288bc0f4f93ba0dcd8",
+        "sourceNumber": 88,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock loses 4 minutes in 8 actual hours. How much does it lose in 24 actual hours at the same rate?",
+        "choices": [
+          "8 minutes",
+          "10 minutes",
+          "12 minutes",
+          "16 minutes"
+        ],
+        "key": "33be0924226d2269e55316277a2f33b7c2114d5c6866bd57c394c1ef0f81aa2e",
+        "sourceNumber": 89,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock gains 6 minutes in 3 actual hours. At that rate, how many minutes does it gain in 8 actual hours?",
+        "choices": [
+          "12 minutes",
+          "14 minutes",
+          "16 minutes",
+          "18 minutes"
+        ],
+        "key": "b7b0a3990d534ae7e283b867e42ed30e985dc3f6c09d7075a7d8909ee9db6540",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "If a clock shows 10:50 and is 20 minutes fast, what is the actual time?",
+        "choices": [
+          "10:20",
+          "10:30",
+          "10:40",
+          "11:10"
+        ],
+        "key": "b9d421175cc3f22eca851bfc3ffc75c83a0d9047edfd424f412bc0ff16e070c2",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the smaller angle between the hands at 7:20?",
+        "choices": [
+          "90°",
+          "95°",
+          "100°",
+          "110°"
+        ],
+        "key": "7fe3bfdb8f19fbf4281dbd1db08914b2b9d4403fb4b834e59eb3f8f424ddff5a",
+        "sourceNumber": 92,
+        "correctIndex": 2
+      },
+      {
+        "question": "At 4:10, what is the smaller angle between the hands?",
+        "choices": [
+          "55°",
+          "60°",
+          "65°",
+          "70°"
+        ],
+        "key": "69f1cc7e011de041b9536e1a4a006758826b14d578b8eed9325bd51d4a20ed21",
+        "sourceNumber": 93,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many minutes after 10:00 do the hands first coincide?",
+        "choices": [
+          "43 7/11 minutes",
+          "49 1/11 minutes",
+          "54 6/11 minutes",
+          "60 minutes"
+        ],
+        "key": "2cb2563f2b1ec72cc1a6e118c7c94ea604513bbc4cccb05beb7dddd5b526754a",
+        "sourceNumber": 94,
+        "correctIndex": 2
+      },
+      {
+        "question": "How far does the minute hand move between 2:15 and 2:45?",
+        "choices": [
+          "150°",
+          "160°",
+          "170°",
+          "180°"
+        ],
+        "key": "e2a6bc7145ea9e7190a980c605783fd10bcb12ffd1ab871bc63d19065b0a9afb",
+        "sourceNumber": 95,
+        "correctIndex": 3
+      },
+      {
+        "question": "If the hour hand is at 3 and the minute hand is at 6, what angle separates them?",
+        "choices": [
+          "45°",
+          "60°",
+          "90°",
+          "120°"
+        ],
+        "key": "2da9f1873231c39d4ef3417609e3b5ce2f7aa19f3541c62c7dd180cbaa28655c",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "A clock is correct at 1:00 p.m. and loses 2 minutes per actual hour. What does it show at 5:00 p.m. actual time?",
+        "choices": [
+          "4:48 p.m.",
+          "4:52 p.m.",
+          "4:56 p.m.",
+          "5:08 p.m."
+        ],
+        "key": "455c818078b01570e63968e53b0e86420ccd833f574d87c4cb3521b04f5d72cf",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "What time is 1 hour and 35 minutes after 11:40 a.m.?",
+        "choices": [
+          "1:05 p.m.",
+          "1:15 p.m.",
+          "1:25 p.m.",
+          "1:35 p.m."
+        ],
+        "key": "d6067344abb3b3d974de2a8184d2fb4ab039d83ff73bdb28ad84f3a329c63630",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "What time is 2 hours and 20 minutes before 4:10 p.m.?",
+        "choices": [
+          "1:40 p.m.",
+          "1:50 p.m.",
+          "2:00 p.m.",
+          "2:10 p.m."
+        ],
+        "key": "192838bd816f44a1634e7d44390f3f89faf01be24e1a54ad4f9122ba0274bc39",
+        "sourceNumber": 99,
+        "correctIndex": 1
+      },
+      {
+        "question": "At 11:30, what is the smaller angle between the hands?",
+        "choices": [
+          "150°",
+          "160°",
+          "165°",
+          "175°"
+        ],
+        "key": "94b8f373210260adcb1ce384c935bef3649485c5b19dd43cb88e802c17ae8f00",
+        "sourceNumber": 100,
+        "correctIndex": 2
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "e33379a7cb6b878be4edd126e92245c87abe7a795e8b01213bef999eaf43e2cb",
+      "sourceQuestionNumbers": [
+        47,
+        75,
+        83,
+        17,
+        24,
+        13,
+        37,
+        70,
+        55,
+        97,
+        36,
+        64,
+        89,
+        4,
+        59,
+        8,
+        87,
+        44,
+        27,
+        80,
+        22,
+        41,
+        94,
+        68,
+        14,
+        5,
+        93,
+        50,
+        26,
+        61,
+        96,
+        78,
+        48,
+        32,
+        19,
+        42,
+        31,
+        6,
+        92,
+        73,
+        43,
+        99,
+        15,
+        67,
+        30,
+        56,
+        76,
+        86,
+        11,
+        21,
+        7,
+        39,
+        71,
+        90,
+        58,
+        65,
+        3,
+        100,
+        49,
+        38,
+        85,
+        20,
+        29,
+        54,
+        62,
+        25,
+        18,
+        60,
+        74,
+        95,
+        66,
+        33,
+        51,
+        98,
+        10,
+        72,
+        23,
+        12,
+        91,
+        57,
+        77,
+        82,
+        28,
+        53,
+        16,
+        46,
+        34,
+        88,
+        1,
+        63,
+        79,
+        9,
+        45,
+        35,
+        81,
+        84,
+        52,
+        40,
+        2,
+        69
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
