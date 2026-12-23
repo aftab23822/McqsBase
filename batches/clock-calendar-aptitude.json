@@ -2411,6 +2411,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        64,
+        89,
+        4
+      ],
+      "count": 3,
+      "durationSeconds": 75,
+      "sha256": "6ace7784afba2acbd8d332aaa0b7a0046c839ee5d24f4f36bfe7ba961867ee0e",
+      "manifest": {
+        "title": "100 Clock and Calendar Aptitude MCQs with Explanations",
+        "sourceTitle": "100 Clock and Calendar Aptitude MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-23T05:40:13.587176+00:00",
+        "sourceContentHash": "ab78f284c0ce6d08562b97b8f3a85142ea4551e6a8b1c8521316877be1c087aa",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8781877078,
+          "sha": "334ea84937a03da3a8ce86110972d83ff426d7bc",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-23T05:40:13.587176+00:00",
+          "url": "https://mcqs-base-7fuhoj51e-as-projects-10921176.vercel.app",
+          "publisherRunId": 51257312379
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 75,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What time is 45 minutes after 10:35?",
+            "choices": [
+              "11:10",
+              "11:15",
+              "11:20",
+              "11:25"
+            ],
+            "correctIndex": 2,
+            "key": "2e007a42c9b39d225bf7744891ba55d9b62b97725c87b97772c15e19e2b6a49b",
+            "sourceNumber": 64
+          },
+          {
+            "question": "A clock loses 4 minutes in 8 actual hours. How much does it lose in 24 actual hours at the same rate?",
+            "choices": [
+              "8 minutes",
+              "10 minutes",
+              "12 minutes",
+              "16 minutes"
+            ],
+            "correctIndex": 2,
+            "key": "33be0924226d2269e55316277a2f33b7c2114d5c6866bd57c394c1ef0f81aa2e",
+            "sourceNumber": 89
+          },
+          {
+            "question": "What is the smaller angle between the hands at 4:30?",
+            "choices": [
+              "30°",
+              "45°",
+              "60°",
+              "75°"
+            ],
+            "correctIndex": 1,
+            "key": "3c7ded8e423eb45be1a84d22650fd6dee64756a780c51fcaab0fb07bbc5df513",
+            "sourceNumber": 4
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 16,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 19,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 23,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 41,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 44,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 48,
+            "duration": 15,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 66,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 70,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            64,
+            89,
+            4
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/clock-calendar-aptitude-part-05-6ace7784afba2acb.mp4",
+        "videoSha256": "6ace7784afba2acbd8d332aaa0b7a0046c839ee5d24f4f36bfe7ba961867ee0e",
+        "assetId": 926051284
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q64, 89, 4 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 64, 89, 4\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q64, 89, 4 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 64, 89, 4\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q64, 89, 4 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 64, 89, 4\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q64, 89, 4 | 100 Clock and Calendar Aptitude MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 64, 89, 4\n100 Clock and Calendar Aptitude MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/clock-calendar-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/clock-calendar-aptitude",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
