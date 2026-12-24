@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nat-ie-redox-electrochemistry",
+  "createdAt": "2026-12-24T05:44:07.116653+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nat-ie-redox-electrochemistry",
+    "title": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+    "url": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8812813290,
+      "sha": "d5ae6957f3fb76d429e0753ab41a490ed563d5ff",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-24T05:44:06.684448+00:00",
+      "url": "https://mcqs-base-n84vp7je7-as-projects-10921176.vercel.app",
+      "publisherRunId": 51519339196
+    },
+    "fetchedAt": "2026-12-24T05:44:06.684448+00:00",
+    "contentHash": "cd82f3da2d581371e0334f0194117be9e88ed7bac11374e386c51c72051ab444",
+    "questions": [
+      {
+        "question": "What is the oxidation number of sulfur in H₂SO₄?",
+        "choices": [
+          "+4",
+          "+6",
+          "−2",
+          "+2"
+        ],
+        "key": "0e106ed066c79e686cc632a739641f8a483d911322f735ad1ea595fd954b5183",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of manganese in MnO₄⁻?",
+        "choices": [
+          "+5",
+          "+6",
+          "+7",
+          "+4"
+        ],
+        "key": "ebf83455af414cfcf85def9ef88408a57c34b645e47e81f057f6f24f22dc5912",
+        "sourceNumber": 2,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the oxidation number of oxygen in H₂O₂?",
+        "choices": [
+          "−2",
+          "−1",
+          "0",
+          "+1"
+        ],
+        "key": "2932c6c0f7315f927ecf9a7c7eec306fa186bb3cb03612e085a90b4f4fe5aac9",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of oxygen in OF₂?",
+        "choices": [
+          "−2",
+          "−1",
+          "+1",
+          "+2"
+        ],
+        "key": "8e743311a198a512f74aace48773f5446b2693cc6ae5730c10af504c96ea4ee2",
+        "sourceNumber": 4,
+        "correctIndex": 3
+      },
+      {
+        "question": "What is the oxidation number of hydrogen in NaH?",
+        "choices": [
+          "+1",
+          "−1",
+          "0",
+          "+2"
+        ],
+        "key": "ecb7b902acb5b39a4ec02be654dbed00539a021000a1cf72f179e8d5a9c7b433",
+        "sourceNumber": 5,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of chromium in Cr₂O₇²⁻?",
+        "choices": [
+          "+3",
+          "+6",
+          "+7",
+          "+12"
+        ],
+        "key": "cb56ce7784382141816515c991b2e86995b9677efcc8d0adeeb48d45e630f33e",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of nitrogen in NH₄⁺?",
+        "choices": [
+          "−3",
+          "−4",
+          "+3",
+          "+5"
+        ],
+        "key": "0769dcf9d1c09915c4280648f890994d86a48b5e02d68fd9462ab4ad74f1bb22",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the oxidation number of carbon in CO₂?",
+        "choices": [
+          "+2",
+          "+4",
+          "−4",
+          "0"
+        ],
+        "key": "2b0fe236b083d2cef45c87f574f59e9f31c57cdb16d78b9b6409c16962b977f5",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of chlorine in ClO₃⁻?",
+        "choices": [
+          "+3",
+          "+5",
+          "+7",
+          "−1"
+        ],
+        "key": "774cd35d290a76b176cf595f9ebe2c03202434a2282f4eccf6e120ab6aeafc1a",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of phosphorus in H₃PO₄?",
+        "choices": [
+          "+3",
+          "+5",
+          "+4",
+          "−3"
+        ],
+        "key": "3dd023adae5b20032667d0ab812af1c3854abb443f92289c32e4d69cf63b0826",
+        "sourceNumber": 10,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which change describes oxidation?",
+        "choices": [
+          "Gain of electrons",
+          "Loss of electrons",
+          "Gain of protons only",
+          "Decrease in atomic number"
+        ],
+        "key": "6778077dcb6bd4aba88defb167cb8547195e365c7dad7b10f788cb8d4da979c1",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which change describes reduction?",
+        "choices": [
+          "Loss of electrons",
+          "Increase in oxidation number",
+          "Gain of electrons",
+          "Loss of neutrons"
+        ],
+        "key": "634090a4fbf6d9b97fdb42241d5c6e2bc8b6d419bd193afa9ece746b3d147620",
+        "sourceNumber": 12,
+        "correctIndex": 2
+      },
+      {
+        "question": "In Zn + Cu²⁺ → Zn²⁺ + Cu, which species is oxidised?",
+        "choices": [
+          "Zn",
+          "Cu²⁺",
+          "Zn²⁺",
+          "Cu"
+        ],
+        "key": "d2a86b2f51ad1593dda97d498eeed1fdb7398a76b4fd1f67d4f26789d03ed80f",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "In Zn + Cu²⁺ → Zn²⁺ + Cu, which species is the oxidising agent?",
+        "choices": [
+          "Zn",
+          "Cu²⁺",
+          "Zn²⁺",
+          "Cu"
+        ],
+        "key": "0b85cbc6e997dee783a305b80909fee59f57b5cc79a67ec39df4872240b6ff3d",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "In 2Mg + O₂ → 2MgO, which substance is the reducing agent?",
+        "choices": [
+          "Mg",
+          "O₂",
+          "MgO",
+          "Neither reactant"
+        ],
+        "key": "1514f7b7693d2917d4b466a44cad8cb7ee8c4841a78df9984c2b575bf437bbc3",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "In Cl₂ + 2I⁻ → 2Cl⁻ + I₂, which species is reduced?",
+        "choices": [
+          "Cl₂",
+          "I⁻",
+          "I₂",
+          "Cl⁻"
+        ],
+        "key": "b90a35eb11376f720aa4fc21617a1de66ba6cce8b3d6f0d2eba7b8591fff3262",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "In 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻, what happens to Fe²⁺?",
+        "choices": [
+          "It is reduced",
+          "It is oxidised",
+          "It is unchanged",
+          "It acts as the oxidising agent"
+        ],
+        "key": "9ce2d01776061b034df9d873467c55b47504ca6912854366fc44cd06039a0ea1",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which element is reduced in the reaction CuO + H₂ → Cu + H₂O?",
+        "choices": [
+          "Hydrogen",
+          "Oxygen",
+          "Copper",
+          "Both copper and oxygen"
+        ],
+        "key": "9f49e95b929d91155cb2926007db867203573144622df212fd5ab1b992250ce3",
+        "sourceNumber": 18,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which substance is oxidised in CuO + H₂ → Cu + H₂O?",
+        "choices": [
+          "CuO",
+          "H₂",
+          "Cu",
+          "H₂O"
+        ],
+        "key": "47c76532fe9e2a5e68f308513607b4a3bbee115f82817cec0299d8dab37a4ab0",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which reaction is a disproportionation reaction?",
+        "choices": [
+          "Zn + Cu²⁺ → Zn²⁺ + Cu",
+          "2H₂O₂ → 2H₂O + O₂",
+          "HCl + NaOH → NaCl + H₂O",
+          "AgNO₃ + NaCl → AgCl + NaNO₃"
+        ],
+        "key": "a838b1c59bc4329ffd2d8e07c09fe7ea379888fef44b7222fab54052c183ea9e",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of oxygen in O₂?",
+        "choices": [
+          "−2",
+          "−1",
+          "0",
+          "+1"
+        ],
+        "key": "75b9aa3acd3fc61e0b42e9e15f3ad8f4f9b17bf23be78719777ef8f70fdeaa66",
+        "sourceNumber": 21,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the total oxidation-number sum for SO₄²⁻?",
+        "choices": [
+          "0",
+          "−1",
+          "−2",
+          "+2"
+        ],
+        "key": "50ccb5a4d17e0ea8a6ed072cfb99df098d749cfbd843c75e17be0120f43547c6",
+        "sourceNumber": 22,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the oxidation number of iron in Fe₃O₄?",
+        "choices": [
+          "Only +2",
+          "Only +3",
+          "Average +8/3",
+          "Average +4"
+        ],
+        "key": "0ed0e1a84c8686819dab3a519a3dbc68f9d0576b9607250e1b76f70c0d8a7e68",
+        "sourceNumber": 23,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which half-reaction represents oxidation?",
+        "choices": [
+          "Ag⁺ + e⁻ → Ag",
+          "Fe²⁺ → Fe³⁺ + e⁻",
+          "Cl₂ + 2e⁻ → 2Cl⁻",
+          "Cu²⁺ + 2e⁻ → Cu"
+        ],
+        "key": "59e25d7f6264ec7fce897e87e0e0f67d2dfd40ac1e02caaf31f486bb47c4ba11",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many electrons are transferred when one Fe²⁺ ion becomes Fe³⁺?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "ba785574236cc6c4daacd24913f9f78f02225d03b4af93b9d49b0829684496a8",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the oxidation number of sulfur in SO₃²⁻?",
+        "choices": [
+          "+2",
+          "+4",
+          "+6",
+          "−2"
+        ],
+        "key": "680127c02235a6ff4d8dd6c480cc0256e02092aeff2ca5d02cb841f920409710",
+        "sourceNumber": 26,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of nitrogen in NO₂⁻?",
+        "choices": [
+          "+1",
+          "+3",
+          "+5",
+          "−3"
+        ],
+        "key": "d048e5e86b8f41dfe8303dc480f23d97c4afdd673de06c1a6b90d16b926d4587",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation number of carbon in CH₄?",
+        "choices": [
+          "−4",
+          "−2",
+          "+2",
+          "+4"
+        ],
+        "key": "bf76a1394197d0d216c4a614ea956b849851c0b0d219b207b910b1ceb65d5c1a",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a galvanic cell, oxidation occurs at the:",
+        "choices": [
+          "Cathode",
+          "Anode",
+          "Salt bridge",
+          "Voltmeter"
+        ],
+        "key": "91e794b45de65390b32593b060dda32688f78a93d2db456f1d380473011ab8cc",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a galvanic cell, reduction occurs at the:",
+        "choices": [
+          "Anode",
+          "Cathode",
+          "Salt bridge",
+          "External wire"
+        ],
+        "key": "29822cbe8bf6080b3eac19c754c748919e45668c1d3314d8e1d23a4db7411c3d",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "In a galvanic cell, electrons in the external wire move from the:",
+        "choices": [
+          "Cathode to anode",
+          "Anode to cathode",
+          "Salt bridge to anode",
+          "Electrolyte to salt bridge"
+        ],
+        "key": "9db500f25216fbfe33700120bdba4814632b68d10f66825f0a1bea6d00fe4ba4",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the main function of a salt bridge in a galvanic cell?",
+        "choices": [
+          "To supply electrons to the cathode",
+          "To maintain electrical neutrality by ion movement",
+          "To increase the electrode surface area",
+          "To stop the redox reaction"
+        ],
+        "key": "256e22279a02ef126f870e2744955562c6190f401083c1bd9e5c09ba0cf4fada",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the cell notation Zn | Zn²⁺ || Cu²⁺ | Cu, which electrode is the anode during spontaneous operation?",
+        "choices": [
+          "Zn",
+          "Cu",
+          "Both electrodes",
+          "Neither electrode"
+        ],
+        "key": "e33b77565a058898b2ecd7b639b08688b8440c23fdedc953c09f5c0520960e09",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a galvanic cell, the standard cell potential is calculated as:",
+        "choices": [
+          "E°anode − E°cathode using reduction potentials",
+          "E°cathode − E°anode using reduction potentials",
+          "E°cathode + E°anode in every case",
+          "The larger potential divided by the smaller"
+        ],
+        "key": "e6690cb6f55da9800da848cee99fdef69ff50802ad3fbdc886f561a07ed82c6e",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "Given E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V, what is E°cell for Zn | Zn²⁺ || Cu²⁺ | Cu?",
+        "choices": [
+          "+1.10 V",
+          "−1.10 V",
+          "+0.42 V",
+          "−0.42 V"
+        ],
+        "key": "18e02ffd359d1911b015c75e38cd4ee9ea2faa5317e9701fded7cd27ea53bd92",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "For a spontaneous galvanic reaction under standard conditions, E°cell is generally:",
+        "choices": [
+          "Positive",
+          "Negative",
+          "Always zero",
+          "Equal to the anode potential"
+        ],
+        "key": "b4ec822490c907129e25883c4bab89c7f7ee13316205cb98261574e921ff3209",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a galvanic cell, the cathode is:",
+        "choices": [
+          "Negative because it gives away electrons",
+          "Positive because it receives electrons",
+          "Always made of zinc",
+          "The route for anions to leave the cell"
+        ],
+        "key": "fda299b4b726e3e9d5712fc879e39a46068b7efd650f9337c557c7944961e4b1",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement about the anode is true in both galvanic and electrolytic cells?",
+        "choices": [
+          "Reduction occurs there",
+          "Oxidation occurs there",
+          "It is always negative",
+          "It always gains electrons"
+        ],
+        "key": "9e61170d737d9ce4b3fad9ca63af47c812c125d7abe85f91cd870dbe0b161fc4",
+        "sourceNumber": 38,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the oxidation half-reaction for a zinc electrode in a Daniell cell?",
+        "choices": [
+          "Zn²⁺ + 2e⁻ → Zn",
+          "Zn → Zn²⁺ + 2e⁻",
+          "Cu²⁺ + 2e⁻ → Cu",
+          "Cu → Cu²⁺ + 2e⁻"
+        ],
+        "key": "57592d3b6f32cfafc191e254de1ce3065b5b9e27e06d2a06c784a2ae38f59315",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the reduction half-reaction at the copper electrode in a Daniell cell?",
+        "choices": [
+          "Cu → Cu²⁺ + 2e⁻",
+          "Cu²⁺ + 2e⁻ → Cu",
+          "Zn²⁺ + 2e⁻ → Zn",
+          "2H₂O → O₂ + 4H⁺ + 4e⁻"
+        ],
+        "key": "ce08e675a40d1b857797b8bc3c04f20ba009388d30e2f1f05231aabbd02084e8",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "During spontaneous operation of a zinc-copper galvanic cell, the mass of the zinc electrode:",
+        "choices": [
+          "Increases as zinc deposits",
+          "Decreases as zinc dissolves",
+          "Remains exactly constant",
+          "Changes into copper"
+        ],
+        "key": "029c7de7f9ebab4566776f0122a14b102a5d0ed47a518ce4fc33387b3b550b00",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "During spontaneous operation of a zinc-copper galvanic cell, the Cu²⁺ concentration in the cathode compartment:",
+        "choices": [
+          "Increases as copper dissolves",
+          "Decreases as Cu²⁺ is reduced",
+          "Must remain constant",
+          "Becomes zero immediately"
+        ],
+        "key": "08565528d1a00355acb29063b36d45ff1e93ced48016ce3c37c335d56c4f906b",
+        "sourceNumber": 42,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the notation Zn | Zn²⁺ || Cu²⁺ | Cu, the double vertical line represents the:",
+        "choices": [
+          "Metal-to-metal contact",
+          "Salt bridge or liquid junction",
+          "Electron path through the wire",
+          "Solid copper layer"
+        ],
+        "key": "5f4a3e314c152713359d1d139a592d1b8fc20541dd203a514a68adda586c43ff",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "If a reduction half-reaction has E° = +0.80 V, it has a greater tendency to be reduced than a half-reaction with E° =:",
+        "choices": [
+          "+1.20 V",
+          "+0.50 V",
+          "+0.90 V",
+          "+1.00 V"
+        ],
+        "key": "da9f09aa58a52e8234956a04b2b3f8e63a7974c6a4ca14c985ef8df6136cca61",
+        "sourceNumber": 44,
+        "correctIndex": 1
+      },
+      {
+        "question": "Given E°(Ag⁺/Ag) = +0.80 V and E°(Cu²⁺/Cu) = +0.34 V, what is E°cell when copper is oxidised and silver ions are reduced?",
+        "choices": [
+          "+0.46 V",
+          "−0.46 V",
+          "+1.14 V",
+          "−1.14 V"
+        ],
+        "key": "f6cf6749a7c18e142786db3148e36ea11d50e1de3cbf11e072d024a41068ab54",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Given E°(Cl₂/Cl⁻) = +1.36 V and E°(Br₂/Br⁻) = +1.07 V, which species is the stronger oxidising agent?",
+        "choices": [
+          "Cl₂",
+          "Br₂",
+          "Cl⁻",
+          "Br⁻"
+        ],
+        "key": "02afe28b7ac792ece3e3a4549b59311b68dfa7dfaadf867597a0807b3f886fe2",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "If E°cell = +0.20 V for a specified cell reaction, what is the sign of ΔG° for that reaction?",
+        "choices": [
+          "Positive",
+          "Negative",
+          "Zero",
+          "Cannot be related to E°cell"
+        ],
+        "key": "1eaf8e1cb8ca1ce0301ff9c0d8b31c4d0f7b40bfbf410acce1f024c4b0ca3371",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "When balancing a redox equation by the half-reaction method, what must be equal in the final overall equation?",
+        "choices": [
+          "The number of atoms only",
+          "The number of electrons gained and lost",
+          "The number of reactant molecules",
+          "The oxidation numbers of all atoms"
+        ],
+        "key": "2e882f9dd90d15ab95553913a58ad853dc4e50bbbd7ce563de063659febf909d",
+        "sourceNumber": 48,
+        "correctIndex": 1
+      },
+      {
+        "question": "In an electrolytic cell, the cathode is:",
+        "choices": [
+          "Positive and the site of oxidation",
+          "Negative and the site of reduction",
+          "Positive and the site of reduction",
+          "Negative and the site of oxidation"
+        ],
+        "key": "ef2862515320ac6e68b00bd2463ed45422f3c693b3e66524eb08bb28f64d0b4b",
+        "sourceNumber": 49,
+        "correctIndex": 1
+      },
+      {
+        "question": "In an electrolytic cell, the anode is:",
+        "choices": [
+          "Positive and the site of oxidation",
+          "Negative and the site of reduction",
+          "Positive and the site of reduction",
+          "Always made of the substance being deposited"
+        ],
+        "key": "fcbd322bca1ee97f4daa8de1810faa464792dc557f55f9112d10b6df4d9c3ae9",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "What products form at the electrodes during electrolysis of molten NaCl with inert electrodes?",
+        "choices": [
+          "Sodium at the cathode and chlorine at the anode",
+          "Chlorine at the cathode and sodium at the anode",
+          "Hydrogen at the cathode and oxygen at the anode",
+          "Sodium hydroxide at both electrodes"
+        ],
+        "key": "384accdfb560e76857560c50e92d2e8b689d168bcefa9db1d391f9314f3e54ee",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "What forms at the cathode when aqueous CuSO₄ is electrolysed using inert electrodes?",
+        "choices": [
+          "Copper metal",
+          "Sodium metal",
+          "Sulfur",
+          "Oxygen gas"
+        ],
+        "key": "e5c8f64c4daafc02479fbe7633a4ee1926947b5f8bd1ef5bc18429f2367233c3",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "During electrolysis of aqueous CuSO₄ with inert electrodes, what commonly forms at the anode?",
+        "choices": [
+          "Copper metal",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Sodium metal"
+        ],
+        "key": "31179179c4422447df17a608a0a1ff54d57539955d97386138ffc92ed0e39d9f",
+        "sourceNumber": 53,
+        "correctIndex": 1
+      },
+      {
+        "question": "During electrolysis of molten PbBr₂ with inert electrodes, what forms at the anode?",
+        "choices": [
+          "Lead",
+          "Bromine",
+          "Hydrogen",
+          "Oxygen"
+        ],
+        "key": "829451f08ad6702c6d5e06c722c9ae6921e17c7f8ed211a151de9328a6f7293d",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "During electrolysis of molten PbBr₂ with inert electrodes, what forms at the cathode?",
+        "choices": [
+          "Lead",
+          "Bromine",
+          "Oxygen",
+          "Hydrogen"
+        ],
+        "key": "7cf68cd83810f7d85659cac2a1818f695aa29f24fee127075f20f8b01ee878db",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the electrolysis of brine using inert electrodes, what gas is produced at the cathode?",
+        "choices": [
+          "Chlorine",
+          "Hydrogen",
+          "Oxygen",
+          "Nitrogen"
+        ],
+        "key": "a0f83f67727ed79c8e9e492c291f5c6734b451e84bfb47d48cafee8674b0c8e2",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "In electrolysis of concentrated aqueous NaCl with inert electrodes, which product is formed at the anode under the usual brine conditions?",
+        "choices": [
+          "Chlorine gas",
+          "Sodium metal",
+          "Hydrogen gas",
+          "Nitrogen gas"
+        ],
+        "key": "1a1813d4ae1e5f0377346edffcbe63e1e656e0d5e116768defccc2ddddeeb0d1",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "In electroplating an object with copper, the object to be coated is connected as the:",
+        "choices": [
+          "Anode",
+          "Cathode",
+          "Salt bridge",
+          "Power source"
+        ],
+        "key": "4fcd668451082ed40d73acb0091b9a54874eb801a46d1b417939487e9335fda3",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "In copper electroplating using a copper anode, what happens to the anode?",
+        "choices": [
+          "It gains mass as copper deposits",
+          "It dissolves to replenish Cu²⁺ ions",
+          "It releases hydrogen gas",
+          "It becomes an inert cathode"
+        ],
+        "key": "b38d15f2fd96facc425cea04eeb53f2f5dd7e8604d4e552959262efc7bb51051",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the cathode half-reaction during electrolysis of aqueous silver nitrate with inert electrodes?",
+        "choices": [
+          "Ag⁺ + e⁻ → Ag",
+          "Ag → Ag⁺ + e⁻",
+          "2H₂O → O₂ + 4H⁺ + 4e⁻",
+          "NO₃⁻ + e⁻ → NO₃²⁻"
+        ],
+        "key": "701a6578a9d6c07e007e9d655d4390fb63ea5caa6d0b84c13c5adc2228b3d7a8",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does an inert electrode do in an electrolysis setup?",
+        "choices": [
+          "Provides a conducting surface without normally being consumed",
+          "Supplies the solution’s positive ions",
+          "Stops all electrode reactions",
+          "Makes the electrolyte electrically neutral"
+        ],
+        "key": "d770499569efb41b4917c231d4874dd747563e377c7a7c63a9ff9a0d4bec5051",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement correctly describes the direction of anion migration during electrolysis?",
+        "choices": [
+          "Anions move toward the anode",
+          "Anions move toward the cathode",
+          "Anions move only through the external wire",
+          "Anions do not move in an electric field"
+        ],
+        "key": "da0e547215d8a9159c1f7eddfce969aee5da3200f9d0c3505a8cddfddc9d12dc",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the charge carried by one mole of electrons, approximately?",
+        "choices": [
+          "9.65 C",
+          "96.5 C",
+          "9.65 × 10³ C",
+          "9.65 × 10⁴ C"
+        ],
+        "key": "13c90ab7168b14055d2a7ae8b0b83df47e2f2c270e77bfe7161b67d5bf5b6437",
+        "sourceNumber": 63,
+        "correctIndex": 3
+      },
+      {
+        "question": "A current of 2.0 A flows for 10 minutes. What charge passes through the circuit?",
+        "choices": [
+          "20 C",
+          "120 C",
+          "1,200 C",
+          "12,000 C"
+        ],
+        "key": "5b3f2ddfd65cc6dcac1ae55d7867276e7ee125109bddbdfe7b8eacd99a6cd92c",
+        "sourceNumber": 64,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many moles of electrons correspond to a charge of 96,500 C? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "0.50 mol",
+          "1.00 mol",
+          "2.00 mol",
+          "96,500 mol"
+        ],
+        "key": "cd498c5b0e17f932bc4a5659949f26a6ffb1b65a603aa6b59533674f132c9ebd",
+        "sourceNumber": 65,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of electrons are needed to deposit 1.00 mol of Ag from Ag⁺?",
+        "choices": [
+          "0.50 mol",
+          "1.00 mol",
+          "2.00 mol",
+          "3.00 mol"
+        ],
+        "key": "7ed67e04e28ab2b6657b997fa9add27a11fd33438663651c217fc84a6d0bc1cd",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of electrons are needed to deposit 1.00 mol of Cu from Cu²⁺?",
+        "choices": [
+          "0.50 mol",
+          "1.00 mol",
+          "2.00 mol",
+          "3.00 mol"
+        ],
+        "key": "058abc8e10cbcf788dd53c708a5c4af2c063ba0d4577ca10a52578abf4d8569a",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many moles of Al are deposited when 3.00 mol of electrons reduce Al³⁺ completely?",
+        "choices": [
+          "0.50 mol",
+          "1.00 mol",
+          "1.50 mol",
+          "3.00 mol"
+        ],
+        "key": "c0043cc35e8044b82d5ba99fb4ca8940ccd31a97ae4b01934e8a4d6545f163e3",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "What charge is required to deposit 0.50 mol of Ag from Ag⁺? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "24,125 C",
+          "48,250 C",
+          "96,500 C",
+          "193,000 C"
+        ],
+        "key": "7b3a162875950682182311374f0e5270081266636f73c920dfd49b882767842d",
+        "sourceNumber": 69,
+        "correctIndex": 1
+      },
+      {
+        "question": "What charge is required to deposit 0.25 mol of Cu from Cu²⁺? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "24,125 C",
+          "48,250 C",
+          "96,500 C",
+          "193,000 C"
+        ],
+        "key": "1d5469fd8145073af3d13ee0d081aa0e90cd8e154806c4a0d6d830ec8de1e5a0",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "A current of 5.0 A flows for 1,930 s. How many moles of electrons pass? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "0.050 mol",
+          "0.10 mol",
+          "0.20 mol",
+          "1.0 mol"
+        ],
+        "key": "e026eda99f0f054d25a3f5854ef6151e6be5d65ad55674f1c8584a0b07e8cedc",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much copper is deposited by 0.20 mol of electrons? Use Cu²⁺ + 2e⁻ → Cu and molar mass Cu = 63.5 g mol⁻¹.",
+        "choices": [
+          "3.18 g",
+          "6.35 g",
+          "12.7 g",
+          "31.8 g"
+        ],
+        "key": "b3a5b8584eb0c47e4e47bbd2796fb588a8dfbc326315039aff45a7584adec994",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much silver is deposited by 0.050 mol of electrons? Use Ag⁺ + e⁻ → Ag and molar mass Ag = 108 g mol⁻¹.",
+        "choices": [
+          "2.70 g",
+          "5.40 g",
+          "10.8 g",
+          "54.0 g"
+        ],
+        "key": "99cf13c1344266b089cc6fb6a90dc0e921887b1d1075a35cd0c5d0d87f1eea63",
+        "sourceNumber": 73,
+        "correctIndex": 1
+      },
+      {
+        "question": "A current of 2.0 A runs for 30 minutes through a solution containing Ag⁺. What mass of silver is deposited? Use F = 96,500 C mol⁻¹ and Ag = 108 g mol⁻¹.",
+        "choices": [
+          "2.01 g",
+          "4.03 g",
+          "8.06 g",
+          "16.1 g"
+        ],
+        "key": "73feb55e6a27d527ea7e66b4d87416cfbc78faf44536559fde44f415e472b9a5",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "How long does a 2.0 A current take to pass 19,300 C? Use Q = It.",
+        "choices": [
+          "2,415 s",
+          "9,650 s",
+          "19,300 s",
+          "38,600 s"
+        ],
+        "key": "118d7c1f9e5eae5a2cd1ad65477cadd1c90aa8be28f9c2222f7dd05f6c6593f3",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A current of 1.0 A passes for 9,650 s. How many grams of copper are deposited from Cu²⁺? Use F = 96,500 C mol⁻¹ and Cu = 63.5 g mol⁻¹.",
+        "choices": [
+          "1.59 g",
+          "3.18 g",
+          "6.35 g",
+          "63.5 g"
+        ],
+        "key": "587b79728cd8143f41fce481f55285dd5eb46d3eea4b46a6b6d4e9f7bfbd4780",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of H₂ form when 2.00 mol of electrons reduce H⁺ according to 2H⁺ + 2e⁻ → H₂?",
+        "choices": [
+          "0.50 mol",
+          "1.00 mol",
+          "2.00 mol",
+          "4.00 mol"
+        ],
+        "key": "93d6806caac1f6491a63362882a0c165d9273a0d92bf0c396e382bd2530d657f",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of electrons are required to produce 1.00 mol of O₂ by 2H₂O → O₂ + 4H⁺ + 4e⁻?",
+        "choices": [
+          "1.00 mol",
+          "2.00 mol",
+          "4.00 mol",
+          "8.00 mol"
+        ],
+        "key": "a94be4cd565ef73f9974fd87f5893330c21bfba454b65779fbf817d3104c531f",
+        "sourceNumber": 78,
+        "correctIndex": 2
+      },
+      {
+        "question": "A current of 3.0 A passes for 3,220 s. How many moles of electrons flow? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "0.010 mol",
+          "0.050 mol",
+          "0.10 mol",
+          "1.0 mol"
+        ],
+        "key": "c804e25ffd9af590307e652371f90f73578e34680ee52e23be8e7f9fd1dca7c6",
+        "sourceNumber": 79,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the charge for 0.020 mol of electrons? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "193 C",
+          "1,930 C",
+          "19,300 C",
+          "193,000 C"
+        ],
+        "key": "a5387e3049dbadb4bd01e9a2fe1ce16435e98f507ff60fc957f14376ff41171b",
+        "sourceNumber": 80,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of electrons pass when a charge of 4,825 C flows? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "0.005 mol",
+          "0.050 mol",
+          "0.50 mol",
+          "5.0 mol"
+        ],
+        "key": "6c628e7c4a66ff721aede7a7000a1168b1f2d191fdc14983c450ba7485d28639",
+        "sourceNumber": 81,
+        "correctIndex": 1
+      },
+      {
+        "question": "A current of 0.50 A runs for 1,930 s. What charge passes?",
+        "choices": [
+          "965 C",
+          "1,930 C",
+          "3,860 C",
+          "9,650 C"
+        ],
+        "key": "e726cc9180badcbaf0f283c4a80b80ca36a48787d98133b8e9eaa789bce12f03",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many moles of electrons are needed to produce 0.50 mol of Al from Al³⁺?",
+        "choices": [
+          "0.17 mol",
+          "0.50 mol",
+          "1.50 mol",
+          "3.00 mol"
+        ],
+        "key": "ef10bdd59d0d7fd7735f9c760a06debc847f410202123700a868542a2818d179",
+        "sourceNumber": 83,
+        "correctIndex": 2
+      },
+      {
+        "question": "What mass of copper is deposited when 0.50 mol of electrons pass through a Cu²⁺ solution? Use Cu = 63.5 g mol⁻¹.",
+        "choices": [
+          "7.94 g",
+          "15.9 g",
+          "31.8 g",
+          "63.5 g"
+        ],
+        "key": "be4831559ba9fe0c2ef3ba1ec6e3d2254fd34088240193437bcb2ab158bb6f4f",
+        "sourceNumber": 84,
+        "correctIndex": 1
+      },
+      {
+        "question": "A current of 4.0 A passes for 965 s. What charge is delivered?",
+        "choices": [
+          "386 C",
+          "965 C",
+          "3,860 C",
+          "38,600 C"
+        ],
+        "key": "69b24ff94f923bbdcd635e3b74539abf2815754f0780a063147736f59a1c6d62",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "Using F = 96,500 C mol⁻¹, what charge is required to produce 0.10 mol of H₂ via 2H⁺ + 2e⁻ → H₂?",
+        "choices": [
+          "4,825 C",
+          "9,650 C",
+          "19,300 C",
+          "96,500 C"
+        ],
+        "key": "f15381125730602994285deb72c4bb6363d15fb387aee565b92a1de95864a41b",
+        "sourceNumber": 86,
+        "correctIndex": 2
+      },
+      {
+        "question": "A current of 1.0 A flows for 1,930 s through Ag⁺ solution. What mass of Ag is deposited? Use F = 96,500 C mol⁻¹ and Ag = 108 g mol⁻¹.",
+        "choices": [
+          "1.08 g",
+          "2.16 g",
+          "5.40 g",
+          "10.8 g"
+        ],
+        "key": "a5739e6eb2c8fb99f3bd8918ca782aa3c08b74d42d80a066cce12aca000e09bd",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many moles of Cu are deposited by 0.40 mol of electrons?",
+        "choices": [
+          "0.10 mol",
+          "0.20 mol",
+          "0.40 mol",
+          "0.80 mol"
+        ],
+        "key": "19623e7a6a423af80bbf2355225481ccbad342008214ce1683125c1ae51349b4",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "If 0.30 mol of electrons are used to deposit silver, how many moles of Ag form?",
+        "choices": [
+          "0.10 mol",
+          "0.15 mol",
+          "0.30 mol",
+          "0.60 mol"
+        ],
+        "key": "66e96a646e9bf0a5cb35bb6d50a9767a7ab587457fb2e8f0d18a19b17ae8ab6f",
+        "sourceNumber": 89,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many moles of electrons are transferred when 0.25 mol of Zn forms Zn²⁺?",
+        "choices": [
+          "0.125 mol",
+          "0.25 mol",
+          "0.50 mol",
+          "1.00 mol"
+        ],
+        "key": "cd5c06518e328a3f87afb4097ea5a3acd1ce0a2767935cd63f5c3ff0945b5240",
+        "sourceNumber": 90,
+        "correctIndex": 2
+      },
+      {
+        "question": "What mass of silver is deposited by 0.10 mol of electrons? Use Ag = 108 g mol⁻¹.",
+        "choices": [
+          "1.08 g",
+          "5.40 g",
+          "10.8 g",
+          "21.6 g"
+        ],
+        "key": "d5f047029329f4c6e15583d227ee301cbf141e82e01844c3e992d222cfd6e872",
+        "sourceNumber": 91,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 2.0 A current flows for 48,250 s. How many moles of electrons pass? Use F = 96,500 C mol⁻¹.",
+        "choices": [
+          "0.50 mol",
+          "1.00 mol",
+          "2.00 mol",
+          "4.00 mol"
+        ],
+        "key": "4d5ff88b9538d4fdcfda42711c2b64344e182a46954759a99716b30ebdfb4e55",
+        "sourceNumber": 92,
+        "correctIndex": 1
+      },
+      {
+        "question": "How much time is needed for a 0.50 A current to pass 4,825 C?",
+        "choices": [
+          "965 s",
+          "4,825 s",
+          "9,650 s",
+          "19,300 s"
+        ],
+        "key": "473ca5fc203a1150d3632da18c855b9daa370001c9f11a1829e14bd467216e22",
+        "sourceNumber": 93,
+        "correctIndex": 2
+      },
+      {
+        "question": "What mass of copper is deposited by a charge of 19,300 C? Use F = 96,500 C mol⁻¹, Cu²⁺ + 2e⁻ → Cu, and Cu = 63.5 g mol⁻¹.",
+        "choices": [
+          "3.18 g",
+          "6.35 g",
+          "12.7 g",
+          "31.8 g"
+        ],
+        "key": "3db8a06c546d8c8c7af4429c5c9dd6e17a3e0d3f312aa6eb89821170073829f1",
+        "sourceNumber": 94,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the reaction 2Fe³⁺ + Sn²⁺ → 2Fe²⁺ + Sn⁴⁺, which species is the reducing agent?",
+        "choices": [
+          "Fe³⁺",
+          "Fe²⁺",
+          "Sn²⁺",
+          "Sn⁴⁺"
+        ],
+        "key": "a47e320e714716c1e171bcb9309859a3e7e5ab830e2b9b4aa65858f4beb3d129",
+        "sourceNumber": 95,
+        "correctIndex": 2
+      },
+      {
+        "question": "In 2Fe³⁺ + Sn²⁺ → 2Fe²⁺ + Sn⁴⁺, how many electrons does one Sn²⁺ ion lose?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "4ac6fb6444b12e25ea5fe904fa6f46d92bfd5d5aec43dd87275d666560123374",
+        "sourceNumber": 96,
+        "correctIndex": 1
+      },
+      {
+        "question": "In the reaction 2Al + 3Cl₂ → 2AlCl₃, what is the total number of electrons lost by the two Al atoms?",
+        "choices": [
+          "2",
+          "3",
+          "6",
+          "12"
+        ],
+        "key": "ca89acd585bfec838ee39cb2681dec12487b95555cf6d1b4ea9a4507da06c8f5",
+        "sourceNumber": 97,
+        "correctIndex": 2
+      },
+      {
+        "question": "In 2Al + 3Cl₂ → 2AlCl₃, how many electrons does each Cl₂ molecule gain?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Six"
+        ],
+        "key": "a2726cb5e353d02397b019d59dcdaafaec7b1aa7464699e7698f26fab188ecfe",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement best describes redox in terms of oxidation numbers?",
+        "choices": [
+          "One oxidation number rises while another falls",
+          "All oxidation numbers remain unchanged",
+          "Only the physical state changes",
+          "A precipitate must form"
+        ],
+        "key": "eb12f954a2dd3cf06ec44b65f768a5ceb20d577bb1a24f2afb1d5b7003431452",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "950bbcc07770c7d96fb6a5ed44c27d6458e133336362abc32e90e44a5a4fc0c6",
+      "sourceQuestionNumbers": [
+        95,
+        47,
+        8,
+        70,
+        22,
+        4,
+        82,
+        71,
+        45,
+        29,
+        1,
+        64,
+        37,
+        98,
+        51,
+        31,
+        90,
+        2,
+        72,
+        43,
+        58,
+        62,
+        81,
+        38,
+        15,
+        12,
+        32,
+        53,
+        83,
+        77,
+        24,
+        17,
+        56,
+        74,
+        80,
+        87,
+        7,
+        49,
+        21,
+        65,
+        39,
+        48,
+        86,
+        16,
+        68,
+        99,
+        42,
+        13,
+        33,
+        76,
+        35,
+        96,
+        5,
+        55,
+        67,
+        75,
+        25,
+        41,
+        89,
+        14,
+        36,
+        78,
+        91,
+        9,
+        40,
+        93,
+        60,
+        46,
+        30,
+        6,
+        26,
+        66,
+        88,
+        11,
+        59,
+        50,
+        20,
+        92,
+        18,
+        73,
+        28,
+        69,
+        10,
+        44,
+        84,
+        52,
+        61,
+        3,
+        94,
+        34,
+        79,
+        23,
+        19,
+        57,
+        97,
+        85,
+        63,
+        54,
+        27
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
