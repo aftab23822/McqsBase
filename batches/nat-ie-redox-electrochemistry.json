@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-redox-electrochemistry",
   "createdAt": "2026-12-24T05:44:07.116653+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nat-ie-redox-electrochemistry",
     "title": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
@@ -2869,5 +2869,8 @@
     "2026-12-24T19:16:00+05:00",
     "2026-12-24T21:59:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
