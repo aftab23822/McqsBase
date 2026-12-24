@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-ie-redox-electrochemistry": {
+    title: "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+    excerpt:
+      "Practise oxidation states, redox agents, electrochemical cells, electrode potentials, electrolysis, and Faraday-law calculations with concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-24",
+    readTime: "28 min",
+    content: null,
+    body: readImportedBlogBody("nat-ie-redox-electrochemistry")
+  },
   "clock-calendar-aptitude": {
     title: "100 Clock and Calendar Aptitude MCQs with Explanations",
     excerpt:
