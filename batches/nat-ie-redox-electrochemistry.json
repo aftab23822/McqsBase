@@ -2520,6 +2520,11 @@
           "publicUrlVerified": false,
           "verification": "provider-post-url",
           "providerError": null
+        },
+        "instagram": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-24T16:43:50.942503+00:00",
+          "scheduledAt": "2026-12-24T19:16:00+05:00"
         }
       }
     },
