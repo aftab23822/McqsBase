@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-redox-electrochemistry",
   "createdAt": "2026-12-24T05:44:07.116653+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-ie-redox-electrochemistry",
     "title": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
@@ -2681,5 +2681,85 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-ie-redox-electrochemistry",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+    "sourceTitle": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+    "sourceContentHash": "cd82f3da2d581371e0334f0194117be9e88ed7bac11374e386c51c72051ab444",
+    "productionDeployment": {
+      "id": 8812813290,
+      "sha": "d5ae6957f3fb76d429e0753ab41a490ed563d5ff",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-24T05:44:06.684448+00:00",
+      "url": "https://mcqs-base-n84vp7je7-as-projects-10921176.vercel.app",
+      "publisherRunId": 51519339196
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          95,
+          47,
+          8
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "91515e2db5b021c1c21b4e3a80716deda13c821e6e7ff1322758fd8abc3b7339"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          70,
+          22,
+          4
+        ],
+        "count": 3,
+        "durationSeconds": 80,
+        "sha256": "0c6f258b71d211a6537573962f12510428e7ad264efdf6eeddebb6d629ec1d3c"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          82,
+          71
+        ],
+        "count": 2,
+        "durationSeconds": 68,
+        "sha256": "72b262146499f5c757e722e9cb092ee0ff56ee7bfadb8a224a20667b9f373152"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          45,
+          29,
+          1
+        ],
+        "count": 3,
+        "durationSeconds": 80,
+        "sha256": "8611356eefe43675faef97a13f21af6bd469bfa3714e708b8837f3155dd5e103"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          64,
+          37,
+          98
+        ],
+        "count": 3,
+        "durationSeconds": 82,
+        "sha256": "c3c82bc5c44568180a41f66506b7748d3a1ba06fdd00bd8937fd440f30da876e"
+      }
+    ]
+  }
 }
