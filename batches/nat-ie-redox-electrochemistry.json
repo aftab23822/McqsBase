@@ -2398,6 +2398,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        64,
+        37,
+        98
+      ],
+      "count": 3,
+      "durationSeconds": 82,
+      "sha256": "c3c82bc5c44568180a41f66506b7748d3a1ba06fdd00bd8937fd440f30da876e",
+      "manifest": {
+        "title": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-24T05:44:06.684448+00:00",
+        "sourceContentHash": "cd82f3da2d581371e0334f0194117be9e88ed7bac11374e386c51c72051ab444",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8812813290,
+          "sha": "d5ae6957f3fb76d429e0753ab41a490ed563d5ff",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-24T05:44:06.684448+00:00",
+          "url": "https://mcqs-base-n84vp7je7-as-projects-10921176.vercel.app",
+          "publisherRunId": 51519339196
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 82,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A current of 2.0 A flows for 10 minutes. What charge passes through the circuit?",
+            "choices": [
+              "20 C",
+              "120 C",
+              "1,200 C",
+              "12,000 C"
+            ],
+            "correctIndex": 2,
+            "key": "5b3f2ddfd65cc6dcac1ae55d7867276e7ee125109bddbdfe7b8eacd99a6cd92c",
+            "sourceNumber": 64
+          },
+          {
+            "question": "In a galvanic cell, the cathode is:",
+            "choices": [
+              "Negative because it gives away electrons",
+              "Positive because it receives electrons",
+              "Always made of zinc",
+              "The route for anions to leave the cell"
+            ],
+            "correctIndex": 1,
+            "key": "fda299b4b726e3e9d5712fc879e39a46068b7efd650f9337c557c7944961e4b1",
+            "sourceNumber": 37
+          },
+          {
+            "question": "In 2Al + 3Cl₂ → 2AlCl₃, how many electrons does each Cl₂ molecule gain?",
+            "choices": [
+              "One",
+              "Two",
+              "Three",
+              "Six"
+            ],
+            "correctIndex": 1,
+            "key": "a2726cb5e353d02397b019d59dcdaafaec7b1aa7464699e7698f26fab188ecfe",
+            "sourceNumber": 98
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 18,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 21,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 18,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 47,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 53,
+            "duration": 17,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 73,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 77,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            64,
+            37,
+            98
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-redox-electrochemistry-part-05-c3c82bc5c4456818.mp4",
+        "videoSha256": "c3c82bc5c44568180a41f66506b7748d3a1ba06fdd00bd8937fd440f30da876e",
+        "assetId": 932629655
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q64, 37, 98 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 5/5 · Source questions 64, 37, 98\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q64, 37, 98 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 5/5 · Source questions 64, 37, 98\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q64, 37, 98 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 5/5 · Source questions 64, 37, 98\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q64, 37, 98 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 5/5 · Source questions 64, 37, 98\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
