@@ -1604,6 +1604,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        70,
+        22,
+        4
+      ],
+      "count": 3,
+      "durationSeconds": 80,
+      "sha256": "0c6f258b71d211a6537573962f12510428e7ad264efdf6eeddebb6d629ec1d3c",
+      "manifest": {
+        "title": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+        "sourceTitle": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-24T05:44:06.684448+00:00",
+        "sourceContentHash": "cd82f3da2d581371e0334f0194117be9e88ed7bac11374e386c51c72051ab444",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8812813290,
+          "sha": "d5ae6957f3fb76d429e0753ab41a490ed563d5ff",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-24T05:44:06.684448+00:00",
+          "url": "https://mcqs-base-n84vp7je7-as-projects-10921176.vercel.app",
+          "publisherRunId": 51519339196
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 80,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What charge is required to deposit 0.25 mol of Cu from Cu²⁺? Use F = 96,500 C mol⁻¹.",
+            "choices": [
+              "24,125 C",
+              "48,250 C",
+              "96,500 C",
+              "193,000 C"
+            ],
+            "correctIndex": 1,
+            "key": "1d5469fd8145073af3d13ee0d081aa0e90cd8e154806c4a0d6d830ec8de1e5a0",
+            "sourceNumber": 70
+          },
+          {
+            "question": "What is the total oxidation-number sum for SO₄²⁻?",
+            "choices": [
+              "0",
+              "−1",
+              "−2",
+              "+2"
+            ],
+            "correctIndex": 2,
+            "key": "50ccb5a4d17e0ea8a6ed072cfb99df098d749cfbd843c75e17be0120f43547c6",
+            "sourceNumber": 22
+          },
+          {
+            "question": "What is the oxidation number of oxygen in OF₂?",
+            "choices": [
+              "−2",
+              "−1",
+              "+1",
+              "+2"
+            ],
+            "correctIndex": 3,
+            "key": "8e743311a198a512f74aace48773f5446b2693cc6ae5730c10af504c96ea4ee2",
+            "sourceNumber": 4
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 26,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 28,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 29,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 35,
+            "duration": 13,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 51,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 55,
+            "duration": 13,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 71,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 75,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            70,
+            22,
+            4
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-ie-redox-electrochemistry-part-02-0c6f258b71d211a6.mp4",
+        "videoSha256": "0c6f258b71d211a6537573962f12510428e7ad264efdf6eeddebb6d629ec1d3c",
+        "assetId": 932617956
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q70, 22, 4 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 70, 22, 4\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q70, 22, 4 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 70, 22, 4\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q70, 22, 4 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 70, 22, 4\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q70, 22, 4 | 99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
+          "text": "Part 2/5 · Source questions 70, 22, 4\n99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
