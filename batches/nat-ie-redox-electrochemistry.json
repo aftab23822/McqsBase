@@ -1940,10 +1940,11 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
+          "status": "ERROR",
           "attemptedAt": "2026-12-24T09:24:38.030835+00:00",
           "scheduledAt": "2026-12-24T13:50:00+05:00",
-          "containerId": "18163043857524316"
+          "containerId": "18163043857524316",
+          "providerError": "instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
         }
       }
     },
