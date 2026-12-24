@@ -1760,11 +1760,13 @@
       "verifiedPublications": 9
     },
     "nat-ie-redox-electrochemistry": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/nat-ie-redox-electrochemistry.json",
       "createdAt": "2026-12-24T05:44:07.116653+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-24T11:07:00+05:00",
         "2026-12-24T13:50:00+05:00",
