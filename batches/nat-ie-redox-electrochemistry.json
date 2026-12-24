@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-ie-redox-electrochemistry",
   "createdAt": "2026-12-24T05:44:07.116653+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-ie-redox-electrochemistry",
     "title": "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
@@ -1603,7 +1603,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-24T11:07:00+05:00"
     },
     {
       "part": 2,
@@ -1884,7 +1885,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-24T13:50:00+05:00"
     },
     {
       "part": 3,
@@ -2116,7 +2118,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-24T16:33:00+05:00"
     },
     {
       "part": 4,
@@ -2397,7 +2400,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-24T19:16:00+05:00"
     },
     {
       "part": 5,
@@ -2678,7 +2682,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-ie-redox-electrochemistry",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-24T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2761,5 +2766,13 @@
         "sha256": "c3c82bc5c44568180a41f66506b7748d3a1ba06fdd00bd8937fd440f30da876e"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-24T11:07:00+05:00",
+    "2026-12-24T13:50:00+05:00",
+    "2026-12-24T16:33:00+05:00",
+    "2026-12-24T19:16:00+05:00",
+    "2026-12-24T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
