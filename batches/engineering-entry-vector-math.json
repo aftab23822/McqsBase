@@ -1336,6 +1336,288 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        84,
+        79,
+        52
+      ],
+      "count": 3,
+      "durationSeconds": 79,
+      "sha256": "6d14c8146c149c4a97f27c3e11b1e01639522b5ace49bb04b752ac3725231cd7",
+      "manifest": {
+        "title": "100 Vector MCQs for Engineering Entry Test Practice",
+        "sourceTitle": "100 Vector MCQs for Engineering Entry Test Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-25T05:32:50.470843+00:00",
+        "sourceContentHash": "383c816fb7577661f713fab22d1fc22875c6f16d8cb0a056925aa0f58ad3f3ca",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8837295572,
+          "sha": "ac69ab1cf926c41162557027f014e7a0ed580c14",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-25T05:32:50.470843+00:00",
+          "url": "https://mcqs-base-hx5oh5im0-as-projects-10921176.vercel.app",
+          "publisherRunId": 51731782513
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 79,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A velocity is (−6, 8) m/s. What is the speed?",
+            "choices": [
+              "2 m/s",
+              "10 m/s",
+              "14 m/s",
+              "100 m/s"
+            ],
+            "correctIndex": 1,
+            "key": "13423f6174f33224dd904dc434576903450fed412ed992ce21d9880ed6334166",
+            "sourceNumber": 84
+          },
+          {
+            "question": "Two forces of 6 N east and 8 N north act on an object. What is the magnitude of their resultant force?",
+            "choices": [
+              "2 N",
+              "10 N",
+              "14 N",
+              "48 N"
+            ],
+            "correctIndex": 1,
+            "key": "92bbf2a354d4a8d0c1111f9d317fec0a7ae7af3a68b309a029b99472f47ae68c",
+            "sourceNumber": 79
+          },
+          {
+            "question": "For A = (a, 2) and B = (3, 4) to be perpendicular, what must a equal?",
+            "choices": [
+              "−8/3",
+              "−3/8",
+              "8/3",
+              "3/8"
+            ],
+            "correctIndex": 0,
+            "key": "dc98146b507874857eba444fcfeb6ac0b52fc705dfcd52456ce975581a83444c",
+            "sourceNumber": 52
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 18,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 21,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 25,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 45,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 49,
+            "duration": 17,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 69,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 74,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            84,
+            79,
+            52
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/engineering-entry-vector-math-part-01-6d14c8146c149c4a.mp4",
+        "videoSha256": "6d14c8146c149c4a97f27c3e11b1e01639522b5ace49bb04b752ac3725231cd7",
+        "assetId": 938755821
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q84, 79, 52 | 100 Vector MCQs for Engineering Entry Test Practice",
+          "text": "Part 1/5 · Source questions 84, 79, 52\n100 Vector MCQs for Engineering Entry Test Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q84, 79, 52 | 100 Vector MCQs for Engineering Entry Test Practice",
+          "text": "Part 1/5 · Source questions 84, 79, 52\n100 Vector MCQs for Engineering Entry Test Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/engineering-entry-vector-math\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q84, 79, 52 | 100 Vector MCQs for Engineering Entry Test Practice",
+          "text": "Part 1/5 · Source questions 84, 79, 52\n100 Vector MCQs for Engineering Entry Test Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/engineering-entry-vector-math\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q84, 79, 52 | 100 Vector MCQs for Engineering Entry Test Practice",
+          "text": "Part 1/5 · Source questions 84, 79, 52\n100 Vector MCQs for Engineering Entry Test Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/engineering-entry-vector-math\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
