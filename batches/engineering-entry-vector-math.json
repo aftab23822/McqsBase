@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "engineering-entry-vector-math",
+  "createdAt": "2026-12-25T05:32:50.759384+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "engineering-entry-vector-math",
+    "title": "100 Vector MCQs for Engineering Entry Test Practice",
+    "url": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8837295572,
+      "sha": "ac69ab1cf926c41162557027f014e7a0ed580c14",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-25T05:32:50.470843+00:00",
+      "url": "https://mcqs-base-hx5oh5im0-as-projects-10921176.vercel.app",
+      "publisherRunId": 51731782513
+    },
+    "fetchedAt": "2026-12-25T05:32:50.470843+00:00",
+    "contentHash": "383c816fb7577661f713fab22d1fc22875c6f16d8cb0a056925aa0f58ad3f3ca",
+    "questions": [
+      {
+        "question": "Which quantity is a scalar?",
+        "choices": [
+          "Displacement",
+          "Velocity",
+          "Mass",
+          "Force"
+        ],
+        "key": "06a0e1c65ac10726a315db75ef3c8ca820a7b63c8abf2613b4a7b323e1cae012",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which quantity is a vector?",
+        "choices": [
+          "Time",
+          "Temperature",
+          "Energy",
+          "Acceleration"
+        ],
+        "key": "2fe0e4b7ad8ad3158d1679d41523ad90f8c0023edf8300cfeb721edcd3b28443",
+        "sourceNumber": 2,
+        "correctIndex": 3
+      },
+      {
+        "question": "A vector has components (3, 4). What is its magnitude?",
+        "choices": [
+          "5",
+          "7",
+          "12",
+          "25"
+        ],
+        "key": "fb20db4b6ba67469191522b097c207c2357fe6cbd51c713fa0cf13f64f211ec2",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the magnitude of the vector (−5, 12)?",
+        "choices": [
+          "7",
+          "13",
+          "17",
+          "169"
+        ],
+        "key": "3b941e5ced75f503c8d1650f589d3d21e5ad26426d81500790b157bade02d421",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the unit vector in the direction of (6, 8)?",
+        "choices": [
+          "(3/5, 4/5)",
+          "(6, 8)",
+          "(4/5, 3/5)",
+          "(−3/5, −4/5)"
+        ],
+        "key": "6a82fca4284f9dced82bd9af4628f5b1208aa986313a7a7870472e6b52350977",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vector has magnitude 9 and points along the positive x-axis. What are its components?",
+        "choices": [
+          "(0, 9)",
+          "(9, 0)",
+          "(−9, 0)",
+          "(9, 9)"
+        ],
+        "key": "8a9ba84ddb811d48013eb65a718f0332fd034273fc87be52a5e9219c3cd6c419",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the magnitude of the zero vector?",
+        "choices": [
+          "−1",
+          "0",
+          "1",
+          "Undefined"
+        ],
+        "key": "d7eb3c5add7c6d37846b5c0ba186c183dbe59c4172e05f6c4c857a9d37ed2550",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement about equal vectors is correct?",
+        "choices": [
+          "They must start at the same point",
+          "They have the same magnitude and direction",
+          "They have the same components only if their lengths differ",
+          "They must be perpendicular"
+        ],
+        "key": "61dc3d47e7e687a11b04309f2f356ed348cf34be66c4df36ab72a9f722eda944",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the vector opposite to (2, −7)?",
+        "choices": [
+          "(−2, 7)",
+          "(2, 7)",
+          "(−2, −7)",
+          "(7, −2)"
+        ],
+        "key": "c26dbfb14853d4d4d89f63f732099804d3787fa452089ef351eb4bf359bdcc24",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "If A = (1, 3) and B = (4, −2), what is A + B?",
+        "choices": [
+          "(5, 1)",
+          "(3, 5)",
+          "(−3, 5)",
+          "(4, −6)"
+        ],
+        "key": "a686bb4d18a7ae969443101d6d1f475936aada91349bb35168065f1b2abe0d39",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "If A = (7, 2) and B = (3, 5), what is A − B?",
+        "choices": [
+          "(10, 7)",
+          "(4, −3)",
+          "(−4, 3)",
+          "(4, 3)"
+        ],
+        "key": "3bb9819087e940360256da0f41ab9bd0ed080914d43d8d7c59f61e4fdf78a729",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is 3 times the vector (−2, 4)?",
+        "choices": [
+          "(−6, 12)",
+          "(1, 7)",
+          "(−5, 7)",
+          "(−6, 4)"
+        ],
+        "key": "7d3bca5d43660524cfa7ea3ae428026b57b05e05be809e5771983ee8e196cba7",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vector of magnitude 10 makes an angle of 0° with the positive x-axis. What are its components?",
+        "choices": [
+          "(0, 10)",
+          "(10, 0)",
+          "(−10, 0)",
+          "(10, 10)"
+        ],
+        "key": "bdd8e8da5e94750a088adf9d6a7e87e41a7306b5923b6a7ffb01ce030e3acf22",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vector of magnitude 10 makes an angle of 90° counterclockwise from positive x. What are its components?",
+        "choices": [
+          "(10, 0)",
+          "(0, 10)",
+          "(0, −10)",
+          "(−10, 0)"
+        ],
+        "key": "6522a6eeb8b24cdecd7836ed6ac5d93d2c218b2e4dc6961dfefaa037763c97ea",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vector of magnitude 10 points at 180° from the positive x-axis. What are its components?",
+        "choices": [
+          "(10, 0)",
+          "(0, −10)",
+          "(−10, 0)",
+          "(0, 10)"
+        ],
+        "key": "504681a5e3b7c5f4dc830bba0f2009a8f6c5f4fcc2629e4f5506fdba92de61c3",
+        "sourceNumber": 15,
+        "correctIndex": 2
+      },
+      {
+        "question": "A vector of magnitude 10 points at 270° counterclockwise from positive x. What are its components?",
+        "choices": [
+          "(0, 10)",
+          "(0, −10)",
+          "(10, 0)",
+          "(−10, 0)"
+        ],
+        "key": "d3e9b2dda4d815c6b91f96e69dbeb8fb7f58aa836baa345c2e397ddee420035b",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 10-unit vector is at 30° above the positive x-axis. What is its x-component, to two decimal places?",
+        "choices": [
+          "5.00",
+          "8.66",
+          "10.00",
+          "−8.66"
+        ],
+        "key": "3d842b4293d6c7b7af7e423625ea3e76cb52d57db4400c8b80d477df063f8e3a",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 10-unit vector is at 30° above the positive x-axis. What is its y-component?",
+        "choices": [
+          "5",
+          "8.66",
+          "−5",
+          "10"
+        ],
+        "key": "8bf906441d5b9e1916e063d18c7b757e0120d523c296452d4ed5952063cafaf8",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 10-unit vector points at 150° counterclockwise from positive x. What is its x-component?",
+        "choices": [
+          "8.66",
+          "5",
+          "−8.66",
+          "−5"
+        ],
+        "key": "459e930a3cd3cc571c596c53a99d177b2223b337e586a7c490577f187771234b",
+        "sourceNumber": 19,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 10-unit vector points at 150° counterclockwise from positive x. What is its y-component?",
+        "choices": [
+          "−5",
+          "5",
+          "−8.66",
+          "8.66"
+        ],
+        "key": "4e15942299f950ae0802d5ba75c990bcd575eddef89ef1a4acf760310e564346",
+        "sourceNumber": 20,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vector has components (−3, 4). In which quadrant does it point?",
+        "choices": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "key": "dedaf88e31d1b9d2953ce90473946898d994f30835c0d2d4296a475179a8a06c",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vector has components (8, 6). What is the cosine of its angle with positive x?",
+        "choices": [
+          "3/5",
+          "4/5",
+          "5/4",
+          "8/6"
+        ],
+        "key": "2ccfb86e0c44a1b9d11bee379f734354f6d545d509e784b04d08a10913e06c53",
+        "sourceNumber": 22,
+        "correctIndex": 1
+      },
+      {
+        "question": "The position vector of point P is (2, −1), and that of Q is (7, 3). What is the vector from P to Q?",
+        "choices": [
+          "(9, 2)",
+          "(5, 4)",
+          "(−5, −4)",
+          "(5, 2)"
+        ],
+        "key": "ff6d85e579fa929a4a25bf8fa9934bb0ca44cd29b01cea228c70ef79187e0671",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "A displacement vector is (−4, 3) metres. What is its magnitude?",
+        "choices": [
+          "1 m",
+          "5 m",
+          "7 m",
+          "25 m"
+        ],
+        "key": "f47d491a529cfcc2631263b8d4c96b65ce91aa1a5e42990c9acd9dc19b510a97",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the unit vector in the direction of (−5, 12)?",
+        "choices": [
+          "(−5/13, 12/13)",
+          "(5/13, −12/13)",
+          "(−5, 12)",
+          "(−12/13, 5/13)"
+        ],
+        "key": "d1c760d27e249f4c1638ca04370a126d252bbda0a9b81561223cbb8253a0b20f",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which vector is perpendicular to (2, 3)?",
+        "choices": [
+          "(3, −2)",
+          "(2, 3)",
+          "(−2, −3)",
+          "(6, 9)"
+        ],
+        "key": "8bcec3b169ac4b50bf3315148c6c142665a2d756eee8fda89a117578a01cb62c",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pair of vectors is parallel?",
+        "choices": [
+          "(1, 2) and (2, 4)",
+          "(1, 2) and (2, 3)",
+          "(1, 2) and (−2, 1)",
+          "(3, 0) and (0, 3)"
+        ],
+        "key": "b75cca29f44e96fc28873edfde3ad43e4aa977ae78d61333ccf562d761140157",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "If A = (3, −1) and B = (−2, 5), what is A + B?",
+        "choices": [
+          "(1, 4)",
+          "(5, −6)",
+          "(−5, 4)",
+          "(1, −4)"
+        ],
+        "key": "0d133e2a1fdb5b86f372618d1a94895ff0c6397bc118a8dcf66b099e501b9696",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "If A = (−1, 4) and B = (3, 2), what is 2A − B?",
+        "choices": [
+          "(−5, 6)",
+          "(1, 10)",
+          "(−5, 10)",
+          "(5, 6)"
+        ],
+        "key": "9522c24263c1728552958fc0918eeb18d7d4efc7659e3caaf4e41bc022b54334",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the magnitude of the vector sum (3, 4) + (−3, 4)?",
+        "choices": [
+          "0",
+          "4",
+          "6",
+          "8"
+        ],
+        "key": "d7fd2db943107f0d013cd7d41898bf1da836fed3c4397aca61693c15062cd780",
+        "sourceNumber": 30,
+        "correctIndex": 3
+      },
+      {
+        "question": "A hiker walks 6 km east and then 8 km north. What is the magnitude of the net displacement?",
+        "choices": [
+          "2 km",
+          "10 km",
+          "14 km",
+          "48 km"
+        ],
+        "key": "50dd0bda7b58ddc51a53b60c654ada254d943065c0997e22b222c804e8b828db",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 5-unit vector points along negative y. What are its components in the (x, y) plane?",
+        "choices": [
+          "(5, 0)",
+          "(0, 5)",
+          "(0, −5)",
+          "(−5, 0)"
+        ],
+        "key": "b5aaac0f9f15dc61f4747b4d66748b491f5b0ac039e257a265c0e3158f15f186",
+        "sourceNumber": 32,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 10 N force acts at 60° above the positive horizontal. What is its horizontal component?",
+        "choices": [
+          "5 N",
+          "5√3 N",
+          "10 N",
+          "10√3 N"
+        ],
+        "key": "3e80b76c937a327a0d200d561938be651068b51038810e7b8d56620582bc4e79",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 10 N force acts at 60° above the positive horizontal. What is its vertical component?",
+        "choices": [
+          "5 N",
+          "5√3 N",
+          "10 N",
+          "−5√3 N"
+        ],
+        "key": "331439dfe4c06470f3920214c875f43d9d7b0205134fd5740cb3ff28d7ff2398",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vector has components (−4, 4). What is its direction measured counterclockwise from positive x?",
+        "choices": [
+          "45°",
+          "135°",
+          "225°",
+          "315°"
+        ],
+        "key": "43ffd57d31de84ebb95a0040b8ecb71cdc1c2a0859b62029bab51ffc07e02521",
+        "sourceNumber": 35,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the dot product of (2, 3) and (4, 1)?",
+        "choices": [
+          "7",
+          "11",
+          "14",
+          "19"
+        ],
+        "key": "9678f2b60172ea9e767ad486781f44448fd944c03949c29348d951f5476aa5ed",
+        "sourceNumber": 36,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the dot product of (−1, 5) and (3, 2)?",
+        "choices": [
+          "−7",
+          "7",
+          "13",
+          "−13"
+        ],
+        "key": "a829dae76ca7e12058399d5fa4392ced0a3fd26384fb7991fae296ae583f876a",
+        "sourceNumber": 37,
+        "correctIndex": 1
+      },
+      {
+        "question": "If A = (3, 4) and B = (4, −3), what is A · B?",
+        "choices": [
+          "0",
+          "7",
+          "12",
+          "24"
+        ],
+        "key": "78781d002a12897e1102bb2424b3af299fd3863d571c63b30b74ac30ae2011ab",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two nonzero vectors have a dot product of zero. What is the angle between them?",
+        "choices": [
+          "0°",
+          "45°",
+          "90°",
+          "180°"
+        ],
+        "key": "06011866ad2f96d3930fc068e4cbf8dee6fdd168bee724dde0d6cbf446d7d676",
+        "sourceNumber": 39,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the dot product of (1, 0) with itself?",
+        "choices": [
+          "0",
+          "1",
+          "2",
+          "−1"
+        ],
+        "key": "51d332d117d10991bcfb4c612758a9e1d3aba905f76fb6279feaff63d8cd5ab4",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two vectors have magnitudes 5 and 4, with angle 60° between them. What is their dot product?",
+        "choices": [
+          "10",
+          "20",
+          "9",
+          "0"
+        ],
+        "key": "ed1a711f0e85fcd5f7f167e946aece0a7e4248d93a2ac21b95919aeedb3ae5df",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "Two vectors have magnitudes 7 and 2 and point in opposite directions. What is their dot product?",
+        "choices": [
+          "14",
+          "−14",
+          "9",
+          "−9"
+        ],
+        "key": "de484c7e1a04e06e10e054316382cde6195f132922d344a595d22342e0c903f4",
+        "sourceNumber": 42,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is (2, −1) · (2, −1)?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "−5"
+        ],
+        "key": "e2a92279a077971c279948d69c82871937496b47103baa29e676d89c8492c3c2",
+        "sourceNumber": 43,
+        "correctIndex": 2
+      },
+      {
+        "question": "If A · B is positive for two nonzero vectors, which statement must be true about their angle?",
+        "choices": [
+          "It is less than 90°",
+          "It is exactly 90°",
+          "It is greater than 90°",
+          "It is exactly 180°"
+        ],
+        "key": "a95e25601d4532d5f94284c55ebd73ac2faa2c600c17a319a36c60f6ec3c0b64",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "If A · B is negative for two nonzero vectors, which statement must be true about their angle?",
+        "choices": [
+          "It is less than 90°",
+          "It is 90°",
+          "It is greater than 90°",
+          "It is 0°"
+        ],
+        "key": "ad8b1c336cb72263362fcd4e6430aa74ee95c57fbb7498036b1146c2697fe7b0",
+        "sourceNumber": 45,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the angle between vectors (1, 0) and (1, 1)?",
+        "choices": [
+          "30°",
+          "45°",
+          "60°",
+          "90°"
+        ],
+        "key": "16bd023ba858426e94f1463fd50f5f440f1b0d83f72dd689022998085963daf0",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the scalar projection of (3, 4) onto the positive x-axis?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        "key": "492f5d1ee511d619a7ba05473a7d5fcbbfd7044464d422fa73ca6eb90f904655",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the scalar projection of (3, 4) onto the positive y-axis?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        "key": "bfb397c35ea1cf60bdcd1f7d0116f30ca8f5d4514ff248a3b65254aef52bb2f1",
+        "sourceNumber": 48,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 6 N force acts in the same direction as a 2 m displacement. What work does it do?",
+        "choices": [
+          "3 J",
+          "8 J",
+          "12 J",
+          "0 J"
+        ],
+        "key": "2c2ce7a2b055f8329cab01b75da14ab2f675614e5546db0ef8c36cabad585568",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 10 N force is perpendicular to a 3 m displacement. How much work does it do?",
+        "choices": [
+          "0 J",
+          "3 J",
+          "10 J",
+          "30 J"
+        ],
+        "key": "67abeb233877cf63d6d2f838f7df771d4ba769214400724c937b2992208add42",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 10 N force acts at 60° to a 2 m displacement. What work is done?",
+        "choices": [
+          "10 J",
+          "20 J",
+          "5 J",
+          "0 J"
+        ],
+        "key": "033b779d1d388c1777e33fe6b5deb0734be4421f00848f89e3e293066b542570",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "For A = (a, 2) and B = (3, 4) to be perpendicular, what must a equal?",
+        "choices": [
+          "−8/3",
+          "−3/8",
+          "8/3",
+          "3/8"
+        ],
+        "key": "dc98146b507874857eba444fcfeb6ac0b52fc705dfcd52456ce975581a83444c",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "For A = (2, k) and B = (3, 1) to be perpendicular, what is k?",
+        "choices": [
+          "−6",
+          "−3/2",
+          "3/2",
+          "6"
+        ],
+        "key": "36e8d6f24c74a213ce8f67944b75eb5d3bd8fbd260c72cb6604f5d21a5623c12",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the angle between vectors (1, 0) and (−1, 0)?",
+        "choices": [
+          "0°",
+          "90°",
+          "180°",
+          "270°"
+        ],
+        "key": "fbd221c4211a8a847132c55256e1d18a1fdc5b813c7e8ff8890fd8ad7348addd",
+        "sourceNumber": 54,
+        "correctIndex": 2
+      },
+      {
+        "question": "Vectors A and B have magnitudes 3 and 4 and an angle of 90° between them. What is A · B?",
+        "choices": [
+          "0",
+          "7",
+          "12",
+          "−12"
+        ],
+        "key": "2152be508bdd5688aa2052dbaf638bf8af5b9bb1802560a10f8c4a39432d7d6d",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the cross product (1, 0, 0) × (0, 1, 0)?",
+        "choices": [
+          "(0, 0, 1)",
+          "(0, 0, −1)",
+          "(1, 1, 0)",
+          "(0, 0, 0)"
+        ],
+        "key": "eaeb3d3b4650c1887527e0df14f9da48b11a8e1c75ecd6b1025239332ed219ee",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is (0, 1, 0) × (1, 0, 0)?",
+        "choices": [
+          "(0, 0, 1)",
+          "(0, 0, −1)",
+          "(1, 0, 0)",
+          "(0, 0, 0)"
+        ],
+        "key": "46e249e1175cc1f65cc919a1c71cec90d456961d0b6c0f46489718e0aadc7967",
+        "sourceNumber": 57,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the magnitude of the cross product of perpendicular vectors with magnitudes 3 and 4?",
+        "choices": [
+          "1",
+          "7",
+          "12",
+          "0"
+        ],
+        "key": "86474c67a54676313d3c1afe2274c4f49ba20ce1a3232b6d0dba37bba73403f4",
+        "sourceNumber": 58,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the magnitude of the cross product of parallel vectors?",
+        "choices": [
+          "The product of their magnitudes",
+          "Zero",
+          "The sum of their magnitudes",
+          "Always one"
+        ],
+        "key": "108e58b83c26f456b4485ba0e2839fb5aa2a2a8128ed3d23ca0bcefb6af6be24",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is (2, 0, 0) × (0, 3, 0)?",
+        "choices": [
+          "(0, 0, 6)",
+          "(0, 0, −6)",
+          "(6, 0, 0)",
+          "(0, 6, 0)"
+        ],
+        "key": "2fbddc17e01324d86cac6d542055d359745b12fd5b89841f07944eaffc7ed800",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is (0, 3, 0) × (2, 0, 0)?",
+        "choices": [
+          "(0, 0, 6)",
+          "(0, 0, −6)",
+          "(6, 0, 0)",
+          "(0, 0, 0)"
+        ],
+        "key": "8fcb4770e72247ee252154f0e95f847c26b578d44e374413b2934df517aca37b",
+        "sourceNumber": 61,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is (1, 2, 0) × (0, 1, 0)?",
+        "choices": [
+          "(0, 0, 1)",
+          "(0, 0, −1)",
+          "(1, 0, 0)",
+          "(0, 1, 0)"
+        ],
+        "key": "d3bfac711521fc04deb1b3870360ef133029dd05b9b9d28daf051e213d3dc7f3",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is (1, 0, 0) × (1, 2, 0)?",
+        "choices": [
+          "(0, 0, 2)",
+          "(0, 0, −2)",
+          "(1, 2, 0)",
+          "(0, 0, 0)"
+        ],
+        "key": "3c990035ae40bcfb5c7ae1f2a247cdb1325c4f53ee8406a3d5b5cf2163c681e4",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "If A × B = C, what is B × A?",
+        "choices": [
+          "C",
+          "−C",
+          "2C",
+          "Zero in every case"
+        ],
+        "key": "6a2470b9193ef4bb856145d82e89696fb718be136200c653ebfbeca065cca6ad",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "The magnitude of A × B is 12. What is the magnitude of B × A?",
+        "choices": [
+          "−12",
+          "0",
+          "12",
+          "24"
+        ],
+        "key": "df5e2eb4846c8e15e847d71bb4335bf8765db4c8a5f1fd33937baa687509d264",
+        "sourceNumber": 65,
+        "correctIndex": 2
+      },
+      {
+        "question": "Vectors of magnitudes 5 and 2 make an angle of 30°. What is the magnitude of their cross product?",
+        "choices": [
+          "5",
+          "10",
+          "5√3",
+          "10√3"
+        ],
+        "key": "72dad122bdb4152eb5d02c4431735376024f0fa518a85acde095cb1b471b20a3",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Vectors of magnitudes 5 and 2 make an angle of 60°. What is the magnitude of their cross product?",
+        "choices": [
+          "5",
+          "10",
+          "5√3",
+          "10√3"
+        ],
+        "key": "6d2de6dc9e3938ba9bc60d55a755d35ce6a6df706263f8a934c76227643a23c5",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the area of the parallelogram formed by vectors (3, 0, 0) and (0, 4, 0)?",
+        "choices": [
+          "7 square units",
+          "12 square units",
+          "5 square units",
+          "24 square units"
+        ],
+        "key": "0ad63cac2865fa1a7ddf22cd1d7eb329eae224065185c8e1ee46df85a7b16199",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the area of the triangle formed by two perpendicular sides of lengths 6 and 8?",
+        "choices": [
+          "14 square units",
+          "24 square units",
+          "48 square units",
+          "96 square units"
+        ],
+        "key": "4ae14a66b212bca7d03441e5f391675d80b8f0a28eba3178e1e11451b3972420",
+        "sourceNumber": 69,
+        "correctIndex": 1
+      },
+      {
+        "question": "A force of 4 N acts along positive x, and a position vector from a pivot is 3 m along positive y. What is the torque r × F?",
+        "choices": [
+          "(0, 0, 12) N·m",
+          "(0, 0, −12) N·m",
+          "(12, 0, 0) N·m",
+          "(0, 12, 0) N·m"
+        ],
+        "key": "d5eb1cd1aa6eb527a70d62195bb4f798c86da6f910a215b0be55648e734bcf56",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "A force acts along the line from the pivot, so r and F are parallel. What is the torque magnitude about that pivot?",
+        "choices": [
+          "Zero",
+          "|r||F|",
+          "|r| + |F|",
+          "Always one"
+        ],
+        "key": "435d450b32c8be6dc9116f15891eb69d1241f5dd6938e457ed6cee044feeacf4",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the cross product (1, 2, 3) × (4, 5, 6)?",
+        "choices": [
+          "(−3, 6, −3)",
+          "(3, −6, 3)",
+          "(9, 12, 15)",
+          "(−3, −6, −3)"
+        ],
+        "key": "21bad6e84e3bd6ef5b143429557ad8a996b6303d5fef98b92ecba8056741de14",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the cross product (2, 1, 0) × (1, 3, 0)?",
+        "choices": [
+          "(0, 0, 5)",
+          "(0, 0, −5)",
+          "(5, 0, 0)",
+          "(0, 5, 0)"
+        ],
+        "key": "6f1bf5a4e39085dae41d7747a413821a91da4486205bc8d892a9e153bf06661c",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the magnitude of (0, 0, 7)?",
+        "choices": [
+          "0",
+          "7",
+          "14",
+          "49"
+        ],
+        "key": "e8c8b7d78eeda5e06fb8392769e2d7dfb5b2bac4e4b7086951b210af07a467ea",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement is true for any vector A?",
+        "choices": [
+          "A × A = A",
+          "A × A = 0",
+          "A × A has magnitude |A|",
+          "A × A is always undefined"
+        ],
+        "key": "6f1ab1688f37447adb3d5db49381b38cbc9bf57b6944b2d08fb5748c52bb514a",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "A boat moves 4 m/s east relative to the water, and the water flows 3 m/s north relative to the bank. What is the boat's speed relative to the bank?",
+        "choices": [
+          "1 m/s",
+          "5 m/s",
+          "7 m/s",
+          "12 m/s"
+        ],
+        "key": "87666afa113b93c3c64142bc145c775af41862d61fa910692a560da2d40a5212",
+        "sourceNumber": 76,
+        "correctIndex": 1
+      },
+      {
+        "question": "A person walks 3 km east and then 4 km west. What is the net displacement?",
+        "choices": [
+          "1 km east",
+          "1 km west",
+          "7 km east",
+          "7 km west"
+        ],
+        "key": "05298a2ce3a061aa3f7949b0a086a94f5f667466406359effddb4fe260251868",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "A runner travels 6 m east and 8 m north. What is the direction of the displacement relative to east?",
+        "choices": [
+          "36.9° north of east",
+          "53.1° north of east",
+          "36.9° south of east",
+          "53.1° south of east"
+        ],
+        "key": "cd2eaa9d83fc569fd1d334c376cb8ad3bc098ff50a900e499c20aa7c8c3f9932",
+        "sourceNumber": 78,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two forces of 6 N east and 8 N north act on an object. What is the magnitude of their resultant force?",
+        "choices": [
+          "2 N",
+          "10 N",
+          "14 N",
+          "48 N"
+        ],
+        "key": "92bbf2a354d4a8d0c1111f9d317fec0a7ae7af3a68b309a029b99472f47ae68c",
+        "sourceNumber": 79,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 10 N force acts at 37° above horizontal. Using sin 37° ≈ 0.6 and cos 37° ≈ 0.8, what is the horizontal component?",
+        "choices": [
+          "4 N",
+          "6 N",
+          "8 N",
+          "10 N"
+        ],
+        "key": "779cd38f6e35ba586efcd170ccbdd60346aa09322a525e3e00d1bfe01891f29c",
+        "sourceNumber": 80,
+        "correctIndex": 2
+      },
+      {
+        "question": "Using sin 37° ≈ 0.6 and cos 37° ≈ 0.8, what is the vertical component of a 10 N force directed 37° above horizontal?",
+        "choices": [
+          "4 N",
+          "6 N",
+          "8 N",
+          "10 N"
+        ],
+        "key": "2e7c3f5185851d30a0e14fb64537c3781679274763058190913f4c833fcf19bb",
+        "sourceNumber": 81,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object is in equilibrium under two forces: 5 N east and an unknown force. What must the unknown force be?",
+        "choices": [
+          "5 N east",
+          "5 N west",
+          "5 N north",
+          "Zero newtons"
+        ],
+        "key": "1111cd7904774d592d5aa196b9beac0cb9631cde9a10fc8a2047e0e267758e6c",
+        "sourceNumber": 82,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two forces act on an object: (3, 4) N and (−3, −4) N. What is their resultant?",
+        "choices": [
+          "(0, 0) N",
+          "(6, 8) N",
+          "(−6, −8) N",
+          "(3, 4) N"
+        ],
+        "key": "55c63128c8aa1a9f298a33f19c61852facd2cf90ae19bc7b45975725a4b42492",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A velocity is (−6, 8) m/s. What is the speed?",
+        "choices": [
+          "2 m/s",
+          "10 m/s",
+          "14 m/s",
+          "100 m/s"
+        ],
+        "key": "13423f6174f33224dd904dc434576903450fed412ed992ce21d9880ed6334166",
+        "sourceNumber": 84,
+        "correctIndex": 1
+      },
+      {
+        "question": "A particle's velocity changes from (2, 1) m/s to (5, 5) m/s. What is the change in velocity?",
+        "choices": [
+          "(3, 4) m/s",
+          "(7, 6) m/s",
+          "(−3, −4) m/s",
+          "(3, 6) m/s"
+        ],
+        "key": "4d8a04a51d17e7b6049ac3c0a4985a42cac4ea8a129408b142869d9a35fdcd62",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vector is (2, −3, 6). What is its magnitude?",
+        "choices": [
+          "5",
+          "7",
+          "11",
+          "49"
+        ],
+        "key": "986c21814223a995e5b7a42ad918f0875225be37dc1dad867c9c706e54ead632",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the vector (2, 3, −1) + (−4, 1, 5)?",
+        "choices": [
+          "(−2, 4, 4)",
+          "(6, 2, −6)",
+          "(−2, 2, 4)",
+          "(2, 4, 6)"
+        ],
+        "key": "57dd2dbf1cd47c8d4fb40fc1aeacd17dc3401b3c90da03d1b11b0d38d1152d3f",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is 2(1, −2, 3) − (3, 0, 1)?",
+        "choices": [
+          "(−1, −4, 5)",
+          "(5, −4, 7)",
+          "(−1, 4, 5)",
+          "(1, −4, 5)"
+        ],
+        "key": "76a010590ebdb14a4c4571e5f9ab1340e794996cf83642954052edc0465831a4",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the dot product of (1, 2, 3) and (2, 0, −1)?",
+        "choices": [
+          "−1",
+          "−2",
+          "1",
+          "5"
+        ],
+        "key": "d38e27215bd1e7124a3e5b7ac364aa91c7fad4bba493975ad0e8033be430f38f",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the dot product of (2, −1, 4) and (3, 5, 0)?",
+        "choices": [
+          "1",
+          "−1",
+          "11",
+          "−11"
+        ],
+        "key": "b789db4fb037ab61e682b78d3bee5199672bd4391e0291121d95b3be4d7917a1",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the cross product of (1, 0, 0) and (0, 0, 1)?",
+        "choices": [
+          "(0, −1, 0)",
+          "(0, 1, 0)",
+          "(0, 0, 1)",
+          "(1, 0, 0)"
+        ],
+        "key": "4a741eb9f02ddaebb19f0366c7a2a8083e3c034b1e1b5f53fb197d06a801451e",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the projection vector of (4, 2) onto the positive x-axis?",
+        "choices": [
+          "(4, 0)",
+          "(0, 2)",
+          "(4, 2)",
+          "(2, 0)"
+        ],
+        "key": "6e6e806524965c2b1ecfb06356a7f1d22011c077def7d5df13fd6b38236f7096",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "A displacement is (3, 4) m and a force is (2, 0) N. What work does the force do?",
+        "choices": [
+          "6 J",
+          "8 J",
+          "10 J",
+          "14 J"
+        ],
+        "key": "7c483d1454bb30e034b5b1bf2cabffd9992ce6257900dbae2ec5f6c3c51ffabb",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "A force is (0, 5) N and the displacement is (4, 0) m. What work is done?",
+        "choices": [
+          "0 J",
+          "5 J",
+          "20 J",
+          "−20 J"
+        ],
+        "key": "e8e089e573a25d05ec746a5175af92f2d321d83bc0b490cc012daa46d34cd791",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A 12 N force acts at 120° to a 2 m displacement. What is the work done?",
+        "choices": [
+          "12 J",
+          "−12 J",
+          "24 J",
+          "−24 J"
+        ],
+        "key": "8d48821ea2b1ef04a84b50bca44e22f726a4fbbe41be6fddf76f87116a8d7e4b",
+        "sourceNumber": 95,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vector has components (a, 4) and magnitude 5. Which value could a have?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "key": "3041e4ed000e7b1631ea050db2588d14da32bd6475f17766b9182a160f60efeb",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vector has components (3, b) and magnitude 5. Which listed value of b is possible?",
+        "choices": [
+          "−4",
+          "−3",
+          "4",
+          "5"
+        ],
+        "key": "07edf76395b1e0907809c3a18d498222c35983cf3fe27ea82425c395fb3bdc1a",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vector has magnitude 5 and its x-component is 4. What is the magnitude of its y-component?",
+        "choices": [
+          "1",
+          "3",
+          "4",
+          "9"
+        ],
+        "key": "3e040d63707cf0508e5420f332cb742f47b595585ad1165e8b763b91e5473cb3",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is the vector projection of a = (3, 1) onto b = (1, 2)?",
+        "choices": [
+          "(1, 2)",
+          "(2, 1)",
+          "(5, 10)",
+          "(1/5, 2/5)"
+        ],
+        "key": "b7f31cc755f4ecbe906af9559360d4c7da35f58da0eace6d5cd91065d835f9d4",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the volume of the parallelepiped spanned by a = (1, 0, 2), b = (0, 3, 1), and c = (2, 1, 0)?",
+        "choices": [
+          "0 cubic units",
+          "11 cubic units",
+          "13 cubic units",
+          "15 cubic units"
+        ],
+        "key": "b8452727a5dc33ad19a20f1fd49532d757c06aad04d9b8448423af891f0c55f1",
+        "sourceNumber": 100,
+        "correctIndex": 2
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "219d9862497973246ec62cc2b3a1b7b0182cd194a46666a0bbefc7b0c2299045",
+      "sourceQuestionNumbers": [
+        84,
+        79,
+        52,
+        26,
+        1,
+        81,
+        76,
+        3,
+        43,
+        24,
+        72,
+        12,
+        87,
+        57,
+        21,
+        46,
+        34,
+        85,
+        2,
+        64,
+        22,
+        13,
+        47,
+        61,
+        83,
+        38,
+        60,
+        16,
+        73,
+        98,
+        20,
+        78,
+        31,
+        95,
+        53,
+        80,
+        15,
+        99,
+        55,
+        28,
+        19,
+        63,
+        35,
+        94,
+        58,
+        51,
+        88,
+        65,
+        5,
+        27,
+        69,
+        29,
+        7,
+        90,
+        59,
+        30,
+        89,
+        9,
+        41,
+        70,
+        67,
+        96,
+        40,
+        44,
+        4,
+        42,
+        33,
+        71,
+        8,
+        100,
+        82,
+        39,
+        75,
+        50,
+        6,
+        18,
+        66,
+        48,
+        93,
+        25,
+        97,
+        14,
+        68,
+        45,
+        32,
+        86,
+        77,
+        17,
+        54,
+        36,
+        11,
+        56,
+        92,
+        23,
+        74,
+        49,
+        37,
+        91,
+        10,
+        62
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
