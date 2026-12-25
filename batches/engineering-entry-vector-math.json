@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "engineering-entry-vector-math",
   "createdAt": "2026-12-25T05:32:50.759384+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "engineering-entry-vector-math",
     "title": "100 Vector MCQs for Engineering Entry Test Practice",
@@ -2932,5 +2932,8 @@
     "2026-12-25T19:12:00+05:00",
     "2026-12-25T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
