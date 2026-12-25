@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "engineering-entry-vector-math",
   "createdAt": "2026-12-25T05:32:50.759384+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "engineering-entry-vector-math",
     "title": "100 Vector MCQs for Engineering Entry Test Practice",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-25T10:54:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-25T13:40:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-25T16:26:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-25T19:12:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/engineering-entry-vector-math",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-25T21:58:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "c19d0ae22116f3f71293d37beac5947ca2c36d836df0cba52b1aa0b06d9ca1da"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-25T10:54:00+05:00",
+    "2026-12-25T13:40:00+05:00",
+    "2026-12-25T16:26:00+05:00",
+    "2026-12-25T19:12:00+05:00",
+    "2026-12-25T21:58:00+05:00"
+  ],
+  "provider": "direct"
 }
