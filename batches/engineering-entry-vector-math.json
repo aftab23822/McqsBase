@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "engineering-entry-vector-math",
   "createdAt": "2026-12-25T05:32:50.759384+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "engineering-entry-vector-math",
     "title": "100 Vector MCQs for Engineering Entry Test Practice",
@@ -2743,5 +2743,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "engineering-entry-vector-math",
+    "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
+    "sourceTitle": "100 Vector MCQs for Engineering Entry Test Practice",
+    "sourceContentHash": "383c816fb7577661f713fab22d1fc22875c6f16d8cb0a056925aa0f58ad3f3ca",
+    "productionDeployment": {
+      "id": 8837295572,
+      "sha": "ac69ab1cf926c41162557027f014e7a0ed580c14",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-25T05:32:50.470843+00:00",
+      "url": "https://mcqs-base-hx5oh5im0-as-projects-10921176.vercel.app",
+      "publisherRunId": 51731782513
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          84,
+          79,
+          52
+        ],
+        "count": 3,
+        "durationSeconds": 79,
+        "sha256": "6d14c8146c149c4a97f27c3e11b1e01639522b5ace49bb04b752ac3725231cd7"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          26,
+          1,
+          81
+        ],
+        "count": 3,
+        "durationSeconds": 73,
+        "sha256": "d342f65897421ca8eb0235b5879b63e54a5247efcd3893040b0283f69cc84fb7"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          76,
+          3,
+          43
+        ],
+        "count": 3,
+        "durationSeconds": 74,
+        "sha256": "dcf77d88a30dd1c305dc9e7824e285988406287b338618f649722d5a604774cd"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          24,
+          72,
+          12
+        ],
+        "count": 3,
+        "durationSeconds": 77,
+        "sha256": "2c6adc81e7579650fbc37c77a9249e6d3a0dbcb304f70d5d841810b76ee743b9"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          87,
+          57,
+          21
+        ],
+        "count": 3,
+        "durationSeconds": 76,
+        "sha256": "c19d0ae22116f3f71293d37beac5947ca2c36d836df0cba52b1aa0b06d9ca1da"
+      }
+    ]
+  }
 }
