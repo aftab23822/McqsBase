@@ -1778,12 +1778,18 @@
       "verifiedPublications": 9
     },
     "engineering-entry-vector-math": {
-      "status": "ready",
+      "status": "scheduling",
       "ledger": "batches/engineering-entry-vector-math.json",
       "createdAt": "2026-12-25T05:32:50.759384+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/engineering-entry-vector-math",
       "blockedNetworks": [],
-      "scheduledAt": [],
+      "scheduledAt": [
+        "2026-12-25T10:54:00+05:00",
+        "2026-12-25T13:40:00+05:00",
+        "2026-12-25T16:26:00+05:00",
+        "2026-12-25T19:12:00+05:00",
+        "2026-12-25T21:58:00+05:00"
+      ],
       "published": 0,
       "verifiedPublications": 0
     }
