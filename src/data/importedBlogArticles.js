@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "engineering-entry-vector-math": {
+    title: "100 Vector MCQs for Engineering Entry Test Practice",
+    excerpt:
+      "Practise vector notation, components, dot and cross products, and force applications with 100 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-25",
+    readTime: "27 min",
+    content: null,
+    body: readImportedBlogBody("engineering-entry-vector-math")
+  },
   "nat-ie-redox-electrochemistry": {
     title: "99 Redox and Electrochemistry MCQs for NAT-IE-Style Practice",
     excerpt:
