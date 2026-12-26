@@ -1900,6 +1900,11 @@
           "publicUrlVerified": false,
           "verification": "provider-post-url",
           "providerError": null
+        },
+        "instagram": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-26T14:16:27.749023+00:00",
+          "scheduledAt": "2026-12-26T13:39:00+05:00"
         }
       }
     },
