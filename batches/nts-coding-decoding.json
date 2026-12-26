@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-coding-decoding",
   "createdAt": "2026-12-26T05:30:05.781898+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nts-coding-decoding",
     "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
@@ -1564,7 +1564,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-26T10:53:00+05:00"
     },
     {
       "part": 2,
@@ -1845,7 +1846,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-26T13:39:00+05:00"
     },
     {
       "part": 3,
@@ -2126,7 +2128,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-26T16:25:00+05:00"
     },
     {
       "part": 4,
@@ -2407,7 +2410,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-26T19:11:00+05:00"
     },
     {
       "part": 5,
@@ -2688,7 +2692,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-26T21:57:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2772,5 +2777,13 @@
         "sha256": "79a5d6ffa3562e62783b4a610eebcc9eed04a496ea71783c7797a1a0b81aa4f0"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-26T10:53:00+05:00",
+    "2026-12-26T13:39:00+05:00",
+    "2026-12-26T16:25:00+05:00",
+    "2026-12-26T19:11:00+05:00",
+    "2026-12-26T21:57:00+05:00"
+  ],
+  "provider": "direct"
 }
