@@ -1796,11 +1796,13 @@
       "verifiedPublications": 9
     },
     "nts-coding-decoding": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/nts-coding-decoding.json",
       "createdAt": "2026-12-26T05:30:05.781898+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-26T10:53:00+05:00",
         "2026-12-26T13:39:00+05:00",
