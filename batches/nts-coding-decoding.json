@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-coding-decoding",
   "createdAt": "2026-12-26T05:30:05.781898+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nts-coding-decoding",
     "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
@@ -2880,5 +2880,8 @@
     "2026-12-26T19:11:00+05:00",
     "2026-12-26T21:57:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
