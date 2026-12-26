@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nts-coding-decoding": {
+    title: "99 NTS-Style Coding and Decoding MCQs with Explanations",
+    excerpt:
+      "Practise letter shifts, alphabet-position codes, word transformations, and code-language deductions with 99 original questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-26",
+    readTime: "25 min",
+    content: null,
+    body: readImportedBlogBody("nts-coding-decoding")
+  },
   "engineering-entry-vector-math": {
     title: "100 Vector MCQs for Engineering Entry Test Practice",
     excerpt:
