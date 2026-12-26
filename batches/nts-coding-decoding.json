@@ -1284,6 +1284,288 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        66,
+        55,
+        83
+      ],
+      "count": 3,
+      "durationSeconds": 78,
+      "sha256": "a5f5dda51f413403f6e737cb303cbc91ce8c662651f77293a685c6c4529dd988",
+      "manifest": {
+        "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+        "sourceTitle": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-26T05:30:05.340011+00:00",
+        "sourceContentHash": "51cccd3baaeededff88120cfb13d8d1a8144dfa656e3e02b2ae77012a3461219",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8856629176,
+          "sha": "18d8639d37c507c11f23bd5997e8499ba5c0068e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-26T05:30:05.340011+00:00",
+          "url": "https://mcqs-base-p972ly2sm-as-projects-10921176.vercel.app",
+          "publisherRunId": 51902414131
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 78,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Swap each adjacent pair in BRIDGE, keeping the pair order unchanged. What is the result?",
+            "choices": [
+              "RBDIEG",
+              "RBDGEI",
+              "BRIDGE",
+              "RBIDGE"
+            ],
+            "correctIndex": 0,
+            "key": "58fc6fadff1903dbcc121293aa6bf203a214ede5e48308ae1367d618cb8f2b04",
+            "sourceNumber": 66
+          },
+          {
+            "question": "Using A=1 to Z=26, what is the average letter value of CAT?",
+            "choices": [
+              "8",
+              "24",
+              "7",
+              "9"
+            ],
+            "correctIndex": 0,
+            "key": "821670bc455e3de616ac77a21e450a0018c2b2adf69668f9b85c4b3ddb065b50",
+            "sourceNumber": 55
+          },
+          {
+            "question": "A word is coded as its number of letters followed by the sum of its A=1 to Z=26 values. What is the code for OWL?",
+            "choices": [
+              "3-50",
+              "3-49",
+              "50-3",
+              "3-41"
+            ],
+            "correctIndex": 0,
+            "key": "1fa2fe469375c4bba02d54921112a3fa67ac4f0fa92a03dcaf7bea49e879877a",
+            "sourceNumber": 83
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 16,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 19,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 23,
+            "duration": 15,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 38,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 39,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 40,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 41,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 45,
+            "duration": 21,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 69,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 73,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            66,
+            55,
+            83
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-coding-decoding-part-01-a5f5dda51f413403.mp4",
+        "videoSha256": "a5f5dda51f413403f6e737cb303cbc91ce8c662651f77293a685c6c4529dd988",
+        "assetId": 944660503
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q66, 55, 83 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 66, 55, 83\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q66, 55, 83 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 66, 55, 83\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q66, 55, 83 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 66, 55, 83\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q66, 55, 83 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 1/5 · Source questions 66, 55, 83\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
