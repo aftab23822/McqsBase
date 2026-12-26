@@ -2408,6 +2408,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        61,
+        3,
+        21
+      ],
+      "count": 3,
+      "durationSeconds": 74,
+      "sha256": "79a5d6ffa3562e62783b4a610eebcc9eed04a496ea71783c7797a1a0b81aa4f0",
+      "manifest": {
+        "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+        "sourceTitle": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-26T05:30:05.340011+00:00",
+        "sourceContentHash": "51cccd3baaeededff88120cfb13d8d1a8144dfa656e3e02b2ae77012a3461219",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8856629176,
+          "sha": "18d8639d37c507c11f23bd5997e8499ba5c0068e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-26T05:30:05.340011+00:00",
+          "url": "https://mcqs-base-p972ly2sm-as-projects-10921176.vercel.app",
+          "publisherRunId": 51902414131
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 74,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Move every letter of WARM one place forward. What is the code?",
+            "choices": [
+              "XBSN",
+              "XBRN",
+              "VZQL",
+              "YCTO"
+            ],
+            "correctIndex": 0,
+            "key": "4aed8a0e3d8f4b5c1d03b97b053fa6e0b7c3c1f8bd3c0ff425c8c19fe6100128",
+            "sourceNumber": 61
+          },
+          {
+            "question": "If each letter is moved one place forward, using Z→A, what is the code for QUIZ?",
+            "choices": [
+              "RVJA",
+              "RVJY",
+              "PTIX",
+              "SWKB"
+            ],
+            "correctIndex": 0,
+            "key": "29b076186e97238462332010b1cbd86f8eef2eb2b6d40ca59c4371b57db24d30",
+            "sourceNumber": 3
+          },
+          {
+            "question": "Using A=1, B=2, through Z=26, what is the sum of the letters in CAT?",
+            "choices": [
+              "24",
+              "23",
+              "25",
+              "21"
+            ],
+            "correctIndex": 0,
+            "key": "c24e6cf9bb14bea521d7f94ab1aa5d878e0b3878b59d3292268468c5dbf65b8e",
+            "sourceNumber": 21
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 15,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 18,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 22,
+            "duration": 16,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 38,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 39,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 40,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 41,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 45,
+            "duration": 17,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 65,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 69,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            61,
+            3,
+            21
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-coding-decoding-part-05-79a5d6ffa3562e62.mp4",
+        "videoSha256": "79a5d6ffa3562e62783b4a610eebcc9eed04a496ea71783c7797a1a0b81aa4f0",
+        "assetId": 944674977
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q61, 3, 21 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 61, 3, 21\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q61, 3, 21 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 61, 3, 21\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q61, 3, 21 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 61, 3, 21\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q61, 3, 21 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 5/5 · Source questions 61, 3, 21\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
