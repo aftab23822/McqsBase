@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-coding-decoding",
   "createdAt": "2026-12-26T05:30:05.781898+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nts-coding-decoding",
     "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
@@ -2691,5 +2691,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nts-coding-decoding",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+    "sourceTitle": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+    "sourceContentHash": "51cccd3baaeededff88120cfb13d8d1a8144dfa656e3e02b2ae77012a3461219",
+    "productionDeployment": {
+      "id": 8856629176,
+      "sha": "18d8639d37c507c11f23bd5997e8499ba5c0068e",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-26T05:30:05.340011+00:00",
+      "url": "https://mcqs-base-p972ly2sm-as-projects-10921176.vercel.app",
+      "publisherRunId": 51902414131
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          66,
+          55,
+          83
+        ],
+        "count": 3,
+        "durationSeconds": 78,
+        "sha256": "a5f5dda51f413403f6e737cb303cbc91ce8c662651f77293a685c6c4529dd988"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          1,
+          22,
+          62
+        ],
+        "count": 3,
+        "durationSeconds": 71,
+        "sha256": "937fd2d7e8288b01693e0c7ec63de56784e8f41b7a9f704877906d48b8b82843"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          38,
+          11,
+          91
+        ],
+        "count": 3,
+        "durationSeconds": 76,
+        "sha256": "1451d372c87bbcab6d0cf50cb223dd9aa677803f866904c226b164099d9b4ef8"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          48,
+          96,
+          56
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "fabd14acb9a612872bd3727d61b414e7c3d0644e537bdbdaec2c14f8e85fd7ec"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          61,
+          3,
+          21
+        ],
+        "count": 3,
+        "durationSeconds": 74,
+        "sha256": "79a5d6ffa3562e62783b4a610eebcc9eed04a496ea71783c7797a1a0b81aa4f0"
+      }
+    ]
+  }
 }
