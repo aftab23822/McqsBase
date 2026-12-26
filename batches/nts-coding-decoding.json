@@ -1846,6 +1846,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        38,
+        11,
+        91
+      ],
+      "count": 3,
+      "durationSeconds": 76,
+      "sha256": "1451d372c87bbcab6d0cf50cb223dd9aa677803f866904c226b164099d9b4ef8",
+      "manifest": {
+        "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+        "sourceTitle": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-26T05:30:05.340011+00:00",
+        "sourceContentHash": "51cccd3baaeededff88120cfb13d8d1a8144dfa656e3e02b2ae77012a3461219",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8856629176,
+          "sha": "18d8639d37c507c11f23bd5997e8499ba5c0068e",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-26T05:30:05.340011+00:00",
+          "url": "https://mcqs-base-p972ly2sm-as-projects-10921176.vercel.app",
+          "publisherRunId": 51902414131
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 76,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Arrange the letters of SALT in alphabetical order. What is the result?",
+            "choices": [
+              "ALST",
+              "ATLS",
+              "LAST",
+              "ASTL"
+            ],
+            "correctIndex": 0,
+            "key": "c3a5f7e5d7628aecd79b90c9bcec28ee311d01fc693a71655b10ef191d158c0a",
+            "sourceNumber": 38
+          },
+          {
+            "question": "If each letter is moved two places forward, what is the code for MIND?",
+            "choices": [
+              "OKPF",
+              "OKPG",
+              "MJOD",
+              "QKPF"
+            ],
+            "correctIndex": 0,
+            "key": "75e92e61e52f5fc469bc1267f59f9dae692ae9350f6802aa8b97efae4f6df3b4",
+            "sourceNumber": 11
+          },
+          {
+            "question": "Change each vowel in MVSJC to the previous vowel in the cycle A→E→I→O→U→A. Leave consonants unchanged. What is the result?",
+            "choices": [
+              "MUSIC",
+              "MVSJC",
+              "MUSJC",
+              "MUSOC"
+            ],
+            "correctIndex": 0,
+            "key": "6d63a8bd31f7e47e8900cc49444012005e7445b2791b08fab51b00147e05559f",
+            "sourceNumber": 91
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 14,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 14,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 17,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 21,
+            "duration": 14,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 35,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 36,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 37,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 38,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 42,
+            "duration": 22,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 66,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 67,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 71,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            38,
+            11,
+            91
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-coding-decoding-part-03-1451d372c87bbcab.mp4",
+        "videoSha256": "1451d372c87bbcab6d0cf50cb223dd9aa677803f866904c226b164099d9b4ef8",
+        "assetId": 944667882
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q38, 11, 91 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 38, 11, 91\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q38, 11, 91 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 38, 11, 91\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q38, 11, 91 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 38, 11, 91\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q38, 11, 91 | 99 NTS-Style Coding and Decoding MCQs with Explanations",
+          "text": "Part 3/5 · Source questions 38, 11, 91\n99 NTS-Style Coding and Decoding MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-coding-decoding\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-coding-decoding",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
