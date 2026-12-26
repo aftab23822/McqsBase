@@ -1,0 +1,1289 @@
+{
+  "version": 1,
+  "slug": "nts-coding-decoding",
+  "createdAt": "2026-12-26T05:30:05.781898+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nts-coding-decoding",
+    "title": "99 NTS-Style Coding and Decoding MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/nts-coding-decoding",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8856629176,
+      "sha": "18d8639d37c507c11f23bd5997e8499ba5c0068e",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-26T05:30:05.340011+00:00",
+      "url": "https://mcqs-base-p972ly2sm-as-projects-10921176.vercel.app",
+      "publisherRunId": 51902414131
+    },
+    "fetchedAt": "2026-12-26T05:30:05.340011+00:00",
+    "contentHash": "51cccd3baaeededff88120cfb13d8d1a8144dfa656e3e02b2ae77012a3461219",
+    "questions": [
+      {
+        "question": "If each letter is moved two places forward in the alphabet, what is the code for LAMP?",
+        "choices": [
+          "NCOR",
+          "NCOQ",
+          "KYLN",
+          "OCSQ"
+        ],
+        "key": "77a9f8e2921f36a772b8234f8808a407b3a8aec61404c7a3d1526ddc8e5740e9",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "If each letter is moved two places backward, what is the code for FISH?",
+        "choices": [
+          "DGQF",
+          "EHRG",
+          "DGRE",
+          "HKUJ"
+        ],
+        "key": "a84ca3eab0ce1dea50e9493e8128726a53a3d8bb41d1812c51597b511bac23f2",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "If each letter is moved one place forward, using Z→A, what is the code for QUIZ?",
+        "choices": [
+          "RVJA",
+          "RVJY",
+          "PTIX",
+          "SWKB"
+        ],
+        "key": "29b076186e97238462332010b1cbd86f8eef2eb2b6d40ca59c4371b57db24d30",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "If each letter is replaced by the letter immediately before it, using A→Z, what is the code for BREAD?",
+        "choices": [
+          "AQDZC",
+          "AQEAD",
+          "CSFBE",
+          "AQDZB"
+        ],
+        "key": "52b91dd70424f5c41378224d53bac9b87b5bf698e9e53f04d6e943e24291885e",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is PLANET written in reverse order?",
+        "choices": [
+          "TENALP",
+          "TANELP",
+          "PLANET",
+          "NETPLA"
+        ],
+        "key": "8efe91ab4e11a11eed7ea7913a93e610299ac4d377ef9ea351433d768e965946",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "First move every letter of CODE one place forward, then reverse the result. What is the final code?",
+        "choices": [
+          "FEPD",
+          "DPEF",
+          "FEPC",
+          "EFPD"
+        ],
+        "key": "31fa562fc9c3f8ad8dba9489806fde620eff9457343c8ed00108291527b4a3e7",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "Swap each adjacent pair of letters in MARKET, leaving the order of the pairs unchanged. What is the result?",
+        "choices": [
+          "AMKRTE",
+          "AMKRET",
+          "MAKRTE",
+          "AMRKTE"
+        ],
+        "key": "98b4982424b5417f2ffc776e7545219e8dcd2c8d86fbc0176a8320a40ef8a7a8",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "Replace each letter with its opposite in the alphabet: A↔Z, B↔Y, and so on. What is the code for BAD?",
+        "choices": [
+          "YZW",
+          "YZX",
+          "XZW",
+          "YZV"
+        ],
+        "key": "7867e927157988b52dfa087776f3d3178961a3258c4c25dbda9535416c13ddb8",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using opposite-alphabet letters, what is the code for LION?",
+        "choices": [
+          "ORLM",
+          "ORLN",
+          "PKLM",
+          "LION"
+        ],
+        "key": "2fc76dd784e791ec7577255b8ac4ad98fab9dc2510aee9257ec5449920f5f733",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "If each letter is moved two places forward, what is the code for MIND?",
+        "choices": [
+          "OKPF",
+          "OKPG",
+          "MJOD",
+          "QKPF"
+        ],
+        "key": "75e92e61e52f5fc469bc1267f59f9dae692ae9350f6802aa8b97efae4f6df3b4",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "If each letter is moved three places backward, what is the code for PLANE?",
+        "choices": [
+          "MIXKB",
+          "MIXKA",
+          "OKCJB",
+          "MIYKB"
+        ],
+        "key": "ad4bcb2832bdcf30037feeff7973ea1575a41da623e10db5b0b37eb8ab04c872",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "In GAME, move letters in odd positions forward one place and letters in even positions forward two places. What is the code?",
+        "choices": [
+          "HCNG",
+          "HCMG",
+          "ICNG",
+          "HCNF"
+        ],
+        "key": "555161dbf2a8ac2d18f6e0c96549730579b76e4cea6a20c75ff3bf96fffeba1a",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "In BIRD, move letters in odd positions forward two places and letters in even positions backward one place. What is the code?",
+        "choices": [
+          "DHTC",
+          "DHTD",
+          "CJTC",
+          "DHSB"
+        ],
+        "key": "b8e13e81bb3918f189ff969c3adebbbee92de8b7cca1011c3345a7ec0f5b3862",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "In CODE, move the first and third letters back one place and the second and fourth letters forward one place. What is the result?",
+        "choices": [
+          "BPCF",
+          "BPDG",
+          "DPCF",
+          "BPCG"
+        ],
+        "key": "81f63ef0cf422857f1f28265db063d765afe8746f3d56b14e24a1fe60b960a10",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first letter of LAMP forward one place, the second forward two, the third forward three, and the fourth forward four. What is the result?",
+        "choices": [
+          "MCPT",
+          "MCPR",
+          "LCPT",
+          "MDPT"
+        ],
+        "key": "65b90ceb207ab16690060b834c7f1b13430398da21ac0aa4ff6d6b190495e43f",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "Reverse FARM, then move every letter in the reversed word forward one place. What is the result?",
+        "choices": [
+          "NSBG",
+          "NSBH",
+          "MRAF",
+          "OTCH"
+        ],
+        "key": "a76a93e5443783ff6d1e7a0ce9d7eb1c1e739e44e04057fe131c2df022430f35",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first letter of GARDEN to the end, keeping all other letters in order. What is the result?",
+        "choices": [
+          "ARDENG",
+          "ARDEN G",
+          "NGARDE",
+          "GARDEN"
+        ],
+        "key": "b8795dff080103efde4e3cbbd00f980eb8157433435aee75ee407e8fc63efae3",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the last letter of GARDEN to the beginning, keeping all other letters in order. What is the result?",
+        "choices": [
+          "NGARDE",
+          "GARDEN",
+          "ARDENG",
+          "NGERAD"
+        ],
+        "key": "8e53ba0c381227226f79f1d51ebde48e55c1ea042e5dcfe554747368441da090",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "Divide PLANET into two equal halves and exchange the halves. What is the result?",
+        "choices": [
+          "NETPLA",
+          "PLANET",
+          "PLNETA",
+          "TALPEN"
+        ],
+        "key": "c409d4153a55a92e5444da282070243bfc5de4294a97433b435b20b44d927ef4",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1, B=2, through Z=26, what is the sum of the letters in CAT?",
+        "choices": [
+          "24",
+          "23",
+          "25",
+          "21"
+        ],
+        "key": "c24e6cf9bb14bea521d7f94ab1aa5d878e0b3878b59d3292268468c5dbf65b8e",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, what is the sum of the letter values in BIRD?",
+        "choices": [
+          "33",
+          "32",
+          "34",
+          "31"
+        ],
+        "key": "38d1d7a65991508421e6f04bf6732f65ace510a2bf05a017e93dff0e6a3123fa",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Assign each letter its opposite-alphabet value, so A=26, B=25, and Z=1. What is the total value of ACE?",
+        "choices": [
+          "72",
+          "70",
+          "74",
+          "52"
+        ],
+        "key": "b61ade891223a62397b68a7234fa0a3fe8103edfe2cdc6be95e142efccbc6791",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add only the vowel values in EDUCATION. What is the total?",
+        "choices": [
+          "51",
+          "46",
+          "56",
+          "60"
+        ],
+        "key": "3fc23dac0b3b79f1f7568bcca141d9b8d99cf8e5a4694c25b6df0b152e25e24d",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add only the consonant values in PLANE. What is the total?",
+        "choices": [
+          "42",
+          "43",
+          "46",
+          "28"
+        ],
+        "key": "4767e16be361f9682ffe080a108512d1f689b90ad8f02df21b20602b67dab988",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, multiply the sum of SUN's letter values by the number of letters in SUN. What code value do you get?",
+        "choices": [
+          "162",
+          "54",
+          "108",
+          "156"
+        ],
+        "key": "dca17bb2dff56c360a59855b784919fe81eba416d662bdb46169124bff697479",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add the first and last letter values in MATH.",
+        "choices": [
+          "21",
+          "20",
+          "25",
+          "13"
+        ],
+        "key": "e975ad8030dfa6946215fe7070389ce8fc6e33c37df4e6d4dd20c1db1b3c154f",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, subtract the smallest letter value in BRAVE from the largest. What is the difference?",
+        "choices": [
+          "21",
+          "20",
+          "17",
+          "22"
+        ],
+        "key": "4f1dba234aa971600ce21df4c1e4fea51fee6fd06ff428909262f5c05472e7b5",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, calculate the alternating total for MANGO as first minus second plus third minus fourth plus fifth.",
+        "choices": [
+          "34",
+          "32",
+          "36",
+          "20"
+        ],
+        "key": "2219269e481220c927b744829bf51db408087a292073d8afe513f0c77c85f4c9",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "Sort the letters of CAB into alphabetical order. What is the middle letter?",
+        "choices": [
+          "B",
+          "A",
+          "C",
+          "D"
+        ],
+        "key": "184d052937bf71f497e08a66daae9b6d53bc30342df324e9a42c7e333e883875",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the fourth letter of COMPUTER?",
+        "choices": [
+          "P",
+          "M",
+          "U",
+          "T"
+        ],
+        "key": "910947a2f96a0ca569140aecf8fb25d6f5ed28a8e1a765b48f79dd76f23c3681",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the third letter from the end of NOTEBOOK?",
+        "choices": [
+          "O",
+          "B",
+          "K",
+          "E"
+        ],
+        "key": "29795763cacb1f7001334841425cce2bca4482e013a658de62cb00d03247a06a",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "In CODE, move the first letter forward one place, the second forward two, the third forward three, and the fourth forward four. What is the result?",
+        "choices": [
+          "DQGI",
+          "DQGH",
+          "EPHJ",
+          "DPCI"
+        ],
+        "key": "22e2defbdaf77b02c66dce85376a4ea0096b00d5c4c6742be820489fd1b31eba",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Reverse FROG, then move every letter back one place. What is the result?",
+        "choices": [
+          "FNQE",
+          "FNQD",
+          "GNQE",
+          "FQNE"
+        ],
+        "key": "5d78589fb4e6eedbe5f6a557a4718f69b54e57f135979ab459460be64c84bd03",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "Swap adjacent pairs in LAPTOP, keeping the pair order unchanged. What is the result?",
+        "choices": [
+          "ALTPPO",
+          "ALTP OP",
+          "LAPTOP",
+          "ALTPOP"
+        ],
+        "key": "7cab0740471362179221bdc7fbaf4a588b8ac17083753cc4aff6fed7a6e8f89c",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the last letter of MARKET to the beginning. What is the result?",
+        "choices": [
+          "TMARKE",
+          "EMARKT",
+          "ARKETM",
+          "MARKET"
+        ],
+        "key": "2542a7322df3369e31d694234ba168b59c39d28502c128a47cbe2de4f24c0dd2",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first letter of MARKET to the end. What is the result?",
+        "choices": [
+          "ARKETM",
+          "TMARKE",
+          "MARKET",
+          "ARKTEM"
+        ],
+        "key": "87a04fefa316a9dfd0e08775fa983dd62decadb83a8e2c2e1b1bd20fc22e761f",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "Arrange the letters of SALT in alphabetical order. What is the result?",
+        "choices": [
+          "ALST",
+          "ATLS",
+          "LAST",
+          "ASTL"
+        ],
+        "key": "c3a5f7e5d7628aecd79b90c9bcec28ee311d01fc693a71655b10ef191d158c0a",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Arrange the letters of CARE in reverse alphabetical order. What is the result?",
+        "choices": [
+          "RECA",
+          "RACE",
+          "ECRA",
+          "ACER"
+        ],
+        "key": "94814f8524c6dd55bef73031fd9af824009d2374885ed6d44e460cc1ca5800cf",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Replace each letter of DOG with its opposite-alphabet letter, then reverse the result. What is the final code?",
+        "choices": [
+          "TLW",
+          "WLT",
+          "TWL",
+          "LWT"
+        ],
+        "key": "6b775aba7faf44375574a1e268fe24c110a831a8c22a32197513eb87b10ff1d2",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add the letter values in BAD.",
+        "choices": [
+          "7",
+          "6",
+          "8",
+          "9"
+        ],
+        "key": "7a2ad985937c6775f2ae81dd7fd9ac480e8f6ce23a63d79cc0604e22b61e23f4",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, multiply the letter values in ACE.",
+        "choices": [
+          "15",
+          "9",
+          "12",
+          "20"
+        ],
+        "key": "954a58d016942a5722eedb3997804b142cab22d77eaef43f739088053ae940e3",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add the first and last letter values in MINT.",
+        "choices": [
+          "33",
+          "31",
+          "29",
+          "20"
+        ],
+        "key": "7c0b8d14a00f3af8cb07b22e2767ae5a9154a3e66087e267597af5d0130cbf98",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, find the absolute difference between the first and last letter values in PLUM.",
+        "choices": [
+          "3",
+          "4",
+          "13",
+          "29"
+        ],
+        "key": "fd158e0c7e8c94085ebd7fd17d04bbc14b6ff2ae5a278fe5846e0d20655e4e70",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add only the vowel values in AUDIO.",
+        "choices": [
+          "46",
+          "45",
+          "51",
+          "31"
+        ],
+        "key": "de87ea70182259099597d2f8ccdc574b86c862ad58d325c87ff42231a9100299",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many distinct letters are in BALLOON?",
+        "choices": [
+          "5",
+          "4",
+          "6",
+          "7"
+        ],
+        "key": "461c6d5b4795c6dad5d4a5380e6ed94ecb6960d4cf7444daaba70a69162d74c8",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, find the sum of DOG's letters and then reverse the digits of the sum. What is the result?",
+        "choices": [
+          "62",
+          "26",
+          "52",
+          "64"
+        ],
+        "key": "8c1e6c1da5567e242216923e287f8b5258a569d26c9bbaad0d7c5ce3a87f6bba",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, write CAT's letter-value sum followed by its number of letters. What code do you get?",
+        "choices": [
+          "243",
+          "2430",
+          "324",
+          "24"
+        ],
+        "key": "3e0a74442b0503b4146fed5364e0c49f12e74f35402285337b2ca4e282bac55c",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, subtract the number of letters in FROG from the sum of its letter values. What is the result?",
+        "choices": [
+          "42",
+          "46",
+          "40",
+          "38"
+        ],
+        "key": "151f22954721e273a8ba615734074a5dc0b0b0ef41e7ee208786614dcd5909d8",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the average A=1 to Z=26 value of the letters in ACE?",
+        "choices": [
+          "3",
+          "9",
+          "4",
+          "5"
+        ],
+        "key": "8b40beca89e621105fee77dcb4f06070ca5f685ec8bad5c968f578a01100ab28",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many letters lie strictly between C and P in the alphabet?",
+        "choices": [
+          "12",
+          "13",
+          "11",
+          "14"
+        ],
+        "key": "4c2eb42a80bd8b48f21fcd15449b91891f13bc933e84d3d6ddbc4493c9b59691",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many letters lie strictly between D and K in the alphabet?",
+        "choices": [
+          "6",
+          "7",
+          "5",
+          "8"
+        ],
+        "key": "670ba69d10851f14f0908ec45dbff621faddca8dacefd08789f65cc9f0c1aa25",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add the values of the first two letters of PLANE.",
+        "choices": [
+          "28",
+          "27",
+          "29",
+          "16"
+        ],
+        "key": "c81cfe7a8461461ce831183339803c93d4fe5de70aaffc7c3cf451179dc6165a",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, multiply the first and last letter values of BRAVE.",
+        "choices": [
+          "10",
+          "7",
+          "44",
+          "5"
+        ],
+        "key": "153320b01e41b790c7486291c70557521a836b35e8d923ed64fb8cb798ae1f96",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, what is the average letter value of CAT?",
+        "choices": [
+          "8",
+          "24",
+          "7",
+          "9"
+        ],
+        "key": "821670bc455e3de616ac77a21e450a0018c2b2adf69668f9b85c4b3ddb065b50",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add the values of the letters in even-numbered positions in GARDEN.",
+        "choices": [
+          "19",
+          "30",
+          "18",
+          "20"
+        ],
+        "key": "6a6cf0fecbfd1abd33c648b4482cac0d254db61b0465507f05ff22c4174fff02",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, add the values of the letters in odd-numbered positions in GARDEN.",
+        "choices": [
+          "30",
+          "19",
+          "29",
+          "31"
+        ],
+        "key": "725ac7e51717705b1cdf7cc1093315501f701d4db817c08480da64dba51b6cac",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many times does the letter I appear in MISSISSIPPI?",
+        "choices": [
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        "key": "9e879acca68cea93c77281143a4a6edbb2bba4aee6e1e2f4a3b2fe2667f10029",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many letters are there from J through P, counting both J and P?",
+        "choices": [
+          "7",
+          "6",
+          "8",
+          "5"
+        ],
+        "key": "e0faebe1e13f2ac6d188f21c6407892da42e5732c7db571956b9aa4c36b96cac",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the difference between the alphabet positions of E and T?",
+        "choices": [
+          "15",
+          "14",
+          "16",
+          "20"
+        ],
+        "key": "59661770acc2a5a2ec2a4248f963a84b11b9f4780bdd3289afac6b36cc32bbc7",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move every letter of WARM one place forward. What is the code?",
+        "choices": [
+          "XBSN",
+          "XBRN",
+          "VZQL",
+          "YCTO"
+        ],
+        "key": "4aed8a0e3d8f4b5c1d03b97b053fa6e0b7c3c1f8bd3c0ff425c8c19fe6100128",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move every letter of WORLD one place backward. What is the code?",
+        "choices": [
+          "VNQKC",
+          "VNQKD",
+          "WORLC",
+          "U M P J B"
+        ],
+        "key": "93a33816ab5f067f1577e03e8bdcd86866a97bcd887b5895ed3f6b23078cb539",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "In PLANE, move letters in odd positions forward one place and letters in even positions backward one place. What is the code?",
+        "choices": [
+          "QKBMF",
+          "QMBMF",
+          "PKBMF",
+          "QKBNF"
+        ],
+        "key": "29a0224e06fcf76e60c09866d2ffe42a0d35a2d72ea8cd4a85cc04ae723e60f8",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the letters of MANGO forward by 0, 1, 2, 3, and 4 places respectively. What is the code?",
+        "choices": [
+          "MBPJS",
+          "MBPJT",
+          "NCPKT",
+          "MBOJS"
+        ],
+        "key": "e5f826487b99ba0ea363c1a1d6623bf0128130030b4a874e75d68c73a06318f6",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Reverse FISH, then move each letter forward one place. What is the code?",
+        "choices": [
+          "ITJG",
+          "ITJH",
+          "HSIF",
+          "JUKH"
+        ],
+        "key": "e6910e011466a5cc35e3119dcf3fab82507fcc5da6b83ce9a4c741084fc8fd73",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Swap each adjacent pair in BRIDGE, keeping the pair order unchanged. What is the result?",
+        "choices": [
+          "RBDIEG",
+          "RBDGEI",
+          "BRIDGE",
+          "RBIDGE"
+        ],
+        "key": "58fc6fadff1903dbcc121293aa6bf203a214ede5e48308ae1367d618cb8f2b04",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the last letter of ORANGE to the beginning. What is the result?",
+        "choices": [
+          "EORANG",
+          "EORGAN",
+          "ORANG E",
+          "GORANE"
+        ],
+        "key": "a826c1b06fba91e2c13ef48a461d82509fe25c305649c4c6259deb67273eb07a",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first letter of ORANGE to the end. What is the result?",
+        "choices": [
+          "RANGEO",
+          "EORANG",
+          "RANGE O",
+          "ORANGE"
+        ],
+        "key": "879b0f661ff08b08822e367651670f7a1de48f5cfc50cb2fc5d8e741e4ab1fbd",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first letter of PLANE forward one place, the second back one place, and continue alternating. What is the code?",
+        "choices": [
+          "QKBMF",
+          "QMCNF",
+          "OKBMF",
+          "QKBNF"
+        ],
+        "key": "ba914571651be5ccda62ec002b9f7821b827fc0a31232e853bae7a78a63bcf9e",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Each letter in a code is one place ahead of the original letter. What word does DPEF represent?",
+        "choices": [
+          "CODE",
+          "BODF",
+          "DODE",
+          "DPCE"
+        ],
+        "key": "375b28dda8a2b2e5cbe1f1ae0fe4c9154b37d50706a971618b8e13c61caf9c6c",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "Each letter in a code is one place ahead of the original letter. What word does VJG represent?",
+        "choices": [
+          "THE",
+          "UGF",
+          "TIG",
+          "VIG"
+        ],
+        "key": "01e751501faaa876ed0cb6ee2c69b16c923cdbe44b6ba11003abf198f5f01ca4",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "What word becomes NOHTYP when its letters are written in reverse order?",
+        "choices": [
+          "PYTHON",
+          "PHOTYN",
+          "NOHTYP",
+          "PYTHNO"
+        ],
+        "key": "067147b78009a05cd0c81c0eaa125293bf6bff9d1736579619c8c16dfbca8378",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "Adjacent pairs of a word are swapped to form RBDIEG. What is the original word?",
+        "choices": [
+          "BRIDGE",
+          "BIRDGE",
+          "RBDIEG",
+          "BRID GE"
+        ],
+        "key": "6ed0ddaef5869592ac403fff1b691c8e3f4a9fcb599035a9b27760bbbcf960de",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "A code is made by moving the last letter of a word to the beginning. What word produces EORANG?",
+        "choices": [
+          "ORANGE",
+          "RANGE O",
+          "EORANG",
+          "ORAGNE"
+        ],
+        "key": "b7c1754395975e3d256b040c69cb409e22e86539eead866f32c346d091e4f865",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "A code is made by moving the first letter of a word to the end. What word produces RANGEO?",
+        "choices": [
+          "ORANGE",
+          "RANGE O",
+          "EORANG",
+          "ORAGNE"
+        ],
+        "key": "4cf9a70b7c5fcc2c7b38a8c158ad617532f0f1fe39116d18ce5c4c327ad8b466",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "A code shifts letters in odd positions forward one place and even positions backward one place. Decode QKBMF.",
+        "choices": [
+          "PLANE",
+          "QPLNE",
+          "PMANE",
+          "PLAMF"
+        ],
+        "key": "86e504b736b6ea177c22ab3fe2701d92232995e1070ddad394e694ee4cfdae8c",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "Replace each letter by its opposite-alphabet letter. What word is encoded by XIB?",
+        "choices": [
+          "CRY",
+          "CAT",
+          "TRY",
+          "CUP"
+        ],
+        "key": "ecdbd904a98849c3e6202be3cf4157b21f1970481f6f79a440211e9f5c3b16c3",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "A word is reversed and then each letter is shifted forward one place. What original word produces NSFU?",
+        "choices": [
+          "TERM",
+          "MRET",
+          "TREM",
+          "FUSN"
+        ],
+        "key": "83dbd7190c1d9b5cb1f2d373906438a527dd3faf4f65b35bf7b8cd08a6c37a8d",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, decode the sequence 19-5-1.",
+        "choices": [
+          "SEA",
+          "SEE",
+          "SAE",
+          "TEA"
+        ],
+        "key": "accc6392b51dbb40bd1ba1f8ac122b92aa18664ee7280cddd5f83d707de50976",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, what is the number code for QUIZ?",
+        "choices": [
+          "17-21-9-26",
+          "17-20-9-26",
+          "16-21-9-26",
+          "17-21-10-26"
+        ],
+        "key": "011eded8d8a73404fefe32fc65c81016f18c769bac1d3bd173f9ee43c73d10d7",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, what is the sum of the letter values in MAP?",
+        "choices": [
+          "30",
+          "29",
+          "31",
+          "28"
+        ],
+        "key": "572500a9b3e353e6787fc98cf0a186df2488aa585203afd900864b5530b0ddc4",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A word is coded as its number of letters followed by the sum of its A=1 to Z=26 values. What is the code for OWL?",
+        "choices": [
+          "3-50",
+          "3-49",
+          "50-3",
+          "3-41"
+        ],
+        "key": "1fa2fe469375c4bba02d54921112a3fa67ac4f0fa92a03dcaf7bea49e879877a",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Replace each letter by its opposite-alphabet letter. What is the code for SUN?",
+        "choices": [
+          "HFM",
+          "GFM",
+          "HGN",
+          "HUN"
+        ],
+        "key": "be70284a9747067b7a6e6cf6aec1b71727825557a010cff4331a29663c74e796",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, decode 2-15-15-11.",
+        "choices": [
+          "BOOK",
+          "BOOT",
+          "LOOK",
+          "BOON"
+        ],
+        "key": "907adf3d24ad2f19b2aff5026b4f1917df9f192acf37f025fdd9eae4f84e5284",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "Arrange the letters of CAMEL alphabetically. What is the middle letter?",
+        "choices": [
+          "E",
+          "C",
+          "L",
+          "A"
+        ],
+        "key": "b76de11acfca5e115b2885b7d9f8754d3d3fafc40c48af84bcb9fef632c77563",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "Write BRICK in reverse alphabetical order. What is the result?",
+        "choices": [
+          "RKICB",
+          "RKI CB",
+          "RICKB",
+          "BCKIR"
+        ],
+        "key": "132ff9f1adc94c63f7e42a8347266c30ac96fc938ee41f7c29736af9376b04e5",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "Keep only the vowels in EDUCATION, preserving their original order. What remains?",
+        "choices": [
+          "EUAIO",
+          "EU AIO",
+          "EUAOI",
+          "EAUIO"
+        ],
+        "key": "113f7021dff03def953914b0ff5a345180274a4edb680c944299e3ca0ba5cc9b",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "Change each vowel in MUSIC to the next vowel in the cycle A→E→I→O→U→A. Leave consonants unchanged. What is the result?",
+        "choices": [
+          "MVSJC",
+          "MUSJC",
+          "MVSIC",
+          "NVSJC"
+        ],
+        "key": "2a5fcf2866a6d799791cec18a25e7576a2809b210edc5e361d7d9dae34df74a7",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Change each vowel in MVSJC to the previous vowel in the cycle A→E→I→O→U→A. Leave consonants unchanged. What is the result?",
+        "choices": [
+          "MUSIC",
+          "MVSJC",
+          "MUSJC",
+          "MUSOC"
+        ],
+        "key": "6d63a8bd31f7e47e8900cc49444012005e7445b2791b08fab51b00147e05559f",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first two letters of GARDEN to the end, preserving their order. What is the result?",
+        "choices": [
+          "RDENGA",
+          "GARDEN",
+          "ENGARD",
+          "RDENAG"
+        ],
+        "key": "a2bfbba55d8e2bf70bf804ed6164d65f377fd6da7aa0f4d1deccb1fd196fc7a8",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the last two letters of GARDEN to the beginning, preserving their order. What is the result?",
+        "choices": [
+          "ENGARD",
+          "ENRGAD",
+          "GARDEN",
+          "DENGAR"
+        ],
+        "key": "f2bb5f6ad765a85c559288417fa8eba94bb5464de7810e1bd874f486e5834bbd",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "Write the letters in odd-numbered positions of PLANET first, followed by the letters in even-numbered positions. What is the result?",
+        "choices": [
+          "PAELNT",
+          "PLNAET",
+          "PAENLT",
+          "PEALNT"
+        ],
+        "key": "c5ed047917d5c5c1e868e043606a2bf7e727a2a334dd83e17d4168beb864be98",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "Write the letters in even-numbered positions of PLANET first, followed by the letters in odd-numbered positions. What is the result?",
+        "choices": [
+          "LNTPAE",
+          "PAELNT",
+          "LNTPEA",
+          "LNAPET"
+        ],
+        "key": "94bd700226ce953e12a683d799a3d264af4596daae2823a4032a74d426fcbfe4",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Move the first letter of CAT forward one place, the second forward two places, and the third forward three places. What is the code?",
+        "choices": [
+          "DCW",
+          "DBW",
+          "DDW",
+          "DCT"
+        ],
+        "key": "bec09be618cfa5a52be06ad8a0b9979d523249bbf75e41101dee5d9062426909",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "Each letter is shifted forward by its position in the word, starting with a shift of one. Decode QJH.",
+        "choices": [
+          "PHE",
+          "PIF",
+          "QHE",
+          "OGE"
+        ],
+        "key": "d1c57ab7644f1b843022b64f1b3bb12076699528003386836cff0053f92c9f27",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "In CAMP, replace letters in odd positions by their opposite-alphabet letters and leave even-position letters unchanged. What is the result?",
+        "choices": [
+          "XANP",
+          "XAMP",
+          "CZNK",
+          "XZNK"
+        ],
+        "key": "03982523631281160890bc117fadddfe89a0815aab8ec171563e421babd2865a",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Using A=1 to Z=26, which word has the same letter-value sum as ACE?",
+        "choices": [
+          "ADD",
+          "BAD",
+          "CAB",
+          "BEE"
+        ],
+        "key": "5293cbd44423e37ae336d9918a4cb57346ffa6c25066ef8aa99a837cc307ea0b",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "1ec53a034ef5b2c03f82c28b163e8357e8725953e604014e96b8dbbaa4bb70f9",
+      "sourceQuestionNumbers": [
+        66,
+        55,
+        83,
+        1,
+        22,
+        62,
+        38,
+        11,
+        91,
+        48,
+        96,
+        56,
+        61,
+        3,
+        21,
+        53,
+        85,
+        39,
+        68,
+        9,
+        45,
+        93,
+        71,
+        14,
+        35,
+        15,
+        57,
+        79,
+        69,
+        29,
+        44,
+        12,
+        76,
+        84,
+        34,
+        74,
+        5,
+        42,
+        32,
+        82,
+        13,
+        33,
+        49,
+        64,
+        81,
+        65,
+        95,
+        51,
+        18,
+        31,
+        40,
+        6,
+        67,
+        86,
+        25,
+        50,
+        98,
+        28,
+        70,
+        20,
+        27,
+        2,
+        52,
+        77,
+        87,
+        17,
+        94,
+        43,
+        78,
+        26,
+        16,
+        89,
+        47,
+        24,
+        59,
+        41,
+        63,
+        37,
+        10,
+        99,
+        7,
+        92,
+        75,
+        30,
+        46,
+        80,
+        54,
+        73,
+        19,
+        36,
+        23,
+        97,
+        4,
+        60,
+        58,
+        90
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
