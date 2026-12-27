@@ -2088,7 +2088,8 @@
           "scheduledAt": "2026-12-27T16:18:00+05:00",
           "url": null,
           "publicUrlVerified": false,
-          "verification": "provider-post-url"
+          "verification": "provider-post-url",
+          "providerError": null
         }
       }
     },
