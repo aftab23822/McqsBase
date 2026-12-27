@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "nts-syllogism-practice",
+  "createdAt": "2026-12-27T05:15:00.230447+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nts-syllogism-practice",
+    "title": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+    "url": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8875295289,
+      "sha": "b88edc42c0b34584fbbe0723414cb77e806d2901",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-27T05:14:59.937876+00:00",
+      "url": "https://mcqs-base-npt4yepci-as-projects-10921176.vercel.app",
+      "publisherRunId": 52060865105
+    },
+    "fetchedAt": "2026-12-27T05:14:59.937876+00:00",
+    "contentHash": "8961944991e55f3b1617443ebbc1417a0893f8e6dd980f9fc0b5a73233edaadc",
+    "questions": [
+      {
+        "question": "Statements: All poets are readers. All readers are thinkers. Which conclusion must follow?",
+        "choices": [
+          "A. All poets are thinkers.",
+          "B. All thinkers are poets.",
+          "C. No poets are thinkers.",
+          "D. Some thinkers are not readers."
+        ],
+        "key": "06e584b2c4c3b2c44de8f97a5bb81843dfb01312517df0bc0e53246e206e389d",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All tulips are flowers. No flowers are metals. Which conclusion must follow?",
+        "choices": [
+          "A. All metals are tulips.",
+          "B. No tulips are metals.",
+          "C. Some tulips are metals.",
+          "D. No metals exist."
+        ],
+        "key": "1df08ddfd4c9f505d0b56dd2c11ce4cf8dbe0e52c96dc026b68a58a8da56c57f",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: Some pilots are musicians. All musicians are creative. Which conclusion must follow?",
+        "choices": [
+          "A. All pilots are creative.",
+          "B. Some pilots are creative.",
+          "C. No pilots are creative.",
+          "D. All creative people are pilots."
+        ],
+        "key": "6098fe657bc5e0fb1b546e0d26184fb23cfd7aa14c171f89cece0741fcd3c681",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No reptiles are warm-blooded. All snakes are reptiles. Which conclusion must follow?",
+        "choices": [
+          "A. Some snakes are warm-blooded.",
+          "B. All warm-blooded animals are snakes.",
+          "C. No snakes are warm-blooded.",
+          "D. No reptiles exist."
+        ],
+        "key": "5a654288b43b79af0b98034fd0e2e5683e3ad1f3812b8a5654aadee249d225de",
+        "sourceNumber": 4,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: All squares are rectangles. Some rectangles are blue. Which conclusion must follow?",
+        "choices": [
+          "A. Some squares are blue.",
+          "B. All blue things are squares.",
+          "C. All squares are rectangles.",
+          "D. No rectangles are blue."
+        ],
+        "key": "e3c07486a314b8689b39cb67727e48f6d1d12d0c444b914487fd87268adbf1dd",
+        "sourceNumber": 5,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: All cedar trees are evergreens. No evergreens are annual plants. Which conclusion must follow?",
+        "choices": [
+          "A. No cedar trees are annual plants.",
+          "B. All annual plants are cedar trees.",
+          "C. Some cedar trees are annual plants.",
+          "D. No annual plants exist."
+        ],
+        "key": "f881f487747da8254a1984550e929591b7502e095962b4916ace657879506bdf",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some nurses are researchers. No researchers are careless. Which conclusion must follow?",
+        "choices": [
+          "A. All nurses are careful.",
+          "B. Some nurses are not careless.",
+          "C. No nurses are researchers.",
+          "D. Some careless people are nurses."
+        ],
+        "key": "ee1774ebc3e0a7ce586ac4bf238b4434026ea93a14dcf16deb09c0436b710055",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All violins are instruments. All instruments are objects. Which conclusion must follow?",
+        "choices": [
+          "A. All objects are violins.",
+          "B. Some objects are not instruments.",
+          "C. All violins are objects.",
+          "D. No violins are objects."
+        ],
+        "key": "4c93de6fd64f5908b2a69743058ce7966440eabb9e3787df43176ebb361fb768",
+        "sourceNumber": 8,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No deserts are forests. Some regions are deserts. Which conclusion must follow?",
+        "choices": [
+          "A. Some regions are not forests.",
+          "B. All regions are deserts.",
+          "C. Some forests are deserts.",
+          "D. No regions are forests."
+        ],
+        "key": "37c053d7386fdfcb73bd47f7a128bf29bdeb0b969cb5240f45ae39b661158d84",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All editors are writers. Some writers are translators. Which conclusion must follow?",
+        "choices": [
+          "A. Some editors are translators.",
+          "B. All translators are editors.",
+          "C. All editors are writers.",
+          "D. No writers are editors."
+        ],
+        "key": "0f4084de794c5dd16b34f111d13cf339bb14070f7cdc5a098ffa1dc23f628a86",
+        "sourceNumber": 10,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: All copper objects are conductors. No conductors are insulators. Which conclusion must follow?",
+        "choices": [
+          "A. No copper objects are insulators.",
+          "B. All insulators are copper objects.",
+          "C. Some copper objects are insulators.",
+          "D. No conductors exist."
+        ],
+        "key": "0565819396d8e86c91774c43944c7b2b54d73d4855d07c191d05d5686219761c",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some books are illustrated. All illustrated items are visual materials. Which conclusion must follow?",
+        "choices": [
+          "A. All books are visual materials.",
+          "B. Some books are visual materials.",
+          "C. No books are visual materials.",
+          "D. All visual materials are books."
+        ],
+        "key": "1e5e71f1754b01b346a536b5efcf9078e5cb0ac0c2ebe20c0aea0218a900bb58",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No glaciers are deserts. All ice fields are glaciers. Which conclusion must follow?",
+        "choices": [
+          "A. Some ice fields are deserts.",
+          "B. No ice fields are deserts.",
+          "C. All deserts are ice fields.",
+          "D. No glaciers exist."
+        ],
+        "key": "7bf97b8a0ac90bc5c1733c88a2619ba292ab260507d0681a9f06d5f1a78876da",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All sculptors are artists. All artists are imaginative. Which conclusion must follow?",
+        "choices": [
+          "A. All imaginative people are sculptors.",
+          "B. No sculptors are imaginative.",
+          "C. All sculptors are imaginative.",
+          "D. Some artists are not imaginative."
+        ],
+        "key": "919d67f86bd935ead9b9ce13b6c4b6f40d4b056cbcf363027a70f013bda8dd60",
+        "sourceNumber": 14,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: Some cyclists are students. No students are absent. Which conclusion must follow?",
+        "choices": [
+          "A. Some cyclists are not absent.",
+          "B. All cyclists are present.",
+          "C. No cyclists are students.",
+          "D. Some absent people are cyclists."
+        ],
+        "key": "7582385c7c9fb13ec200ab99c02dc151c56a6b34dbbfbfc17ceeb6f4794227e1",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All whales are mammals. Some mammals are aquatic. Which conclusion must follow?",
+        "choices": [
+          "A. Some whales are aquatic.",
+          "B. All aquatic animals are whales.",
+          "C. All whales are mammals.",
+          "D. No mammals are aquatic."
+        ],
+        "key": "3d02fbf49a361cca46b17d348803fae15e8917dd7b41c0b09607f8ff42d39ade",
+        "sourceNumber": 16,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No ceramic items are flexible. Some household items are ceramic. Which conclusion must follow?",
+        "choices": [
+          "A. Some household items are not flexible.",
+          "B. All household items are ceramic.",
+          "C. Some flexible items are ceramic.",
+          "D. No household items are flexible."
+        ],
+        "key": "06a8c074ecfb4857c35e5fadcbce6e82745a89c6f68524c781add91fa3c01617",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All comets are celestial bodies. All celestial bodies are observable objects. Which conclusion must follow?",
+        "choices": [
+          "A. All observable objects are comets.",
+          "B. All comets are observable objects.",
+          "C. Some comets are not observable objects.",
+          "D. No celestial bodies are observable objects."
+        ],
+        "key": "597e835a09e7c7fcd5936b0636006c2510c844164506e25efcb15835d2faef58",
+        "sourceNumber": 18,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No triangles are circles. Some signs are triangles. Which conclusion must follow?",
+        "choices": [
+          "A. Some signs are not circles.",
+          "B. All signs are triangles.",
+          "C. Some circles are signs.",
+          "D. No signs are circles."
+        ],
+        "key": "9e56b9a0e9e82868a6f218cab7e2df552d8ddc9a866702dc092c4e03f8c9f1e4",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All pharmacists are graduates. Some graduates are volunteers. Which conclusion must follow?",
+        "choices": [
+          "A. Some pharmacists are volunteers.",
+          "B. All volunteers are pharmacists.",
+          "C. All pharmacists are graduates.",
+          "D. No graduates are pharmacists."
+        ],
+        "key": "8efe336dc41f4d21c8c8ddf3b0770dc4c8e1cb0ffe877517d4c0a06be020c667",
+        "sourceNumber": 20,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: All glaciers are ice formations. No ice formations are hot. Which conclusion must follow?",
+        "choices": [
+          "A. All hot things are glaciers.",
+          "B. No glaciers are hot.",
+          "C. Some glaciers are hot.",
+          "D. No ice formations exist."
+        ],
+        "key": "05955caa8a357a70d9b8b63479b27d1e86db9898d39f5d85fdd067ca7b3d8e38",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: Some architects are painters. All painters are observant. Which conclusion must follow?",
+        "choices": [
+          "A. Some architects are observant.",
+          "B. All architects are observant.",
+          "C. No architects are observant.",
+          "D. All observant people are architects."
+        ],
+        "key": "acff9375f9d340433d4bd4b347dd7ac433b964b64d58635a62a8bf4253cbc44c",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: No paper documents are waterproof. All maps are paper documents. Which conclusion must follow?",
+        "choices": [
+          "A. Some maps are waterproof.",
+          "B. No maps are waterproof.",
+          "C. All waterproof things are maps.",
+          "D. No paper documents exist."
+        ],
+        "key": "e9dfa8687917b9e989a13df956a5c338e50da2e4a23ac61a50bc0862fa0938ca",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: Some employees are bilingual. All bilingual people are communicative. Which conclusion must follow?",
+        "choices": [
+          "A. All employees are communicative.",
+          "B. Some employees are communicative.",
+          "C. No employees are communicative.",
+          "D. All communicative people are employees."
+        ],
+        "key": "eff80d435e3255b5052026b63a3c6107685d808f8a27fedb8215e05e9963ef02",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All sparrows are birds. Some birds are migratory. Which conclusion must follow?",
+        "choices": [
+          "A. Some sparrows are migratory.",
+          "B. All migratory animals are sparrows.",
+          "C. All sparrows are birds.",
+          "D. No birds are migratory."
+        ],
+        "key": "63a6ec35eb7448d00f59f2442e6e98be2b8e9b23862817887120ca585874ba02",
+        "sourceNumber": 25,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No metal tools are disposable. Some workshop items are metal tools. Which conclusion must follow?",
+        "choices": [
+          "A. Some workshop items are not disposable.",
+          "B. All workshop items are metal tools.",
+          "C. Some disposable items are metal tools.",
+          "D. No workshop items are disposable."
+        ],
+        "key": "cf43d1500ae967f576e9c3c0d89f12f8d59bd5f51451c0324dae5b6aa57916a2",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All novelists are readers. All readers are learners. Which conclusion must follow?",
+        "choices": [
+          "A. All learners are novelists.",
+          "B. All novelists are learners.",
+          "C. Some novelists are not learners.",
+          "D. No readers are learners."
+        ],
+        "key": "36a3ab7c3e691e47908b039a6c21097754796a1c6c71e9e00ddc3edfab0a107e",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No islands are continents. Some landforms are islands. Which conclusion must follow?",
+        "choices": [
+          "A. Some landforms are not continents.",
+          "B. All landforms are islands.",
+          "C. Some continents are islands.",
+          "D. No landforms are continents."
+        ],
+        "key": "903ea72792fccc26fe6d3d7dc610124f67b6ce1323d6a8e2c89ed0094fcde8e5",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All surgeons are doctors. Some doctors are lecturers. Which conclusion must follow?",
+        "choices": [
+          "A. Some surgeons are lecturers.",
+          "B. All lecturers are surgeons.",
+          "C. All surgeons are doctors.",
+          "D. No doctors are surgeons."
+        ],
+        "key": "d38ac893dbd84d52346f5e07d5672ac635156c43224aa94dca17b55520c51f4b",
+        "sourceNumber": 29,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: All diamonds are minerals. No minerals are organic. Which conclusion must follow?",
+        "choices": [
+          "A. No diamonds are organic.",
+          "B. All organic things are diamonds.",
+          "C. Some diamonds are organic.",
+          "D. No minerals exist."
+        ],
+        "key": "32b8d2b7cd4fb332c2c1a9457ff552a967b0474c5bcfc18da77d35659aa58969",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some teachers are musicians. No musicians are impatient. Which conclusion must follow?",
+        "choices": [
+          "A. All teachers are patient.",
+          "B. Some teachers are not impatient.",
+          "C. No teachers are musicians.",
+          "D. Some impatient people are teachers."
+        ],
+        "key": "3de22a48b0790c3ca8fe6ae6f72f11fbbc15d46152af78d6e7b2be41e9ee2823",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All rivers are waterways. All waterways are geographic features. Which conclusion must follow?",
+        "choices": [
+          "A. All geographic features are rivers.",
+          "B. No rivers are geographic features.",
+          "C. All rivers are geographic features.",
+          "D. Some waterways are not geographic features."
+        ],
+        "key": "b2e1b0662f87e4a341660ed3e61da7fc15faff42421a8f6a24fcaeff408ecca6",
+        "sourceNumber": 32,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No transparent objects are opaque. All clear lenses are transparent objects. Which conclusion must follow?",
+        "choices": [
+          "A. No clear lenses are opaque.",
+          "B. All opaque objects are clear lenses.",
+          "C. Some clear lenses are opaque.",
+          "D. No transparent objects exist."
+        ],
+        "key": "5785af51c9f3b018db6da479b38c284e527d01c91b5e912c87a0f5690eb57cde",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some volunteers are engineers. All engineers are problem-solvers. Which conclusion must follow?",
+        "choices": [
+          "A. All volunteers are problem-solvers.",
+          "B. Some volunteers are problem-solvers.",
+          "C. No volunteers are problem-solvers.",
+          "D. All problem-solvers are volunteers."
+        ],
+        "key": "5d323c20115c42ef2cb72ca62c12ba3fd2902c8f2b2b417c15bc855a52de6385",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All planets are celestial bodies. Some celestial bodies are visible at night. Which conclusion must follow?",
+        "choices": [
+          "A. Some planets are visible at night.",
+          "B. All visible objects at night are planets.",
+          "C. All planets are celestial bodies.",
+          "D. No celestial bodies are visible at night."
+        ],
+        "key": "781532deb46bd4a0c7ccdccdea9fe4cd4a5826aa0811a4dfe105010fea81b107",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No poisonous berries are edible. Some garden plants produce poisonous berries. Which conclusion must follow?",
+        "choices": [
+          "A. Some garden plants produce berries that are not edible.",
+          "B. All garden plants produce poisonous berries.",
+          "C. Some edible berries are poisonous.",
+          "D. No garden plants produce berries."
+        ],
+        "key": "743f866d201dea6c765f0adfacffa6011caf4eb9f41d5822b457d37f9eb3e6cf",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All historians are researchers. All researchers are careful readers. Which conclusion must follow?",
+        "choices": [
+          "A. All careful readers are historians.",
+          "B. Some historians are not careful readers.",
+          "C. All historians are careful readers.",
+          "D. No researchers are careful readers."
+        ],
+        "key": "49be9b0c3b6189caf433fd704df471546c635d2b0ca676aefe8e8d8ea24a58ca",
+        "sourceNumber": 37,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No electric vehicles are petrol-powered. Some delivery vehicles are electric vehicles. Which conclusion must follow?",
+        "choices": [
+          "A. Some delivery vehicles are not petrol-powered.",
+          "B. All delivery vehicles are electric vehicles.",
+          "C. Some petrol-powered vehicles are electric.",
+          "D. No delivery vehicles are petrol-powered."
+        ],
+        "key": "581ecb74ab21cf2e3a60125dc31c6aaa05b1db7a802bc40850cfaf8f3386f11a",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All orchids are flowering plants. No flowering plants are fungi. Which conclusion must follow?",
+        "choices": [
+          "A. No orchids are fungi.",
+          "B. All fungi are orchids.",
+          "C. Some orchids are fungi.",
+          "D. No flowering plants exist."
+        ],
+        "key": "546884195c5f444abbe59fde7b3dac751a6a12907bf2edc9d80750213126e521",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some analysts are mathematicians. All mathematicians are logical thinkers. Which conclusion must follow?",
+        "choices": [
+          "A. All analysts are logical thinkers.",
+          "B. Some analysts are logical thinkers.",
+          "C. No analysts are logical thinkers.",
+          "D. All logical thinkers are analysts."
+        ],
+        "key": "12ccdc792848e650ef62dee070e8aeeb67970ff0b12f14d8b8bbf3789bc89fcc",
+        "sourceNumber": 40,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All kites are flying objects. Some flying objects are red. Which conclusion must follow?",
+        "choices": [
+          "A. Some kites are red.",
+          "B. All red objects are kites.",
+          "C. All kites are flying objects.",
+          "D. No flying objects are red."
+        ],
+        "key": "56251a642c0ba4409b068c266582eb46f3099b6e270f865893afa988bbf585ac",
+        "sourceNumber": 41,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No freshwater fish are marine animals. All trout are freshwater fish. Which conclusion must follow?",
+        "choices": [
+          "A. No trout are marine animals.",
+          "B. All marine animals are trout.",
+          "C. Some trout are marine animals.",
+          "D. No freshwater fish exist."
+        ],
+        "key": "49f1edf1ee03d23ecbd33d3c14b655f01abb8f3d7601d233a1ce9b1b5537f0fb",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some musicians are composers. No composers are untrained. Which conclusion must follow?",
+        "choices": [
+          "A. All musicians are trained.",
+          "B. Some musicians are not untrained.",
+          "C. No musicians are composers.",
+          "D. Some untrained people are composers."
+        ],
+        "key": "e8d8a37f2094b063f5d478b8e1802c900c3fc93b00d2a453d7307f59e67f64f6",
+        "sourceNumber": 43,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All satellites are orbiting objects. All orbiting objects move. Which conclusion must follow?",
+        "choices": [
+          "A. All moving objects are satellites.",
+          "B. Some satellites do not move.",
+          "C. All satellites move.",
+          "D. No orbiting objects move."
+        ],
+        "key": "48b153b7db22d5220a494f073bba7c5c0280ca94891092c351901c79469809cd",
+        "sourceNumber": 44,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No sealed containers are leaky. Some laboratory vessels are sealed containers. Which conclusion must follow?",
+        "choices": [
+          "A. Some laboratory vessels are not leaky.",
+          "B. All laboratory vessels are sealed containers.",
+          "C. Some leaky vessels are sealed.",
+          "D. No laboratory vessels are leaky."
+        ],
+        "key": "d298d6279fe7fd0846e890ff3494be1f59b8b79ddb4e5631bb2eda659479a09e",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All translators know languages. Some people who know languages are diplomats. Which conclusion must follow?",
+        "choices": [
+          "A. Some translators are diplomats.",
+          "B. All diplomats are translators.",
+          "C. All translators know languages.",
+          "D. No translators know languages."
+        ],
+        "key": "22f912e788bcd4e2052bf4928eeb90ea6d539cd392a7415b1024844f5638a1e6",
+        "sourceNumber": 46,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: All basalt rocks are igneous rocks. No igneous rocks are sedimentary rocks. Which conclusion must follow?",
+        "choices": [
+          "A. No basalt rocks are sedimentary rocks.",
+          "B. All sedimentary rocks are basalt.",
+          "C. Some basalt rocks are sedimentary.",
+          "D. No igneous rocks exist."
+        ],
+        "key": "025a301d64010bfc576d0e8ac656c6aad0c5b787c67a743f8f2177a492c9a3c5",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some residents are gardeners. All gardeners grow plants. Which conclusion must follow?",
+        "choices": [
+          "A. All residents grow plants.",
+          "B. Some residents grow plants.",
+          "C. No residents grow plants.",
+          "D. All plant growers are residents."
+        ],
+        "key": "7c7e8208dbcc4021c6d7301862c397476bc088787bfaea28072b59283a860959",
+        "sourceNumber": 48,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No reptiles are birds. Some animals in a rescue centre are reptiles. Which conclusion must follow?",
+        "choices": [
+          "A. Some animals in the rescue centre are not birds.",
+          "B. All animals in the rescue centre are reptiles.",
+          "C. Some birds in the centre are reptiles.",
+          "D. No animals in the centre are birds."
+        ],
+        "key": "b3422c8a25beb49d18564b7f85a8cd417be3439d5cc17ccd92be893315117def",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All pharmacists are health professionals. All health professionals study biology. Which conclusion must follow?",
+        "choices": [
+          "A. Everyone who studies biology is a pharmacist.",
+          "B. All pharmacists study biology.",
+          "C. No pharmacists study biology.",
+          "D. Some health professionals do not study biology."
+        ],
+        "key": "33a0ea1f669a11c923728c40626e928ee1febdf6a2bc351d1f166122d96cf2c4",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No exact measurements are estimates. Some survey results are exact measurements. Which conclusion must follow?",
+        "choices": [
+          "A. Some survey results are not estimates.",
+          "B. All survey results are exact measurements.",
+          "C. Some estimates are exact measurements.",
+          "D. No survey results are estimates."
+        ],
+        "key": "b3d8fe4a9d818365fb9a88f2674a749d85b2a07693985a299a952eaa89c660e6",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All canaries are birds. Some birds live in cages. Which conclusion must follow?",
+        "choices": [
+          "A. Some canaries live in cages.",
+          "B. All birds are canaries.",
+          "C. All canaries are birds.",
+          "D. No birds live in cages."
+        ],
+        "key": "9f7a0e0e434f9015e545af6ad5900a93aceac45d22bb5996ca791fcc57912d57",
+        "sourceNumber": 52,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No fragile packages are stackable. All glass packages are fragile. Which conclusion must follow?",
+        "choices": [
+          "A. No glass packages are stackable.",
+          "B. All stackable packages are glass.",
+          "C. Some glass packages are stackable.",
+          "D. No fragile packages exist."
+        ],
+        "key": "66715b3f2c662ba83c69902973b58e8bb978a67a43c738714b0f96d1c4609d6b",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some pilots are instructors. All instructors are certified. Which conclusion must follow?",
+        "choices": [
+          "A. All pilots are certified.",
+          "B. Some pilots are certified.",
+          "C. No pilots are certified.",
+          "D. All certified people are pilots."
+        ],
+        "key": "aba349fdd91dbb10307d5178bc2eb725406793bdabc0b159d04652c56b299598",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All glaciers are cold formations. All cold formations contain ice. Which conclusion must follow?",
+        "choices": [
+          "A. All ice-containing formations are glaciers.",
+          "B. No glaciers contain ice.",
+          "C. All glaciers contain ice.",
+          "D. Some glaciers do not contain ice."
+        ],
+        "key": "9874d7ab3d054a5446261105233dd220f8f82ce95197eb91dbbddc6ed40c83cd",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No legal contracts are informal agreements. Some business documents are legal contracts. Which conclusion must follow?",
+        "choices": [
+          "A. Some business documents are not informal agreements.",
+          "B. All business documents are legal contracts.",
+          "C. Some informal agreements are legal contracts.",
+          "D. No business documents are informal agreements."
+        ],
+        "key": "9f2845e11a6d1b5f9c301ab7f7ffc8713ca6a32643df718b44c05646a44d1dc6",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All botanists are scientists. Some scientists are inventors. Which conclusion must follow?",
+        "choices": [
+          "A. Some botanists are inventors.",
+          "B. All inventors are botanists.",
+          "C. All botanists are scientists.",
+          "D. No scientists are inventors."
+        ],
+        "key": "96b31239a703ab5cb9d68b0ea19eec89a25a0d8e4a4370751af31138627e9816",
+        "sourceNumber": 57,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No nocturnal animals are diurnal. All owls are nocturnal animals. Which conclusion must follow?",
+        "choices": [
+          "A. No owls are diurnal.",
+          "B. All diurnal animals are owls.",
+          "C. Some owls are diurnal.",
+          "D. No nocturnal animals exist."
+        ],
+        "key": "ff959e907769d505c1f4ef5062a951a7ae9e998b18c7dfe2438112a8f87dbc21",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some chess players are mathematicians. All mathematicians are analytical. Which conclusion must follow?",
+        "choices": [
+          "A. All chess players are analytical.",
+          "B. Some chess players are analytical.",
+          "C. No chess players are analytical.",
+          "D. All analytical people play chess."
+        ],
+        "key": "75fdedbb02cc39fdd7a7763be00e9567adb7e617af7c231c8b115690b3c0268f",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All harbours are coastal locations. No coastal locations are inland. Which conclusion must follow?",
+        "choices": [
+          "A. No harbours are inland.",
+          "B. All inland places are harbours.",
+          "C. Some harbours are inland.",
+          "D. No coastal locations exist."
+        ],
+        "key": "58769fe07ab2a1182844bbd72ec677983f0804926cf4475772e0ae31722ba07a",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some students are athletes. No athletes are exempt from exercise. Which conclusion must follow?",
+        "choices": [
+          "A. All students exercise.",
+          "B. Some students are not exempt from exercise.",
+          "C. No students are athletes.",
+          "D. Some exempt people are students."
+        ],
+        "key": "ac0066a0a11cb3537f457d9303d4deced2d1274b9bfa90eb77299dbd0f7b733a",
+        "sourceNumber": 61,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All glaciers are landforms. Some landforms are protected sites. Which conclusion must follow?",
+        "choices": [
+          "A. Some glaciers are protected sites.",
+          "B. All protected sites are glaciers.",
+          "C. All glaciers are landforms.",
+          "D. No landforms are protected sites."
+        ],
+        "key": "ae260d095dd9c2deb654aa62eab98ff2d738ea5bb12c8468523f65c2450a2982",
+        "sourceNumber": 62,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No counterfeit notes are legal tender. Some seized notes are counterfeit. Which conclusion must follow?",
+        "choices": [
+          "A. Some seized notes are not legal tender.",
+          "B. All seized notes are counterfeit.",
+          "C. Some legal tender is counterfeit.",
+          "D. No seized notes are legal tender."
+        ],
+        "key": "99da440104820348876ebcb18ea5b74739325a4d1229330543991ee353c9cb3d",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All enzymes are proteins. All proteins are molecules. Which conclusion must follow?",
+        "choices": [
+          "A. All molecules are enzymes.",
+          "B. Some enzymes are not molecules.",
+          "C. All enzymes are molecules.",
+          "D. No proteins are molecules."
+        ],
+        "key": "cc1e3fdddd1c7a4e709122a90ce0a88d3ab38fd8883c1887e0723bbc2b1efa41",
+        "sourceNumber": 64,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No frozen liquids are warm. Some samples are frozen liquids. Which conclusion must follow?",
+        "choices": [
+          "A. Some samples are not warm.",
+          "B. All samples are frozen liquids.",
+          "C. Some warm samples are frozen liquids.",
+          "D. No samples are warm."
+        ],
+        "key": "337ed62f9d9a5d49b97b01b3a002f3ede327921c4c650fb5c75dfa29243022c1",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All librarians organize information. Some people who organize information are archivists. Which conclusion must follow?",
+        "choices": [
+          "A. Some librarians are archivists.",
+          "B. All archivists are librarians.",
+          "C. All librarians organize information.",
+          "D. No archivists organize information."
+        ],
+        "key": "04a8e2a3a2e33c04d9feb9b48b1875f566222154a52dfd4456f5e72fd7f543b2",
+        "sourceNumber": 66,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No poisonous mushrooms are safe to eat. All death caps are poisonous mushrooms. Which conclusion must follow?",
+        "choices": [
+          "A. No death caps are safe to eat.",
+          "B. All safe mushrooms are death caps.",
+          "C. Some death caps are safe to eat.",
+          "D. No poisonous mushrooms exist."
+        ],
+        "key": "8dd9494bf302468ea54f540dc467a98e3e4debc869b90df5d62f5c211b83b344",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some librarians are historians. All historians consult archives. Which conclusion must follow?",
+        "choices": [
+          "A. All librarians consult archives.",
+          "B. Some librarians consult archives.",
+          "C. No librarians consult archives.",
+          "D. All archive users are librarians."
+        ],
+        "key": "4a0180de702f457c88548171a6bcecb1ff5fc277bfcf1c78bd72338a4dfb1f85",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All basalt is volcanic rock. No volcanic rock is sedimentary rock. Which conclusion must follow?",
+        "choices": [
+          "A. No basalt is sedimentary rock.",
+          "B. All sedimentary rock is basalt.",
+          "C. Some basalt is sedimentary rock.",
+          "D. No volcanic rock exists."
+        ],
+        "key": "0bbd1cf5e95395f861653d3887002582a0935ef4c1519a0f9522bd1b0131817d",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some applicants are graduates. No graduates are underage. Which conclusion must follow?",
+        "choices": [
+          "A. All applicants are adults.",
+          "B. Some applicants are not underage.",
+          "C. No applicants are graduates.",
+          "D. Some underage people are applicants."
+        ],
+        "key": "a5b03caf801a00c930be523521bade6bce0cacb8c8927b8770df03d11d05b39a",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All comets are icy bodies. Some icy bodies are distant. Which conclusion must follow?",
+        "choices": [
+          "A. Some comets are distant.",
+          "B. All distant bodies are comets.",
+          "C. All comets are icy bodies.",
+          "D. No icy bodies are distant."
+        ],
+        "key": "18b23c0dacfdfa04947c6fcd6cceba35a576aeabaf7b4e0ddbd135d44cf10aa5",
+        "sourceNumber": 71,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No registered vehicles are unlicensed. Some taxis are registered vehicles. Which conclusion must follow?",
+        "choices": [
+          "A. Some taxis are not unlicensed.",
+          "B. All taxis are registered vehicles.",
+          "C. Some unlicensed vehicles are registered.",
+          "D. No taxis are unlicensed."
+        ],
+        "key": "d7a12a3a5b1c31a62c76cde0678a32db5195dcb03e7d2e84204c91dc956ae31d",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All translators are language specialists. All language specialists communicate across languages. Which conclusion must follow?",
+        "choices": [
+          "A. All people who communicate across languages are translators.",
+          "B. Some translators do not communicate across languages.",
+          "C. All translators communicate across languages.",
+          "D. No language specialists are translators."
+        ],
+        "key": "d27b294d7c6cd819af60945a7353f9e1c07ef6f2fafbdfb9421fd0771b2f7412",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No paper maps are digital files. All folded maps are paper maps. Which conclusion must follow?",
+        "choices": [
+          "A. No folded maps are digital files.",
+          "B. All digital files are folded maps.",
+          "C. Some folded maps are digital files.",
+          "D. No paper maps exist."
+        ],
+        "key": "7d65565108fe04fc51acc4288264ef2ba5eb3c2e761b0861856b80669f60b2db",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some gardeners are botanists. All botanists study plants. Which conclusion must follow?",
+        "choices": [
+          "A. All gardeners study plants.",
+          "B. Some gardeners study plants.",
+          "C. No gardeners study plants.",
+          "D. All people who study plants are gardeners."
+        ],
+        "key": "7690d74fba30d6ca5ce72a63993570c01d8371d522c5334b3d171a6464820c34",
+        "sourceNumber": 75,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All glaciers are natural features. No natural features are manufactured. Which conclusion must follow?",
+        "choices": [
+          "A. No glaciers are manufactured.",
+          "B. All manufactured things are glaciers.",
+          "C. Some glaciers are manufactured.",
+          "D. No natural features exist."
+        ],
+        "key": "87047f54853ccd7a2c5219ef4e8b55126bc99e7af0ebcad008497e7dec9d9d86",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some mechanics are cyclists. No cyclists are sedentary. Which conclusion must follow?",
+        "choices": [
+          "A. All mechanics are active.",
+          "B. Some mechanics are not sedentary.",
+          "C. No mechanics are cyclists.",
+          "D. Some sedentary people are mechanics."
+        ],
+        "key": "83d5d1eed06bf1274be9d46e6b3c591e6bffebe162e6228fa1cdaf9a35e43700",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All observatories are research facilities. All research facilities collect data. Which conclusion must follow?",
+        "choices": [
+          "A. All data collectors are observatories.",
+          "B. No observatories collect data.",
+          "C. All observatories collect data.",
+          "D. Some observatories do not collect data."
+        ],
+        "key": "dad0c42991199c87cf5de017322b4c1886048d77ffb6af12a2b546b2991a8caa",
+        "sourceNumber": 78,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No certified products are untested. Some devices are certified products. Which conclusion must follow?",
+        "choices": [
+          "A. Some devices are not untested.",
+          "B. All devices are certified products.",
+          "C. Some untested devices are certified.",
+          "D. No devices are untested."
+        ],
+        "key": "c9a78e599ee839dc46b7b08f395468695309fc419a05cedd1dd86f53114c6516",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All semiconductors are electronic components. Some electronic components are recyclable. Which conclusion must follow?",
+        "choices": [
+          "A. Some semiconductors are recyclable.",
+          "B. All recyclable items are semiconductors.",
+          "C. All semiconductors are electronic components.",
+          "D. No electronic components are recyclable."
+        ],
+        "key": "2e258b4842f3869b3bab3e03a1a04c6f74a15b89e44f914d5afdb3c9ea19e03d",
+        "sourceNumber": 80,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No native species are invasive species. Some plants in the reserve are native species. Which conclusion must follow?",
+        "choices": [
+          "A. Some plants in the reserve are not invasive species.",
+          "B. All plants in the reserve are native species.",
+          "C. Some invasive species are native.",
+          "D. No plants in the reserve are invasive."
+        ],
+        "key": "29b91333f821c2ea71dbdc52d46ac415665befa508c12e19cd7543fb4f0987d2",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All judges are legal professionals. No legal professionals are untrained. Which conclusion must follow?",
+        "choices": [
+          "A. No judges are untrained.",
+          "B. All untrained people are judges.",
+          "C. Some judges are untrained.",
+          "D. No legal professionals exist."
+        ],
+        "key": "bfc23fc82f90ab8c1a45f91c686d337e09b80a40ebd7aa03f89bcd338f018926",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some researchers are statisticians. All statisticians analyse data. Which conclusion must follow?",
+        "choices": [
+          "A. All researchers analyse data.",
+          "B. Some researchers analyse data.",
+          "C. No researchers analyse data.",
+          "D. All data analysts are researchers."
+        ],
+        "key": "f551144772db49d6b4aab7eb8c53cdac6970796576ad2507ba16347bd112d5eb",
+        "sourceNumber": 83,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All fruit bats are mammals. Some mammals are pollinators. Which conclusion must follow?",
+        "choices": [
+          "A. Some fruit bats are pollinators.",
+          "B. All pollinators are fruit bats.",
+          "C. All fruit bats are mammals.",
+          "D. No mammals are pollinators."
+        ],
+        "key": "e5f195489f24cffaf245c442585b09c5250277afd2ee109c03cb8f3f60684889",
+        "sourceNumber": 84,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No fragile glassware is suitable for rough handling. All laboratory flasks are fragile glassware. Which conclusion must follow?",
+        "choices": [
+          "A. No laboratory flasks are suitable for rough handling.",
+          "B. All items suitable for rough handling are flasks.",
+          "C. Some laboratory flasks suit rough handling.",
+          "D. No fragile glassware exists."
+        ],
+        "key": "1d75e02401d9ec9cf052fc3977867a861db563274e47050cb1c324e48a797d61",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some artists are designers. No designers are careless. Which conclusion must follow?",
+        "choices": [
+          "A. All artists are careful.",
+          "B. Some artists are not careless.",
+          "C. No artists are designers.",
+          "D. Some careless people are artists."
+        ],
+        "key": "2263acb4c4641269a33ae07d73882404794fadb5c1a7cc2937beff460f1554d0",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All libraries are public institutions. All public institutions serve communities. Which conclusion must follow?",
+        "choices": [
+          "A. All community-serving institutions are libraries.",
+          "B. No libraries serve communities.",
+          "C. All libraries serve communities.",
+          "D. Some libraries do not serve communities."
+        ],
+        "key": "ab34778ec71e00e37330375a8fa06a4c9d5c0d8b3616dbc84424bb9516c79145",
+        "sourceNumber": 87,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No rechargeable batteries are single-use cells. Some devices use rechargeable batteries. Which conclusion must follow?",
+        "choices": [
+          "A. Some devices use batteries that are not single-use cells.",
+          "B. All devices use rechargeable batteries.",
+          "C. Some single-use cells are rechargeable batteries.",
+          "D. No devices use single-use cells."
+        ],
+        "key": "6f00a1bfd1b91434cbe1508f6f9a0277d9d5ec71ff0a1b6ae8a6d144cd062d14",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All meteorites are extraterrestrial objects. Some extraterrestrial objects contain iron. Which conclusion must follow?",
+        "choices": [
+          "A. Some meteorites contain iron.",
+          "B. All iron-containing objects are meteorites.",
+          "C. All meteorites are extraterrestrial objects.",
+          "D. No extraterrestrial objects contain iron."
+        ],
+        "key": "0b61f5acd5eab22f1b0e99a14ccd41fb960cdaa61d67d2ecbcdf5e2e7dc69d14",
+        "sourceNumber": 89,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No waterproof fabrics are absorbent. All rainproof covers are made from waterproof fabric. Which conclusion must follow?",
+        "choices": [
+          "A. No rainproof covers are absorbent.",
+          "B. All absorbent materials are rainproof covers.",
+          "C. Some rainproof covers are absorbent.",
+          "D. No waterproof fabrics exist."
+        ],
+        "key": "3ec83def23ea20ed2fb0f2913f6e4d5d5ea40ffd7736d78a7d927fd356ee1d0d",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some diplomats are linguists. All linguists translate texts. Which conclusion must follow?",
+        "choices": [
+          "A. All diplomats translate texts.",
+          "B. Some diplomats translate texts.",
+          "C. No diplomats translate texts.",
+          "D. All people who translate texts are diplomats."
+        ],
+        "key": "3eef5f31ff765d81885473e2affc750d3add59ed1e7c1f864048bf68f493e3f0",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All mineral samples are geological specimens. No geological specimens are manufactured products. Which conclusion must follow?",
+        "choices": [
+          "A. No mineral samples are manufactured products.",
+          "B. All manufactured products are mineral samples.",
+          "C. Some mineral samples are manufactured products.",
+          "D. No geological specimens exist."
+        ],
+        "key": "cc9e05bd5b55641b3e5d4b376b0adf8e761e5073f027d7874f3aa9414d44fc8a",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: Some musicians are teachers. No teachers are inexperienced. Which conclusion must follow?",
+        "choices": [
+          "A. All musicians are experienced.",
+          "B. Some musicians are not inexperienced.",
+          "C. No musicians are teachers.",
+          "D. Some inexperienced people are musicians."
+        ],
+        "key": "d0b2e49a08676aee4f8c2035bf38dd04d8fa18a3d89161184c18a8eddde8f83c",
+        "sourceNumber": 93,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: All coral reefs are marine ecosystems. All marine ecosystems support aquatic life. Which conclusion must follow?",
+        "choices": [
+          "A. All aquatic habitats are coral reefs.",
+          "B. No coral reefs support aquatic life.",
+          "C. All coral reefs support aquatic life.",
+          "D. Some coral reefs do not support aquatic life."
+        ],
+        "key": "319ff00ca39553f193ecdf72b43abfe99c81c02dacce3dadddbb01112b6a6b31",
+        "sourceNumber": 94,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No nonrenewable energy sources are renewable. Some power stations use nonrenewable energy sources. Which conclusion must follow?",
+        "choices": [
+          "A. Some power stations use energy sources that are not renewable.",
+          "B. All power stations use nonrenewable energy sources.",
+          "C. Some renewable sources are nonrenewable.",
+          "D. No power stations use renewable energy."
+        ],
+        "key": "751c4f6be882dbe97be70edcbd373c0caddd7909bd0e143dddcf1cb02d4bf5ab",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All ceramic tiles are building materials. Some building materials are recycled. Which conclusion must follow?",
+        "choices": [
+          "A. Some ceramic tiles are recycled.",
+          "B. All recycled materials are ceramic tiles.",
+          "C. All ceramic tiles are building materials.",
+          "D. No building materials are recycled."
+        ],
+        "key": "ce83bbee62931815fc72c7f9c62f28af4694165f21c7969ee5dea5a146ff1d47",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "Statements: No freshwater lakes are oceans. Some protected waters are freshwater lakes. Which conclusion must follow?",
+        "choices": [
+          "A. Some protected waters are not oceans.",
+          "B. All protected waters are freshwater lakes.",
+          "C. Some oceans are freshwater lakes.",
+          "D. No protected waters are oceans."
+        ],
+        "key": "d5765a8ca13f8d691d14102ae317000fcc062b3e3b74b7294fb5abc90fd69ad4",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "Statements: All meteorologists study weather. All people who study weather interpret atmospheric data. Which conclusion must follow?",
+        "choices": [
+          "A. Everyone who interprets atmospheric data is a meteorologist.",
+          "B. All meteorologists interpret atmospheric data.",
+          "C. No meteorologists interpret atmospheric data.",
+          "D. Some weather students are not data interpreters."
+        ],
+        "key": "f52ae9f36cd3e868bdf540969609a82ff226d7ac59f6f7f9834301e161d09ce5",
+        "sourceNumber": 98,
+        "correctIndex": 1
+      },
+      {
+        "question": "Statements: No airless environments support ordinary combustion. All vacuum chambers are airless environments. Which conclusion must follow?",
+        "choices": [
+          "A. No vacuum chambers support ordinary combustion.",
+          "B. All environments supporting combustion are vacuum chambers.",
+          "C. Some vacuum chambers support ordinary combustion.",
+          "D. No airless environments exist."
+        ],
+        "key": "5b2d7daed0ef81e56dab9fdabd6c7c667063be3868c2f0159145307138acc151",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "a768922a492fcbe580c1172b4d37869ef0a9e1eb4b92731f8ad71de27023c966",
+      "sourceQuestionNumbers": [
+        53,
+        1,
+        68,
+        80,
+        39,
+        42,
+        69,
+        84,
+        10,
+        26,
+        46,
+        66,
+        30,
+        13,
+        98,
+        67,
+        44,
+        89,
+        5,
+        24,
+        18,
+        47,
+        83,
+        37,
+        78,
+        35,
+        72,
+        50,
+        95,
+        12,
+        73,
+        59,
+        93,
+        20,
+        17,
+        31,
+        62,
+        92,
+        43,
+        19,
+        61,
+        87,
+        2,
+        36,
+        58,
+        63,
+        6,
+        96,
+        55,
+        27,
+        54,
+        28,
+        90,
+        64,
+        14,
+        82,
+        75,
+        3,
+        21,
+        56,
+        99,
+        29,
+        40,
+        16,
+        79,
+        91,
+        11,
+        52,
+        65,
+        23,
+        4,
+        45,
+        60,
+        81,
+        33,
+        70,
+        15,
+        49,
+        97,
+        34,
+        32,
+        71,
+        51,
+        9,
+        86,
+        41,
+        7,
+        76,
+        85,
+        38,
+        94,
+        77,
+        8,
+        48,
+        22,
+        57,
+        74,
+        25,
+        88
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
