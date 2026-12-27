@@ -1323,6 +1323,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        53,
+        1
+      ],
+      "count": 2,
+      "durationSeconds": 65,
+      "sha256": "4d514a545a5462ae76108b2e19cf4f702cbf4ac8fb6c8472ddfc900ef7ff4115",
+      "manifest": {
+        "title": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceTitle": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-27T05:14:59.937876+00:00",
+        "sourceContentHash": "8961944991e55f3b1617443ebbc1417a0893f8e6dd980f9fc0b5a73233edaadc",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8875295289,
+          "sha": "b88edc42c0b34584fbbe0723414cb77e806d2901",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-27T05:14:59.937876+00:00",
+          "url": "https://mcqs-base-npt4yepci-as-projects-10921176.vercel.app",
+          "publisherRunId": 52060865105
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 65,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Statements: No fragile packages are stackable. All glass packages are fragile. Which conclusion must follow?",
+            "choices": [
+              "A. No glass packages are stackable.",
+              "B. All stackable packages are glass.",
+              "C. Some glass packages are stackable.",
+              "D. No fragile packages exist."
+            ],
+            "correctIndex": 0,
+            "key": "66715b3f2c662ba83c69902973b58e8bb978a67a43c738714b0f96d1c4609d6b",
+            "sourceNumber": 53
+          },
+          {
+            "question": "Statements: All poets are readers. All readers are thinkers. Which conclusion must follow?",
+            "choices": [
+              "A. All poets are thinkers.",
+              "B. All thinkers are poets.",
+              "C. No poets are thinkers.",
+              "D. Some thinkers are not readers."
+            ],
+            "correctIndex": 0,
+            "key": "06e584b2c4c3b2c44de8f97a5bb81843dfb01312517df0bc0e53246e206e389d",
+            "sourceNumber": 1
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 32,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 53,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 54,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 55,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 60,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            53,
+            1
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-syllogism-practice-part-01-4d514a545a5462ae.mp4",
+        "videoSha256": "4d514a545a5462ae76108b2e19cf4f702cbf4ac8fb6c8472ddfc900ef7ff4115",
+        "assetId": 950459981
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q53, 1 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 1/5 · Source questions 53, 1\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q53, 1 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 1/5 · Source questions 53, 1\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q53, 1 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 1/5 · Source questions 53, 1\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q53, 1 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 1/5 · Source questions 53, 1\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
