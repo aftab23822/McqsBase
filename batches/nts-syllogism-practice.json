@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-syllogism-practice",
   "createdAt": "2026-12-27T05:15:00.230447+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nts-syllogism-practice",
     "title": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
@@ -2485,5 +2485,81 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nts-syllogism-practice",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+    "sourceTitle": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+    "sourceContentHash": "8961944991e55f3b1617443ebbc1417a0893f8e6dd980f9fc0b5a73233edaadc",
+    "productionDeployment": {
+      "id": 8875295289,
+      "sha": "b88edc42c0b34584fbbe0723414cb77e806d2901",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-27T05:14:59.937876+00:00",
+      "url": "https://mcqs-base-npt4yepci-as-projects-10921176.vercel.app",
+      "publisherRunId": 52060865105
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          53,
+          1
+        ],
+        "count": 2,
+        "durationSeconds": 65,
+        "sha256": "4d514a545a5462ae76108b2e19cf4f702cbf4ac8fb6c8472ddfc900ef7ff4115"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          68,
+          80
+        ],
+        "count": 2,
+        "durationSeconds": 75,
+        "sha256": "0f1c379fd26b5e1c64aee84fcb00135ceb13f648242634b92df643968921ba75"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          39,
+          42
+        ],
+        "count": 2,
+        "durationSeconds": 67,
+        "sha256": "44805f82df903bc28bfdae3df794abfc35802ee02fc7399cf3f7303686d01488"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          69,
+          84
+        ],
+        "count": 2,
+        "durationSeconds": 70,
+        "sha256": "6913790b00774261feb32debacdbf5111ce612546ecc7b70db50d21dc62fd13e"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          10,
+          26
+        ],
+        "count": 2,
+        "durationSeconds": 70,
+        "sha256": "388ef8725f3f75d8475a87baab5f304de68de2eb236878e9c0eb032559ada014"
+      }
+    ]
+  }
 }
