@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nts-syllogism-practice": {
+    title: "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+    excerpt:
+      "Practise categorical syllogisms, set relationships, and necessary conclusions with 99 original questions and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-27",
+    readTime: "36 min",
+    content: null,
+    body: readImportedBlogBody("nts-syllogism-practice")
+  },
   "nts-coding-decoding": {
     title: "99 NTS-Style Coding and Decoding MCQs with Explanations",
     excerpt:
