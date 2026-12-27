@@ -2251,6 +2251,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        10,
+        26
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "388ef8725f3f75d8475a87baab5f304de68de2eb236878e9c0eb032559ada014",
+      "manifest": {
+        "title": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceTitle": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-27T05:14:59.937876+00:00",
+        "sourceContentHash": "8961944991e55f3b1617443ebbc1417a0893f8e6dd980f9fc0b5a73233edaadc",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8875295289,
+          "sha": "b88edc42c0b34584fbbe0723414cb77e806d2901",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-27T05:14:59.937876+00:00",
+          "url": "https://mcqs-base-npt4yepci-as-projects-10921176.vercel.app",
+          "publisherRunId": 52060865105
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Statements: All editors are writers. Some writers are translators. Which conclusion must follow?",
+            "choices": [
+              "A. Some editors are translators.",
+              "B. All translators are editors.",
+              "C. All editors are writers.",
+              "D. No writers are editors."
+            ],
+            "correctIndex": 2,
+            "key": "0f4084de794c5dd16b34f111d13cf339bb14070f7cdc5a098ffa1dc23f628a86",
+            "sourceNumber": 10
+          },
+          {
+            "question": "Statements: No metal tools are disposable. Some workshop items are metal tools. Which conclusion must follow?",
+            "choices": [
+              "A. Some workshop items are not disposable.",
+              "B. All workshop items are metal tools.",
+              "C. Some disposable items are metal tools.",
+              "D. No workshop items are disposable."
+            ],
+            "correctIndex": 0,
+            "key": "cf43d1500ae967f576e9c3c0d89f12f8d59bd5f51451c0324dae5b6aa57916a2",
+            "sourceNumber": 26
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 31,
+            "duration": 25,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            10,
+            26
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-syllogism-practice-part-05-388ef8725f3f75d8.mp4",
+        "videoSha256": "388ef8725f3f75d8475a87baab5f304de68de2eb236878e9c0eb032559ada014",
+        "assetId": 950468464
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q10, 26 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 5/5 · Source questions 10, 26\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q10, 26 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 5/5 · Source questions 10, 26\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q10, 26 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 5/5 · Source questions 10, 26\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q10, 26 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 5/5 · Source questions 10, 26\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
