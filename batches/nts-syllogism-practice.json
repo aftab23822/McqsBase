@@ -2370,6 +2370,11 @@
           "publicUrlVerified": false,
           "verification": "provider-post-url",
           "providerError": null
+        },
+        "instagram": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-27T15:20:43.859735+00:00",
+          "scheduledAt": "2026-12-27T19:09:00+05:00"
         }
       }
     },
