@@ -2355,7 +2355,8 @@
           "url": "https://www.facebook.com/reel/29797526903210981/",
           "publicUrlVerified": true,
           "verification": "provider-post-url",
-          "commentStatus": "uncertain"
+          "commentStatus": "posted",
+          "sourceCommentId": "29797526903210981_4111331132342246"
         },
         "tiktok": {
           "status": "held",
