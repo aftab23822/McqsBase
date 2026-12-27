@@ -1555,6 +1555,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        68,
+        80
+      ],
+      "count": 2,
+      "durationSeconds": 75,
+      "sha256": "0f1c379fd26b5e1c64aee84fcb00135ceb13f648242634b92df643968921ba75",
+      "manifest": {
+        "title": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceTitle": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-27T05:14:59.937876+00:00",
+        "sourceContentHash": "8961944991e55f3b1617443ebbc1417a0893f8e6dd980f9fc0b5a73233edaadc",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8875295289,
+          "sha": "b88edc42c0b34584fbbe0723414cb77e806d2901",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-27T05:14:59.937876+00:00",
+          "url": "https://mcqs-base-npt4yepci-as-projects-10921176.vercel.app",
+          "publisherRunId": 52060865105
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 75,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Statements: Some librarians are historians. All historians consult archives. Which conclusion must follow?",
+            "choices": [
+              "A. All librarians consult archives.",
+              "B. Some librarians consult archives.",
+              "C. No librarians consult archives.",
+              "D. All archive users are librarians."
+            ],
+            "correctIndex": 1,
+            "key": "4a0180de702f457c88548171a6bcecb1ff5fc277bfcf1c78bd72338a4dfb1f85",
+            "sourceNumber": 68
+          },
+          {
+            "question": "Statements: All semiconductors are electronic components. Some electronic components are recyclable. Which conclusion must follow?",
+            "choices": [
+              "A. Some semiconductors are recyclable.",
+              "B. All recyclable items are semiconductors.",
+              "C. All semiconductors are electronic components.",
+              "D. No electronic components are recyclable."
+            ],
+            "correctIndex": 2,
+            "key": "2e258b4842f3869b3bab3e03a1a04c6f74a15b89e44f914d5afdb3c9ea19e03d",
+            "sourceNumber": 80
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 25,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 28,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 34,
+            "duration": 26,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 63,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 70,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            68,
+            80
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-syllogism-practice-part-02-0f1c379fd26b5e1c.mp4",
+        "videoSha256": "0f1c379fd26b5e1c64aee84fcb00135ceb13f648242634b92df643968921ba75",
+        "assetId": 950462498
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q68, 80 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 2/5 · Source questions 68, 80\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q68, 80 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 2/5 · Source questions 68, 80\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q68, 80 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 2/5 · Source questions 68, 80\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q68, 80 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 2/5 · Source questions 68, 80\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
