@@ -2019,6 +2019,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        69,
+        84
+      ],
+      "count": 2,
+      "durationSeconds": 70,
+      "sha256": "6913790b00774261feb32debacdbf5111ce612546ecc7b70db50d21dc62fd13e",
+      "manifest": {
+        "title": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceTitle": "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-27T05:14:59.937876+00:00",
+        "sourceContentHash": "8961944991e55f3b1617443ebbc1417a0893f8e6dd980f9fc0b5a73233edaadc",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8875295289,
+          "sha": "b88edc42c0b34584fbbe0723414cb77e806d2901",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-27T05:14:59.937876+00:00",
+          "url": "https://mcqs-base-npt4yepci-as-projects-10921176.vercel.app",
+          "publisherRunId": 52060865105
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Statements: All basalt is volcanic rock. No volcanic rock is sedimentary rock. Which conclusion must follow?",
+            "choices": [
+              "A. No basalt is sedimentary rock.",
+              "B. All sedimentary rock is basalt.",
+              "C. Some basalt is sedimentary rock.",
+              "D. No volcanic rock exists."
+            ],
+            "correctIndex": 0,
+            "key": "0bbd1cf5e95395f861653d3887002582a0935ef4c1519a0f9522bd1b0131817d",
+            "sourceNumber": 69
+          },
+          {
+            "question": "Statements: All fruit bats are mammals. Some mammals are pollinators. Which conclusion must follow?",
+            "choices": [
+              "A. Some fruit bats are pollinators.",
+              "B. All pollinators are fruit bats.",
+              "C. All fruit bats are mammals.",
+              "D. No mammals are pollinators."
+            ],
+            "correctIndex": 2,
+            "key": "e5f195489f24cffaf245c442585b09c5250277afd2ee109c03cb8f3f60684889",
+            "sourceNumber": 84
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 25,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 28,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 34,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 59,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            69,
+            84
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-syllogism-practice-part-04-6913790b00774261.mp4",
+        "videoSha256": "6913790b00774261feb32debacdbf5111ce612546ecc7b70db50d21dc62fd13e",
+        "assetId": 950466486
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q69, 84 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 4/5 · Source questions 69, 84\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q69, 84 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 4/5 · Source questions 69, 84\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q69, 84 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 4/5 · Source questions 69, 84\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q69, 84 | 99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
+          "text": "Part 4/5 · Source questions 69, 84\n99 Syllogism MCQs for NTS-Style Logical Reasoning Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-syllogism-practice\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-syllogism-practice",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
