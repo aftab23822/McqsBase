@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nat-icom-marketing-fundamentals": {
+    title: "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+    excerpt:
+      "Practise core marketing concepts through 100 original multiple-choice questions with explanations, covering segmentation, research, products, pricing, distribution and promotion.",
+    category: "Subject Guide",
+    date: "2026-12-28",
+    readTime: "29 min",
+    content: null,
+    body: readImportedBlogBody("nat-icom-marketing-fundamentals")
+  },
   "nts-syllogism-practice": {
     title: "99 Syllogism MCQs for NTS-Style Logical Reasoning Practice",
     excerpt:
