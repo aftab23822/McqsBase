@@ -1617,7 +1617,14 @@
           "format": "short"
         }
       },
-      "scheduledAt": "2026-12-28T11:11:00+05:00"
+      "scheduledAt": "2026-12-28T11:11:00+05:00",
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-28T05:55:07.089283+00:00",
+          "scheduledAt": "2026-12-28T11:11:00+05:00"
+        }
+      }
     },
     {
       "part": 2,
