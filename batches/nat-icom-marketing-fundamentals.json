@@ -2179,6 +2179,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        91,
+        78,
+        100
+      ],
+      "count": 3,
+      "durationSeconds": 86,
+      "sha256": "372b1730f55b5f5eb9a2aa187fd36dbac003ad7348880f8fe64d69fe6ffb51b5",
+      "manifest": {
+        "title": "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+        "sourceTitle": "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-28T05:46:46.240151+00:00",
+        "sourceContentHash": "d998107e01fb448a93778a1e869ac82830a962fb5bd9094b96b01435ac70c719",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8895703773,
+          "sha": "b116b07a856bdd5d2624258a7b8977dd7409adfd",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-28T05:46:46.240151+00:00",
+          "url": "https://mcqs-base-1omujx465-as-projects-10921176.vercel.app",
+          "publisherRunId": 52233437967
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 86,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "An advertisement compares a brand's service reliability with alternatives and gives reasons to switch. Its primary task is:",
+            "choices": [
+              "Persuading",
+              "Storing",
+              "Segmenting",
+              "Transporting"
+            ],
+            "correctIndex": 0,
+            "key": "ef653bcbb796510700326dd591bb93ba2c56e73a23208a29aa0420453d5b9596",
+            "sourceNumber": 91
+          },
+          {
+            "question": "Two retailers at the same channel level dispute customers in a shared territory. This is:",
+            "choices": [
+              "Horizontal channel conflict",
+              "Vertical channel conflict",
+              "Product cannibalization",
+              "Price elasticity"
+            ],
+            "correctIndex": 0,
+            "key": "bf97ac7103f6ede2178d41b83cc6079a674ce68dc042bbbf12b169886e671cb4",
+            "sourceNumber": 78
+          },
+          {
+            "question": "A firm wants to enter a new geographic market with its existing product. In the product-market growth framework, this is:",
+            "choices": [
+              "Market development",
+              "Market penetration",
+              "Product development",
+              "Diversification"
+            ],
+            "correctIndex": 0,
+            "key": "bbbfbdbe08d35873ae135bb40906823ec9a12a2b6174dff1d71a2c5920ebdef6",
+            "sourceNumber": 100
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 18,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 21,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 25,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 48,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 53,
+            "duration": 20,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 76,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 81,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            91,
+            78,
+            100
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NATICOM",
+          "#Accounting",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nat-icom-marketing-fundamentals-part-04-372b1730f55b5f5e.mp4",
+        "videoSha256": "372b1730f55b5f5eb9a2aa187fd36dbac003ad7348880f8fe64d69fe6ffb51b5",
+        "assetId": 956516718
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q91, 78, 100 | 100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 91, 78, 100\n100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q91, 78, 100 | 100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 91, 78, 100\n100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q91, 78, 100 | 100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 91, 78, 100\n100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q91, 78, 100 | 100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+          "text": "Part 4/5 · Source questions 91, 78, 100\n100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NATICOM #Accounting #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NATICOM",
+            "#Accounting",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
