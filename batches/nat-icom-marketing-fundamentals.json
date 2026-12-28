@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-icom-marketing-fundamentals",
   "createdAt": "2026-12-28T05:46:46.690966+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nat-icom-marketing-fundamentals",
     "title": "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-28T11:11:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-28T13:53:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-28T16:35:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-28T19:17:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-28T21:59:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "8180351b82e7d0496ca6c720ee6a0169045da12e6964010044b8d148878cb6d4"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-28T11:11:00+05:00",
+    "2026-12-28T13:53:00+05:00",
+    "2026-12-28T16:35:00+05:00",
+    "2026-12-28T19:17:00+05:00",
+    "2026-12-28T21:59:00+05:00"
+  ],
+  "provider": "direct"
 }
