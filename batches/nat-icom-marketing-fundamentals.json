@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nat-icom-marketing-fundamentals",
   "createdAt": "2026-12-28T05:46:46.690966+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nat-icom-marketing-fundamentals",
     "title": "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
@@ -2743,5 +2743,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nat-icom-marketing-fundamentals",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
+    "sourceTitle": "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
+    "sourceContentHash": "d998107e01fb448a93778a1e869ac82830a962fb5bd9094b96b01435ac70c719",
+    "productionDeployment": {
+      "id": 8895703773,
+      "sha": "b116b07a856bdd5d2624258a7b8977dd7409adfd",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-28T05:46:46.240151+00:00",
+      "url": "https://mcqs-base-1omujx465-as-projects-10921176.vercel.app",
+      "publisherRunId": 52233437967
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          41,
+          11,
+          99
+        ],
+        "count": 3,
+        "durationSeconds": 87,
+        "sha256": "22166e33b8d65b0106386736f5f86583ea48febd364a54e6fedcf133f157fe3b"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          76,
+          38,
+          12
+        ],
+        "count": 3,
+        "durationSeconds": 85,
+        "sha256": "48504ccff56267a357d8ae10b54839bfe0a7fa8addf6062fd6bd73bfa7b02239"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          35,
+          66,
+          47
+        ],
+        "count": 3,
+        "durationSeconds": 88,
+        "sha256": "3ef57660381c1c27816cf3d6e83b545730c266fc609d61aa89495a77cf42f59b"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          91,
+          78,
+          100
+        ],
+        "count": 3,
+        "durationSeconds": 86,
+        "sha256": "372b1730f55b5f5eb9a2aa187fd36dbac003ad7348880f8fe64d69fe6ffb51b5"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          55,
+          14,
+          34
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "8180351b82e7d0496ca6c720ee6a0169045da12e6964010044b8d148878cb6d4"
+      }
+    ]
+  }
 }
