@@ -1832,11 +1832,13 @@
       "verifiedPublications": 9
     },
     "nat-icom-marketing-fundamentals": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/nat-icom-marketing-fundamentals.json",
       "createdAt": "2026-12-28T05:46:46.690966+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nat-icom-marketing-fundamentals",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-28T11:11:00+05:00",
         "2026-12-28T13:53:00+05:00",
