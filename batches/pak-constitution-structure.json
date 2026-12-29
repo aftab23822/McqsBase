@@ -2722,9 +2722,12 @@
           "reason": "TikTok public posting awaits TikTok app review."
         },
         "youtube": {
-          "status": "uncertain",
-          "attemptedAt": "2026-12-29T06:56:10.302562+00:00",
-          "scheduledAt": "2026-12-29T22:00:00+05:00"
+          "status": "QUEUE",
+          "postId": "br_l9Eq1U-0",
+          "scheduledAt": "2026-12-29T22:00:00+05:00",
+          "url": null,
+          "publicUrlVerified": false,
+          "verification": "provider-post-url"
         }
       }
     }
