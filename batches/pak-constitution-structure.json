@@ -2349,6 +2349,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        16,
+        61,
+        81
+      ],
+      "count": 3,
+      "durationSeconds": 82,
+      "sha256": "1fec989687f4080f278355bfc0fce0c0f6a35bd1cc5a0130be465639b5879d8a",
+      "manifest": {
+        "title": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+        "sourceTitle": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+        "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-29T06:46:57.149696+00:00",
+        "sourceContentHash": "fef3b34c810c5ae104000c6661190140f846744580252c63aecaad26b208d3ef",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8923946221,
+          "sha": "67218c010c1a2eaf4276b50aba7052cb68f4c9f5",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-29T06:46:57.149696+00:00",
+          "url": "https://mcqs-base-9gb6l30ex-as-projects-10921176.vercel.app",
+          "publisherRunId": 52466285960
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 82,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which activity is protected by Article 15, subject to reasonable restrictions imposed by law?",
+            "choices": [
+              "Freedom of movement and residence",
+              "Freedom from all taxation",
+              "A right to a government vehicle",
+              "A right to cross an international border without documents"
+            ],
+            "correctIndex": 0,
+            "key": "501a45adc3113ca47531af4bb5134dbdb0cfbb0b34c0e9123ee0498a2ca22dea",
+            "sourceNumber": 16
+          },
+          {
+            "question": "What is the ordinary term of office of the President under Article 44?",
+            "choices": [
+              "Three years",
+              "Four years",
+              "Five years",
+              "Six years"
+            ],
+            "correctIndex": 2,
+            "key": "ebd0492627f1372c4a6c51560489ed08a54c7ef31d7238ddc13c6c27894e27bd",
+            "sourceNumber": 61
+          },
+          {
+            "question": "How many readings of an amendment Bill are required in each House before it may be passed?",
+            "choices": [
+              "One reading",
+              "Two readings",
+              "Three readings",
+              "Four readings"
+            ],
+            "correctIndex": 2,
+            "key": "a4fccdf820689b26e8244dfc99f952041c9572640fa4bbb240207c4b53c2b195",
+            "sourceNumber": 81
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 23,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 26,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 31,
+            "duration": 16,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 50,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 54,
+            "duration": 16,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 73,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 77,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            16,
+            61,
+            81
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/pak-constitution-structure-part-05-1fec989687f4080f.mp4",
+        "videoSha256": "1fec989687f4080f278355bfc0fce0c0f6a35bd1cc5a0130be465639b5879d8a",
+        "assetId": 963388473
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q16, 61, 81 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 5/5 · Source questions 16, 61, 81\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q16, 61, 81 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 5/5 · Source questions 16, 61, 81\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q16, 61, 81 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 5/5 · Source questions 16, 61, 81\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q16, 61, 81 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 5/5 · Source questions 16, 61, 81\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
