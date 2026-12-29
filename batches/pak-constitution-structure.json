@@ -1836,6 +1836,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        94,
+        71
+      ],
+      "count": 2,
+      "durationSeconds": 69,
+      "sha256": "c5f68ed48b1894e6442cb5700e6e6cc8b93a93b868009d1ca1aab83f9107e404",
+      "manifest": {
+        "title": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+        "sourceTitle": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+        "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-29T06:46:57.149696+00:00",
+        "sourceContentHash": "fef3b34c810c5ae104000c6661190140f846744580252c63aecaad26b208d3ef",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8923946221,
+          "sha": "67218c010c1a2eaf4276b50aba7052cb68f4c9f5",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-29T06:46:57.149696+00:00",
+          "url": "https://mcqs-base-9gb6l30ex-as-projects-10921176.vercel.app",
+          "publisherRunId": 52466285960
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 69,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which constitutional office can be held by a person who is a Muslim and otherwise qualified as a member of the National Assembly, subject to the presidential age requirement?",
+            "choices": [
+              "President of Pakistan",
+              "Chief Justice of Pakistan",
+              "Chairman of the Election Commission",
+              "Governor of every province simultaneously"
+            ],
+            "correctIndex": 0,
+            "key": "f03842ec3d1a3d354df4ab4c6d8a2c6a5df3d2680367aaf840c89b7a0a64e67f",
+            "sourceNumber": 94
+          },
+          {
+            "question": "If a valid federal law and a provincial law are inconsistent on a matter governed by Article 143, which law prevails to the extent of inconsistency?",
+            "choices": [
+              "The federal law",
+              "The provincial law in every case",
+              "Neither law; both automatically expire",
+              "The law passed first"
+            ],
+            "correctIndex": 0,
+            "key": "3f64b822d299247d6b7b436f64cc498098d682532645b41b07aae599233cefba",
+            "sourceNumber": 71
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 25,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 25,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 26,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 27,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 28,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 33,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 57,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 60,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 64,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            94,
+            71
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/pak-constitution-structure-part-03-c5f68ed48b1894e6.mp4",
+        "videoSha256": "c5f68ed48b1894e6442cb5700e6e6cc8b93a93b868009d1ca1aab83f9107e404",
+        "assetId": 963379569
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q94, 71 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 3/5 · Source questions 94, 71\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q94, 71 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 3/5 · Source questions 94, 71\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q94, 71 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 3/5 · Source questions 94, 71\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q94, 71 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 3/5 · Source questions 94, 71\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
