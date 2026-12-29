@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "pak-constitution-structure": {
+    title: "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+    excerpt:
+      "Practise 99 independent MCQs on key provisions of Pakistan’s Constitution, including fundamental rights, Parliament, the executive, federalism and the judiciary. Each answer includes a concise explanation.",
+    category: "Subject Guide",
+    date: "2026-12-29",
+    readTime: "38 min",
+    content: null,
+    body: readImportedBlogBody("pak-constitution-structure")
+  },
   "nat-icom-marketing-fundamentals": {
     title: "100 Marketing Fundamentals MCQs for NAT-ICOM-Style Practice",
     excerpt:
