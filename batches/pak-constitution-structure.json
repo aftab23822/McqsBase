@@ -2464,7 +2464,8 @@
           "scheduledAt": "2026-12-29T19:33:00+05:00",
           "url": null,
           "publicUrlVerified": false,
-          "verification": "provider-post-url"
+          "verification": "provider-post-url",
+          "providerError": null
         }
       }
     },
