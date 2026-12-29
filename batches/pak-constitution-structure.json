@@ -2473,10 +2473,11 @@
           "providerError": null
         },
         "instagram": {
-          "status": "uncertain",
+          "status": "ERROR",
           "attemptedAt": "2026-12-29T20:05:33.078123+00:00",
           "scheduledAt": "2026-12-29T19:33:00+05:00",
-          "containerId": "18163540021524316"
+          "containerId": "18163540021524316",
+          "providerError": "instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
         }
       }
     },
