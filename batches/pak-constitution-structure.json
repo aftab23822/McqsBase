@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "pak-constitution-structure",
   "createdAt": "2026-12-29T06:46:57.622768+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "pak-constitution-structure",
     "title": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
@@ -1603,7 +1603,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-29T12:12:00+05:00"
     },
     {
       "part": 2,
@@ -1835,7 +1836,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-29T14:39:00+05:00"
     },
     {
       "part": 3,
@@ -2067,7 +2069,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-29T17:06:00+05:00"
     },
     {
       "part": 4,
@@ -2348,7 +2351,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-29T19:33:00+05:00"
     },
     {
       "part": 5,
@@ -2629,7 +2633,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-29T22:00:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2711,5 +2716,13 @@
         "sha256": "1fec989687f4080f278355bfc0fce0c0f6a35bd1cc5a0130be465639b5879d8a"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-29T12:12:00+05:00",
+    "2026-12-29T14:39:00+05:00",
+    "2026-12-29T17:06:00+05:00",
+    "2026-12-29T19:33:00+05:00",
+    "2026-12-29T22:00:00+05:00"
+  ],
+  "provider": "direct"
 }
