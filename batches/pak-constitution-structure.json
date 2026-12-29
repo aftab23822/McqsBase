@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "pak-constitution-structure",
+  "createdAt": "2026-12-29T06:46:57.622768+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "pak-constitution-structure",
+    "title": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+    "url": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8923946221,
+      "sha": "67218c010c1a2eaf4276b50aba7052cb68f4c9f5",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-29T06:46:57.149696+00:00",
+      "url": "https://mcqs-base-9gb6l30ex-as-projects-10921176.vercel.app",
+      "publisherRunId": 52466285960
+    },
+    "fetchedAt": "2026-12-29T06:46:57.149696+00:00",
+    "contentHash": "fef3b34c810c5ae104000c6661190140f846744580252c63aecaad26b208d3ef",
+    "questions": [
+      {
+        "question": "What is the constitutional name of the country?",
+        "choices": [
+          "Republic of Pakistan",
+          "Islamic Republic of Pakistan",
+          "Federal Republic of Pakistan",
+          "People's Republic of Pakistan"
+        ],
+        "key": "46fcefcf42c2ace996bb0afa3e05d535072a570d6080362f8be43c45b37fdf83",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which faith is declared the state religion of Pakistan?",
+        "choices": [
+          "Islam",
+          "Christianity",
+          "No state religion is specified",
+          "All religions equally"
+        ],
+        "key": "3efb67699047a3ccf6c0ac4dfc9112b13cf49776d1d813852ee8ea583f50b171",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which constitutional provision makes the Objectives Resolution a substantive part of the Constitution?",
+        "choices": [
+          "Article 2A",
+          "Article 3",
+          "Article 8",
+          "Article 31"
+        ],
+        "key": "25a53bfb137df8635d0ef76b611f7ef17784f49ea6ca2514bf624f4f37f71572",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 3 directs the state to work toward the elimination of what?",
+        "choices": [
+          "Provincial boundaries",
+          "Exploitation",
+          "All private enterprise",
+          "The court system"
+        ],
+        "key": "5557c59e5f5d9124410dd7f328f1dfc91f5eea83a643edd22de665e3e7b16e54",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which principle is expressed in Article 4?",
+        "choices": [
+          "Every person has the right to be dealt with in accordance with law",
+          "Every person may ignore a law they disagree with",
+          "Only citizens may approach a court",
+          "Every law requires approval by referendum"
+        ],
+        "key": "20d5a0d64141e9bdc518c2458808f8aeea5b342612cb883fa0f4ab11a11350e9",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Article 5 require of citizens in relation to the Constitution and law?",
+        "choices": [
+          "Obedience to the Constitution and law",
+          "Approval of every government decision",
+          "Membership in a political party",
+          "Service in the armed forces"
+        ],
+        "key": "374709ad2ec55bd7a945f74ae73cf32058c3164ce4b398e0cd54038b196244ee",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "Under Article 6, abrogating, subverting, suspending or holding the Constitution in abeyance by unconstitutional means is described as what?",
+        "choices": [
+          "Contempt of Parliament",
+          "High treason",
+          "A civil wrong only",
+          "A provincial offence"
+        ],
+        "key": "1ec20a5d6195abc5652d63a34599569ecf3df7d8ff1b4abc5a59ddc295324e30",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement best describes Article 8?",
+        "choices": [
+          "Laws inconsistent with fundamental rights are void to the extent of the inconsistency",
+          "Fundamental rights may be altered by any local authority",
+          "All laws made before the Constitution are automatically void",
+          "Courts may make any law they consider useful"
+        ],
+        "key": "184db70280d9d47721a47048172e79cffffa5c777145a3f1a223de0e4ad103f3",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which right is principally protected by Article 9?",
+        "choices": [
+          "Security of person",
+          "Freedom of trade",
+          "Right to property",
+          "Freedom of association"
+        ],
+        "key": "8cc6e1ef8728aa7551cdbbfe92f4f1795a3f4cc203a64d98512682eae022234c",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "Under Article 10, within what time must an arrested person ordinarily be produced before a magistrate, excluding necessary journey time?",
+        "choices": [
+          "12 hours",
+          "24 hours",
+          "48 hours",
+          "Seven days"
+        ],
+        "key": "11a1098e41ca61fc3734041cb10ef3a089e9b966dee546e78e2429e308cfc0af",
+        "sourceNumber": 10,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which protection is specifically named in Article 10A?",
+        "choices": [
+          "Fair trial and due process",
+          "Free legal representation in every civil case",
+          "Trial by jury in every criminal case",
+          "A right to appeal every administrative decision"
+        ],
+        "key": "d37f231f20940eda12c38f0ad5064bb7e166a41b6c086bee8bf24cd425cb16f0",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 11 prohibits the employment of a child below what age in a factory, mine or other hazardous employment?",
+        "choices": [
+          "12 years",
+          "14 years",
+          "16 years",
+          "18 years"
+        ],
+        "key": "87680c80cdb980540cedd3438f15431b4ca86b4e5bde60590a23981eb5679a1b",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "What does Article 12 generally protect a person against?",
+        "choices": [
+          "Retrospective punishment for an act that was not an offence when done",
+          "Being required to obey a court order",
+          "Having a civil claim heard by a court",
+          "Being taxed under a law"
+        ],
+        "key": "46ee8f234d858f9810e60c15c73de469f6c3c878ca1fe8341d8bbc0233e240a9",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pair of protections is associated with Article 13?",
+        "choices": [
+          "Protection against double punishment and self-incrimination",
+          "Freedom of movement and assembly",
+          "Equality and access to public places",
+          "Freedom of trade and property ownership"
+        ],
+        "key": "3203ec3aa324299b061b9840d6e53d2377cc915830b920a1cad79bd197533d9e",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 14 expressly protects human dignity and what related interest?",
+        "choices": [
+          "Privacy of the home",
+          "A guaranteed government job",
+          "Free use of public land",
+          "A right to hold public office"
+        ],
+        "key": "f29250b4081dc48f5920e92846095e5ab66d212d3eb8b9ba316ce1e0b65b7e84",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which activity is protected by Article 15, subject to reasonable restrictions imposed by law?",
+        "choices": [
+          "Freedom of movement and residence",
+          "Freedom from all taxation",
+          "A right to a government vehicle",
+          "A right to cross an international border without documents"
+        ],
+        "key": "501a45adc3113ca47531af4bb5134dbdb0cfbb0b34c0e9123ee0498a2ca22dea",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 16 protects which form of assembly?",
+        "choices": [
+          "Peaceful assembly without arms",
+          "Any gathering, including an armed one",
+          "Only meetings held inside Parliament",
+          "Only gatherings organised by a political party"
+        ],
+        "key": "72e9280a412ee3eab3734b1d502dfab7bc182d1ebe0ab65dfa3cd8e294bcd064",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which activity falls within the right of association under Article 17?",
+        "choices": [
+          "Forming an association or union, subject to constitutional restrictions",
+          "Declaring any law inapplicable",
+          "Appointing a judge",
+          "Imposing a tax"
+        ],
+        "key": "1cafdf6be0d2153b0c1f7fe0980e5fa4b9c522d0d3a671794e5299886396d0aa",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which right is the central subject of Article 18?",
+        "choices": [
+          "Freedom of trade, business or profession",
+          "Freedom from arrest in all circumstances",
+          "The right to vote at age 16",
+          "The right to form a provincial assembly"
+        ],
+        "key": "3760333e8e789c487f935509307b877d277b4fc3fa1009f9d7ee7a799e7646dc",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "Freedom of speech and expression is principally addressed by which article?",
+        "choices": [
+          "Article 16",
+          "Article 17",
+          "Article 19",
+          "Article 23"
+        ],
+        "key": "285b6d64f8acb0a89c6cdb725a32e3d5824bf33f326189fed83d6ad17536f794",
+        "sourceNumber": 20,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which article expressly addresses a citizen's right to have access to information in matters of public importance?",
+        "choices": [
+          "Article 18",
+          "Article 19A",
+          "Article 20",
+          "Article 24"
+        ],
+        "key": "37a6c7302ed4c67e00929e31b984b6f7d4fdb4d6bed7dc7106a5ab04d2492b63",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which set of activities is protected by Article 20?",
+        "choices": [
+          "Professing, practising and propagating religion, subject to law and public order",
+          "Practising any trade without regulation",
+          "Exempting every religious institution from all laws",
+          "Requiring everyone to follow the same religion"
+        ],
+        "key": "9fd41037936d6c08fda6f8094836fa06307d81a9bdaf0b511c71d9ccd8b98558",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Article 21 prohibit?",
+        "choices": [
+          "Compelling a person to pay a special tax for the propagation or maintenance of a religion other than their own",
+          "Every form of public taxation",
+          "Any charitable contribution to a religious institution",
+          "A court from hearing a religious dispute"
+        ],
+        "key": "5fb96dab0839c471a33a1f360f5c5281aba6d93d150236366dbfab250986c5d7",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Under Article 22, what protection applies to a student at an educational institution?",
+        "choices": [
+          "The student cannot be required to receive religious instruction or join a religious ceremony relating to a religion other than their own",
+          "The student can never receive religious instruction",
+          "The institution must teach every religion in equal detail",
+          "The student may choose the institution's curriculum"
+        ],
+        "key": "ff078958338d973bf3a075c16e59504849afe9bb4781fdcb71e610ed087f858a",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which right is covered by Article 23?",
+        "choices": [
+          "Acquiring, holding and disposing of property, subject to law",
+          "Receiving a particular parcel of public land",
+          "Avoiding all property-related laws",
+          "Taking another person's property without process"
+        ],
+        "key": "bb9f7caf5c5c93d07023967ab9827bbb8ae1221c587d52dd63f41e6297f5c8d7",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main protection in Article 24?",
+        "choices": [
+          "Protection of property against compulsory deprivation except in accordance with law",
+          "A guarantee that property values will rise",
+          "A right to occupy any public building",
+          "An exemption from all property taxes"
+        ],
+        "key": "a1d21733c34f0dfebb0e850f83652094eba438396746605759f4fce2c26f74d3",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best reflects Article 25?",
+        "choices": [
+          "All citizens are equal before law and entitled to equal protection of law",
+          "Only public officials are equal before law",
+          "Every person must hold the same occupation",
+          "Equality applies only to property matters"
+        ],
+        "key": "eb48ab8554220100a7ad982df221e12f301f875722ff82f9d686d49549a2a9a3",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 25A concerns free and compulsory education for children in which age range?",
+        "choices": [
+          "From five to sixteen years",
+          "From three to twelve years",
+          "From six to fourteen years",
+          "From sixteen to twenty-one years"
+        ],
+        "key": "d0f1a805a31c7b1001eecd0c258fb84c6921bd074ffb3eeea45a933001463206",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which article protects access to public places from discrimination on specified grounds?",
+        "choices": [
+          "Article 25",
+          "Article 26",
+          "Article 27",
+          "Article 28"
+        ],
+        "key": "053d686c8a8c9a1fc9f25edbd6810164671a50b751cd4959c741eb684e1665a2",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which constitutional provision addresses discrimination in appointments to the service of Pakistan?",
+        "choices": [
+          "Article 23",
+          "Article 25A",
+          "Article 27",
+          "Article 31"
+        ],
+        "key": "15ff768d9d773f98d3318efc175923977db894df89354923056718712aab8447",
+        "sourceNumber": 30,
+        "correctIndex": 2
+      },
+      {
+        "question": "Article 28 protects the right to preserve and promote what?",
+        "choices": [
+          "A distinct language, script or culture",
+          "A particular tax rate",
+          "A private court system",
+          "A guaranteed government post"
+        ],
+        "key": "86522df3a2bddbe1f001a132198d24af2924d562f8f3b1aa239eefcde6fba09a",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which part of the Constitution contains the Principles of Policy?",
+        "choices": [
+          "Part I",
+          "Part II",
+          "Part III",
+          "Part IV"
+        ],
+        "key": "e7ec55a05d4354a09e1e9ceb987613915b30824feede45b44e4803e6871217a5",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which articles broadly contain the chapter on Fundamental Rights?",
+        "choices": [
+          "Articles 1–7",
+          "Articles 8–28",
+          "Articles 29–40",
+          "Articles 50–63"
+        ],
+        "key": "0adcd6a5062dcf51b296eaeedd9016902d61dda42bf674b7f62f39832b6b1b4d",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which statement about the Principles of Policy is correct?",
+        "choices": [
+          "They are constitutional directions to the state, and their observance is not generally enforceable through the courts in the same way as fundamental rights",
+          "They are all criminal offences",
+          "They replace every fundamental right",
+          "They apply only to private companies"
+        ],
+        "key": "0517b88c333918d079761acb64d3ed5f1a99c0d1cf476ea8245fc49555cda586",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 31 directs the state to enable Muslims to order their lives according to which sources?",
+        "choices": [
+          "The Quran and Sunnah",
+          "Customary law alone",
+          "Foreign legislation",
+          "Local government rules only"
+        ],
+        "key": "de9ba9db0a8f5aeb089e8425a04d125220b3c935e0cf2e7004ae26ea9371d850",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which policy aim is associated with Article 32?",
+        "choices": [
+          "Encouraging local government institutions",
+          "Abolishing provincial assemblies",
+          "Giving courts the power to levy taxes",
+          "Making every local council part of Parliament"
+        ],
+        "key": "2271d600390616f413ce15b3ce52b5c620d3ad8112d3262567026ce55d87e49d",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "Article 34 directs the state to ensure the full participation of whom in national life?",
+        "choices": [
+          "Women",
+          "Only elected officials",
+          "Foreign investors",
+          "Only civil servants"
+        ],
+        "key": "347f71ae2fa56491c0e2c23de9261127266dd4a77587b259d546bb1b4e3f0cf2",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which article directs the state to protect marriage, the family, the mother and the child?",
+        "choices": [
+          "Article 32",
+          "Article 34",
+          "Article 35",
+          "Article 38"
+        ],
+        "key": "10aa68a487e301be55fc7dd978d371cb420406684c292c546183942550bd356f",
+        "sourceNumber": 38,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which policy principle concerns the legitimate rights and interests of minorities?",
+        "choices": [
+          "Article 33",
+          "Article 36",
+          "Article 39",
+          "Article 40"
+        ],
+        "key": "2f0c3683faa4625484502dbcf7ad4e30abc51890d5ab09ea17cb5b453d038427",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "Article 37 includes a policy objective concerning education. Which is it?",
+        "choices": [
+          "Removing illiteracy and providing free and compulsory secondary education within the minimum possible period",
+          "Making university education compulsory for every adult",
+          "Replacing all schools with vocational centres",
+          "Restricting education to urban areas"
+        ],
+        "key": "0a259f2c7937eee92dbaa8c499395b1bb47812846cf0da9162ffb0a5e12b4f5e",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which article addresses the social and economic well-being of the people?",
+        "choices": [
+          "Article 35",
+          "Article 36",
+          "Article 38",
+          "Article 40"
+        ],
+        "key": "5884f71899ab344ad1a8e0911af7dc6367cac0c535c1ad64b5e6f937a67b81d4",
+        "sourceNumber": 41,
+        "correctIndex": 2
+      },
+      {
+        "question": "Article 40 addresses relations with Muslim countries and what broader aim?",
+        "choices": [
+          "Promoting international peace and security",
+          "Ending all international trade",
+          "Creating a single global legislature",
+          "Replacing the United Nations"
+        ],
+        "key": "e7c6ba93c9e5a233d70b179cfbef606b92b7ef8ab0747cd89ef6dbc889a7c9dc",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "What bodies together form the Majlis-e-Shoora (Parliament) under Article 50?",
+        "choices": [
+          "The President, National Assembly and Senate",
+          "The Prime Minister and all provincial assemblies",
+          "The Supreme Court and the Senate",
+          "The President and the Council of Common Interests"
+        ],
+        "key": "697902d138bbeca535aac73ebfd58c29a0bec2fca11bd4c76cde8f50be52110a",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many Houses does Pakistan's Parliament have?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "1c75d0ac91fb0e911098cf2c3424a45f0fe4b86f1c8dcbb2cfeab603e02af4a7",
+        "sourceNumber": 44,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which House of Parliament is directly elected on general seats by the electorate?",
+        "choices": [
+          "The National Assembly",
+          "The Senate",
+          "The Council of Common Interests",
+          "The Federal Cabinet"
+        ],
+        "key": "10c308a6ec732844488429ef844dfe0db234d30d5cf20854d3007c9f4d5540e2",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes the Senate's place in the federal legislature?",
+        "choices": [
+          "It is a House of Parliament designed to give the federating units representation",
+          "It is a committee of the National Assembly",
+          "It is the highest court of appeal",
+          "It is the executive cabinet of the provinces"
+        ],
+        "key": "7ffe85845df45733e58fe19d2d2ef5f3247e5391fb8531596bf41957fe69bbd8",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the ordinary constitutional term of the National Assembly, unless it is sooner dissolved?",
+        "choices": [
+          "Three years",
+          "Four years",
+          "Five years",
+          "Six years"
+        ],
+        "key": "197019c040f40844cb84974d09e7fcf43560102695e7718fa2a20e1b1869fed5",
+        "sourceNumber": 47,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which statement about the Senate is constitutionally correct?",
+        "choices": [
+          "It is not subject to dissolution",
+          "It must dissolve whenever the National Assembly does",
+          "It is dissolved by the Supreme Court every five years",
+          "It has no continuing membership"
+        ],
+        "key": "5df87cff3048e4314e70adc9ba18a25407e29e14ebc86785d5d6f8f8dba306e3",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who presides over a sitting of the National Assembly when the Speaker is present?",
+        "choices": [
+          "The Speaker",
+          "The President",
+          "The Chief Justice of Pakistan",
+          "The Chairman of the Senate"
+        ],
+        "key": "8307bc8d18df2ab61b8abb17a1d3fb3ca3a5a4a0d7d96c8f99feca05ce46acd7",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the constitutional role of the Chairman of the Senate?",
+        "choices": [
+          "Presiding over the Senate",
+          "Presiding over the Supreme Court",
+          "Appointing every provincial minister",
+          "Chairing every National Assembly sitting"
+        ],
+        "key": "791595c3af127498b82d2ef55ebdae7b0d8b6e17f48f6b0594731ea6fd5a0470",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "Where must a Money Bill originate under Article 73?",
+        "choices": [
+          "In the National Assembly",
+          "In the Senate",
+          "In any provincial assembly",
+          "In the Supreme Court"
+        ],
+        "key": "ea8d91e0c7d0ab2b8099d49c9821ce7819309a6c6241c11b0a32dcf0710539c0",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "What constitutional principle does Article 77 establish about taxes?",
+        "choices": [
+          "A tax may be levied or collected only by or under the authority of an Act of Parliament",
+          "A tax may be imposed by any official without a law",
+          "All taxes require approval by every provincial assembly",
+          "No tax may ever be charged in Pakistan"
+        ],
+        "key": "f5adb3274e22c1a4cab92040f3b7623d07a58833ab5dc9e5752ac6d7e5df8389",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the constitutional effect of a bill becoming an Act under Article 75?",
+        "choices": [
+          "It is presented to the President for assent in accordance with the constitutional procedure",
+          "It becomes an Act only after approval by the Supreme Court",
+          "It must be approved by every district council",
+          "It is automatically rejected if the Senate discussed it"
+        ],
+        "key": "4d64e5dbc24aae73a2b39bfa2688548918202acee9a7ff1fe1795152179e0d0d",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the Federal Government constitutionally composed of?",
+        "choices": [
+          "The Prime Minister and Federal Ministers",
+          "The President and all provincial governors",
+          "The Senate Chairman and provincial chief ministers",
+          "The Speaker and the Chief Justice"
+        ],
+        "key": "16809d70134f5ed641f5baa23b42ca71828c2ec69282b2eb22d1eb4225173b99",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who heads the Federal Cabinet?",
+        "choices": [
+          "The Prime Minister",
+          "The President",
+          "The Speaker of the National Assembly",
+          "The Chief Justice of Pakistan"
+        ],
+        "key": "f6181f1c62bd966a785f4fbff663663deac7dd17c9d475bfac2d35435a8e3c83",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "From which House is the Prime Minister elected under the Constitution?",
+        "choices": [
+          "The National Assembly",
+          "The Senate",
+          "The Supreme Court",
+          "A joint sitting of all provincial assemblies"
+        ],
+        "key": "14a96177b6cb114b22e63476c5d8c0a5a8beb593c4d141a06caec3e683fb54d1",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which constitutional relationship between the President and the Cabinet is generally provided for by Article 48?",
+        "choices": [
+          "The President acts on and in accordance with the advice of the Cabinet or Prime Minister, subject to the Constitution",
+          "The President independently directs every ministry",
+          "The Cabinet acts only on advice from the Supreme Court",
+          "The Prime Minister has no constitutional role in executive advice"
+        ],
+        "key": "add00b458e27a65a85db02f893363a817584338667d8efccdf11c7cc1242cfd6",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which House may pass a resolution of no confidence against the Prime Minister under Article 95?",
+        "choices": [
+          "The National Assembly",
+          "The Senate",
+          "The Supreme Court",
+          "The Council of Common Interests"
+        ],
+        "key": "eda01ab492c05c5bd0c6bcff703190386804dce3c1264934ede8463502a40014",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the President's constitutional role in relation to Parliament?",
+        "choices": [
+          "The President is a component of the Majlis-e-Shoora but not a member of either House",
+          "The President is an elected member of the Senate",
+          "The President is the Speaker of the National Assembly",
+          "The President is outside the Majlis-e-Shoora"
+        ],
+        "key": "08e65085ccfaf987426446df20f0fdafa0f5787e5eddf143d39c59a64286df18",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bodies participate in electing the President of Pakistan?",
+        "choices": [
+          "Members of both Houses of Parliament and the provincial assemblies",
+          "Only members of the National Assembly",
+          "Only the provincial chief ministers",
+          "The Supreme Court and the Election Commission"
+        ],
+        "key": "f573e3bc009d467f8e4aa514ae254dbe636bcbd876dc334e14d2a5c67b0f806c",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the ordinary term of office of the President under Article 44?",
+        "choices": [
+          "Three years",
+          "Four years",
+          "Five years",
+          "Six years"
+        ],
+        "key": "ebd0492627f1372c4a6c51560489ed08a54c7ef31d7238ddc13c6c27894e27bd",
+        "sourceNumber": 61,
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the constitutional minimum age for election as President?",
+        "choices": [
+          "35 years",
+          "40 years",
+          "45 years",
+          "50 years"
+        ],
+        "key": "38bfff3e460c63c6ba04e19a27c535cef3abfaab68c1409cc8e5acd3f470bc73",
+        "sourceNumber": 62,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which constitutional responsibility is associated with the President's power under Article 45?",
+        "choices": [
+          "Granting a pardon, reprieve or remission in specified cases",
+          "Appointing every member of the National Assembly",
+          "Making final criminal verdicts",
+          "Passing the annual budget alone"
+        ],
+        "key": "751e52b3433e1fbd1dc487ebb3ba5e7dabf224d121061d277c63b7ab5b57eee0",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about provincial executive authority is most accurate?",
+        "choices": [
+          "It is exercised in the name of the Governor by the Provincial Government, headed by the Chief Minister",
+          "It is exercised by the Senate",
+          "It is exercised by the National Assembly Speaker",
+          "It belongs exclusively to the provincial High Court"
+        ],
+        "key": "61daa82afe6a79be051a770841e3c0165b6a5b00e7603be79de2870dc73c5a61",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who heads the provincial Cabinet?",
+        "choices": [
+          "The Chief Minister",
+          "The Governor",
+          "The Speaker of the National Assembly",
+          "The Chairman of the Senate"
+        ],
+        "key": "5251ff9e84a4ddb78095c34cd5cce8440706a5df1d549c30d41e146267f2251c",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "Under Article 140A, who is responsible for establishing a local government system by law?",
+        "choices": [
+          "Each Provincial Assembly",
+          "The Senate alone",
+          "The Supreme Court",
+          "The National Assembly Speaker"
+        ],
+        "key": "7f74511b5a9925f8ee484382054cc29ecf7f48e5c04f8f57ecf8507c71be562b",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which body is constitutionally responsible for conducting local government elections?",
+        "choices": [
+          "The Election Commission of Pakistan",
+          "The Federal Cabinet",
+          "The Senate",
+          "The Council of Islamic Ideology"
+        ],
+        "key": "05d608f51b208cfd2d60de8468df502c81913b97e4ad3982e6556b54c47aca8d",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "Who chairs the Council of Common Interests under Article 153?",
+        "choices": [
+          "The Prime Minister",
+          "The President of the Supreme Court",
+          "The Speaker of the National Assembly",
+          "The Chairman of the Senate"
+        ],
+        "key": "2763876ca24c0f4dbb3791fd7034e79f8b0245cff6d0e6067e65eb4d7aade947",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which issue is a key subject for the Council of Common Interests?",
+        "choices": [
+          "Policy and supervision concerning matters in Part II of the Federal Legislative List",
+          "Final appeals in criminal cases",
+          "Appointment of every local councillor",
+          "Conduct of elections to the Senate"
+        ],
+        "key": "520b94a6ddffa4e56409946ceba8524024b683f29e654bde8ea4762f36732cd4",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which body makes recommendations concerning the distribution of certain federal revenues between the Federation and the provinces?",
+        "choices": [
+          "The National Finance Commission",
+          "The Council of Islamic Ideology",
+          "The Election Commission",
+          "The Public Accounts Committee"
+        ],
+        "key": "3987e8659e03ef0fc5d7951ec852c301f0351357ac7b826f9f7246bfdbd5ea92",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "If a valid federal law and a provincial law are inconsistent on a matter governed by Article 143, which law prevails to the extent of inconsistency?",
+        "choices": [
+          "The federal law",
+          "The provincial law in every case",
+          "Neither law; both automatically expire",
+          "The law passed first"
+        ],
+        "key": "3f64b822d299247d6b7b436f64cc498098d682532645b41b07aae599233cefba",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bodies are expressly established within the judicial structure by Article 175?",
+        "choices": [
+          "The Supreme Court, High Courts and other courts established by law",
+          "Only the Supreme Court",
+          "The Senate and provincial assemblies",
+          "The Federal Cabinet and National Finance Commission"
+        ],
+        "key": "a662f83e912cc7df40679dae798c689f99d1cfc031b2b4256580885adf61f866",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Article 175(3) direct the state to do?",
+        "choices": [
+          "Separate the judiciary progressively from the executive",
+          "Place all courts under the Senate",
+          "Allow the executive to decide every appeal",
+          "Abolish all subordinate courts"
+        ],
+        "key": "d8dbc9008a77181fa436a33879d03b2913f2b251f9bae230310c0369e8b63af3",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the general purpose of the Supreme Court's original jurisdiction under Article 184(3)?",
+        "choices": [
+          "To address questions of public importance relating to enforcement of certain fundamental rights",
+          "To hear every local government election as a first instance court",
+          "To approve every Bill before Parliament",
+          "To appoint provincial ministers"
+        ],
+        "key": "d389609a87a4b867f6659dcff81f6d0e8be11fc0a9013d45956d96506595b631",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which court is generally the first appellate court for judgments of a High Court, subject to constitutional rules?",
+        "choices": [
+          "The Supreme Court",
+          "The Council of Common Interests",
+          "The National Assembly",
+          "The Election Commission"
+        ],
+        "key": "c998c567e732d0d06604011af90df7cd401ea25df20c716055003eb9b8fd9edf",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a principal function of a High Court under Article 199?",
+        "choices": [
+          "Issuing specified constitutional orders within its jurisdiction",
+          "Passing federal tax legislation",
+          "Electing the President",
+          "Approving the provincial budget"
+        ],
+        "key": "5f5b39e1650cba28eec791343afa9362937273d9be94c4effa8a2f9b9df2016e",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "What effect do Supreme Court decisions on questions of law or principles of law have under Article 189?",
+        "choices": [
+          "They bind all other courts in Pakistan",
+          "They bind only the parties to the case",
+          "They bind only provincial assemblies",
+          "They are advisory to all courts"
+        ],
+        "key": "8326143a96dd7233db0112fb350df184552fe69d64c5c7aa6ebdb85fa52b9541",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the general effect of a High Court decision on a question of law under Article 201?",
+        "choices": [
+          "It binds courts subordinate to that High Court",
+          "It binds the Supreme Court in every case",
+          "It binds every provincial assembly",
+          "It has no effect beyond the parties"
+        ],
+        "key": "316b004abb1c1a622865f1a5cf0c3f2ad6a839185cf4fff7d1eda3529db8e847",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which body examines whether laws are repugnant to the injunctions of Islam, within its constitutional role?",
+        "choices": [
+          "The Federal Shariat Court",
+          "The National Finance Commission",
+          "The Election Commission",
+          "The Senate Secretariat"
+        ],
+        "key": "1227613db0f5a8aacf846205a49cd43bc8cdafd66cdde3784c86c587103bbe51",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main constitutional role of the Council of Islamic Ideology?",
+        "choices": [
+          "Advising legislatures on whether proposed or existing laws conform to the injunctions of Islam",
+          "Issuing final criminal convictions",
+          "Conducting national elections",
+          "Distributing federal revenues"
+        ],
+        "key": "ead9c06fd4b6a28112f850ebbcc6d2ca5362ab8a1f7fc28f7aae8fe4d2fbcc88",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many readings of an amendment Bill are required in each House before it may be passed?",
+        "choices": [
+          "One reading",
+          "Two readings",
+          "Three readings",
+          "Four readings"
+        ],
+        "key": "a4fccdf820689b26e8244dfc99f952041c9572640fa4bbb240207c4b53c2b195",
+        "sourceNumber": 81,
+        "correctIndex": 2
+      },
+      {
+        "question": "What majority is generally required in each House to pass a constitutional amendment Bill under Article 239?",
+        "choices": [
+          "A majority of members present and voting",
+          "Two-thirds of the total membership",
+          "Three-quarters of members present",
+          "Unanimous approval"
+        ],
+        "key": "f2a4a795d8f60f8524be081bfda439d82070f877d9b74559f0e5dc3b275eeb90",
+        "sourceNumber": 82,
+        "correctIndex": 1
+      },
+      {
+        "question": "If an amendment Bill seeks to alter the limits of a province, what additional approval does Article 239 require?",
+        "choices": [
+          "Approval by a two-thirds majority of that provincial assembly's total membership",
+          "Approval by the Council of Islamic Ideology alone",
+          "A referendum in every district",
+          "Approval by the Senate Chairman alone"
+        ],
+        "key": "5bb67edd156f946f0aece9ac5a54b8ef66fdd9decd368bb3160ab86f4ce90382",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which constitutional organ has the power to amend the Constitution through the procedure in Article 239?",
+        "choices": [
+          "Parliament, with the required constitutional majorities",
+          "The Federal Cabinet alone",
+          "The Supreme Court alone",
+          "The Election Commission alone"
+        ],
+        "key": "d787d436aa14cd2451fc9aff8ec4fd1b99c1c316612149a5501bb57a00fee28e",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which article deals with responsibility for observing the Principles of Policy?",
+        "choices": [
+          "Article 8",
+          "Article 29",
+          "Article 50",
+          "Article 90"
+        ],
+        "key": "5c060cb1f21a4aa9eda513620c45bd054f3c357b5ab5b0eb591ef7eda2f9a98b",
+        "sourceNumber": 85,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which body is constitutionally authorised to prescribe punishment for high treason?",
+        "choices": [
+          "Parliament by law",
+          "The President acting alone",
+          "The Council of Common Interests",
+          "A provincial governor without legislation"
+        ],
+        "key": "ea8187dc5361f0b7b74daa909c10a1b941b09379c78e0134899e8f516604d3e4",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which body may advise the President about a proposed reconsideration of advice under Article 48?",
+        "choices": [
+          "The Cabinet or Prime Minister, through the constitutional advice process",
+          "The Senate Chairman alone",
+          "The Election Commission",
+          "The Council of Islamic Ideology"
+        ],
+        "key": "f948e6bf87c8f7352e08ba3b37e9bcd717a61cea7a52c69be85fbe465164e8c1",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about the National Assembly and Senate is correct when considering ordinary federal legislation?",
+        "choices": [
+          "Both are Houses of Parliament, though the Constitution gives Money Bills a special procedure",
+          "Only the Senate is part of Parliament",
+          "Only the National Assembly can ever consider legislation",
+          "Neither House participates in federal legislation"
+        ],
+        "key": "1ac322e43337732e44577b8cc2ee6a9e9d3104fd7645c1151462088f65cb83ca",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "A citizen claims that a law takes away a protected fundamental right. Which constitutional article provides the general rule about laws inconsistent with fundamental rights?",
+        "choices": [
+          "Article 8",
+          "Article 31",
+          "Article 59",
+          "Article 140A"
+        ],
+        "key": "07c2dd93defc190da0bbebdce77354dc21faffbe6c5320ae088c6732ac1994ce",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "A question asks which constitutional provision protects the right to follow a lawful occupation. Which article should be consulted first?",
+        "choices": [
+          "Article 18",
+          "Article 21",
+          "Article 26",
+          "Article 34"
+        ],
+        "key": "a1e844c696602022b5f2c5000b7021f2a6777d655c307acdbf45320639f69e65",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A provincial law conflicts with a valid federal law on a matter Parliament is competent to legislate about. Which article addresses the conflict?",
+        "choices": [
+          "Article 32",
+          "Article 43",
+          "Article 75",
+          "Article 143"
+        ],
+        "key": "2c3b510a01dda345820ae8ae44a34fd5b0b8c695707e3b2d5368f00b7f58cc15",
+        "sourceNumber": 91,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which institution is responsible for conducting elections to Parliament and provincial assemblies under the Constitution?",
+        "choices": [
+          "The Election Commission of Pakistan",
+          "The Council of Common Interests",
+          "The Federal Shariat Court",
+          "The National Finance Commission"
+        ],
+        "key": "bdf4af8946f12515652ce0dbf7ca873f87ba64d34ad476d4d6407bc19907e990",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the best constitutional distinction between the National Assembly and the Senate?",
+        "choices": [
+          "The National Assembly is population-linked in representation, while the Senate provides representation to federating units",
+          "The National Assembly is a court, while the Senate is a cabinet",
+          "The National Assembly represents only provinces, while the Senate represents only districts",
+          "The two Houses have identical membership and election methods"
+        ],
+        "key": "00f7d6f0ca40b627e5ab7811da7d6a304f433fff50473d1e4179afbef46e419e",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which constitutional office can be held by a person who is a Muslim and otherwise qualified as a member of the National Assembly, subject to the presidential age requirement?",
+        "choices": [
+          "President of Pakistan",
+          "Chief Justice of Pakistan",
+          "Chairman of the Election Commission",
+          "Governor of every province simultaneously"
+        ],
+        "key": "f03842ec3d1a3d354df4ab4c6d8a2c6a5df3d2680367aaf840c89b7a0a64e67f",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person wants to challenge an action of a public authority through constitutional jurisdiction in the relevant province. Which court's Article 199 jurisdiction is most directly relevant?",
+        "choices": [
+          "The relevant High Court",
+          "The Senate",
+          "The National Finance Commission",
+          "The Council of Islamic Ideology"
+        ],
+        "key": "18e935f4d0023c57b31437b7ec1d58f22f8a8fd22ceb1b7352b15f1f2d8273b8",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which constitutional body includes the Prime Minister, provincial chief ministers and federal representatives to address shared federal-provincial matters?",
+        "choices": [
+          "The Council of Common Interests",
+          "The Federal Shariat Court",
+          "The National Assembly Secretariat",
+          "The Supreme Judicial Council"
+        ],
+        "key": "53f81c4fdce49a2b22cc8415c0e66beaa643087bea38228d43f47e57af34d749",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement accurately describes the purpose of the National Finance Commission?",
+        "choices": [
+          "It makes recommendations on specified financial relations between the Federation and provinces",
+          "It hears appeals from High Court decisions",
+          "It appoints members of provincial assemblies",
+          "It reviews the constitutionality of every Act"
+        ],
+        "key": "a88c25705482fcd0db67b73db43cd80616d408a962d4e88ff3e202135b2b642c",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which option correctly matches an institution with its constitutional function?",
+        "choices": [
+          "Council of Islamic Ideology — advisory work on Islamic conformity of laws",
+          "National Finance Commission — conducting general elections",
+          "Election Commission — deciding Supreme Court appeals",
+          "Council of Common Interests — granting presidential pardons"
+        ],
+        "key": "810330c89036b720dc61fc150ae5b8f60ff9d66fbb2acff3a8c506856370575a",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "A constitutional question concerns how a new amendment is passed rather than an ordinary Bill. Which procedure is the most relevant?",
+        "choices": [
+          "Article 239",
+          "Article 19A",
+          "Article 35",
+          "Article 77"
+        ],
+        "key": "016c4c32fcebbccb63abcba6063676ff5a057ed208bbe85c18ef4f1712891754",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "52c8fb81318ad6e0c60690705db02443bfa297fcef3dbb110e2f3d535dda1b9b",
+      "sourceQuestionNumbers": [
+        28,
+        17,
+        68,
+        57,
+        95,
+        94,
+        71,
+        42,
+        20,
+        4,
+        16,
+        61,
+        81,
+        32,
+        41,
+        39,
+        19,
+        97,
+        72,
+        52,
+        96,
+        24,
+        7,
+        73,
+        53,
+        85,
+        12,
+        60,
+        48,
+        38,
+        55,
+        91,
+        65,
+        3,
+        25,
+        98,
+        76,
+        31,
+        50,
+        8,
+        22,
+        47,
+        74,
+        92,
+        14,
+        51,
+        64,
+        35,
+        90,
+        11,
+        34,
+        62,
+        46,
+        6,
+        93,
+        84,
+        5,
+        37,
+        69,
+        49,
+        88,
+        70,
+        59,
+        18,
+        36,
+        40,
+        99,
+        27,
+        67,
+        2,
+        33,
+        82,
+        54,
+        1,
+        79,
+        66,
+        15,
+        58,
+        29,
+        83,
+        56,
+        75,
+        26,
+        10,
+        80,
+        13,
+        63,
+        45,
+        86,
+        21,
+        77,
+        30,
+        87,
+        9,
+        43,
+        78,
+        44,
+        89,
+        23
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
