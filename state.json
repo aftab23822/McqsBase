@@ -1850,11 +1850,13 @@
       "verifiedPublications": 9
     },
     "pak-constitution-structure": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/pak-constitution-structure.json",
       "createdAt": "2026-12-29T06:46:57.622768+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-29T12:12:00+05:00",
         "2026-12-29T14:39:00+05:00",
