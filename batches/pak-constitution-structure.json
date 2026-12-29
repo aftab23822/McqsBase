@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "pak-constitution-structure",
   "createdAt": "2026-12-29T06:46:57.622768+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "pak-constitution-structure",
     "title": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
@@ -2632,5 +2632,84 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "pak-constitution-structure",
+    "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+    "sourceTitle": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+    "sourceContentHash": "fef3b34c810c5ae104000c6661190140f846744580252c63aecaad26b208d3ef",
+    "productionDeployment": {
+      "id": 8923946221,
+      "sha": "67218c010c1a2eaf4276b50aba7052cb68f4c9f5",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-29T06:46:57.149696+00:00",
+      "url": "https://mcqs-base-9gb6l30ex-as-projects-10921176.vercel.app",
+      "publisherRunId": 52466285960
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          28,
+          17,
+          68
+        ],
+        "count": 3,
+        "durationSeconds": 87,
+        "sha256": "5dacc9131921d75b2cf5fb5ff0f68df3472cb6b9cd6ea7cc9bb25a17f3ecadfb"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          57,
+          95
+        ],
+        "count": 2,
+        "durationSeconds": 84,
+        "sha256": "7749956a4d66af920b3f84f753eebf2932af6533c8d77a338e208397c01a5eaf"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          94,
+          71
+        ],
+        "count": 2,
+        "durationSeconds": 69,
+        "sha256": "c5f68ed48b1894e6442cb5700e6e6cc8b93a93b868009d1ca1aab83f9107e404"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          42,
+          20,
+          4
+        ],
+        "count": 3,
+        "durationSeconds": 82,
+        "sha256": "7153925b549fd1334ceacae642794f6470c0bd6c2fd65c894ab840c3f8229afd"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          16,
+          61,
+          81
+        ],
+        "count": 3,
+        "durationSeconds": 82,
+        "sha256": "1fec989687f4080f278355bfc0fce0c0f6a35bd1cc5a0130be465639b5879d8a"
+      }
+    ]
+  }
 }
