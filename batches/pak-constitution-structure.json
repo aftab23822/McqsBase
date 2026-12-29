@@ -1323,6 +1323,288 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        28,
+        17,
+        68
+      ],
+      "count": 3,
+      "durationSeconds": 87,
+      "sha256": "5dacc9131921d75b2cf5fb5ff0f68df3472cb6b9cd6ea7cc9bb25a17f3ecadfb",
+      "manifest": {
+        "title": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+        "sourceTitle": "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+        "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-29T06:46:57.149696+00:00",
+        "sourceContentHash": "fef3b34c810c5ae104000c6661190140f846744580252c63aecaad26b208d3ef",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8923946221,
+          "sha": "67218c010c1a2eaf4276b50aba7052cb68f4c9f5",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-29T06:46:57.149696+00:00",
+          "url": "https://mcqs-base-9gb6l30ex-as-projects-10921176.vercel.app",
+          "publisherRunId": 52466285960
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 87,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Article 25A concerns free and compulsory education for children in which age range?",
+            "choices": [
+              "From five to sixteen years",
+              "From three to twelve years",
+              "From six to fourteen years",
+              "From sixteen to twenty-one years"
+            ],
+            "correctIndex": 0,
+            "key": "d0f1a805a31c7b1001eecd0c258fb84c6921bd074ffb3eeea45a933001463206",
+            "sourceNumber": 28
+          },
+          {
+            "question": "Article 16 protects which form of assembly?",
+            "choices": [
+              "Peaceful assembly without arms",
+              "Any gathering, including an armed one",
+              "Only meetings held inside Parliament",
+              "Only gatherings organised by a political party"
+            ],
+            "correctIndex": 0,
+            "key": "72e9280a412ee3eab3734b1d502dfab7bc182d1ebe0ab65dfa3cd8e294bcd064",
+            "sourceNumber": 17
+          },
+          {
+            "question": "Who chairs the Council of Common Interests under Article 153?",
+            "choices": [
+              "The Prime Minister",
+              "The President of the Supreme Court",
+              "The Speaker of the National Assembly",
+              "The Chairman of the Senate"
+            ],
+            "correctIndex": 0,
+            "key": "2763876ca24c0f4dbb3791fd7034e79f8b0245cff6d0e6067e65eb4d7aade947",
+            "sourceNumber": 68
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 28,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 51,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 56,
+            "duration": 19,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 76,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 77,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 78,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 82,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            28,
+            17,
+            68
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#TestPreparation",
+          "#QuizTime",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/pak-constitution-structure-part-01-5dacc9131921d75b.mp4",
+        "videoSha256": "5dacc9131921d75b2cf5fb5ff0f68df3472cb6b9cd6ea7cc9bb25a17f3ecadfb",
+        "assetId": 963369433
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q28, 17, 68 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 1/5 · Source questions 28, 17, 68\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q28, 17, 68 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 1/5 · Source questions 28, 17, 68\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q28, 17, 68 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 1/5 · Source questions 28, 17, 68\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q28, 17, 68 | 99 Pakistan Constitution MCQs on Fundamental Rights and Government",
+          "text": "Part 1/5 · Source questions 28, 17, 68\n99 Pakistan Constitution MCQs on Fundamental Rights and Government\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/pak-constitution-structure\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #TestPreparation #QuizTime #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#TestPreparation",
+            "#QuizTime",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/pak-constitution-structure",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
