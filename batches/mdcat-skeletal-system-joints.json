@@ -1885,6 +1885,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        1,
+        30,
+        81
+      ],
+      "count": 3,
+      "durationSeconds": 73,
+      "sha256": "eb08ac1f48e164bd5ec46524ba627d7c293937493d717a0af29ef0083a5037a4",
+      "manifest": {
+        "title": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-30T05:51:02.311146+00:00",
+        "sourceContentHash": "d54bccab184a7f47f7599a93bdcd8c0279b93fb343b153fa4f35ff434a805b25",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8951150067,
+          "sha": "4e1c3fcada6b0f6785b2e2800b78264432857bb4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-30T05:51:02.311146+00:00",
+          "url": "https://mcqs-base-owqet4tug-as-projects-10921176.vercel.app",
+          "publisherRunId": 52689158397
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 73,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which is a major function of the skeleton?",
+            "choices": [
+              "Producing digestive enzymes",
+              "Supporting the body and protecting organs",
+              "Filtering nitrogenous waste from blood",
+              "Exchanging gases in the lungs"
+            ],
+            "correctIndex": 1,
+            "key": "e585f5dd0a8eb78bb5987d5842f05d653e3c86c708547b674fb61b27b374dfc2",
+            "sourceNumber": 1
+          },
+          {
+            "question": "How many cervical vertebrae are typically present in humans?",
+            "choices": [
+              "5",
+              "7",
+              "12",
+              "24"
+            ],
+            "correctIndex": 1,
+            "key": "5c3ecd5db98cc38f02f57e24e8b4b9c6fcd006fb3fee11bf3125481b07354381",
+            "sourceNumber": 30
+          },
+          {
+            "question": "A ligament connects:",
+            "choices": [
+              "Bone to bone",
+              "Muscle to bone",
+              "Muscle to muscle only",
+              "Cartilage to blood"
+            ],
+            "correctIndex": 0,
+            "key": "14b5a6ea1af2517b089f6da2b4da141ce88aac2b374bc9a6cd1976b2ed8956c3",
+            "sourceNumber": 81
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 28,
+            "duration": 13,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 41,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 44,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 48,
+            "duration": 13,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 61,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 62,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 64,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 68,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            1,
+            30,
+            81
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-skeletal-system-joints-part-03-eb08ac1f48e164bd.mp4",
+        "videoSha256": "eb08ac1f48e164bd5ec46524ba627d7c293937493d717a0af29ef0083a5037a4",
+        "assetId": 969729128
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q1, 30, 81 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 1, 30, 81\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q1, 30, 81 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 1, 30, 81\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q1, 30, 81 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 1, 30, 81\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q1, 30, 81 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 1, 30, 81\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
