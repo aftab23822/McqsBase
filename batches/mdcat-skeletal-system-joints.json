@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "slug": "mdcat-skeletal-system-joints",
+  "createdAt": "2026-12-30T05:51:02.784155+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "mdcat-skeletal-system-joints",
+    "title": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+    "url": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8951150067,
+      "sha": "4e1c3fcada6b0f6785b2e2800b78264432857bb4",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-30T05:51:02.311146+00:00",
+      "url": "https://mcqs-base-owqet4tug-as-projects-10921176.vercel.app",
+      "publisherRunId": 52689158397
+    },
+    "fetchedAt": "2026-12-30T05:51:02.311146+00:00",
+    "contentHash": "d54bccab184a7f47f7599a93bdcd8c0279b93fb343b153fa4f35ff434a805b25",
+    "questions": [
+      {
+        "question": "Which is a major function of the skeleton?",
+        "choices": [
+          "Producing digestive enzymes",
+          "Supporting the body and protecting organs",
+          "Filtering nitrogenous waste from blood",
+          "Exchanging gases in the lungs"
+        ],
+        "key": "e585f5dd0a8eb78bb5987d5842f05d653e3c86c708547b674fb61b27b374dfc2",
+        "sourceNumber": 1,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which group belongs to the axial skeleton?",
+        "choices": [
+          "Skull, vertebral column, and thoracic cage",
+          "Arms, legs, and pelvic girdle",
+          "Shoulder girdle and arms only",
+          "Pelvic girdle and legs only"
+        ],
+        "key": "99bae69f64e777bba122c1cfa01f12ef096408fbcdaf88c5103cdd2fe31e3ba3",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "Approximately how many bones are usually counted in the adult human skeleton?",
+        "choices": [
+          "106",
+          "206",
+          "306",
+          "406"
+        ],
+        "key": "0cce5fc39352731558b46a85b8eee9920cee2411ecaadd326502ad34d2b3f8df",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which is an example of a long bone?",
+        "choices": [
+          "Femur",
+          "Sternum",
+          "Carpal bone",
+          "Vertebra"
+        ],
+        "key": "8a3e508fec0352e3ef2dfca811e254e87bb5fd0fd295a625095d030750ed0a6c",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone is classified as a flat bone?",
+        "choices": [
+          "Sternum",
+          "Femur",
+          "Talus",
+          "Patella"
+        ],
+        "key": "435a5b2d2c67b9e67a6d95b8677c2e7467663819b8f95dfef3de6e42f19f41d9",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone is classified as an irregular bone?",
+        "choices": [
+          "Vertebra",
+          "Radius",
+          "Scapula",
+          "Patella"
+        ],
+        "key": "99cf7a294c11cbe34c68aa9f41e98590eae297e39aedcc1e776f3222198c2b0d",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "The patella is commonly classified as which type of bone?",
+        "choices": [
+          "Sesamoid",
+          "Flat",
+          "Pneumatic",
+          "Irregular"
+        ],
+        "key": "cb3ccc3cc92323bceff520e029a92276892f968d1340973fc68487185b53417e",
+        "sourceNumber": 7,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the basic structural unit of compact bone?",
+        "choices": [
+          "Osteon",
+          "Alveolus",
+          "Sarcomere",
+          "Neuron"
+        ],
+        "key": "edc3703d7ff63b6336e36f02b6217b9661dd57b4ef79561f22d5a7f32c7e2108",
+        "sourceNumber": 8,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which description best fits spongy bone?",
+        "choices": [
+          "A network of trabeculae with spaces between them",
+          "A solid mass without internal spaces",
+          "A layer made only of cartilage cells",
+          "A sheet of skeletal muscle fibers"
+        ],
+        "key": "547a98466414353ab7a75d32695ad65e88783b954f64f691e449f3630fc891a4",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the periosteum?",
+        "choices": [
+          "A connective-tissue covering on most outer bone surfaces",
+          "The fluid inside a synovial joint",
+          "The cartilage lining the trachea",
+          "The central canal of an osteon"
+        ],
+        "key": "6e43d0bc0097972dfdb6681ede0b5cfc15a352e7eec8ff95459669c8f9412fef",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a key role of red bone marrow?",
+        "choices": [
+          "Producing blood cells",
+          "Storing bile",
+          "Making synovial fluid",
+          "Breaking down food"
+        ],
+        "key": "e36e29fab82b6e302e3a1ceb981540c37468e5fe5906f3851426cb475ba0022d",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a common function of yellow bone marrow in adults?",
+        "choices": [
+          "Storing fat",
+          "Producing enamel",
+          "Forming joint ligaments",
+          "Filtering lymph"
+        ],
+        "key": "647290c1f4699383db2f6eccadcb02895e2d37d8bbb02bf548dbc725a090c766",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone cell is mainly responsible for forming new bone matrix?",
+        "choices": [
+          "Osteoblast",
+          "Osteoclast",
+          "Osteocyte",
+          "Chondrocyte"
+        ],
+        "key": "69c82509ea066d9201e1a6aadcd7950b32c6b4450057ceeefce765fd785c835c",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which cell type resorbs bone tissue?",
+        "choices": [
+          "Osteoclast",
+          "Osteoblast",
+          "Osteocyte",
+          "Fibroblast"
+        ],
+        "key": "5046bdef61e99e6336b406a478a0b6972f13a22c63555fcfa1d850a43a8b59ee",
+        "sourceNumber": 14,
+        "correctIndex": 0
+      },
+      {
+        "question": "An osteocyte is best described as which of the following?",
+        "choices": [
+          "A mature bone cell",
+          "A bone-resorbing cell",
+          "A cartilage-forming cell",
+          "A blood-clotting cell"
+        ],
+        "key": "cac544bdf1e170ef4ae8abf3d864cb681b1f92bf9f416907cda70c1d6a235904",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone component contributes most to its tensile strength and flexibility?",
+        "choices": [
+          "Collagen fibers",
+          "Hydroxyapatite crystals",
+          "Synovial fluid",
+          "Adipose tissue"
+        ],
+        "key": "f65696e155fb421f65a6450c20d4581ba1a72d385b8b48ab1500bcb264cfdae1",
+        "sourceNumber": 16,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which component contributes strongly to the hardness of bone?",
+        "choices": [
+          "Hydroxyapatite mineral",
+          "Synovial fluid",
+          "Elastin in ligaments",
+          "Myosin filaments"
+        ],
+        "key": "23c41ae7dacc94daff38a9f3e1891077c975aa2e17126bea14cc2b014efbeba5",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a growing long bone, where does lengthwise growth occur?",
+        "choices": [
+          "Epiphyseal plate",
+          "Periosteal surface only",
+          "Articular cavity",
+          "Central canal of the osteon"
+        ],
+        "key": "86389e6c9f4fd48d80bbbd93d781258e0b5072e2796d9af8e8e331f0669026ad",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "Appositional growth of a bone increases its:",
+        "choices": [
+          "Thickness or diameter",
+          "Length at the epiphyseal plate",
+          "Number of joint cavities",
+          "Number of vertebrae"
+        ],
+        "key": "effb8348bc3778d7a983b4ef6340dbf018b6ecd185f09103d81bb6a6f7ee855d",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "During repair of a fractured bone, what is a callus?",
+        "choices": [
+          "A temporary repair tissue that bridges the fracture",
+          "The normal fluid in a joint cavity",
+          "The outer membrane of a healthy bone",
+          "A tendon attached to the fracture"
+        ],
+        "key": "59b771be3c2f3060ca1ffdebf19c4fbc0815554507e48f3efa365ea49897a979",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which part of the skull encloses and protects the brain?",
+        "choices": [
+          "Cranium",
+          "Mandible",
+          "Maxilla",
+          "Hyoid"
+        ],
+        "key": "799c974b8c3e26ae274cef2c9e894112d6e5d0621e329ae0049a3b3a0a3c70f2",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone forms the upper jaw?",
+        "choices": [
+          "Maxilla",
+          "Mandible",
+          "Occipital bone",
+          "Zygomatic bone"
+        ],
+        "key": "b100640b40717f482a89c34e9257bf9772e27b86c2e345b007df1e315e40d217",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which skull bone forms the lower jaw and moves during chewing?",
+        "choices": [
+          "Mandible",
+          "Maxilla",
+          "Frontal bone",
+          "Parietal bone"
+        ],
+        "key": "ff4f7f962db6fbf032c2e7aa2d676f5ea0f72d494f772d326efe1736998ed794",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone forms the forehead?",
+        "choices": [
+          "Frontal bone",
+          "Occipital bone",
+          "Temporal bone",
+          "Sphenoid bone"
+        ],
+        "key": "31cbbd411e559f357aefe08dfb927033c6007c1e4e8fd9766cbce3a7d7e2683c",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which paired bones form much of the upper sides of the skull?",
+        "choices": [
+          "Parietal bones",
+          "Maxillae",
+          "Nasal bones",
+          "Lacrimal bones"
+        ],
+        "key": "77c8ef911f979f92bf4a1075deb92c66edb925a633b49ca4b748bac91a0e892e",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which skull bone contains structures associated with the middle and inner ear?",
+        "choices": [
+          "Temporal bone",
+          "Frontal bone",
+          "Mandible",
+          "Vomer"
+        ],
+        "key": "e5bab1af93e7684067f6cc020c2bbbcfb12708419d75d057451d58648abff274",
+        "sourceNumber": 26,
+        "correctIndex": 0
+      },
+      {
+        "question": "The foramen magnum is an opening in which bone?",
+        "choices": [
+          "Occipital bone",
+          "Frontal bone",
+          "Maxilla",
+          "Zygomatic bone"
+        ],
+        "key": "39768044374138875da181d6354035532ae8d3f00571fbdfabe61415ef905ea2",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "The immovable joints between most skull bones are called:",
+        "choices": [
+          "Sutures",
+          "Bursae",
+          "Menisci",
+          "Discs"
+        ],
+        "key": "be44b66710d6dd0354aaf327f60e3e0406dff8bc112000ba778d4314a86d1a51",
+        "sourceNumber": 28,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a fontanelle in an infant's skull?",
+        "choices": [
+          "A soft membranous gap between developing skull bones",
+          "A cavity inside a long bone",
+          "A permanent opening in the kneecap",
+          "A fluid-filled sac around the shoulder"
+        ],
+        "key": "8d074f637b824ee3c2a19d20b5a1700be2871d77e220e8ed8c4136a30edb3835",
+        "sourceNumber": 29,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many cervical vertebrae are typically present in humans?",
+        "choices": [
+          "5",
+          "7",
+          "12",
+          "24"
+        ],
+        "key": "5c3ecd5db98cc38f02f57e24e8b4b9c6fcd006fb3fee11bf3125481b07354381",
+        "sourceNumber": 30,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many thoracic vertebrae are typically present?",
+        "choices": [
+          "5",
+          "7",
+          "12",
+          "14"
+        ],
+        "key": "be368bd6444027a51f901bbcdd713b09c584b01ebbfa7232211a87ec95050b33",
+        "sourceNumber": 31,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many lumbar vertebrae are typically present?",
+        "choices": [
+          "3",
+          "5",
+          "7",
+          "12"
+        ],
+        "key": "ae3ae20d9b66e8246edd5e797d483c56ff68ecb8be01c5d55c2620123d219930",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "The adult sacrum usually forms by fusion of how many vertebrae?",
+        "choices": [
+          "2",
+          "3",
+          "5",
+          "7"
+        ],
+        "key": "4382ecab6c2620b201e49472484d0e3ea13621dfb324327c9ceda0090ff6e567",
+        "sourceNumber": 33,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which vertebra is commonly called the atlas?",
+        "choices": [
+          "First cervical vertebra",
+          "Second cervical vertebra",
+          "First thoracic vertebra",
+          "Last lumbar vertebra"
+        ],
+        "key": "b3bcda91a5b18fe077475a0da3acfce2e3863376359307c15ead18e227799dbc",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature of the axis helps the head rotate from side to side?",
+        "choices": [
+          "Dens",
+          "Sacral promontory",
+          "Spinous process of L5",
+          "Intervertebral disc"
+        ],
+        "key": "66a82a53ea663ff71d1fe82d567d85424610d20322b2dde1e00144b491e109bc",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "What tissue type makes up most intervertebral discs?",
+        "choices": [
+          "Fibrocartilage",
+          "Elastic cartilage",
+          "Compact bone",
+          "Skeletal muscle"
+        ],
+        "key": "6486f910001117aee10fee62150239f5b783d2eff080705cf39b5842b77a716e",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "The tough outer ring of an intervertebral disc is called the:",
+        "choices": [
+          "Annulus fibrosus",
+          "Nucleus pulposus",
+          "Epiphyseal plate",
+          "Articular capsule"
+        ],
+        "key": "2d6a78b07456d52c58412e1285cf46d06545c45cc7c554bf380d9e5e77c22642",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "A major function of the normal curves of the vertebral column is to:",
+        "choices": [
+          "Help distribute loads and absorb shock",
+          "Prevent all movement of the trunk",
+          "Join every rib directly to the pelvis",
+          "Produce red blood cells"
+        ],
+        "key": "427500f1d6d433e89a3e6262cc188fbaf187fb2235700e57b60d27c766632a74",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many pairs of ribs are typically found in an adult human?",
+        "choices": [
+          "10",
+          "12",
+          "14",
+          "24"
+        ],
+        "key": "2d533283cc3a95da1b44d2c35e7de4a9393007a230a74b9284576277f9f1be1d",
+        "sourceNumber": 39,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which ribs are commonly called true ribs?",
+        "choices": [
+          "Ribs 1 through 7",
+          "Ribs 1 through 5",
+          "Ribs 8 through 10",
+          "Ribs 11 and 12"
+        ],
+        "key": "6bde6fed9637f2fb2980eaf84ad4587a62603e32aaa7b5f76869ea66358c16f5",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which ribs are commonly called false ribs because they connect indirectly to the sternum?",
+        "choices": [
+          "Ribs 8 through 10",
+          "Ribs 1 through 3",
+          "Ribs 4 through 7",
+          "Ribs 11 and 12 only"
+        ],
+        "key": "e4a5f05576815314db7b51919ac9f783fb564215113ec1bacb063382b93c6fa1",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which ribs are usually called floating ribs?",
+        "choices": [
+          "Ribs 1 and 2",
+          "Ribs 5 and 6",
+          "Ribs 8 and 9",
+          "Ribs 11 and 12"
+        ],
+        "key": "afb63bdc99b04f9feea88aa43cbf9d891975da586f38a20075138de509848545",
+        "sourceNumber": 42,
+        "correctIndex": 3
+      },
+      {
+        "question": "Which is the uppermost part of the sternum?",
+        "choices": [
+          "Manubrium",
+          "Xiphoid process",
+          "Body",
+          "Acetabulum"
+        ],
+        "key": "2e3047cd3c6d2579b1234466a6c5585d5f6d130bf80bdbcb3b852b5bd3e7bc86",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone connects the upper limb to the trunk at the front of the shoulder girdle?",
+        "choices": [
+          "Clavicle",
+          "Femur",
+          "Ulna",
+          "Fibula"
+        ],
+        "key": "bbc6bb49657ecee4722c012b42aae73b1e499624ba654b2a584e5f953291a093",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "The socket for the head of the humerus is located on the:",
+        "choices": [
+          "Scapula",
+          "Sternum",
+          "Radius",
+          "Ilium"
+        ],
+        "key": "7bd0f50536f9568a953e398257796a190919f9f1bf1947eff67b3af301d616d6",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone of the upper arm articulates with the scapula at the shoulder?",
+        "choices": [
+          "Humerus",
+          "Radius",
+          "Ulna",
+          "Clavicle"
+        ],
+        "key": "c7f6e2252e757a6aeb19ab55952b389d72a2d1fa80a3ea9a99a4e261f99ef6f4",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "In anatomical position, which forearm bone lies on the thumb side?",
+        "choices": [
+          "Radius",
+          "Ulna",
+          "Humerus",
+          "Scapula"
+        ],
+        "key": "4fe64ee525fd7241e4cd5df84ff9e7119c14dd3484b4e60bbbe775dc3fe7bc15",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "In anatomical position, which forearm bone lies on the little-finger side?",
+        "choices": [
+          "Ulna",
+          "Radius",
+          "Humerus",
+          "Clavicle"
+        ],
+        "key": "22ab7dcd5ce6fea9299335ad4df1cac662cb9245c36fe39136c68ab590807365",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many carpal bones are normally present in one wrist?",
+        "choices": [
+          "5",
+          "7",
+          "8",
+          "14"
+        ],
+        "key": "dcf66dd1b562253c25ff722a1993931119ad1ebf05ca7dfc5d4d473458593895",
+        "sourceNumber": 49,
+        "correctIndex": 2
+      },
+      {
+        "question": "How many metacarpal bones are present in one hand?",
+        "choices": [
+          "4",
+          "5",
+          "8",
+          "14"
+        ],
+        "key": "970aaccd6c644101212ec40e6705032ed44b965c0e6d2feb266668689a670829",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many phalanges are present in one typical human hand?",
+        "choices": [
+          "12",
+          "14",
+          "16",
+          "20"
+        ],
+        "key": "422a5dd2f595f2c3e4ed24c97e772b6c8575b4599b08afe80a8cbc9ea1b6ac74",
+        "sourceNumber": 51,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which is the longest bone in the human body?",
+        "choices": [
+          "Femur",
+          "Tibia",
+          "Humerus",
+          "Fibula"
+        ],
+        "key": "ae3747bec83b8a0362e59302eed1ed6c055b1d528db29e5ef1bb6ad7d58f9e6d",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone is positioned in front of the knee joint?",
+        "choices": [
+          "Patella",
+          "Talus",
+          "Fibula",
+          "Calcaneus"
+        ],
+        "key": "0920a3bcb702e687dc61d6024f06d06afdf27e9e44fca445e6a272abc454ee2e",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "In anatomical position, which lower-leg bone is on the medial side?",
+        "choices": [
+          "Tibia",
+          "Fibula",
+          "Femur",
+          "Patella"
+        ],
+        "key": "3aa3c01b15e8a61788b05194fdb4fb374a59c84597e2f46ceec885cd772f40f2",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "In anatomical position, which lower-leg bone is on the lateral side?",
+        "choices": [
+          "Fibula",
+          "Tibia",
+          "Femur",
+          "Patella"
+        ],
+        "key": "a0a0444236d1e05e6c63a3e6f53dd5db500926d9ee7a77bd92af21707e9b1c53",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many tarsal bones are normally found in one foot?",
+        "choices": [
+          "5",
+          "7",
+          "8",
+          "14"
+        ],
+        "key": "89fddcfb87a17fb101684c23d42919893e9675831e30812c52f36647782d930d",
+        "sourceNumber": 56,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which bone forms an important part of the ankle joint by articulating with the tibia and fibula?",
+        "choices": [
+          "Talus",
+          "Calcaneus",
+          "Navicular",
+          "Patella"
+        ],
+        "key": "29fe2a39a82edb135c63b6aa528cab8180127fdb3ab40bcb9edf82847d74519a",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bone forms the heel?",
+        "choices": [
+          "Calcaneus",
+          "Talus",
+          "Cuboid",
+          "Navicular"
+        ],
+        "key": "c3032ca9d4b2bd4f0695b2f8771b9bfdf199d16b8ff5d7945d77544ac636144d",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "How many metatarsal bones are present in one foot?",
+        "choices": [
+          "4",
+          "5",
+          "7",
+          "14"
+        ],
+        "key": "aeaa8661b9f99e45cb305caeb80b9aa55e965139b97640f6a23108bd21ad432b",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "How many phalanges are present in one typical human foot?",
+        "choices": [
+          "12",
+          "14",
+          "16",
+          "20"
+        ],
+        "key": "eb8dacc1e484318d8f47fee1de7ce68f7902d7ddbf249df578d93eeed0103f27",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "The pelvic girdle is formed mainly by the right and left:",
+        "choices": [
+          "Hip bones",
+          "Scapulae",
+          "Clavicles",
+          "Humeri"
+        ],
+        "key": "e0aee24c0ff03b75cc3d0655ca96201a8f0a228449db3dad96bdda705cfb751c",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "The head of the femur fits into which part of the hip bone?",
+        "choices": [
+          "Acetabulum",
+          "Glenoid cavity",
+          "Foramen magnum",
+          "Obturator canal"
+        ],
+        "key": "eddd122cee232a79c68f0dc3944721134bebf8f3053bd960078c9ab275087420",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which opening is the large opening in the hip bone through which structures pass?",
+        "choices": [
+          "Obturator foramen",
+          "Foramen magnum",
+          "Glenoid cavity",
+          "Acetabulum"
+        ],
+        "key": "ce8d6b6ff537e2b2ccd24c55c332634bb623883fbfdcba998896defdff7ae0b3",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Compared with the pelvic girdle, the pectoral girdle generally allows:",
+        "choices": [
+          "Greater range of upper-limb movement",
+          "No movement at the shoulder",
+          "Direct attachment of every rib to the humerus",
+          "Fusion of both arms to the sternum"
+        ],
+        "key": "006f9e7d851632290ebd3c393d3305851e9bf773edd791b8a39826b9cec4290f",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "A joint between skull bones connected by dense fibrous tissue is structurally classified as:",
+        "choices": [
+          "Fibrous",
+          "Cartilaginous",
+          "Synovial",
+          "Ball-and-socket"
+        ],
+        "key": "f1eafd6c6d64e8cc55317ebff6e2e559cf7063f2818f5e945f939a11f5aa6018",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "The pubic symphysis is an example of which structural joint type?",
+        "choices": [
+          "Cartilaginous",
+          "Fibrous",
+          "Synovial",
+          "Suture"
+        ],
+        "key": "674896d977b022e38c3c5499feb715fb8918d35b990b7bc0e172ee6315b77042",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature is characteristic of a synovial joint?",
+        "choices": [
+          "A joint cavity",
+          "A permanent fusion of the bones",
+          "A complete absence of connective tissue",
+          "A connection only by bone marrow"
+        ],
+        "key": "7b8d679361f28602e4967401e05f77863bc857735f056786495ec1bb2db3d85d",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "What covers the ends of bones at most synovial joints?",
+        "choices": [
+          "Articular hyaline cartilage",
+          "Periosteum alone",
+          "Compact bone with no covering",
+          "Skeletal muscle"
+        ],
+        "key": "05d8b2d5f44fd821d4e8b9055a47cccbf20de28a8a15183119af6a53de8bbd23",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A major function of synovial fluid is to:",
+        "choices": [
+          "Lubricate the joint and reduce friction",
+          "Join bone directly to bone like a tendon",
+          "Produce red blood cells",
+          "Turn cartilage into compact bone"
+        ],
+        "key": "21ee51af827a8ed82c75144d1250654e867923bf0b8dede692d1ec59dbc029d7",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which joint is a typical hinge joint?",
+        "choices": [
+          "Elbow",
+          "Shoulder",
+          "Hip",
+          "Atlantoaxial joint"
+        ],
+        "key": "b576da6b938047493f19191d30d6c11194994e40d108481c6f6808fc7261c9f8",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "The joint between the atlas and axis is best known as which type of synovial joint?",
+        "choices": [
+          "Pivot",
+          "Hinge",
+          "Saddle",
+          "Plane"
+        ],
+        "key": "55ddc7e16061eda4168a23b6530bdcf694e4d04ae166c33ee05776bea83343c7",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pair of joints are both ball-and-socket joints?",
+        "choices": [
+          "Shoulder and hip",
+          "Elbow and knee",
+          "Wrist and ankle",
+          "Atlantoaxial and elbow"
+        ],
+        "key": "9e5bbad3bd81a851cf8bccdc17985170459544b3923dc97aa626fe35672c8404",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "The carpometacarpal joint at the base of the thumb is a:",
+        "choices": [
+          "Saddle joint",
+          "Pivot joint",
+          "Hinge joint",
+          "Suture"
+        ],
+        "key": "d55156aee8cd81c744c7330d1fc5308366ab18c1ea40a422eed459e05848c92f",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "The joints between many carpal bones are classified as:",
+        "choices": [
+          "Plane synovial joints",
+          "Ball-and-socket joints",
+          "Sutures",
+          "Fibrous syndesmoses"
+        ],
+        "key": "0ac9dd72aa84ecb383dc0d26899007c14de382df3cfbc1e7839f83590e03f87b",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "The metacarpophalangeal joints, such as the knuckles, are commonly classified as:",
+        "choices": [
+          "Condyloid joints",
+          "Pivot joints",
+          "Sutures",
+          "Ball-and-socket joints"
+        ],
+        "key": "780bc5e04e9b37bafa2b95102c35fa6d017f56ca0a3184c81d9496286ababc8d",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "The knee is commonly described as a modified hinge joint because it mainly permits:",
+        "choices": [
+          "Flexion and extension, with some rotation when bent",
+          "Only unrestricted rotation in every direction",
+          "No movement after birth",
+          "Movement in a single fixed plane with no accessory motion"
+        ],
+        "key": "cdf881d7e0ff4db98156742d3dd9aa20e0b272eb66ea5407449e4558cf5dbf4d",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is the shoulder generally more prone to dislocation than the hip?",
+        "choices": [
+          "Its socket is relatively shallow and permits greater mobility",
+          "It has no muscles around it",
+          "It is a fibrous joint with no capsule",
+          "The humerus is fused to the scapula"
+        ],
+        "key": "64fb0c2c97e6781a9951aabbb06f39b0aed876fe0809580f509f889f275b640b",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "The anterior cruciate ligament (ACL) helps resist which movement of the tibia relative to the femur?",
+        "choices": [
+          "Excessive forward translation",
+          "Excessive backward translation only",
+          "Separation of the radius and ulna",
+          "Rotation of the mandible"
+        ],
+        "key": "2f8ccea22723c74ad8655b48c95d769b90cf8635a6dbc091a95c8453d5c96ccb",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is a major role of the menisci in the knee?",
+        "choices": [
+          "Improve fit between joint surfaces and distribute load",
+          "Produce the bones of the lower leg",
+          "Attach the quadriceps directly to the tibia",
+          "Form the kneecap"
+        ],
+        "key": "1009ebddb2504846d11c12b90af503c0534b559f608729d967cc5d765657df89",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "A bursa near a joint mainly helps to:",
+        "choices": [
+          "Reduce friction between moving tissues",
+          "Join a muscle to a bone",
+          "Produce bone marrow",
+          "Prevent all joint movement"
+        ],
+        "key": "83c1dbf931ae23e03de612decb32c253a787a67942e6742223235ef687d4304c",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A ligament connects:",
+        "choices": [
+          "Bone to bone",
+          "Muscle to bone",
+          "Muscle to muscle only",
+          "Cartilage to blood"
+        ],
+        "key": "14b5a6ea1af2517b089f6da2b4da141ce88aac2b374bc9a6cd1976b2ed8956c3",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A strain most directly involves injury to a:",
+        "choices": [
+          "Muscle or tendon",
+          "Ligament only",
+          "Joint cavity lining only",
+          "Bone marrow only"
+        ],
+        "key": "283afa6c9587450c7878f34d4bed70c934d9e4f38f1c0e40f79851967045829e",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "Flexion at a joint usually:",
+        "choices": [
+          "Decreases the angle between the bones",
+          "Increases the angle between the bones",
+          "Moves a limb away from the midline",
+          "Turns the sole of the foot inward"
+        ],
+        "key": "7012ed5ba8462963a2e9451501faaf831528e1eb2b263cde32eeae2e049c4b1d",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "Extension at a joint usually:",
+        "choices": [
+          "Increases the angle between the bones",
+          "Decreases the angle between the bones",
+          "Moves a limb toward the midline",
+          "Turns the palm downward"
+        ],
+        "key": "d038d72c848aad56b1c167991aa0fa6c9a4194048460602fd6c8bb5843564ec9",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Moving an arm away from the body's midline is called:",
+        "choices": [
+          "Abduction",
+          "Adduction",
+          "Flexion",
+          "Pronation"
+        ],
+        "key": "04c12d0c3bcccf755e31f77702c79d8fc4bad506e3870872f3817630d6220316",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "Moving an arm toward the body's midline is called:",
+        "choices": [
+          "Adduction",
+          "Abduction",
+          "Extension",
+          "Supination"
+        ],
+        "key": "9bd975296d13071355a7a6813ece49d392cffa66e788f29836fd4fed4426677e",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "A circular movement that combines flexion, extension, abduction, and adduction is called:",
+        "choices": [
+          "Circumduction",
+          "Pronation",
+          "Inversion",
+          "Retraction"
+        ],
+        "key": "d457046e8dc108810876137dcf6f17dd2ebcfc2c3eb63c3184900aecf0db4dfa",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "Turning a forearm so that its palm faces posteriorly from anatomical position is called:",
+        "choices": [
+          "Pronation",
+          "Supination",
+          "Abduction",
+          "Extension"
+        ],
+        "key": "b79eb22d8bbafb8f50b33affd51487be8ba64a7bc81283c5aeb2b8ad043414b9",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "With the elbow flexed and the palm initially facing upward, rotating the forearm so the palm faces downward is:",
+        "choices": [
+          "Pronation",
+          "Supination",
+          "Adduction",
+          "Circumduction"
+        ],
+        "key": "e4609671e27218b65470f768b59755172fddf9c6a68c2b2211085ad72d9f0f52",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "Rotating the forearm so the palm faces upward with the elbow flexed is called:",
+        "choices": [
+          "Supination",
+          "Pronation",
+          "Flexion",
+          "Abduction"
+        ],
+        "key": "cc94c6ed2021fbb3ae458e3772d2cfc944b5a79a086631a6cd9e5391b9e7b6bd",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which type of muscle is striated and usually under voluntary control?",
+        "choices": [
+          "Skeletal muscle",
+          "Smooth muscle",
+          "Cardiac muscle",
+          "Elastic cartilage"
+        ],
+        "key": "bdf0375edc5680da7936a214d20298a80b6b970b9adf39bdeb2ea11c97cb4f1d",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which muscle type is striated but generally involuntary?",
+        "choices": [
+          "Cardiac muscle",
+          "Skeletal muscle",
+          "Smooth muscle",
+          "Dense connective tissue"
+        ],
+        "key": "fe594d920c6e5e18b18fc5272a000010f2a19dede9ce7a7e501f36c7acbc92d8",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which type of muscle is nonstriated and generally involuntary?",
+        "choices": [
+          "Smooth muscle",
+          "Skeletal muscle",
+          "Cardiac muscle",
+          "Tendon tissue"
+        ],
+        "key": "02cff3ec5369084671b605e3d3ea520be65d50f94c8976432531e9e9e65b1a63",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "A tendon connects:",
+        "choices": [
+          "Muscle to bone",
+          "Bone to bone",
+          "Cartilage to cartilage only",
+          "A nerve to a joint cavity"
+        ],
+        "key": "52cca33d4d690bb4327b89999a7c73cda74f7775b7af02ecd861e9a8b62b03f2",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "A motor unit consists of:",
+        "choices": [
+          "A motor neuron and the muscle fibers it controls",
+          "A bone and the joint cavity beside it",
+          "A tendon and every ligament in a limb",
+          "One sarcomere and one osteon"
+        ],
+        "key": "316b6c7a46148095df49037fe7308e085502d772798eed5e219e726eb8b64d06",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "When the elbow flexes, the biceps and triceps commonly act as:",
+        "choices": [
+          "An antagonistic pair",
+          "Two bones in a suture",
+          "A single synovial capsule",
+          "A pair of ligaments"
+        ],
+        "key": "7cc2345bc31344c247065dbefb46466c9343b00bedbadd7a1689dd1ca5f9c668",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the sliding-filament model of skeletal muscle contraction, which proteins slide past one another?",
+        "choices": [
+          "Actin and myosin",
+          "Collagen and elastin",
+          "Keratin and tubulin",
+          "Ostein and hydroxyapatite"
+        ],
+        "key": "4ac2d3bc6e5e44d911abd619079a8f36b538a4a0101b87e09f18b804dbba651f",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "The article contains exactly 100 distinct questions; every question has four options and its stated answer matches one of them.",
+        "choices": [
+          "Confirmed",
+          "Not confirmed",
+          "Cannot be checked",
+          "No question count"
+        ],
+        "key": "41a01c7891bf7fce97568d5fec3256575bbf5f9ddd9c34e3b7790bff576d45eb",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure attaches a tendon of the quadriceps muscle to the tibia?",
+        "choices": [
+          "Patellar ligament",
+          "Anterior cruciate ligament",
+          "Medial collateral ligament",
+          "Achilles tendon"
+        ],
+        "key": "ced3946cfafc66e6d928b703413cd71c7b2520cf94b33c2011f1d5d6a589d16b",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "2327bf1fc2d2049ddef2fb755604eadca166c271ab1bd4d4894651017f10fc47",
+      "sourceQuestionNumbers": [
+        53,
+        18,
+        80,
+        67,
+        34,
+        79,
+        1,
+        30,
+        81,
+        56,
+        78,
+        13,
+        93,
+        43,
+        37,
+        82,
+        44,
+        9,
+        20,
+        71,
+        36,
+        19,
+        55,
+        64,
+        83,
+        54,
+        23,
+        8,
+        95,
+        68,
+        88,
+        32,
+        62,
+        49,
+        2,
+        26,
+        94,
+        57,
+        70,
+        11,
+        21,
+        58,
+        75,
+        5,
+        86,
+        72,
+        48,
+        38,
+        96,
+        6,
+        16,
+        61,
+        46,
+        89,
+        25,
+        52,
+        84,
+        65,
+        31,
+        7,
+        74,
+        85,
+        35,
+        15,
+        59,
+        73,
+        92,
+        24,
+        12,
+        45,
+        98,
+        47,
+        69,
+        14,
+        29,
+        60,
+        40,
+        22,
+        17,
+        91,
+        3,
+        39,
+        42,
+        87,
+        77,
+        76,
+        10,
+        90,
+        51,
+        27,
+        4,
+        99,
+        33,
+        63,
+        50,
+        97,
+        66,
+        41,
+        28
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
