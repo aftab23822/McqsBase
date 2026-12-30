@@ -1604,6 +1604,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        67,
+        34,
+        79
+      ],
+      "count": 3,
+      "durationSeconds": 85,
+      "sha256": "000de13f74f670d3cfeaf63d1dc9756c00039522c52b19647a48b2ec93b7ad41",
+      "manifest": {
+        "title": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-30T05:51:02.311146+00:00",
+        "sourceContentHash": "d54bccab184a7f47f7599a93bdcd8c0279b93fb343b153fa4f35ff434a805b25",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8951150067,
+          "sha": "4e1c3fcada6b0f6785b2e2800b78264432857bb4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-30T05:51:02.311146+00:00",
+          "url": "https://mcqs-base-owqet4tug-as-projects-10921176.vercel.app",
+          "publisherRunId": 52689158397
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 85,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which feature is characteristic of a synovial joint?",
+            "choices": [
+              "A joint cavity",
+              "A permanent fusion of the bones",
+              "A complete absence of connective tissue",
+              "A connection only by bone marrow"
+            ],
+            "correctIndex": 0,
+            "key": "7b8d679361f28602e4967401e05f77863bc857735f056786495ec1bb2db3d85d",
+            "sourceNumber": 67
+          },
+          {
+            "question": "Which vertebra is commonly called the atlas?",
+            "choices": [
+              "First cervical vertebra",
+              "Second cervical vertebra",
+              "First thoracic vertebra",
+              "Last lumbar vertebra"
+            ],
+            "correctIndex": 0,
+            "key": "b3bcda91a5b18fe077475a0da3acfce2e3863376359307c15ead18e227799dbc",
+            "sourceNumber": 34
+          },
+          {
+            "question": "What is a major role of the menisci in the knee?",
+            "choices": [
+              "Improve fit between joint surfaces and distribute load",
+              "Produce the bones of the lower leg",
+              "Attach the quadriceps directly to the tibia",
+              "Form the kneecap"
+            ],
+            "correctIndex": 0,
+            "key": "1009ebddb2504846d11c12b90af503c0534b559f608729d967cc5d765657df89",
+            "sourceNumber": 79
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 19,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 22,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 16,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 45,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 50,
+            "duration": 20,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 70,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 73,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 80,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            67,
+            34,
+            79
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-skeletal-system-joints-part-02-000de13f74f670d3.mp4",
+        "videoSha256": "000de13f74f670d3cfeaf63d1dc9756c00039522c52b19647a48b2ec93b7ad41",
+        "assetId": 969726183
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q67, 34, 79 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 67, 34, 79\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q67, 34, 79 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 67, 34, 79\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q67, 34, 79 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 67, 34, 79\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q67, 34, 79 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 67, 34, 79\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
