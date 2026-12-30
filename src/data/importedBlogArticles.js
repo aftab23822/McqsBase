@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "mdcat-skeletal-system-joints": {
+    title: "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+    excerpt:
+      "Practise bone structure, the axial and appendicular skeleton, major joints, and basic muscle actions with 99 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-30",
+    readTime: "29 min",
+    content: null,
+    body: readImportedBlogBody("mdcat-skeletal-system-joints")
+  },
   "pak-constitution-structure": {
     title: "99 Pakistan Constitution MCQs on Fundamental Rights and Government",
     excerpt:
