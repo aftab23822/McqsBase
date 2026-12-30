@@ -1609,7 +1609,8 @@
         "facebook": {
           "status": "PUBLISHED",
           "postId": "4540518852930005",
-          "scheduledAt": "2026-12-30T11:14:00+05:00"
+          "scheduledAt": "2026-12-30T11:14:00+05:00",
+          "commentStatus": "uncertain"
         },
         "tiktok": {
           "status": "held",
