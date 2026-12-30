@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-skeletal-system-joints",
   "createdAt": "2026-12-30T05:51:02.784155+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "mdcat-skeletal-system-joints",
     "title": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
@@ -2919,5 +2919,8 @@
     "2026-12-30T19:17:00+05:00",
     "2026-12-30T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
