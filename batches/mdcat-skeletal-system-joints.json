@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-skeletal-system-joints",
   "createdAt": "2026-12-30T05:51:02.784155+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "mdcat-skeletal-system-joints",
     "title": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
@@ -2730,5 +2730,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "mdcat-skeletal-system-joints",
+    "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+    "sourceTitle": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+    "sourceContentHash": "d54bccab184a7f47f7599a93bdcd8c0279b93fb343b153fa4f35ff434a805b25",
+    "productionDeployment": {
+      "id": 8951150067,
+      "sha": "4e1c3fcada6b0f6785b2e2800b78264432857bb4",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-30T05:51:02.311146+00:00",
+      "url": "https://mcqs-base-owqet4tug-as-projects-10921176.vercel.app",
+      "publisherRunId": 52689158397
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          53,
+          18,
+          80
+        ],
+        "count": 3,
+        "durationSeconds": 73,
+        "sha256": "e470ae8b5bedb34bfeac7306897e90656a7e6e220049403ad8cac81ad86a64bd"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          67,
+          34,
+          79
+        ],
+        "count": 3,
+        "durationSeconds": 85,
+        "sha256": "000de13f74f670d3cfeaf63d1dc9756c00039522c52b19647a48b2ec93b7ad41"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          1,
+          30,
+          81
+        ],
+        "count": 3,
+        "durationSeconds": 73,
+        "sha256": "eb08ac1f48e164bd5ec46524ba627d7c293937493d717a0af29ef0083a5037a4"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          56,
+          78,
+          13
+        ],
+        "count": 3,
+        "durationSeconds": 76,
+        "sha256": "a08d5d9e4993a7cdea0c41a74edae45bec7a41c1f3aa8eee59c2319448d1c529"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          93,
+          43,
+          37
+        ],
+        "count": 3,
+        "durationSeconds": 70,
+        "sha256": "b352a94dc27696d06ca1a1684555ca6fe519152deb100fde1d45b70664c7661a"
+      }
+    ]
+  }
 }
