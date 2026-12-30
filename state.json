@@ -1866,6 +1866,16 @@
       ],
       "published": 10,
       "verifiedPublications": 9
+    },
+    "mdcat-skeletal-system-joints": {
+      "status": "rendering",
+      "ledger": "batches/mdcat-skeletal-system-joints.json",
+      "createdAt": "2026-12-30T05:51:02.784155+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
