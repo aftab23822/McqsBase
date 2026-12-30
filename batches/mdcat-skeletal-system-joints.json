@@ -2206,7 +2206,14 @@
           "format": "short"
         }
       },
-      "scheduledAt": "2026-12-30T16:36:00+05:00"
+      "scheduledAt": "2026-12-30T16:36:00+05:00",
+      "receipts": {
+        "facebook": {
+          "status": "uncertain",
+          "attemptedAt": "2026-12-30T05:58:52.570024+00:00",
+          "scheduledAt": "2026-12-30T16:36:00+05:00"
+        }
+      }
     },
     {
       "part": 4,
