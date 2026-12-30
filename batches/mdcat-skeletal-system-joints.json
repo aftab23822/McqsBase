@@ -2447,6 +2447,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 5,
+      "directory": "part-05",
+      "sourceQuestionNumbers": [
+        93,
+        43,
+        37
+      ],
+      "count": 3,
+      "durationSeconds": 70,
+      "sha256": "b352a94dc27696d06ca1a1684555ca6fe519152deb100fde1d45b70664c7661a",
+      "manifest": {
+        "title": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-30T05:51:02.311146+00:00",
+        "sourceContentHash": "d54bccab184a7f47f7599a93bdcd8c0279b93fb343b153fa4f35ff434a805b25",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8951150067,
+          "sha": "4e1c3fcada6b0f6785b2e2800b78264432857bb4",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-30T05:51:02.311146+00:00",
+          "url": "https://mcqs-base-owqet4tug-as-projects-10921176.vercel.app",
+          "publisherRunId": 52689158397
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 70,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Which type of muscle is nonstriated and generally involuntary?",
+            "choices": [
+              "Smooth muscle",
+              "Skeletal muscle",
+              "Cardiac muscle",
+              "Tendon tissue"
+            ],
+            "correctIndex": 0,
+            "key": "02cff3ec5369084671b605e3d3ea520be65d50f94c8976432531e9e9e65b1a63",
+            "sourceNumber": 93
+          },
+          {
+            "question": "Which is the uppermost part of the sternum?",
+            "choices": [
+              "Manubrium",
+              "Xiphoid process",
+              "Body",
+              "Acetabulum"
+            ],
+            "correctIndex": 0,
+            "key": "2e3047cd3c6d2579b1234466a6c5585d5f6d130bf80bdbcb3b852b5bd3e7bc86",
+            "sourceNumber": 43
+          },
+          {
+            "question": "The tough outer ring of an intervertebral disc is called the:",
+            "choices": [
+              "Annulus fibrosus",
+              "Nucleus pulposus",
+              "Epiphyseal plate",
+              "Articular capsule"
+            ],
+            "correctIndex": 0,
+            "key": "2d6a78b07456d52c58412e1285cf46d06545c45cc7c554bf380d9e5e77c22642",
+            "sourceNumber": 37
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 15,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 18,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 22,
+            "duration": 13,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 35,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 36,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 37,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 38,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 42,
+            "duration": 16,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 58,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 59,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 60,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 61,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 65,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 5,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            93,
+            43,
+            37
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-skeletal-system-joints-part-05-b352a94dc27696d0.mp4",
+        "videoSha256": "b352a94dc27696d06ca1a1684555ca6fe519152deb100fde1d45b70664c7661a",
+        "assetId": 969736197
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 5/5 | Q93, 43, 37 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 5/5 · Source questions 93, 43, 37\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 5/5 | Q93, 43, 37 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 5/5 · Source questions 93, 43, 37\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 5/5 | Q93, 43, 37 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 5/5 · Source questions 93, 43, 37\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 5/5 | Q93, 43, 37 | 99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 5/5 · Source questions 93, 43, 37\n99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
