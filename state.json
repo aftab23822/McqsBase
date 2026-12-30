@@ -1868,11 +1868,13 @@
       "verifiedPublications": 9
     },
     "mdcat-skeletal-system-joints": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/mdcat-skeletal-system-joints.json",
       "createdAt": "2026-12-30T05:51:02.784155+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-skeletal-system-joints",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-30T11:14:00+05:00",
         "2026-12-30T13:55:00+05:00",
