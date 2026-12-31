@@ -1800,6 +1800,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 3,
+      "directory": "part-03",
+      "sourceQuestionNumbers": [
+        95,
+        100,
+        23
+      ],
+      "count": 3,
+      "durationSeconds": 88,
+      "sha256": "e13028d3f1752fb4386f2ac92707127aa9e5c7e36fcd7ee532e06c36fd44b9f9",
+      "manifest": {
+        "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-31T05:53:20.250561+00:00",
+        "sourceContentHash": "0f04181f6b188edcf4f5db1a571e098c792517a47072bdee5c92ad0c48ac660c",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8978042534,
+          "sha": "71f92c35c197c33fedc56f2e0dccad69a9b4370b",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-31T05:53:20.250561+00:00",
+          "url": "https://mcqs-base-mgs1f7mkk-as-projects-10921176.vercel.app",
+          "publisherRunId": 52910995510
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 88,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "If the oxygen partial pressure is equal on both sides of a membrane, net oxygen diffusion across it will be:",
+            "choices": [
+              "Zero",
+              "Always toward the blood",
+              "Always toward the alveolus",
+              "At its maximum"
+            ],
+            "correctIndex": 0,
+            "key": "c49c096cb7383f550a01e431b169d38de7cc9625061f323b31213ff82b8522a8",
+            "sourceNumber": 95
+          },
+          {
+            "question": "Which pairing is correct?",
+            "choices": [
+              "Right ventricle to lungs: pulmonary artery",
+              "Lungs to left atrium: pulmonary artery",
+              "Left ventricle to lungs: pulmonary vein",
+              "Right atrium to lungs: aorta"
+            ],
+            "correctIndex": 0,
+            "key": "6cc768d2955aca7cd42b174d429a71ae23108653c2f863b0b35e5477231bf205",
+            "sourceNumber": 100
+          },
+          {
+            "question": "The additional air that can be forcibly exhaled after a normal exhalation is the:",
+            "choices": [
+              "Expiratory reserve volume",
+              "Inspiratory reserve volume",
+              "Residual volume",
+              "Tidal volume"
+            ],
+            "correctIndex": 0,
+            "key": "b70ff73714e9788d995e6ab4ec384e4245ab0fdada46af4bb777a18825f3e386",
+            "sourceNumber": 23
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 20,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 21,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 23,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 27,
+            "duration": 20,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 47,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 48,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 49,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 50,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 56,
+            "duration": 19,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 76,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 77,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 78,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 83,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 3,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            95,
+            100,
+            23
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-respiratory-system-part-03-e13028d3f1752fb4.mp4",
+        "videoSha256": "e13028d3f1752fb4386f2ac92707127aa9e5c7e36fcd7ee532e06c36fd44b9f9",
+        "assetId": 976266544
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 3/5 | Q95, 100, 23 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 95, 100, 23\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 3/5 | Q95, 100, 23 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 95, 100, 23\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 3/5 | Q95, 100, 23 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 95, 100, 23\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 3/5 | Q95, 100, 23 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 3/5 · Source questions 95, 100, 23\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
