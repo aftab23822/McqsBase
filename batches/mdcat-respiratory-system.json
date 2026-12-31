@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-respiratory-system",
   "createdAt": "2026-12-31T05:53:20.720100+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "mdcat-respiratory-system",
     "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
@@ -1567,7 +1567,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-31T11:18:00+05:00"
     },
     {
       "part": 2,
@@ -1799,7 +1800,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-31T13:58:00+05:00"
     },
     {
       "part": 3,
@@ -2080,7 +2082,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-31T16:38:00+05:00"
     },
     {
       "part": 4,
@@ -2312,7 +2315,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-31T19:18:00+05:00"
     },
     {
       "part": 5,
@@ -2544,7 +2548,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2026-12-31T21:58:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2624,5 +2629,13 @@
         "sha256": "f711847789547a0e40b2e82d1d111e4716ce30f294f9984b0a0eea7447a9264a"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2026-12-31T11:18:00+05:00",
+    "2026-12-31T13:58:00+05:00",
+    "2026-12-31T16:38:00+05:00",
+    "2026-12-31T19:18:00+05:00",
+    "2026-12-31T21:58:00+05:00"
+  ],
+  "provider": "direct"
 }
