@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "mdcat-respiratory-system",
   "createdAt": "2026-12-31T05:53:20.720100+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "mdcat-respiratory-system",
     "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
@@ -2732,5 +2732,8 @@
     "2026-12-31T19:18:00+05:00",
     "2026-12-31T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
