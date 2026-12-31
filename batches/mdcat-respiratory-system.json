@@ -1336,6 +1336,239 @@
       "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
     }
   },
-  "parts": [],
+  "parts": [
+    {
+      "part": 1,
+      "directory": "part-01",
+      "sourceQuestionNumbers": [
+        33,
+        76
+      ],
+      "count": 2,
+      "durationSeconds": 83,
+      "sha256": "714eb29ce57197158a70fc0bfa35bfec397e1ebb166d9f82828bfe3bd5be3aa3",
+      "manifest": {
+        "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-31T05:53:20.250561+00:00",
+        "sourceContentHash": "0f04181f6b188edcf4f5db1a571e098c792517a47072bdee5c92ad0c48ac660c",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8978042534,
+          "sha": "71f92c35c197c33fedc56f2e0dccad69a9b4370b",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-31T05:53:20.250561+00:00",
+          "url": "https://mcqs-base-mgs1f7mkk-as-projects-10921176.vercel.app",
+          "publisherRunId": 52910995510
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 83,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "Under typical conditions, oxygen diffuses from alveolar air into pulmonary capillary blood because:",
+            "choices": [
+              "Alveolar oxygen partial pressure is higher than that of incoming venous blood",
+              "Blood oxygen partial pressure is higher than alveolar oxygen partial pressure",
+              "Oxygen is actively pumped through the alveolar wall",
+              "Carbon dioxide pulls oxygen into red blood cells"
+            ],
+            "correctIndex": 0,
+            "key": "c1c45bd1cb4eb7d715031840e41a45ff0635803a9ebd32af81feb0888642b2d1",
+            "sourceNumber": 33
+          },
+          {
+            "question": "Why does oxygen move from pulmonary blood into a respiring tissue?",
+            "choices": [
+              "The tissue uses oxygen, maintaining a lower oxygen partial pressure",
+              "The tissue has a higher oxygen partial pressure than blood",
+              "Haemoglobin actively pumps oxygen into every cell",
+              "Carbon dioxide changes into oxygen in the capillary"
+            ],
+            "correctIndex": 0,
+            "key": "f28608b5cf8311167849b682c34b4ea96258749327a8003a3d6061272a7949a7",
+            "sourceNumber": 76
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 29,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 29,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 30,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 31,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 32,
+            "duration": 9,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 41,
+            "duration": 26,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 67,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 68,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 69,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 70,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 78,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 1,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            33,
+            76
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-respiratory-system-part-01-714eb29ce5719715.mp4",
+        "videoSha256": "714eb29ce57197158a70fc0bfa35bfec397e1ebb166d9f82828bfe3bd5be3aa3",
+        "assetId": 976258780
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 1/5 | Q33, 76 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 1/5 · Source questions 33, 76\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 1/5 | Q33, 76 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 1/5 · Source questions 33, 76\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 1/5 | Q33, 76 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 1/5 · Source questions 33, 76\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 1/5 | Q33, 76 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 1/5 · Source questions 33, 76\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "short"
+        }
+      }
+    }
+  ],
   "thinkingSeconds": 3
 }
