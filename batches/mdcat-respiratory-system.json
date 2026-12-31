@@ -2081,6 +2081,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        55,
+        65
+      ],
+      "count": 2,
+      "durationSeconds": 66,
+      "sha256": "2fe33cf2313813bfaf27497918ac3ba37adc736c3301d57c797fe5f6fe6bac4c",
+      "manifest": {
+        "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-31T05:53:20.250561+00:00",
+        "sourceContentHash": "0f04181f6b188edcf4f5db1a571e098c792517a47072bdee5c92ad0c48ac660c",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8978042534,
+          "sha": "71f92c35c197c33fedc56f2e0dccad69a9b4370b",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-31T05:53:20.250561+00:00",
+          "url": "https://mcqs-base-mgs1f7mkk-as-projects-10921176.vercel.app",
+          "publisherRunId": 52910995510
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 66,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A smaller fraction of carbon dioxide is carried by binding to:",
+            "choices": [
+              "Proteins including haemoglobin",
+              "Alveolar surfactant only",
+              "Tracheal cartilage",
+              "The diaphragm"
+            ],
+            "correctIndex": 0,
+            "key": "3d90308eb72cc1f7bcc6dddffc30502d7ee691cd9de993dea338975d42eb65ec",
+            "sourceNumber": 55
+          },
+          {
+            "question": "Voluntary breath-holding eventually becomes difficult largely because:",
+            "choices": [
+              "Carbon dioxide rises and stimulates respiratory drive",
+              "All oxygen instantly disappears from the blood",
+              "The alveoli stop containing any gas",
+              "The diaphragm permanently loses its nerve supply"
+            ],
+            "correctIndex": 0,
+            "key": "252c4f5622bde55de5b3bf5ba30cad9575dc229439be72fb2cd2cfaaa724b6eb",
+            "sourceNumber": 65
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 18,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 20,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 21,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 26,
+            "duration": 24,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 50,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 51,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 52,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 53,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 61,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            55,
+            65
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-respiratory-system-part-04-2fe33cf2313813bf.mp4",
+        "videoSha256": "2fe33cf2313813bfaf27497918ac3ba37adc736c3301d57c797fe5f6fe6bac4c",
+        "assetId": 976270587
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q55, 65 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 4/5 · Source questions 55, 65\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q55, 65 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 4/5 · Source questions 55, 65\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q55, 65 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 4/5 · Source questions 55, 65\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q55, 65 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 4/5 · Source questions 55, 65\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
