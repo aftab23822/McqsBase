@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "mdcat-respiratory-system",
+  "createdAt": "2026-12-31T05:53:20.720100+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "mdcat-respiratory-system",
+    "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+    "url": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 8978042534,
+      "sha": "71f92c35c197c33fedc56f2e0dccad69a9b4370b",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2026-12-31T05:53:20.250561+00:00",
+      "url": "https://mcqs-base-mgs1f7mkk-as-projects-10921176.vercel.app",
+      "publisherRunId": 52910995510
+    },
+    "fetchedAt": "2026-12-31T05:53:20.250561+00:00",
+    "contentHash": "0f04181f6b188edcf4f5db1a571e098c792517a47072bdee5c92ad0c48ac660c",
+    "questions": [
+      {
+        "question": "Which structure is the main site of gas exchange between air and blood in the lungs?",
+        "choices": [
+          "Trachea",
+          "Primary bronchus",
+          "Alveolus",
+          "Larynx"
+        ],
+        "key": "96429f2ce115e9445eb80e907a554ae9e20b8e8b36b85b4c66ca4921b0c81b1a",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "Which sequence correctly traces air from the trachea toward the gas-exchange surface?",
+        "choices": [
+          "Trachea, bronchi, bronchioles, alveoli",
+          "Trachea, alveoli, bronchi, bronchioles",
+          "Trachea, bronchioles, larynx, alveoli",
+          "Trachea, pharynx, bronchi, alveoli"
+        ],
+        "key": "3e23b8f86c4d684f3fb4f4b25570a33a6b71ece8994c2c93ecd321e54150c8e5",
+        "sourceNumber": 2,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the primary role of the conducting zone of the respiratory system?",
+        "choices": [
+          "Exchange oxygen with pulmonary blood",
+          "Move, warm, moisten and filter incoming air",
+          "Produce most of the body's carbon dioxide",
+          "Carry oxygen from tissues to the heart"
+        ],
+        "key": "18c6843b110c30ba4b40c62940a7ad0ad37efb1ed7d5dfa0309ec3b28111b792",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which structure helps prevent food from entering the lower respiratory tract during swallowing?",
+        "choices": [
+          "Epiglottis",
+          "Alveolus",
+          "Diaphragm",
+          "Pleural membrane"
+        ],
+        "key": "fff0c31205e78cef5b19d5dccd16e2f24d923dea79716d7ccea479490e6baa40",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "The trachea remains open partly because its wall contains rings of which material?",
+        "choices": [
+          "Hyaline cartilage",
+          "Compact bone",
+          "Elastic cartilage only",
+          "Skeletal muscle only"
+        ],
+        "key": "7d67e1771a02e15a7ad4066ec0870ccb8aa1d711cbd1da956d2c7c8b56f3d310",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main function of cilia lining much of the conducting airway?",
+        "choices": [
+          "Pump blood through the lungs",
+          "Move mucus and trapped particles toward the pharynx",
+          "Secrete haemoglobin into the airway",
+          "Increase the thickness of the alveolar wall"
+        ],
+        "key": "f166fbcebbbed76cea67e6c11f5315ec998ce67085aac685ab5f34b9fa65ee28",
+        "sourceNumber": 6,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which cells produce pulmonary surfactant?",
+        "choices": [
+          "Type I alveolar cells",
+          "Type II alveolar cells",
+          "Red blood cells",
+          "Bronchial cartilage cells"
+        ],
+        "key": "0309f82ab51582385c4ed5877f0d8029b5c8532d1a8373916e597af390d53123",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "What is a key effect of pulmonary surfactant?",
+        "choices": [
+          "It raises alveolar surface tension",
+          "It reduces the tendency of alveoli to collapse",
+          "It blocks oxygen diffusion",
+          "It contracts the diaphragm"
+        ],
+        "key": "26b8e4c6263c27e8693057a9e4746512d2a0bc8908c7ca38550953f2b0a37f07",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which alveolar cell type forms most of the thin surface across which gases diffuse?",
+        "choices": [
+          "Type I alveolar cell",
+          "Type II alveolar cell",
+          "Goblet cell",
+          "Ciliated tracheal cell"
+        ],
+        "key": "d907598fcbdb2cb3b188fefc9d681dfe53e57debc696255d72bcbdda8ab2d5bc",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "The pleural fluid between the two pleural layers primarily helps to:",
+        "choices": [
+          "Digest inhaled particles",
+          "Reduce friction as the lungs move",
+          "Carry oxygen into the alveoli",
+          "Close the bronchi during inhalation"
+        ],
+        "key": "fd9d178c53d66908001675a5e7c4dfca8d924b11842679eb7ff81f7ab1b52269",
+        "sourceNumber": 10,
+        "correctIndex": 1
+      },
+      {
+        "question": "Which muscle is the principal muscle of quiet inhalation?",
+        "choices": [
+          "Diaphragm",
+          "Rectus abdominis",
+          "Internal intercostal muscles",
+          "Biceps brachii"
+        ],
+        "key": "28be41027642376cbec92b78bb6f30d3cfa375dadc0da263087645b68e1f66a9",
+        "sourceNumber": 11,
+        "correctIndex": 0
+      },
+      {
+        "question": "During quiet inhalation, the external intercostal muscles generally:",
+        "choices": [
+          "Raise the ribs and expand the thoracic cavity",
+          "Lower the ribs and reduce thoracic volume",
+          "Compress the abdominal organs without moving the ribs",
+          "Close the glottis"
+        ],
+        "key": "af90a1bb02f81ac02839c75c0b98dac926d395454c98c171c83a241e7ed96a0d",
+        "sourceNumber": 12,
+        "correctIndex": 0
+      },
+      {
+        "question": "During quiet inhalation, what happens to the volume of the thoracic cavity?",
+        "choices": [
+          "It increases",
+          "It decreases",
+          "It remains exactly constant",
+          "It alternates without changing lung pressure"
+        ],
+        "key": "1f9099bbc3bfa341b8fab675b986d0c90daffa79cb3c1f7bb161463ea5ea418d",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "As lung volume increases during inhalation, alveolar pressure briefly becomes:",
+        "choices": [
+          "Higher than atmospheric pressure",
+          "Lower than atmospheric pressure",
+          "Equal to blood pressure",
+          "Zero absolute pressure"
+        ],
+        "key": "830b49788d8e590d0d050d45affe35d8aac87db55bd43e2523efe99dda3334aa",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "Air flows into the lungs when:",
+        "choices": [
+          "Alveolar pressure is lower than atmospheric pressure",
+          "Alveolar pressure is higher than atmospheric pressure",
+          "Pulmonary blood pressure is lower than atmospheric pressure",
+          "The oxygen concentration in blood is zero"
+        ],
+        "key": "5f2bf5714eb2c49ecd563e750c05df38258093450c13c46dac1fa33ae848b4a0",
+        "sourceNumber": 15,
+        "correctIndex": 0
+      },
+      {
+        "question": "During quiet expiration in a healthy person, air leaves the lungs mainly because:",
+        "choices": [
+          "The diaphragm contracts more strongly",
+          "Elastic recoil reduces lung volume and raises alveolar pressure",
+          "Alveolar pressure falls below atmospheric pressure",
+          "The external intercostals pull the ribs upward"
+        ],
+        "key": "70c4dccb692db20010954daaf50523d0a401aa426a318288e2a097a6db2d3407",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "When the diaphragm relaxes after quiet inhalation, it generally:",
+        "choices": [
+          "Returns to a more dome-shaped position",
+          "Flattens further",
+          "Pulls the trachea into the alveoli",
+          "Raises alveolar oxygen partial pressure by active pumping"
+        ],
+        "key": "b88e68450a451fa8477dc4f3f8c21138b1c0969d90a753f96989796c025721d3",
+        "sourceNumber": 17,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pressure is normally slightly below atmospheric pressure in the pleural cavity at rest?",
+        "choices": [
+          "Intrapleural pressure",
+          "Alveolar pressure throughout the entire breath",
+          "Arterial pressure",
+          "Osmotic pressure"
+        ],
+        "key": "1c333fefd9186d7b945e1d9bfa0c87bb7d33b26c497d236965c23849959e06f1",
+        "sourceNumber": 18,
+        "correctIndex": 0
+      },
+      {
+        "question": "If the pleural cavity is opened to outside air, what is a likely immediate effect on the affected lung?",
+        "choices": [
+          "It may recoil inward and collapse",
+          "It expands permanently",
+          "Its alveoli begin producing cartilage",
+          "Its air pressure becomes lower than absolute zero"
+        ],
+        "key": "0c5952a3c772fc4715f39250cb9210c250e0266c98ead02e16f38ea708e864ab",
+        "sourceNumber": 19,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best describes Boyle's law as applied to breathing at constant temperature?",
+        "choices": [
+          "Pressure varies inversely with volume",
+          "Pressure varies directly with volume",
+          "Gas volume is independent of pressure",
+          "Temperature always falls when pressure rises"
+        ],
+        "key": "7304d3b4a1bdb42a8a61da83b1240480523c38a067289ca768b357c7f019efe2",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person takes a normal breath of 500 mL. What is this volume called?",
+        "choices": [
+          "Tidal volume",
+          "Residual volume",
+          "Inspiratory reserve volume",
+          "Vital capacity"
+        ],
+        "key": "a7e3c5d67e7751145283d03aefa174a4902cbb7be5297ff9dea82d14bcb95c3a",
+        "sourceNumber": 21,
+        "correctIndex": 0
+      },
+      {
+        "question": "The additional air that can be forcibly inhaled after a normal inhalation is the:",
+        "choices": [
+          "Inspiratory reserve volume",
+          "Expiratory reserve volume",
+          "Residual volume",
+          "Tidal volume"
+        ],
+        "key": "efd83fac6648fcbffe8c582db5da9eeedc83904b274b5ac6c1402527933d9f2b",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "The additional air that can be forcibly exhaled after a normal exhalation is the:",
+        "choices": [
+          "Expiratory reserve volume",
+          "Inspiratory reserve volume",
+          "Residual volume",
+          "Tidal volume"
+        ],
+        "key": "b70ff73714e9788d995e6ab4ec384e4245ab0fdada46af4bb777a18825f3e386",
+        "sourceNumber": 23,
+        "correctIndex": 0
+      },
+      {
+        "question": "Air remaining in the lungs after the strongest possible expiration is called:",
+        "choices": [
+          "Residual volume",
+          "Tidal volume",
+          "Inspiratory reserve volume",
+          "Vital capacity"
+        ],
+        "key": "9bb946f031ac0e3c5a018be67b80fe3e4fe87e83e96573db728a0976ad14df42",
+        "sourceNumber": 24,
+        "correctIndex": 0
+      },
+      {
+        "question": "Vital capacity equals which combination of volumes?",
+        "choices": [
+          "Tidal volume plus inspiratory and expiratory reserve volumes",
+          "Residual volume plus tidal volume only",
+          "Inspiratory reserve volume plus residual volume only",
+          "Tidal volume plus residual volume only"
+        ],
+        "key": "1ee2ddd3b114653ddd2333714b3192fa2ba28069ad53ffbb836fa32b7e3dfc2d",
+        "sourceNumber": 25,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person's tidal volume is 500 mL, inspiratory reserve volume is 2,500 mL, and expiratory reserve volume is 1,000 mL. What is the vital capacity?",
+        "choices": [
+          "3,000 mL",
+          "3,500 mL",
+          "4,000 mL",
+          "4,500 mL"
+        ],
+        "key": "52ebbd8d1994e103323226467ac5025e882264d1b8d685f8bbfb94e12a5c535d",
+        "sourceNumber": 26,
+        "correctIndex": 2
+      },
+      {
+        "question": "If tidal volume is 450 mL and breathing rate is 12 breaths per minute, what is the minute ventilation?",
+        "choices": [
+          "3.75 L/min",
+          "5.4 L/min",
+          "12.45 L/min",
+          "54 L/min"
+        ],
+        "key": "908a2e9f69d28f16da14572be322eee503a049c9bad7ae46c0b56fa974606d22",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "If a breath has a tidal volume of 500 mL and anatomical dead space is 150 mL, how much fresh air reaches the gas-exchanging region per breath?",
+        "choices": [
+          "150 mL",
+          "350 mL",
+          "500 mL",
+          "650 mL"
+        ],
+        "key": "20772d5c5d3011ac1cbdb7a7730b0678b6eef336d6ae143f06d05aa87341e62c",
+        "sourceNumber": 28,
+        "correctIndex": 1
+      },
+      {
+        "question": "With an alveolar ventilation of 4.2 L/min and a breathing rate of 12 breaths/min, what is the alveolar ventilation per breath?",
+        "choices": [
+          "0.25 L",
+          "0.35 L",
+          "0.50 L",
+          "3.50 L"
+        ],
+        "key": "58a6911bcc1888731f49003efe707d3b6fb42d63d3bd5b1254aef7bfff741b66",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "Why does simple spirometry not directly measure residual volume?",
+        "choices": [
+          "Residual air cannot be exhaled into the spirometer",
+          "Residual volume exists only during inhalation",
+          "The spirometer measures blood volume instead",
+          "Residual volume is always equal to tidal volume"
+        ],
+        "key": "7884ea92f1605c06fe8dd97e1c3e6007c6126e2e61963be33a2c5ec95a137dba",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which change would generally increase alveolar ventilation, assuming the same dead-space volume?",
+        "choices": [
+          "Increasing tidal volume while keeping rate constant",
+          "Reducing tidal volume while keeping rate constant",
+          "Increasing dead-space volume while keeping tidal volume constant",
+          "Stopping all respiratory muscle activity"
+        ],
+        "key": "0b0ef28b58f34d153b65b5bfea4773ad1a6f929153d9663ea2a5e1ef4104ddab",
+        "sourceNumber": 31,
+        "correctIndex": 0
+      },
+      {
+        "question": "Gas diffusion across the alveolar-capillary membrane is driven most directly by differences in:",
+        "choices": [
+          "Partial pressure of each gas",
+          "Molecular colour",
+          "Blood cell size alone",
+          "Airway cartilage thickness"
+        ],
+        "key": "6c0bbd0b244a2c8bc08d0dd4bdda47145a8ec8fdba0645577e977b08c9d43330",
+        "sourceNumber": 32,
+        "correctIndex": 0
+      },
+      {
+        "question": "Under typical conditions, oxygen diffuses from alveolar air into pulmonary capillary blood because:",
+        "choices": [
+          "Alveolar oxygen partial pressure is higher than that of incoming venous blood",
+          "Blood oxygen partial pressure is higher than alveolar oxygen partial pressure",
+          "Oxygen is actively pumped through the alveolar wall",
+          "Carbon dioxide pulls oxygen into red blood cells"
+        ],
+        "key": "c1c45bd1cb4eb7d715031840e41a45ff0635803a9ebd32af81feb0888642b2d1",
+        "sourceNumber": 33,
+        "correctIndex": 0
+      },
+      {
+        "question": "At systemic tissues, oxygen normally diffuses from blood into cells because:",
+        "choices": [
+          "Cellular oxygen partial pressure is lower than that in arterial blood",
+          "Cellular oxygen partial pressure is always higher than arterial blood",
+          "Blood has no oxygen partial pressure",
+          "Oxygen moves only when haemoglobin is absent"
+        ],
+        "key": "17d2389a5ec94d4ac56cb458e7ab0168a724ccbd02d298b9191e92adbb5aaf67",
+        "sourceNumber": 34,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the lungs, carbon dioxide usually diffuses from pulmonary capillary blood into alveoli because:",
+        "choices": [
+          "Blood carbon dioxide partial pressure is higher than alveolar carbon dioxide partial pressure",
+          "Alveolar carbon dioxide partial pressure is higher than blood",
+          "Carbon dioxide is carried only as a gas bubble",
+          "The alveolar wall actively pumps carbon dioxide outward"
+        ],
+        "key": "a4a6291458a89c24a287aa6db85530e3ae62ab2230bf9e5decdb34ff5c68b6eb",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature helps make alveoli efficient for gas exchange?",
+        "choices": [
+          "Large combined surface area and thin walls",
+          "Thick walls and a small surface area",
+          "A cartilage layer around every air sac",
+          "No contact with capillaries"
+        ],
+        "key": "482c657bf79debbfc60869a96dfc61d5029e8a38c1078971b42a97248713f9a0",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "The pulmonary respiratory membrane includes the alveolar lining and:",
+        "choices": [
+          "The capillary wall and intervening thin layers",
+          "The tracheal cartilage rings only",
+          "The diaphragm and abdominal wall",
+          "The pleural cavity and ribs only"
+        ],
+        "key": "c10d0c97df8b09171fd53c3eda7620a75a67016aeb06c27df8a5813b5ac06f41",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "If the alveolar-capillary membrane becomes thicker, diffusion of gases across it will generally:",
+        "choices": [
+          "Become slower",
+          "Become faster in every circumstance",
+          "Stop depending on partial pressure",
+          "Change into active transport"
+        ],
+        "key": "f5271d6c8dfde8f71098c7dc6365c11cbe1bdb6d8e08d8d18a181aa58aeef88d",
+        "sourceNumber": 38,
+        "correctIndex": 0
+      },
+      {
+        "question": "Fluid filling part of the alveolar space would most directly interfere with:",
+        "choices": [
+          "Diffusion of gases between alveolar air and blood",
+          "Cartilage formation in the trachea",
+          "The opening of the mouth",
+          "Production of red blood cells in bone marrow"
+        ],
+        "key": "a0b8b35e24bc51f1c64fcfad3a6e515fa790da2105631605ebf9c44aaa0f38d2",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "A reduction in the number of functioning alveoli would most likely reduce:",
+        "choices": [
+          "Available gas-exchange surface area",
+          "The number of tracheal cartilage rings immediately",
+          "The oxygen content of inspired air",
+          "The length of the oesophagus"
+        ],
+        "key": "f893687f5dcb27f5a0a42d9e1cb369db952d1812e58968cc6c2a4f227b6a0128",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which blood vessels carry deoxygenated blood from the right ventricle toward the lungs?",
+        "choices": [
+          "Pulmonary arteries",
+          "Pulmonary veins",
+          "Aorta",
+          "Coronary veins"
+        ],
+        "key": "2007a79618781efb8932325e7128ce5f7f5f1372711187103edcf3144e4d85ee",
+        "sourceNumber": 41,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which vessels normally return oxygenated blood from the lungs to the heart?",
+        "choices": [
+          "Pulmonary veins",
+          "Pulmonary arteries",
+          "Venae cavae",
+          "Hepatic portal veins"
+        ],
+        "key": "399f63ac16f921ad1b143c53f95e115b4d2ac94dc8b70df9f4ec94413ddc1f39",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "Most oxygen in blood is transported:",
+        "choices": [
+          "Bound reversibly to haemoglobin",
+          "Dissolved freely in plasma",
+          "As bicarbonate ions",
+          "Attached to platelets"
+        ],
+        "key": "3b9432a914b3360125eb2ab259cd808e74ae0922a4949894a251630cec42901c",
+        "sourceNumber": 43,
+        "correctIndex": 0
+      },
+      {
+        "question": "The oxygen-binding pigment in red blood cells is:",
+        "choices": [
+          "Haemoglobin",
+          "Myosin",
+          "Fibrin",
+          "Insulin"
+        ],
+        "key": "e43cfc68103913c84170e2d9ad33fa71525eb05cabb68c9a294782287c275b39",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "One haemoglobin molecule can bind up to how many oxygen molecules?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "key": "568f4988a51c39cbb3d50d359dc1ce517cdd1a9c88c3085df3dbc11b4cd643ff",
+        "sourceNumber": 45,
+        "correctIndex": 3
+      },
+      {
+        "question": "What does oxygen saturation of haemoglobin describe?",
+        "choices": [
+          "The proportion of available haemoglobin oxygen-binding sites occupied by oxygen",
+          "The percentage of plasma made of oxygen",
+          "The number of alveoli in each lung",
+          "The amount of carbon dioxide dissolved in air"
+        ],
+        "key": "31bc3408a2843ee7d6988b0c375f585a248a142ed4c88dbfedc8cac25dfe5be5",
+        "sourceNumber": 46,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which condition generally encourages haemoglobin to release oxygen in metabolically active tissues?",
+        "choices": [
+          "Higher carbon dioxide and lower pH",
+          "Lower carbon dioxide and higher pH",
+          "Lower temperature and lower carbon dioxide",
+          "A complete absence of hydrogen ions"
+        ],
+        "key": "50fc6a10114e885b81e354326ce4fb3e47052e48a85da41448e622c6fa50243a",
+        "sourceNumber": 47,
+        "correctIndex": 0
+      },
+      {
+        "question": "The Bohr effect refers to the influence of increased carbon dioxide or hydrogen ion concentration on haemoglobin's:",
+        "choices": [
+          "Reduced affinity for oxygen",
+          "Increased production of red blood cells",
+          "Conversion into a plasma protein",
+          "Inability to bind carbon dioxide"
+        ],
+        "key": "d7c71712e29a7472bf573ad67d3d067bfce6cfff9e51f74d6719f2ed650041b0",
+        "sourceNumber": 48,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the lungs, oxygen loading onto haemoglobin is favoured by:",
+        "choices": [
+          "Relatively high oxygen partial pressure",
+          "Very low oxygen partial pressure",
+          "Complete absence of alveolar ventilation",
+          "A large rise in blood carbon dioxide only"
+        ],
+        "key": "3928e567764d18913fa0216da0144599be4d0522e26b36cc240ccbf31c8496fb",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "Most carbon dioxide in blood is transported in which form?",
+        "choices": [
+          "Bicarbonate ions",
+          "Oxygen bound to haemoglobin",
+          "Carbon monoxide",
+          "Undissolved gas bubbles"
+        ],
+        "key": "b0a909da98aa3ebb39ca56bd9d42608df479f607058378f09d3daf831cab075d",
+        "sourceNumber": 50,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which enzyme speeds the reversible conversion of carbon dioxide and water into carbonic acid?",
+        "choices": [
+          "Carbonic anhydrase",
+          "Pepsin",
+          "Amylase",
+          "Catalase only"
+        ],
+        "key": "9cd41c3277741e846ec038dffccc67d602ba0de5299f10784dd43260c6419c9e",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "Carbonic acid in blood can dissociate into:",
+        "choices": [
+          "Hydrogen ions and bicarbonate ions",
+          "Oxygen and glucose",
+          "Nitrogen and water",
+          "Haemoglobin and chloride"
+        ],
+        "key": "29db5fc2d614e1d2d3b823939265339be64fde80a396741622795e782e7fdfcb",
+        "sourceNumber": 52,
+        "correctIndex": 0
+      },
+      {
+        "question": "In systemic tissues, carbon dioxide entering red blood cells is commonly converted into:",
+        "choices": [
+          "Bicarbonate and hydrogen ions",
+          "Oxygen and nitrogen",
+          "Glucose and oxygen",
+          "Chloride and haemoglobin only"
+        ],
+        "key": "03b8a19f7eda475aaf66828dfb6441a571c47fd12fd901724f2fdae97fac6def",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "In the lungs, bicarbonate can be converted back to carbon dioxide, which then:",
+        "choices": [
+          "Diffuses into alveoli and is exhaled",
+          "Binds permanently to platelets",
+          "Becomes oxygen inside the alveolus",
+          "Moves into bone marrow"
+        ],
+        "key": "fb8274b900901f6dd38bb88420feb5041c63bb0afbf5e2ef7b29fdf1eacf4832",
+        "sourceNumber": 54,
+        "correctIndex": 0
+      },
+      {
+        "question": "A smaller fraction of carbon dioxide is carried by binding to:",
+        "choices": [
+          "Proteins including haemoglobin",
+          "Alveolar surfactant only",
+          "Tracheal cartilage",
+          "The diaphragm"
+        ],
+        "key": "3d90308eb72cc1f7bcc6dddffc30502d7ee691cd9de993dea338975d42eb65ec",
+        "sourceNumber": 55,
+        "correctIndex": 0
+      },
+      {
+        "question": "The chloride shift in red blood cells is associated with movement of chloride ions as:",
+        "choices": [
+          "Bicarbonate leaves or enters the red blood cell",
+          "Oxygen binds to the alveolar wall",
+          "Haemoglobin leaves the blood",
+          "Carbon dioxide becomes nitrogen"
+        ],
+        "key": "d74f0e79de0a0d6f773a28a94798c9a049a34ce29d45c016f7461a65065a3ce6",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why can a rise in carbon dioxide affect blood pH?",
+        "choices": [
+          "Carbon dioxide participates in a reversible reaction that produces hydrogen ions",
+          "Carbon dioxide destroys all plasma water",
+          "Carbon dioxide is identical to a strong base",
+          "Carbon dioxide removes every bicarbonate ion"
+        ],
+        "key": "f46a5963a0c1c0e5865e532072568202905bc398ad550c2a71f46ea511d4bea5",
+        "sourceNumber": 57,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which part of the brainstem is most closely associated with basic generation of respiratory rhythm?",
+        "choices": [
+          "Medulla oblongata",
+          "Cerebellar cortex",
+          "Occipital lobe",
+          "Spinal cord lumbar enlargement only"
+        ],
+        "key": "dd5fec56d1b9e87380662bf20d3469835ed6cd90faf440d102c62a443a40bbcf",
+        "sourceNumber": 58,
+        "correctIndex": 0
+      },
+      {
+        "question": "The pons contributes to breathing chiefly by:",
+        "choices": [
+          "Modulating respiratory pattern and transitions",
+          "Producing haemoglobin",
+          "Exchanging gases with the blood",
+          "Forming surfactant"
+        ],
+        "key": "b650a56a3e372c2209cf07eb7d236d26783e9cee236fd7810dcbcc56669c5a6c",
+        "sourceNumber": 59,
+        "correctIndex": 0
+      },
+      {
+        "question": "In healthy people, a rise in arterial carbon dioxide generally stimulates ventilation primarily through:",
+        "choices": [
+          "Chemoreceptor responses to increased carbon dioxide and hydrogen ions",
+          "Direct contraction of alveolar cells",
+          "Loss of all sensory input from the lungs",
+          "A fall in body temperature alone"
+        ],
+        "key": "ddfadb393111f96b4c8e6ff19539fd72927600c8238b654911424a2490e039cf",
+        "sourceNumber": 60,
+        "correctIndex": 0
+      },
+      {
+        "question": "Central chemoreceptors respond most directly to changes in:",
+        "choices": [
+          "Hydrogen ion concentration in brain extracellular fluid influenced by carbon dioxide",
+          "Oxygen in the stomach",
+          "Glucose inside alveolar air",
+          "Nitrogen concentration in the skin"
+        ],
+        "key": "6db1f9e8bff29039152f4d5f9629062cd8197521ec19e8492f156d658f63aa0d",
+        "sourceNumber": 61,
+        "correctIndex": 0
+      },
+      {
+        "question": "Peripheral chemoreceptors are located mainly in the:",
+        "choices": [
+          "Carotid and aortic bodies",
+          "Alveolar sacs",
+          "Pulmonary veins only",
+          "Diaphragm tendons"
+        ],
+        "key": "182bd2b85ed7502db05f66150af48c15ad76c245b229a972ed197870c5db159a",
+        "sourceNumber": 62,
+        "correctIndex": 0
+      },
+      {
+        "question": "A substantial fall in arterial oxygen can stimulate breathing through:",
+        "choices": [
+          "Peripheral chemoreceptors",
+          "Type II alveolar cells acting as the sole respiratory centre",
+          "The liver's bile ducts",
+          "The oesophageal sphincter"
+        ],
+        "key": "c44c4ea37d5c37597ff60412913f92c441cd10130b16051b33b89088cedcc107",
+        "sourceNumber": 63,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which situation would most likely increase breathing rate through chemoreceptor feedback?",
+        "choices": [
+          "A rise in arterial carbon dioxide",
+          "A fall in carbon dioxide with stable pH and oxygen",
+          "A rise in oxygen with unchanged carbon dioxide",
+          "A decrease in body carbon dioxide production to zero"
+        ],
+        "key": "f94b7f143a6257541e1efe7d9674f5ca37021d4119df54b6d52a95dcbd2fbf66",
+        "sourceNumber": 64,
+        "correctIndex": 0
+      },
+      {
+        "question": "Voluntary breath-holding eventually becomes difficult largely because:",
+        "choices": [
+          "Carbon dioxide rises and stimulates respiratory drive",
+          "All oxygen instantly disappears from the blood",
+          "The alveoli stop containing any gas",
+          "The diaphragm permanently loses its nerve supply"
+        ],
+        "key": "252c4f5622bde55de5b3bf5ba30cad9575dc229439be72fb2cd2cfaaa724b6eb",
+        "sourceNumber": 65,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main purpose of coughing?",
+        "choices": [
+          "To help expel irritants or secretions from the airways",
+          "To increase oxygen binding permanently",
+          "To prevent blood from entering the heart",
+          "To close all alveoli during inhalation"
+        ],
+        "key": "9dbe21f2e36919357ea86fd83b1340eae5bc8f4c8e26f783e5fa7192e093425b",
+        "sourceNumber": 66,
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the main protective purpose of a sneeze?",
+        "choices": [
+          "To expel irritants from the nasal passages",
+          "To empty residual volume completely",
+          "To exchange gases in the stomach",
+          "To increase surfactant production instantly"
+        ],
+        "key": "cf2e72500551b3a53b7c2c42cab34e556e83d78e45896dbb6da0835b6859bd00",
+        "sourceNumber": 67,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which change is most directly associated with asthma during an episode?",
+        "choices": [
+          "Narrowing of airways due to bronchial smooth muscle constriction and inflammation",
+          "Destruction of all alveolar capillaries",
+          "Permanent closure of the trachea by bone",
+          "Increased size of the pleural cavity"
+        ],
+        "key": "3c6f55a6f84463b2064297fc362fc9bea3814b5ed9044d7eafe178d10e5aefcf",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A narrowed bronchiole most directly increases resistance to:",
+        "choices": [
+          "Airflow",
+          "Oxygen binding to haemoglobin in the blood only",
+          "Blood flow through the aorta",
+          "Diffusion of nutrients in the intestine"
+        ],
+        "key": "584ee1dead9c0cdea25f244bb80e43ca4e48aa647a14fc45aa9c610cf5b0e8bc",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which effect is expected when airway resistance rises while respiratory effort is unchanged?",
+        "choices": [
+          "Airflow tends to decrease",
+          "Airflow must double",
+          "Alveoli instantly produce more capillaries",
+          "Blood oxygen becomes independent of ventilation"
+        ],
+        "key": "0264f902350ca31d1c3690094caa26176d84422212ed815e5e05f771c256c8a0",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "Emphysema is associated with damage to alveolar walls. Which consequence follows most directly?",
+        "choices": [
+          "Reduced surface area for gas exchange and impaired elastic recoil",
+          "Increased number of intact alveolar walls",
+          "Thickened tracheal cartilage only",
+          "Permanent increase in haemoglobin production"
+        ],
+        "key": "846b5e7947ce8f5db77eee7e23fd2e8b3ead3367ba457a865b9b4fa94188c08d",
+        "sourceNumber": 71,
+        "correctIndex": 0
+      },
+      {
+        "question": "Pulmonary fibrosis can impair gas exchange because it commonly:",
+        "choices": [
+          "Thickens and stiffens lung tissue",
+          "Widens every airway without limit",
+          "Removes all carbon dioxide from blood instantly",
+          "Stops the heart from pumping"
+        ],
+        "key": "66bf9ff257babf9809424dc21f3bb1d1d64f331fbeff75990785d8d8e7d3778b",
+        "sourceNumber": 72,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement best distinguishes ventilation from respiration at the cellular level?",
+        "choices": [
+          "Ventilation moves air; cellular respiration uses molecules to release energy in cells",
+          "Ventilation is blood flow; cellular respiration is air movement",
+          "Both terms mean oxygen binding to haemoglobin only",
+          "Cellular respiration occurs only in the trachea"
+        ],
+        "key": "5104d48e8a5ea86a5c0810e92315234933790eefdb989849ada81820525804d5",
+        "sourceNumber": 73,
+        "correctIndex": 0
+      },
+      {
+        "question": "Pulmonary gas exchange refers to exchange between:",
+        "choices": [
+          "Alveolar air and pulmonary capillary blood",
+          "Systemic capillary blood and body cells",
+          "The stomach and liver",
+          "The trachea and the outside of the nose only"
+        ],
+        "key": "8f411afe74a670d9283ad4a0ce01955398e65de83542c5fe311e8cd7ea72d784",
+        "sourceNumber": 74,
+        "correctIndex": 0
+      },
+      {
+        "question": "Systemic gas exchange refers to exchange between:",
+        "choices": [
+          "Systemic capillary blood and body tissues",
+          "Alveolar air and pulmonary capillary blood",
+          "The nasal cavity and the atmosphere",
+          "The pleural fluid and the diaphragm"
+        ],
+        "key": "904e8b7181cf32aee1438a7aed8860e7b31c48963c7c27dad5435c126a8e2314",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does oxygen move from pulmonary blood into a respiring tissue?",
+        "choices": [
+          "The tissue uses oxygen, maintaining a lower oxygen partial pressure",
+          "The tissue has a higher oxygen partial pressure than blood",
+          "Haemoglobin actively pumps oxygen into every cell",
+          "Carbon dioxide changes into oxygen in the capillary"
+        ],
+        "key": "f28608b5cf8311167849b682c34b4ea96258749327a8003a3d6061272a7949a7",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "During exercise, increased carbon dioxide production by working muscles tends to:",
+        "choices": [
+          "Increase the need for ventilation",
+          "Stop pulmonary blood flow",
+          "Prevent oxygen unloading from haemoglobin",
+          "Make alveolar diffusion unnecessary"
+        ],
+        "key": "c226907201bcec8fb58192fc3e73e1f0c5812d6ac85c57adf5b2da2d2cb0a5c1",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why can breathing faster and deeper during exercise help maintain gas exchange?",
+        "choices": [
+          "It can increase fresh air delivery to alveoli and carbon dioxide removal",
+          "It converts carbon dioxide directly into oxygen",
+          "It makes the respiratory membrane thicker",
+          "It stops oxygen from entering the blood"
+        ],
+        "key": "8069bfe3373155061909f7e5e0c8930a5d6788e99bde67c484b9cac6bfaaf6ae",
+        "sourceNumber": 78,
+        "correctIndex": 0
+      },
+      {
+        "question": "At high altitude, the lower atmospheric pressure generally means that inspired oxygen partial pressure is:",
+        "choices": [
+          "Lower than at sea level",
+          "Higher than at sea level",
+          "Exactly zero",
+          "Unaffected by atmospheric pressure"
+        ],
+        "key": "f76326afb286c0e2b99a726816e4837cc6d6c21add2fe3a65d93100e5608282a",
+        "sourceNumber": 79,
+        "correctIndex": 0
+      },
+      {
+        "question": "A lower inspired oxygen partial pressure at altitude can initially reduce:",
+        "choices": [
+          "The gradient driving oxygen into pulmonary blood",
+          "The amount of nitrogen in the atmosphere to zero",
+          "The number of tracheal rings",
+          "The blood's ability to carry carbon dioxide as bicarbonate only"
+        ],
+        "key": "4ca4f35390f8de8eff173f173612ba1bb267dcbbf3e6dfc461c1dbc5566baa6f",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which term describes the amount of air moved in or out during one normal breath?",
+        "choices": [
+          "Tidal volume",
+          "Residual volume",
+          "Total lung capacity",
+          "Expiratory reserve volume"
+        ],
+        "key": "d3a1611a4ebeb8571165496626b5f6c2ef69ab1ad083a0558c1de32d85f488a2",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person breathes 15 times per minute with a tidal volume of 400 mL. What is the minute ventilation?",
+        "choices": [
+          "4.0 L/min",
+          "5.0 L/min",
+          "6.0 L/min",
+          "15.4 L/min"
+        ],
+        "key": "1b435fc17bd18d07921cf120853e2f310999252d2e7e6fe9b738e5700a03f58f",
+        "sourceNumber": 82,
+        "correctIndex": 2
+      },
+      {
+        "question": "A person has tidal volume 600 mL, dead space 150 mL and a breathing rate of 10 breaths/min. What is alveolar ventilation?",
+        "choices": [
+          "3.0 L/min",
+          "4.5 L/min",
+          "6.0 L/min",
+          "7.5 L/min"
+        ],
+        "key": "ff229034117b53361bafae7969c01f762cc70836937a6c72f097697fede3ac0a",
+        "sourceNumber": 83,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two people have the same minute ventilation. One breathes rapidly and shallowly, while the other breathes more slowly and deeply. Which may have greater alveolar ventilation, if dead space per breath is the same?",
+        "choices": [
+          "The person breathing more slowly and deeply",
+          "The person breathing rapidly and shallowly",
+          "Both must have zero alveolar ventilation",
+          "Neither, because dead space is irrelevant"
+        ],
+        "key": "afab5efcafd6969c3dd92fa9031a7972efa31774ccc889254d543a936d3fbcbe",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about anatomical dead space is correct?",
+        "choices": [
+          "It is air in conducting passages that does not directly exchange gases",
+          "It is the blood volume inside pulmonary capillaries",
+          "It is the air remaining after maximal expiration",
+          "It is the total volume of both lungs"
+        ],
+        "key": "508ff6ee985ff9610ec4cd5a08ffd44cdabeba60e2a38dce5bb9ce7be510d605",
+        "sourceNumber": 85,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which part of the respiratory tract is shared by air and food before their pathways separate?",
+        "choices": [
+          "Pharynx",
+          "Trachea",
+          "Bronchiole",
+          "Alveolus"
+        ],
+        "key": "fff3084b60089495a850e6583275189279258bc44477fb75e02c4e12de92d345",
+        "sourceNumber": 86,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which structure connects the larynx to the primary bronchi?",
+        "choices": [
+          "Trachea",
+          "Oesophagus",
+          "Pleural cavity",
+          "Diaphragm"
+        ],
+        "key": "18ec79292d18ffac125117c5aee5592be58970ae017f0116bde44fdbdcd48acb",
+        "sourceNumber": 87,
+        "correctIndex": 0
+      },
+      {
+        "question": "The right and left primary bronchi enter the:",
+        "choices": [
+          "Lungs",
+          "Stomach",
+          "Pulmonary veins",
+          "Pleural cavity"
+        ],
+        "key": "6d0f605c28ed19ccf4bf5216671cbb043578bedc1adcba2a64e7ab1da6b9081a",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feature is characteristic of bronchioles compared with the trachea?",
+        "choices": [
+          "They are smaller airways with smooth muscle and no cartilage rings",
+          "They are the main gas-exchange sacs",
+          "They contain the vocal cords",
+          "They are lined by bone"
+        ],
+        "key": "6537642506cb648610d3892fa586debdb78a0b92aea143b6496d943eab1458c2",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which change in bronchiolar smooth muscle would widen the airway?",
+        "choices": [
+          "Relaxation",
+          "Contraction",
+          "Calcification",
+          "Conversion into red blood cells"
+        ],
+        "key": "a2bae280726b61ec2059b46d7f4ff564f675e47dde6308b2cd2bd4e4a24502ec",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does narrowing a small airway have a notable effect on resistance?",
+        "choices": [
+          "A smaller radius greatly increases resistance to airflow",
+          "A smaller radius eliminates all pressure gradients",
+          "Airway resistance depends only on blood colour",
+          "Narrowing increases airway volume"
+        ],
+        "key": "48999974ef7d83693c72302dfcf8322f83605042f778ce8a52bdae04d522c7ea",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which factor helps keep the alveoli from drying out?",
+        "choices": [
+          "Moist lining of the respiratory surface",
+          "Cartilage rings within each alveolus",
+          "A dry layer of bone",
+          "Absence of pulmonary blood flow"
+        ],
+        "key": "b27e0b4ce2fdbbd1ba06bfa389d85295235c565f5fd812b942d9348f1e6bc252",
+        "sourceNumber": 92,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why must oxygen dissolve in the moist lining before crossing the alveolar membrane?",
+        "choices": [
+          "Diffusion across biological membranes occurs from the gas dissolved in the lining",
+          "Oxygen can cross only as a red blood cell",
+          "The lining converts oxygen into nitrogen",
+          "The membrane is made of cartilage"
+        ],
+        "key": "1c0002d6c53706a19c8676c26e3c3c52bcd8af67513d7786646dff9c96f1e2cf",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which combination tends to increase the rate of diffusion across a membrane?",
+        "choices": [
+          "Greater surface area and a steeper partial-pressure gradient",
+          "Smaller surface area and a thicker membrane",
+          "A weaker gradient and a longer diffusion distance",
+          "No concentration or pressure difference"
+        ],
+        "key": "eddce1a82d8d9a5bb4f059c4e08f6e7513203e2d17c4dfdbd7df749768e876e0",
+        "sourceNumber": 94,
+        "correctIndex": 0
+      },
+      {
+        "question": "If the oxygen partial pressure is equal on both sides of a membrane, net oxygen diffusion across it will be:",
+        "choices": [
+          "Zero",
+          "Always toward the blood",
+          "Always toward the alveolus",
+          "At its maximum"
+        ],
+        "key": "c49c096cb7383f550a01e431b169d38de7cc9625061f323b31213ff82b8522a8",
+        "sourceNumber": 95,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does blood leaving the lungs have more oxygen than blood arriving from the body?",
+        "choices": [
+          "It has gained oxygen by diffusion from alveoli",
+          "It has produced oxygen through cellular respiration",
+          "It has lost all haemoglobin",
+          "It has become arterial by passing through the liver"
+        ],
+        "key": "ff2c54bdd4fa2d796fb11633def4b761d0e2a7e65f431786d83bca75ac751cd9",
+        "sourceNumber": 96,
+        "correctIndex": 0
+      },
+      {
+        "question": "Why does blood arriving at the lungs generally carry more carbon dioxide than alveolar air?",
+        "choices": [
+          "It has collected carbon dioxide from tissues",
+          "It has absorbed carbon dioxide from the atmosphere through the skin",
+          "Its haemoglobin has changed into carbon dioxide",
+          "It has not passed through the heart"
+        ],
+        "key": "41be2261af8345f84bd03bb98bf01a2bf214d2230e8e582eb2197cf0dd59bc51",
+        "sourceNumber": 97,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about pulmonary arteries is correct?",
+        "choices": [
+          "They carry blood away from the heart toward the lungs",
+          "They always carry oxygen-rich blood",
+          "They return blood from the lungs to the left atrium",
+          "They carry air into the bronchi"
+        ],
+        "key": "22b2e266090c7f5c71b3a39ac9f5700d76d4c14101d194ef48b58d0cce633945",
+        "sourceNumber": 98,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which statement about pulmonary veins is correct?",
+        "choices": [
+          "They carry blood from the lungs toward the heart",
+          "They carry air from the trachea",
+          "They always contain the lowest oxygen blood",
+          "They branch directly from the right ventricle"
+        ],
+        "key": "1909a5da5921bf7c3d1f9a46a7dc37cae15ad5ce90b5f627bbcf1c79f1305c9b",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "Which pairing is correct?",
+        "choices": [
+          "Right ventricle to lungs: pulmonary artery",
+          "Lungs to left atrium: pulmonary artery",
+          "Left ventricle to lungs: pulmonary vein",
+          "Right atrium to lungs: aorta"
+        ],
+        "key": "6cc768d2955aca7cd42b174d429a71ae23108653c2f863b0b35e5477231bf205",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "521bc9e8d0edf0c9ea0ac671d2255375af54ea4915f7ab5785506ccc4943e526",
+      "sourceQuestionNumbers": [
+        33,
+        76,
+        3,
+        56,
+        95,
+        100,
+        23,
+        55,
+        65,
+        10,
+        2,
+        74,
+        28,
+        52,
+        83,
+        68,
+        57,
+        27,
+        5,
+        90,
+        58,
+        97,
+        17,
+        21,
+        71,
+        84,
+        34,
+        46,
+        69,
+        7,
+        98,
+        64,
+        13,
+        40,
+        53,
+        80,
+        44,
+        12,
+        24,
+        92,
+        18,
+        35,
+        87,
+        79,
+        41,
+        77,
+        31,
+        43,
+        88,
+        4,
+        85,
+        49,
+        72,
+        29,
+        20,
+        25,
+        1,
+        70,
+        86,
+        42,
+        75,
+        50,
+        36,
+        82,
+        11,
+        38,
+        89,
+        8,
+        54,
+        78,
+        9,
+        81,
+        48,
+        22,
+        67,
+        6,
+        47,
+        91,
+        39,
+        61,
+        14,
+        93,
+        51,
+        32,
+        62,
+        45,
+        19,
+        30,
+        99,
+        66,
+        63,
+        94,
+        37,
+        59,
+        16,
+        96,
+        15,
+        26,
+        60,
+        73
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
