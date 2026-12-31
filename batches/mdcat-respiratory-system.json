@@ -1568,6 +1568,238 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        3,
+        56
+      ],
+      "count": 2,
+      "durationSeconds": 69,
+      "sha256": "1ff8f4ced5396141bbb4d727b7ac08092e2ee0de82039fb916a980d7106732bd",
+      "manifest": {
+        "title": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceTitle": "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+        "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2026-12-31T05:53:20.250561+00:00",
+        "sourceContentHash": "0f04181f6b188edcf4f5db1a571e098c792517a47072bdee5c92ad0c48ac660c",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 8978042534,
+          "sha": "71f92c35c197c33fedc56f2e0dccad69a9b4370b",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2026-12-31T05:53:20.250561+00:00",
+          "url": "https://mcqs-base-mgs1f7mkk-as-projects-10921176.vercel.app",
+          "publisherRunId": 52910995510
+        },
+        "status": "local-preview-only",
+        "count": 2,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 69,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "What is the primary role of the conducting zone of the respiratory system?",
+            "choices": [
+              "Exchange oxygen with pulmonary blood",
+              "Move, warm, moisten and filter incoming air",
+              "Produce most of the body's carbon dioxide",
+              "Carry oxygen from tissues to the heart"
+            ],
+            "correctIndex": 1,
+            "key": "18c6843b110c30ba4b40c62940a7ad0ad37efb1ed7d5dfa0309ec3b28111b792",
+            "sourceNumber": 3
+          },
+          {
+            "question": "The chloride shift in red blood cells is associated with movement of chloride ions as:",
+            "choices": [
+              "Bicarbonate leaves or enters the red blood cell",
+              "Oxygen binds to the alveolar wall",
+              "Haemoglobin leaves the blood",
+              "Carbon dioxide becomes nitrogen"
+            ],
+            "correctIndex": 0,
+            "key": "d74f0e79de0a0d6f773a28a94798c9a049a34ce29d45c016f7461a65065a3ce6",
+            "sourceNumber": 56
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 22,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 22,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 23,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 24,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 25,
+            "duration": 6,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 31,
+            "duration": 23,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 54,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 55,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 56,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 57,
+            "duration": 7,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 64,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0010.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            3,
+            56
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#MDCAT",
+          "#MedicalEntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/mdcat-respiratory-system-part-02-1ff8f4ced5396141.mp4",
+        "videoSha256": "1ff8f4ced5396141bbb4d727b7ac08092e2ee0de82039fb916a980d7106732bd",
+        "assetId": 976262289
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q3, 56 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 3, 56\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q3, 56 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 3, 56\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q3, 56 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 3, 56\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q3, 56 | 100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+          "text": "Part 2/5 · Source questions 3, 56\n100 Respiratory System MCQs for MDCAT-Style Biology Practice\n2 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/mdcat-respiratory-system\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #MDCAT #MedicalEntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#MDCAT",
+            "#MedicalEntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/mdcat-respiratory-system",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
