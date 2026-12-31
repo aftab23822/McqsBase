@@ -1886,11 +1886,13 @@
       "verifiedPublications": 9
     },
     "mdcat-respiratory-system": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/mdcat-respiratory-system.json",
       "createdAt": "2026-12-31T05:53:20.720100+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/mdcat-respiratory-system",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2026-12-31T11:18:00+05:00",
         "2026-12-31T13:58:00+05:00",
