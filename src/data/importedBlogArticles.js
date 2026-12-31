@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "mdcat-respiratory-system": {
+    title: "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
+    excerpt:
+      "Practise airway anatomy, breathing mechanics, gas exchange, oxygen transport and respiratory control with 100 original MCQs and concise explanations.",
+    category: "Subject Guide",
+    date: "2026-12-31",
+    readTime: "33 min",
+    content: null,
+    body: readImportedBlogBody("mdcat-respiratory-system")
+  },
   "mdcat-skeletal-system-joints": {
     title: "99 Skeletal System and Joints MCQs for MDCAT-Style Biology Practice",
     excerpt:
