@@ -1617,6 +1617,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        29,
+        8,
+        84
+      ],
+      "count": 3,
+      "durationSeconds": 75,
+      "sha256": "e09e6dc64e60c37f08bef84a4f2bc2cc6b3475d2290a07b529006d8f9ab42f64",
+      "manifest": {
+        "title": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+        "sourceTitle": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+        "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2027-01-01T06:14:10.406684+00:00",
+        "sourceContentHash": "9792cf7e7ce5fe32b506fed4f271b8d8f389f472dec4e0835d5c6bf06f65591e",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 9000390547,
+          "sha": "9380ba8ea12f5a5599928085698785f5a98bd366",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2027-01-01T06:14:10.406684+00:00",
+          "url": "https://mcqs-base-ex4k6n7p2-as-projects-10921176.vercel.app",
+          "publisherRunId": 53098588410
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 75,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A small arrow points right and is reflected in a vertical mirror. Which way does the image arrow point?",
+            "choices": [
+              "Right",
+              "Left",
+              "Up",
+              "Down"
+            ],
+            "correctIndex": 1,
+            "key": "44ee95ba0d975b021058da06956780c164eeb7a42d75c509e56962fb1cd5858b",
+            "sourceNumber": 29
+          },
+          {
+            "question": "A right-pointing arrow turns 45 degrees clockwise. Which direction does it point?",
+            "choices": [
+              "Upper-right",
+              "Lower-right",
+              "Upper-left",
+              "Lower-left"
+            ],
+            "correctIndex": 1,
+            "key": "bd9d8d390e51edac0ddd677564669a1e62639d18029e3c66616f58551986ae44",
+            "sourceNumber": 8
+          },
+          {
+            "question": "A sheet is folded in half twice along perpendicular centre lines. A hole is punched at the intersection of both creases. How many distinct holes appear after opening?",
+            "choices": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "correctIndex": 0,
+            "key": "3a6272356a59b99f89ec98ebe24ec4420fd1906862bfeffaec3b8a9049e38200",
+            "sourceNumber": 84
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 15,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 18,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 22,
+            "duration": 15,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 37,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 38,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 39,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 40,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 44,
+            "duration": 19,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 63,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 64,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 65,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 66,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 70,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            29,
+            8,
+            84
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/paf-spatial-aptitude-part-02-e09e6dc64e60c37f.mp4",
+        "videoSha256": "e09e6dc64e60c37f08bef84a4f2bc2cc6b3475d2290a07b529006d8f9ab42f64",
+        "assetId": 982187189
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q29, 8, 84 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 2/5 · Source questions 29, 8, 84\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q29, 8, 84 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 2/5 · Source questions 29, 8, 84\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/paf-spatial-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q29, 8, 84 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 2/5 · Source questions 29, 8, 84\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/paf-spatial-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q29, 8, 84 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 2/5 · Source questions 29, 8, 84\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/paf-spatial-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
