@@ -2872,10 +2872,13 @@
       "scheduledAt": "2027-01-01T21:58:00+05:00",
       "receipts": {
         "facebook": {
-          "status": "QUEUE",
+          "status": "PUBLISHED",
           "postId": "1484994447096926",
           "scheduledAt": "2027-01-01T21:58:00+05:00",
-          "providerError": null
+          "providerError": null,
+          "url": "https://www.facebook.com/reel/1484994447096926/",
+          "publicUrlVerified": true,
+          "verification": "provider-post-url"
         },
         "tiktok": {
           "status": "held",
