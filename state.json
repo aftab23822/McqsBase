@@ -1904,11 +1904,13 @@
       "verifiedPublications": 9
     },
     "paf-spatial-aptitude": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/paf-spatial-aptitude.json",
       "createdAt": "2027-01-01T06:14:10.910641+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2027-01-01T11:38:00+05:00",
         "2027-01-01T14:13:00+05:00",
