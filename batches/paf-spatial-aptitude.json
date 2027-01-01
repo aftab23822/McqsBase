@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "paf-spatial-aptitude",
   "createdAt": "2027-01-01T06:14:10.910641+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "paf-spatial-aptitude",
     "title": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-01T11:38:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-01T14:13:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-01T16:48:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-01T19:23:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-01T21:58:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "32fa1fd7e352a656b0f331449850bf728baf77e135df85eabc6ca187c78ec773"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2027-01-01T11:38:00+05:00",
+    "2027-01-01T14:13:00+05:00",
+    "2027-01-01T16:48:00+05:00",
+    "2027-01-01T19:23:00+05:00",
+    "2027-01-01T21:58:00+05:00"
+  ],
+  "provider": "direct"
 }
