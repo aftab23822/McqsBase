@@ -2853,7 +2853,8 @@
         "facebook": {
           "status": "QUEUE",
           "postId": "1484994447096926",
-          "scheduledAt": "2027-01-01T21:58:00+05:00"
+          "scheduledAt": "2027-01-01T21:58:00+05:00",
+          "providerError": null
         },
         "tiktok": {
           "status": "held",
