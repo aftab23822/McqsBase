@@ -2179,6 +2179,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 4,
+      "directory": "part-04",
+      "sourceQuestionNumbers": [
+        47,
+        61,
+        59
+      ],
+      "count": 3,
+      "durationSeconds": 85,
+      "sha256": "53e20f108124b700745172fe9320cbbb4258e9c155395ad323a22302a08f1b75",
+      "manifest": {
+        "title": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+        "sourceTitle": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+        "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2027-01-01T06:14:10.406684+00:00",
+        "sourceContentHash": "9792cf7e7ce5fe32b506fed4f271b8d8f389f472dec4e0835d5c6bf06f65591e",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 9000390547,
+          "sha": "9380ba8ea12f5a5599928085698785f5a98bd366",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2027-01-01T06:14:10.406684+00:00",
+          "url": "https://mcqs-base-ex4k6n7p2-as-projects-10921176.vercel.app",
+          "publisherRunId": 53098588410
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 85,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A person faces south, turns left, then turns right. Which way do they face at the end?",
+            "choices": [
+              "North",
+              "South",
+              "East",
+              "West"
+            ],
+            "correctIndex": 1,
+            "key": "53ef4422f8486126dd7a950be0dc1b36ede90e63375c1f9056996183a3714146",
+            "sourceNumber": 47
+          },
+          {
+            "question": "Two opposite faces of a cube are red. Can both red faces be visible at the same time from one viewpoint?",
+            "choices": [
+              "Yes, always",
+              "Yes, if the cube is rotated",
+              "No, opposite faces cannot both be visible from one viewpoint",
+              "Only when the cube is painted"
+            ],
+            "correctIndex": 2,
+            "key": "9641f3625257045835401c2e86c344456661e24aeda4c8e8e1d392367f838808",
+            "sourceNumber": 61
+          },
+          {
+            "question": "A cube painted on all faces is divided into 3 equal parts along each edge. How many small cubes have paint on exactly one face?",
+            "choices": [
+              "1",
+              "6",
+              "8",
+              "12"
+            ],
+            "correctIndex": 1,
+            "key": "42d95d44fe83d7424ff67d1b195443627dbeb8afeb6be555217a3d900e4f06e0",
+            "sourceNumber": 59
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 15,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 15,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 16,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 18,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 22,
+            "duration": 22,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 44,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 45,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 46,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 47,
+            "duration": 8,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 55,
+            "duration": 18,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 74,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 75,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 76,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 80,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 4,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            47,
+            61,
+            59
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#EntryTest",
+          "#TestPreparation",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/paf-spatial-aptitude-part-04-53e20f108124b700.mp4",
+        "videoSha256": "53e20f108124b700745172fe9320cbbb4258e9c155395ad323a22302a08f1b75",
+        "assetId": 982194433
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 4/5 | Q47, 61, 59 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 4/5 · Source questions 47, 61, 59\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 4/5 | Q47, 61, 59 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 4/5 · Source questions 47, 61, 59\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/paf-spatial-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 4/5 | Q47, 61, 59 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 4/5 · Source questions 47, 61, 59\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/paf-spatial-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 4/5 | Q47, 61, 59 | 100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+          "text": "Part 4/5 · Source questions 47, 61, 59\n100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/paf-spatial-aptitude\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #EntryTest #TestPreparation #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#EntryTest",
+            "#TestPreparation",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
