@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "paf-spatial-aptitude": {
+    title: "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+    excerpt:
+      "Practise rotations, reflections, directions, cube reasoning and paper-folding problems through 100 original questions with concise explanations.",
+    category: "Subject Guide",
+    date: "2027-01-01",
+    readTime: "30 min",
+    content: null,
+    body: readImportedBlogBody("paf-spatial-aptitude")
+  },
   "mdcat-respiratory-system": {
     title: "100 Respiratory System MCQs for MDCAT-Style Biology Practice",
     excerpt:
