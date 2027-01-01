@@ -1902,6 +1902,16 @@
       ],
       "published": 10,
       "verifiedPublications": 9
+    },
+    "paf-spatial-aptitude": {
+      "status": "rendering",
+      "ledger": "batches/paf-spatial-aptitude.json",
+      "createdAt": "2027-01-01T06:14:10.910641+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
