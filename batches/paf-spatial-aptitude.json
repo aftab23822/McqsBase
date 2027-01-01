@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "paf-spatial-aptitude",
   "createdAt": "2027-01-01T06:14:10.910641+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "paf-spatial-aptitude",
     "title": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
@@ -2932,5 +2932,8 @@
     "2027-01-01T19:23:00+05:00",
     "2027-01-01T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
