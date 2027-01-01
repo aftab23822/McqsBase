@@ -1953,10 +1953,11 @@
           "verification": "provider-post-url"
         },
         "instagram": {
-          "status": "uncertain",
+          "status": "ERROR",
           "attemptedAt": "2027-01-01T11:44:52.739670+00:00",
           "scheduledAt": "2027-01-01T14:13:00+05:00",
-          "containerId": "18163822906524316"
+          "containerId": "18163822906524316",
+          "providerError": "instagram HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
         }
       }
     },
