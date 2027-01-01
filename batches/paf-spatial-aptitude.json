@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "paf-spatial-aptitude",
+  "createdAt": "2027-01-01T06:14:10.910641+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "paf-spatial-aptitude",
+    "title": "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
+    "url": "https://www.mcqsbase.com/blog/paf-spatial-aptitude",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 9000390547,
+      "sha": "9380ba8ea12f5a5599928085698785f5a98bd366",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2027-01-01T06:14:10.406684+00:00",
+      "url": "https://mcqs-base-ex4k6n7p2-as-projects-10921176.vercel.app",
+      "publisherRunId": 53098588410
+    },
+    "fetchedAt": "2027-01-01T06:14:10.406684+00:00",
+    "contentHash": "9792cf7e7ce5fe32b506fed4f271b8d8f389f472dec4e0835d5c6bf06f65591e",
+    "questions": [
+      {
+        "question": "An arrow points up. After a 90-degree clockwise turn, which way does it point?",
+        "choices": [
+          "Right",
+          "Left",
+          "Down",
+          "Up"
+        ],
+        "key": "7dfc0c97a1bca471c0381dc4640d9e2ee4a3390d0acd7d8b105822f23296c0ae",
+        "sourceNumber": 1,
+        "correctIndex": 0
+      },
+      {
+        "question": "An arrow points upper-left. It turns 180 degrees. Where does it point?",
+        "choices": [
+          "Upper-right",
+          "Lower-right",
+          "Lower-left",
+          "Upper-left"
+        ],
+        "key": "830dea266576acf5e4760e59a8732825a69c119b801997bd9804566fd7f9ac47",
+        "sourceNumber": 2,
+        "correctIndex": 1
+      },
+      {
+        "question": "An arrow points down. After a 90-degree anticlockwise turn, which way does it point?",
+        "choices": [
+          "Right",
+          "Left",
+          "Up",
+          "Down"
+        ],
+        "key": "f23ec450e29a90c620aa0f00425ee9c471f55eaa9edfe676361898643b158c04",
+        "sourceNumber": 3,
+        "correctIndex": 0
+      },
+      {
+        "question": "An arrow points left and makes a 90-degree clockwise turn. What is its new direction?",
+        "choices": [
+          "Up",
+          "Down",
+          "Right",
+          "Left"
+        ],
+        "key": "bf3ac7ae401e41bdd83cc93a2ec9be54de8078caffe2cf2754fe3c0d7f439d4e",
+        "sourceNumber": 4,
+        "correctIndex": 0
+      },
+      {
+        "question": "An arrow points right. It turns 270 degrees clockwise. Where does it point?",
+        "choices": [
+          "Up",
+          "Down",
+          "Left",
+          "Right"
+        ],
+        "key": "077bb5bd81f27f045819a151fa2922110c37f70fda66f78ac45c013726101375",
+        "sourceNumber": 5,
+        "correctIndex": 0
+      },
+      {
+        "question": "A square has a dot at its top-left corner. The square is rotated 90 degrees clockwise. Where is the dot?",
+        "choices": [
+          "Top-right",
+          "Bottom-right",
+          "Bottom-left",
+          "Top-left"
+        ],
+        "key": "a6a3496e58a80295a3cd27f9bb66567bfad9749619b7abb7c3c83775ef7b05d7",
+        "sourceNumber": 6,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rectangle has a mark on its top edge. It is turned 180 degrees. On which edge is the mark?",
+        "choices": [
+          "Top",
+          "Bottom",
+          "Left",
+          "Right"
+        ],
+        "key": "8fc025f4b0eb0af38ff321af795b6f0559c106b4e0de526d71d0b26775411a2b",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "A right-pointing arrow turns 45 degrees clockwise. Which direction does it point?",
+        "choices": [
+          "Upper-right",
+          "Lower-right",
+          "Upper-left",
+          "Lower-left"
+        ],
+        "key": "bd9d8d390e51edac0ddd677564669a1e62639d18029e3c66616f58551986ae44",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "A direction marker points upper-right and turns 90 degrees anticlockwise. Where does it point?",
+        "choices": [
+          "Upper-left",
+          "Lower-right",
+          "Lower-left",
+          "Upper-right"
+        ],
+        "key": "0dd84c1d5153d2451ff6c0d771559c6baa4e35beb51891c2f2fae4f3f7a13412",
+        "sourceNumber": 9,
+        "correctIndex": 0
+      },
+      {
+        "question": "A triangle's marked vertex is at the bottom. The triangle is rotated 90 degrees clockwise. Where is that vertex?",
+        "choices": [
+          "Left",
+          "Right",
+          "Top",
+          "Bottom"
+        ],
+        "key": "8fbf97b3f3dd67e86d87680a6e9b8600367f25e5edaeba3bdb52a3348d11edd7",
+        "sourceNumber": 10,
+        "correctIndex": 0
+      },
+      {
+        "question": "A pointer begins facing up, turns 90 degrees clockwise, then 180 degrees. Which way does it face?",
+        "choices": [
+          "Right",
+          "Left",
+          "Down",
+          "Up"
+        ],
+        "key": "45b22dc4bbde0c1ed6461f4969f69007b6a62a4be15446001a6e25b58217a8b5",
+        "sourceNumber": 11,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pointer faces left. It turns 180 degrees and then 90 degrees anticlockwise. What is its final direction?",
+        "choices": [
+          "Up",
+          "Down",
+          "Right",
+          "Left"
+        ],
+        "key": "4db81f20c5af4cc6c8ccebbc5c5c1b1a097fad36461d3212fc4de27ea9d62bde",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "A shape is turned 360 degrees clockwise. What is its final orientation?",
+        "choices": [
+          "The original orientation",
+          "A quarter-turn clockwise",
+          "A half-turn",
+          "A quarter-turn anticlockwise"
+        ],
+        "key": "0719580e412f343260884de97f520a369d89f9c12cf2d1fd2b87598923d20438",
+        "sourceNumber": 13,
+        "correctIndex": 0
+      },
+      {
+        "question": "A square's marked corner is at the top-right. After a 90-degree anticlockwise turn, where is it?",
+        "choices": [
+          "Top-left",
+          "Bottom-left",
+          "Bottom-right",
+          "Top-right"
+        ],
+        "key": "30a522e348dcabfacbb57d74a5203655c1606632f56b6c3f388b75ee9b61b368",
+        "sourceNumber": 14,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pointer makes three consecutive 90-degree clockwise turns from an upward start. Where does it point?",
+        "choices": [
+          "Right",
+          "Down",
+          "Left",
+          "Up"
+        ],
+        "key": "8624a35123d6e0e30f6a6369a5525270b86b9d5c41a416087566596046a9fb38",
+        "sourceNumber": 15,
+        "correctIndex": 2
+      },
+      {
+        "question": "A mark is at the left end of a horizontal line segment. The segment is rotated 180 degrees about its centre. Where is the mark?",
+        "choices": [
+          "Left end",
+          "Right end",
+          "Centre",
+          "Above the centre"
+        ],
+        "key": "b295cb56395d96f9f2fb6efa2e306fd7fc76127746be06a5489d49a882b69c52",
+        "sourceNumber": 16,
+        "correctIndex": 1
+      },
+      {
+        "question": "A figure faces right. It turns 90 degrees clockwise, then 90 degrees anticlockwise. Which way does it face?",
+        "choices": [
+          "Up",
+          "Down",
+          "Left",
+          "Right"
+        ],
+        "key": "97ae0b450418d60ec547917fe23e33961380a9e34768e033cd206ed79e2518b2",
+        "sourceNumber": 17,
+        "correctIndex": 3
+      },
+      {
+        "question": "A square's top edge is marked. After a 90-degree clockwise rotation, where is the marked edge?",
+        "choices": [
+          "Left",
+          "Right",
+          "Top",
+          "Bottom"
+        ],
+        "key": "777c98624a650ecc150c975cff46f295de766ed1d8725832d2dfa1d7dc2fe8c7",
+        "sourceNumber": 18,
+        "correctIndex": 1
+      },
+      {
+        "question": "A compass pointer starts facing down and turns 270 degrees anticlockwise. Which way does it point?",
+        "choices": [
+          "Right",
+          "Left",
+          "Up",
+          "Down"
+        ],
+        "key": "eeb3266d9af43dfba0cf7b592b1b722de118769db7c48e54353946e4365a4853",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "A triangular arrow points upper-left. A 180-degree turn is followed by a 90-degree clockwise turn. What is its final direction?",
+        "choices": [
+          "Up",
+          "Down",
+          "Right",
+          "Left"
+        ],
+        "key": "4fc295a4de1896793330f4f08ee1fb9be23eca103b0a086ce1fc0f5d2e1a03b3",
+        "sourceNumber": 20,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a vertical mirror, an object is to the left of the mirror. Where does its image appear?",
+        "choices": [
+          "Left of the mirror",
+          "Right of the mirror",
+          "Above the mirror",
+          "Below the mirror"
+        ],
+        "key": "d3b7e776974ebc7f0afc4ceb5a7ed60ae26012e3341785310c8d00f135901eaa",
+        "sourceNumber": 21,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vertical mirror reflects a capital letter that has a single vertical stroke and no other strokes. Which feature is unchanged?",
+        "choices": [
+          "Its vertical orientation",
+          "Its left-right position",
+          "Its distance from the mirror",
+          "Its colour"
+        ],
+        "key": "4ac3c71eca658640ce99666abdc5c1d90ac0d398571ee7db0be52204092c352b",
+        "sourceNumber": 22,
+        "correctIndex": 0
+      },
+      {
+        "question": "Three objects appear from left to right as circle, square, triangle. What is their order in a vertical mirror?",
+        "choices": [
+          "Circle, square, triangle",
+          "Triangle, square, circle",
+          "Square, circle, triangle",
+          "Triangle, circle, square"
+        ],
+        "key": "bcd3e759fcf53159de1d740cf486d8533996f5111a82d9988c195e20a3986340",
+        "sourceNumber": 23,
+        "correctIndex": 1
+      },
+      {
+        "question": "A dot is 4 cm to the left of a vertical mirror. How far from the mirror is its image?",
+        "choices": [
+          "2 cm",
+          "4 cm",
+          "6 cm",
+          "8 cm"
+        ],
+        "key": "a7e8b901f9deeb467fa76c6d37025a45d616406a8531d6357d8cbaaf662b3f57",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object is above a horizontal mirror. In which direction is its image located relative to the mirror?",
+        "choices": [
+          "Above",
+          "Below",
+          "Left",
+          "Right"
+        ],
+        "key": "89c6b3b93315fa3bf66a9026db3d983e25fbca1a4cc5d857f9f5849c79c95dd0",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "A horizontal mirror reflects a row arranged top to bottom as star, circle, square. What is the image order from top to bottom?",
+        "choices": [
+          "Star, circle, square",
+          "Square, circle, star",
+          "Circle, star, square",
+          "Square, star, circle"
+        ],
+        "key": "a3f67e9cde3e3fde28f06266c73be3ec11af521457098ffee06d78c2a6879e79",
+        "sourceNumber": 26,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vertical mirror lies between a person and a lamp. The lamp is 3 m to the right of the mirror. Where is its image?",
+        "choices": [
+          "3 m to the left of the mirror",
+          "3 m to the right of the mirror",
+          "6 m to the left of the mirror",
+          "At the mirror"
+        ],
+        "key": "4816fb3e24e46445598824a28a4bd852fa88b5610b59eaa1e86e98d33420a4bb",
+        "sourceNumber": 27,
+        "correctIndex": 0
+      },
+      {
+        "question": "A vertical mirror reflects a pair of objects with a circle on the left and a star on the right. Which object appears on the left in the image?",
+        "choices": [
+          "Circle",
+          "Star",
+          "Both together",
+          "Neither"
+        ],
+        "key": "425be4e34b668d5ad660cd35717df25384edf40f47057cada44a59f64bdb2032",
+        "sourceNumber": 28,
+        "correctIndex": 1
+      },
+      {
+        "question": "A small arrow points right and is reflected in a vertical mirror. Which way does the image arrow point?",
+        "choices": [
+          "Right",
+          "Left",
+          "Up",
+          "Down"
+        ],
+        "key": "44ee95ba0d975b021058da06956780c164eeb7a42d75c509e56962fb1cd5858b",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "An object is 2 cm above a horizontal mirror and 5 cm to its right. How far above the mirror is its image?",
+        "choices": [
+          "2 cm",
+          "5 cm",
+          "7 cm",
+          "10 cm"
+        ],
+        "key": "cdd01dc909ea8295f88dd952a075d1c1ac03e7b7c4133e8330a578947a15cbee",
+        "sourceNumber": 30,
+        "correctIndex": 0
+      },
+      {
+        "question": "In a vertical mirror, a mark lies 7 cm from the mirror on the object's side. What is the distance between the mark and its image, measured perpendicular to the mirror?",
+        "choices": [
+          "7 cm",
+          "14 cm",
+          "21 cm",
+          "49 cm"
+        ],
+        "key": "19c8c6483f4f36d3f0bce0ba3617856c89cf227f49dfecf967344cd9e9a2b3ac",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A horizontal mirror reflects a figure whose top point is a red dot and whose bottom point is a blue dot. Where is the red dot in the image?",
+        "choices": [
+          "At the top",
+          "At the bottom",
+          "On the left",
+          "On the right"
+        ],
+        "key": "353ebddf02b4704ec7622fc077f8d09223c7cec2e05bda36bbab8bec2351a4d4",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vertical mirror is placed between a square and a triangle. The square is 1 unit left of the mirror and the triangle is 3 units left. Which image is farther from the mirror?",
+        "choices": [
+          "Square's image",
+          "Triangle's image",
+          "They are equally far",
+          "Neither forms an image"
+        ],
+        "key": "ec417a40ce093240479d19bbb9d0ce65d5442e76378f2d3f803266597a987c53",
+        "sourceNumber": 33,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vertical mirror reflects the sequence A, B, C, D from left to right. What is the reflected order from left to right?",
+        "choices": [
+          "A, B, C, D",
+          "D, C, B, A",
+          "B, A, D, C",
+          "C, D, A, B"
+        ],
+        "key": "83cddb7f6cd0d2c560ad34ef6dc505091f0c96f09323feafb5ebfa4946a6b874",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "A person faces a vertical mirror and raises their right hand. Which side of the image appears raised?",
+        "choices": [
+          "The image's left side",
+          "The image's right side",
+          "The top of the image",
+          "The bottom of the image"
+        ],
+        "key": "cacf9e62f8cdcc7cb6bcefe2c2ec98d057efff680dc2fc1c431d8d496be8f313",
+        "sourceNumber": 35,
+        "correctIndex": 0
+      },
+      {
+        "question": "On a grid, a person moves 3 squares east and then 2 squares west. What is the net displacement?",
+        "choices": [
+          "1 square east",
+          "1 square west",
+          "5 squares east",
+          "5 squares west"
+        ],
+        "key": "9143162d6d8b50baf53d8ed0269ceec91a511aa315b3656e5b2f2834df16d41e",
+        "sourceNumber": 36,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person walks 4 squares north and then 3 squares south. Where are they relative to the start?",
+        "choices": [
+          "1 square north",
+          "1 square south",
+          "7 squares north",
+          "7 squares south"
+        ],
+        "key": "c392d951b647c119074da233e0962aa4fa69503382811847e6614b191d16926e",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "Starting at a grid point, a person walks 2 units east and 2 units north. What is the straight-line distance from the start?",
+        "choices": [
+          "2 units",
+          "2√2 units",
+          "4 units",
+          "4√2 units"
+        ],
+        "key": "84be8caa692b33973e07e4442e0c865c9823743e9f97eaa4f3a313966ebdd161",
+        "sourceNumber": 38,
+        "correctIndex": 1
+      },
+      {
+        "question": "A person walks 5 blocks north, 5 east, 5 south and 2 west. What is the final displacement from the start?",
+        "choices": [
+          "3 blocks east",
+          "3 blocks west",
+          "10 blocks east",
+          "10 blocks south"
+        ],
+        "key": "0baec8143f47c40447492ad1618e15ad4893f5999be09e7b04547cb89d9ce88c",
+        "sourceNumber": 39,
+        "correctIndex": 0
+      },
+      {
+        "question": "A point at coordinate (2, 3) moves 4 units left. What are its new coordinates?",
+        "choices": [
+          "(-2, 3)",
+          "(6, 3)",
+          "(2, -1)",
+          "(2, 7)"
+        ],
+        "key": "94bf36dfbf813fea70291341ef6ee03aa44faa5a3e6fa0bb42b8894c60e2676e",
+        "sourceNumber": 40,
+        "correctIndex": 0
+      },
+      {
+        "question": "From (−1, 2), a point moves 3 units down on a standard coordinate grid. What is its new position?",
+        "choices": [
+          "(−1, 5)",
+          "(−1, −1)",
+          "(2, 2)",
+          "(−4, 2)"
+        ],
+        "key": "58f96f5f5359714b051b70649ea3f962e5d3f22cbda0ced3d626b6bf8a443a43",
+        "sourceNumber": 41,
+        "correctIndex": 1
+      },
+      {
+        "question": "A person faces north, turns right, then turns left. Which direction are they facing?",
+        "choices": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "key": "ed23a928aae39aa7d3d3cd6d4abbff06a322dc9706881fea046c5c0a4512752f",
+        "sourceNumber": 42,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person faces west and makes two right turns of 90 degrees each. Which direction do they face?",
+        "choices": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "key": "f9f62c6e32beb86b327aa3b78a54468bfe071fe8d7b57e2c3f06862754f0ccdb",
+        "sourceNumber": 43,
+        "correctIndex": 2
+      },
+      {
+        "question": "A person walks 6 metres east, then 8 metres north. What is their straight-line distance from the starting point?",
+        "choices": [
+          "10 metres",
+          "12 metres",
+          "14 metres",
+          "48 metres"
+        ],
+        "key": "20e5116ec89c9e0f3ddf0cbafa7ed0090eca4061949caf18c23dc58e97fdb05e",
+        "sourceNumber": 44,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person walks 9 metres west and then 12 metres east. How far and in which direction are they from the start?",
+        "choices": [
+          "3 metres east",
+          "3 metres west",
+          "21 metres east",
+          "21 metres west"
+        ],
+        "key": "5ff553f4629098e116094d73014b31b6ad411662b71a55b9a824f0f2abb8ab90",
+        "sourceNumber": 45,
+        "correctIndex": 0
+      },
+      {
+        "question": "On a grid, P is at (1, 1) and Q is at (1, 6). How many units north of P is Q?",
+        "choices": [
+          "1",
+          "5",
+          "6",
+          "7"
+        ],
+        "key": "1362172e561102575fb8bb01dba69f1302c75a5101e70ce4f3642d04ff85b718",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "A person faces south, turns left, then turns right. Which way do they face at the end?",
+        "choices": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "key": "53ef4422f8486126dd7a950be0dc1b36ede90e63375c1f9056996183a3714146",
+        "sourceNumber": 47,
+        "correctIndex": 1
+      },
+      {
+        "question": "A route is 4 units north, 3 east, 4 south and 3 west. Where does it end relative to its start?",
+        "choices": [
+          "One unit north",
+          "One unit east",
+          "At the starting point",
+          "One unit south"
+        ],
+        "key": "2b4545e8db19189c3116c1b8acaec707aa08fd56752962e5d03afc096f4e041d",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "A point starts at (−3, 4), moves 2 units right and 5 units down. What are its final coordinates?",
+        "choices": [
+          "(−1, −1)",
+          "(−5, 9)",
+          "(−1, 9)",
+          "(−5, −1)"
+        ],
+        "key": "bf90804cdfe60f3e614eeb0dffb370b508ec0c8084aec5e5f3dbdbf7ca8a47ba",
+        "sourceNumber": 49,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person facing east turns 270 degrees anticlockwise. Which direction do they face?",
+        "choices": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "key": "ba352779c1e3c25cdbdd911d6185b81de54522f8e6ff7cc43ea2c63bae29be8a",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "A point is 4 units east and 3 units south of a start point. What is its straight-line distance from the start?",
+        "choices": [
+          "5 units",
+          "7 units",
+          "12 units",
+          "25 units"
+        ],
+        "key": "ec9af88f08df6fe127caabb4f473163de89541ec21b870c23da294366e6490d7",
+        "sourceNumber": 51,
+        "correctIndex": 0
+      },
+      {
+        "question": "A person starts facing north, turns 180 degrees, then 90 degrees clockwise. Which direction do they face?",
+        "choices": [
+          "East",
+          "West",
+          "North",
+          "South"
+        ],
+        "key": "9ccadce2300fd5c993bdcb7d49ec1349dd06ec2b05099a552a8159c8daadd37b",
+        "sourceNumber": 52,
+        "correctIndex": 1
+      },
+      {
+        "question": "On a standard die, opposite faces sum to 7. Which number is opposite 2?",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "key": "56160f6418860421ff05df9cd406e34bde8fb177472cbd156a48199a5c885574",
+        "sourceNumber": 53,
+        "correctIndex": 2
+      },
+      {
+        "question": "On a standard die with opposite faces summing to 7, which pair cannot be opposite?",
+        "choices": [
+          "1 and 6",
+          "2 and 5",
+          "3 and 4",
+          "1 and 5"
+        ],
+        "key": "36db527e3771f2d476eba7f61e06fd95892230448c0a639ab76f0edfd2215cfc",
+        "sourceNumber": 54,
+        "correctIndex": 3
+      },
+      {
+        "question": "A cube has faces labelled A, B, C, D, E and F. If A is opposite D, which face cannot touch A?",
+        "choices": [
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "key": "c8fbf3dd167ce20a145385689a0284461c21c5e803f2b0aa21d5e4d76b859616",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cube is painted on all six faces and cut into 27 equal smaller cubes. How many small cubes have paint on exactly three faces?",
+        "choices": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "key": "c43f7a741b5acd392f031b301c7607f017773256665a3620b6efac6b8160abfa",
+        "sourceNumber": 56,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cube is painted on all faces and cut into 64 equal smaller cubes. How many small cubes have paint on exactly two faces?",
+        "choices": [
+          "12",
+          "24",
+          "32",
+          "36"
+        ],
+        "key": "bfeb34ad41f3d5cb0a3dbb054d0a3875998fe975abd5911a84a3f221697f0cb3",
+        "sourceNumber": 57,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cube is painted on all faces and cut into 125 equal smaller cubes. How many have no paint?",
+        "choices": [
+          "8",
+          "27",
+          "64",
+          "98"
+        ],
+        "key": "c0f3580607e204bbfacc95bc83fcbe6c2e51efb6fcfb75fecc235d14a46af435",
+        "sourceNumber": 58,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cube painted on all faces is divided into 3 equal parts along each edge. How many small cubes have paint on exactly one face?",
+        "choices": [
+          "1",
+          "6",
+          "8",
+          "12"
+        ],
+        "key": "42d95d44fe83d7424ff67d1b195443627dbeb8afeb6be555217a3d900e4f06e0",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cube painted on all faces is cut into 4 equal parts along each edge. How many small cubes have paint on at least one face?",
+        "choices": [
+          "8",
+          "56",
+          "64",
+          "27"
+        ],
+        "key": "62f94ea096a7d38e1088d9cee409e8c08f144908404e89d32a37bc7cdb7aab33",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two opposite faces of a cube are red. Can both red faces be visible at the same time from one viewpoint?",
+        "choices": [
+          "Yes, always",
+          "Yes, if the cube is rotated",
+          "No, opposite faces cannot both be visible from one viewpoint",
+          "Only when the cube is painted"
+        ],
+        "key": "9641f3625257045835401c2e86c344456661e24aeda4c8e8e1d392367f838808",
+        "sourceNumber": 61,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cube is painted on all faces and cut into 4 equal parts along each edge. How many small cubes have paint on exactly three faces?",
+        "choices": [
+          "4",
+          "8",
+          "12",
+          "24"
+        ],
+        "key": "740a6e388173f692e64a19b1ea3ca4f0fd1253c292256d50eac908494e0e5e20",
+        "sourceNumber": 62,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cube is painted on all faces and cut into 5 equal parts along each edge. How many small cubes lie on an edge but not at a corner?",
+        "choices": [
+          "12",
+          "24",
+          "36",
+          "60"
+        ],
+        "key": "17acaab48e8465fabaf7ed59366e709288a0477a2ae5f61bfe1758c70a88c85d",
+        "sourceNumber": 63,
+        "correctIndex": 2
+      },
+      {
+        "question": "On a die, 1 is opposite 6 and 2 is opposite 5. Which face is opposite 3?",
+        "choices": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "key": "b1bec804f2f8dc40f268a0a4fdb2739237cf27b95d729407a03c344b9b4edd47",
+        "sourceNumber": 64,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cube has A opposite F, B opposite E and C opposite D. Which of these faces is adjacent to A?",
+        "choices": [
+          "F",
+          "B",
+          "No face is adjacent to A",
+          "All faces except A and F"
+        ],
+        "key": "0ba7c83c177ef9e90de2b30bb123095c0807d23d78015300f57ead7b472fda89",
+        "sourceNumber": 65,
+        "correctIndex": 3
+      },
+      {
+        "question": "A cube is painted on all six faces and divided into 4 equal parts along each edge. How many small cubes have paint on exactly one face?",
+        "choices": [
+          "6",
+          "24",
+          "32",
+          "36"
+        ],
+        "key": "8e97a7fd457b99a24954b3aae80819bd3455f3ee24f651f4c9a51bc668e0a40e",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "A fully painted cube is cut into 3 equal parts along each edge. How many small cubes have paint on exactly two faces?",
+        "choices": [
+          "8",
+          "12",
+          "18",
+          "24"
+        ],
+        "key": "a7b81f99656f7e16810e486ef1728e741e8f67d9221dcbe782d6446ddf2e742b",
+        "sourceNumber": 67,
+        "correctIndex": 1
+      },
+      {
+        "question": "A fully painted cube is cut into 2 equal parts along each edge. How many small cubes have paint on exactly one face?",
+        "choices": [
+          "0",
+          "2",
+          "6",
+          "8"
+        ],
+        "key": "afea8484902ddd63f28f85eb2e7b2691deb824e2dc52620b73e48614d5ca8235",
+        "sourceNumber": 68,
+        "correctIndex": 0
+      },
+      {
+        "question": "A cube has a red face and a blue face opposite each other. If the red face is on top, where is the blue face?",
+        "choices": [
+          "At the bottom",
+          "At the front",
+          "At the right",
+          "At the back"
+        ],
+        "key": "08dc9da5f9b5af9f6085780d1fa434bf84e8786b69cf8529378b48f31c8017f0",
+        "sourceNumber": 69,
+        "correctIndex": 0
+      },
+      {
+        "question": "A fully painted cube is divided into 6 equal parts along each edge. How many small cubes have no paint?",
+        "choices": [
+          "64",
+          "100",
+          "125",
+          "216"
+        ],
+        "key": "df7c226e99429a65b89d50109cb41972e447567ef7c79cc85e489dcea0fa2cf3",
+        "sourceNumber": 70,
+        "correctIndex": 0
+      },
+      {
+        "question": "A square sheet is folded once in half from left to right. A hole is punched away from the fold and away from the outer edges. How many holes appear when it is fully unfolded?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "b075693bb85a2f3330a8aec583084cd28e1ed8095fbebac5b92013dec6a58677",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sheet is folded once in half and one hole is punched through both layers. How many holes appear after unfolding?",
+        "choices": [
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "key": "a927dcbf0ff0d675db3f1e3d8896ab047b89b38304bf5094f9ac42cdc598b5bd",
+        "sourceNumber": 72,
+        "correctIndex": 1
+      },
+      {
+        "question": "A square sheet is folded in half twice, with the second fold perpendicular to the first. One hole is punched through all layers. How many holes appear after unfolding?",
+        "choices": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "key": "1739b009e864f661174bf118b712e2867dfef63f3db414f6ffd5c1cb24eef659",
+        "sourceNumber": 73,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sheet is folded in half twice in the same direction, making four layers. One hole is punched through all layers. How many holes appear after unfolding?",
+        "choices": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "key": "b3818c521906db41a0f155f7aa5e5fa4d665e5c410ee294d68f1411988821b67",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "A square sheet is folded once vertically and a hole is punched exactly on the crease. How many holes appear after unfolding?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "eaacdf00da9eca025d7ac0a5eb96070f0fc2a53fab842600e6a0b2be0cf1b571",
+        "sourceNumber": 75,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded once along a vertical centre line. A hole is punched 2 cm from the fold on one side. Where is the matching hole after unfolding?",
+        "choices": [
+          "2 cm from the fold on the opposite side",
+          "2 cm farther from the fold on the same side",
+          "On the fold",
+          "At the sheet's edge"
+        ],
+        "key": "e69f9e9580b3a532ef2f3184477176e3014f3b69486f3821b393357491c0ef90",
+        "sourceNumber": 76,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded along a vertical line, then a hole is punched through the folded layers. What operation predicts the hole positions after opening?",
+        "choices": [
+          "Reflect the hole across the crease",
+          "Move the hole to the nearest corner",
+          "Rotate the sheet 90 degrees",
+          "Ignore the crease"
+        ],
+        "key": "1e8852d0fbd67f6177c60e6e7debcc6b4b430b443255bc2b2159d2e21848b83c",
+        "sourceNumber": 77,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded in half once. Two holes are punched at different positions, neither on the fold. How many holes appear after unfolding?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "key": "9af21c02ac94621dbc2c22bfbc07063424e34b0e9499d662b6017a246b89d169",
+        "sourceNumber": 78,
+        "correctIndex": 2
+      },
+      {
+        "question": "A square sheet is folded in half twice, making four layers. A hole is punched on one fold line but not at the intersection of the folds. How many holes appear after unfolding?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "88c024fa52677af3a663e2430b3bf6c4731bf93a07fe5dc3b4c7b605371d24f1",
+        "sourceNumber": 79,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sheet is folded once. A small triangular piece is cut from a folded corner that is not on the crease. What happens when the sheet is opened?",
+        "choices": [
+          "A matching cut appears at the reflected corner",
+          "The cut disappears",
+          "Only the folded corner is cut",
+          "A circular hole appears"
+        ],
+        "key": "31e02ff6d10b6a39c2bc05220787fd8ba3e337f0dea81f4e5f0422809d514ce1",
+        "sourceNumber": 80,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rectangular sheet is folded left-to-right once. A hole is punched near the folded sheet's top edge, not on the fold. Where does its matching hole appear after unfolding?",
+        "choices": [
+          "At the same height on the other half",
+          "At the bottom edge",
+          "On the vertical crease",
+          "Outside the sheet"
+        ],
+        "key": "1dd1a3f6101ba9fbe8b1fa5d5cfe397c8c9e565fdfeeb82275d3ce432aa8d5fc",
+        "sourceNumber": 81,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded along a horizontal centre line. A hole is punched near the left edge, away from the crease. Where does its matching hole appear after unfolding?",
+        "choices": [
+          "At the same horizontal position on the other half",
+          "At the right edge",
+          "On the horizontal crease",
+          "At the sheet's centre"
+        ],
+        "key": "69ed0245f8d6eba9c4f945bb3d728dda0e3a3d56ce255c9def258e3d11bc7485",
+        "sourceNumber": 82,
+        "correctIndex": 0
+      },
+      {
+        "question": "A paper square is folded once and a hole is punched exactly where the fold line meets the paper's edge. How many distinct holes appear after unfolding?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "93c9ef23596a54d9b9358ffd12f0820803f185c191b4ef77342ef95be3026f48",
+        "sourceNumber": 83,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded in half twice along perpendicular centre lines. A hole is punched at the intersection of both creases. How many distinct holes appear after opening?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "3a6272356a59b99f89ec98ebe24ec4420fd1906862bfeffaec3b8a9049e38200",
+        "sourceNumber": 84,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded twice along perpendicular centre lines. A hole is punched away from both crease lines. How many holes appear after fully unfolding?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ],
+        "key": "c79834a045451fd03ca0a1c422d1bb91a7470a0cb453cc78ecd091052cc0616c",
+        "sourceNumber": 85,
+        "correctIndex": 2
+      },
+      {
+        "question": "A sheet is folded twice along perpendicular centre lines. A hole is punched on the first crease but away from the second. How many holes appear after unfolding?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "565ad08f6b14eb293cc3245a5f89fcadb8c8117cffb8d6c082bf00ecd3909daf",
+        "sourceNumber": 86,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sheet is folded twice along perpendicular centre lines. A hole is punched on one crease and at the intersection of the other. How many distinct holes appear after opening?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "ed33ab2ad31afae7cb240d8331d148ee077f9ee930c522ce3a313ee0cbaaddac",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "A strip is folded in half once. A notch is cut from the open edge, away from the crease. What appears when the strip is unfolded?",
+        "choices": [
+          "Two matching notches",
+          "One notch on the crease",
+          "Four holes",
+          "No notch"
+        ],
+        "key": "3d730d987cc89ccaa58527b1172ce3716d09984c81155101cda71b3d6abe8fba",
+        "sourceNumber": 88,
+        "correctIndex": 0
+      },
+      {
+        "question": "A square is folded once along its vertical centre line. A cut is made on the fold itself. How many matching cuts appear after unfolding?",
+        "choices": [
+          "One cut",
+          "Two cuts",
+          "Three cuts",
+          "Four cuts"
+        ],
+        "key": "80607d08b9e782b7823fc32cfcce010d089411f6f8ebce63676b1370e2d9736d",
+        "sourceNumber": 89,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rectangular sheet is folded in half horizontally. A hole is punched near the top-left corner of the folded packet, away from the crease and edges. Where does the additional hole appear when opened?",
+        "choices": [
+          "Near the bottom-left, at the matching horizontal position",
+          "Near the top-right",
+          "At the centre",
+          "Near the bottom-right"
+        ],
+        "key": "a076365528272adf083783df26585e7bcbd40b843c411f9fdc6ab1c8f2f834ca",
+        "sourceNumber": 90,
+        "correctIndex": 0
+      },
+      {
+        "question": "A paper sheet is folded in half from right to left. A hole is punched near the bottom edge, away from the crease. What remains unchanged in the matching hole's position after unfolding?",
+        "choices": [
+          "Its distance from the bottom edge",
+          "Its left-right position",
+          "Its distance from the crease",
+          "Its side of the crease"
+        ],
+        "key": "09b11d236d658cc38c59178143d03fdb3f5d7dce6e069b8375dc961584738255",
+        "sourceNumber": 91,
+        "correctIndex": 0
+      },
+      {
+        "question": "A sheet is folded once, then opened, then folded along the same crease in the opposite direction. A hole is punched through it. How many holes appear after opening?",
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "key": "d1df9177077f3eb62bcffd0153c349c8f5d095e0691c8cf846c3d1493dc2176b",
+        "sourceNumber": 92,
+        "correctIndex": 1
+      },
+      {
+        "question": "A square is divided into four equal smaller squares by its horizontal and vertical midlines. What is the position of the top-right small square relative to the centre?",
+        "choices": [
+          "Upper-right",
+          "Upper-left",
+          "Lower-right",
+          "Lower-left"
+        ],
+        "key": "7392b147efbdcbd20b00b70d976132573d566e5324c3898f7469e3be916b088c",
+        "sourceNumber": 93,
+        "correctIndex": 0
+      },
+      {
+        "question": "A rectangular card is 8 cm wide and 5 cm high. It is rotated 90 degrees clockwise. What are its new width and height?",
+        "choices": [
+          "8 cm wide and 5 cm high",
+          "5 cm wide and 8 cm high",
+          "13 cm wide and 3 cm high",
+          "5 cm wide and 5 cm high"
+        ],
+        "key": "7af6178154d979486f6065e56120bf648573ff5a4db5ade11db5123efa54acff",
+        "sourceNumber": 94,
+        "correctIndex": 1
+      },
+      {
+        "question": "A square is divided into a 3-by-3 grid. How many small squares are in the outer border?",
+        "choices": [
+          "4",
+          "8",
+          "9",
+          "12"
+        ],
+        "key": "046a30742ff9f0d51eb57f5573c9d509a22cfcbdeade06747ae0bddd6a87241b",
+        "sourceNumber": 95,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 4-by-4 grid of equal small squares has one central 2-by-2 block. How many small squares are outside that block?",
+        "choices": [
+          "4",
+          "8",
+          "12",
+          "16"
+        ],
+        "key": "0cff79db6d9b4a582cca4dded8b91905c6434a48aca679dd1f74479df69acfc2",
+        "sourceNumber": 96,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cube has 6 faces. How many edges meet at one vertex?",
+        "choices": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "key": "b3b540e73dca3f6594e6b65c33461e87eebb4f20f1e55c9050eb8736c22b1283",
+        "sourceNumber": 97,
+        "correctIndex": 1
+      },
+      {
+        "question": "A cube has 8 vertices. How many distinct edges does it have?",
+        "choices": [
+          "8",
+          "10",
+          "12",
+          "16"
+        ],
+        "key": "fe4d124aebfcfbef60a2c87f25b547051f7beb6bea6a34d63d502630a637c86e",
+        "sourceNumber": 98,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cube is viewed so that its top, front and right faces are visible. Which face is opposite the visible right face?",
+        "choices": [
+          "The left face",
+          "The top face",
+          "The front face",
+          "The back face"
+        ],
+        "key": "9b032a18727c81d9776920b0ed44f2f5d9427a77d4d1e727f0efdbc4471be765",
+        "sourceNumber": 99,
+        "correctIndex": 0
+      },
+      {
+        "question": "A point moves 2 units north and 2 units east. Which statement describes its final position relative to the start?",
+        "choices": [
+          "Northeast",
+          "Northwest",
+          "Southeast",
+          "Southwest"
+        ],
+        "key": "3a579fa5be04f07daf287b632dab0038f5724314fdc56e1042ef76ded013624f",
+        "sourceNumber": 100,
+        "correctIndex": 0
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "171443bdee04dc94b08afc9bbb60625dcf5e52dbf986f92058a17a5b25cfa03c",
+      "sourceQuestionNumbers": [
+        69,
+        56,
+        83,
+        29,
+        8,
+        84,
+        6,
+        62,
+        22,
+        47,
+        61,
+        59,
+        40,
+        19,
+        89,
+        64,
+        25,
+        14,
+        92,
+        50,
+        87,
+        28,
+        3,
+        53,
+        77,
+        32,
+        91,
+        71,
+        20,
+        44,
+        41,
+        74,
+        4,
+        35,
+        81,
+        51,
+        5,
+        68,
+        90,
+        30,
+        80,
+        12,
+        57,
+        88,
+        26,
+        97,
+        39,
+        43,
+        15,
+        75,
+        86,
+        45,
+        2,
+        21,
+        76,
+        34,
+        18,
+        82,
+        48,
+        78,
+        16,
+        31,
+        85,
+        67,
+        54,
+        36,
+        1,
+        52,
+        95,
+        65,
+        10,
+        66,
+        38,
+        99,
+        55,
+        72,
+        27,
+        9,
+        96,
+        46,
+        60,
+        63,
+        33,
+        98,
+        11,
+        23,
+        93,
+        13,
+        49,
+        79,
+        17,
+        42,
+        24,
+        94,
+        73,
+        100,
+        70,
+        37,
+        58,
+        7
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
