@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-data-interpretation",
   "createdAt": "2027-01-02T05:43:28.650929+00:00",
-  "status": "ready",
+  "status": "scheduling",
   "package": {
     "slug": "nts-data-interpretation",
     "title": "100 NTS-Style Data Interpretation MCQs with Explanations",
@@ -1616,7 +1616,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-02T11:06:00+05:00"
     },
     {
       "part": 2,
@@ -1897,7 +1898,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-02T13:49:00+05:00"
     },
     {
       "part": 3,
@@ -2178,7 +2180,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-02T16:32:00+05:00"
     },
     {
       "part": 4,
@@ -2459,7 +2462,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-02T19:15:00+05:00"
     },
     {
       "part": 5,
@@ -2740,7 +2744,8 @@
           "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
           "format": "short"
         }
-      }
+      },
+      "scheduledAt": "2027-01-02T21:58:00+05:00"
     }
   ],
   "thinkingSeconds": 3,
@@ -2824,5 +2829,13 @@
         "sha256": "7b5855a1ed6777665b0d0ea6a8ed6cc699e10cdceb05dd2982a85b00f2e58222"
       }
     ]
-  }
+  },
+  "schedule": [
+    "2027-01-02T11:06:00+05:00",
+    "2027-01-02T13:49:00+05:00",
+    "2027-01-02T16:32:00+05:00",
+    "2027-01-02T19:15:00+05:00",
+    "2027-01-02T21:58:00+05:00"
+  ],
+  "provider": "direct"
 }
