@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-data-interpretation",
   "createdAt": "2027-01-02T05:43:28.650929+00:00",
-  "status": "rendering",
+  "status": "ready",
   "package": {
     "slug": "nts-data-interpretation",
     "title": "100 NTS-Style Data Interpretation MCQs with Explanations",
@@ -2743,5 +2743,86 @@
       }
     }
   ],
-  "thinkingSeconds": 3
+  "thinkingSeconds": 3,
+  "batch": {
+    "version": 1,
+    "status": "ready-for-scheduling",
+    "slug": "nts-data-interpretation",
+    "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+    "sourceTitle": "100 NTS-Style Data Interpretation MCQs with Explanations",
+    "sourceContentHash": "718aff3e814714879ac5f75645d8cdfffecde0d0171c4b4288b31def2da5e042",
+    "productionDeployment": {
+      "id": 9018709370,
+      "sha": "155ab30c8db413b43eaa81bd936cdc43d1d36d7a",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2027-01-02T05:43:28.337285+00:00",
+      "url": "https://mcqs-base-nr31e7jal-as-projects-10921176.vercel.app",
+      "publisherRunId": 53255156876
+    },
+    "videoCount": 5,
+    "platformPublicationCount": 20,
+    "parts": [
+      {
+        "part": 1,
+        "directory": "part-01",
+        "sourceQuestionNumbers": [
+          43,
+          39,
+          19
+        ],
+        "count": 3,
+        "durationSeconds": 88,
+        "sha256": "bfc8daaf13b523d6663703251fbd1fb49b26081a7368589da8eb16300bca4b58"
+      },
+      {
+        "part": 2,
+        "directory": "part-02",
+        "sourceQuestionNumbers": [
+          73,
+          85,
+          37
+        ],
+        "count": 3,
+        "durationSeconds": 84,
+        "sha256": "bd1017ae9b14c503de4344cd1902caed89bac7f989cc1ad917c8d6f559e6bd83"
+      },
+      {
+        "part": 3,
+        "directory": "part-03",
+        "sourceQuestionNumbers": [
+          97,
+          13,
+          42
+        ],
+        "count": 3,
+        "durationSeconds": 85,
+        "sha256": "6d310d14b0fda7440dc1d6136ecab16d0f575f6bcd854312ec7316de3f140f33"
+      },
+      {
+        "part": 4,
+        "directory": "part-04",
+        "sourceQuestionNumbers": [
+          67,
+          35,
+          1
+        ],
+        "count": 3,
+        "durationSeconds": 87,
+        "sha256": "32973c0e945100f6074736d5ba2505ab2e0eac52334477c02dbc881f98657c08"
+      },
+      {
+        "part": 5,
+        "directory": "part-05",
+        "sourceQuestionNumbers": [
+          58,
+          88,
+          78
+        ],
+        "count": 3,
+        "durationSeconds": 77,
+        "sha256": "7b5855a1ed6777665b0d0ea6a8ed6cc699e10cdceb05dd2982a85b00f2e58222"
+      }
+    ]
+  }
 }
