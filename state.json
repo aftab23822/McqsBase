@@ -1922,11 +1922,13 @@
       "verifiedPublications": 9
     },
     "nts-data-interpretation": {
-      "status": "scheduling",
+      "status": "scheduled",
       "ledger": "batches/nts-data-interpretation.json",
       "createdAt": "2027-01-02T05:43:28.650929+00:00",
       "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
-      "blockedNetworks": [],
+      "blockedNetworks": [
+        "tiktok"
+      ],
       "scheduledAt": [
         "2027-01-02T11:06:00+05:00",
         "2027-01-02T13:49:00+05:00",
