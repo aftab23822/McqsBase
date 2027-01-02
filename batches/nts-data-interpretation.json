@@ -1623,7 +1623,8 @@
           "status": "PUBLISHED",
           "postId": "1813359760792903",
           "scheduledAt": "2027-01-02T11:06:00+05:00",
-          "commentStatus": "uncertain"
+          "commentStatus": "posted",
+          "sourceCommentId": "1813359760792903_29920382997602324"
         },
         "tiktok": {
           "status": "held",
