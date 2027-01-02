@@ -1617,6 +1617,287 @@
           "format": "short"
         }
       }
+    },
+    {
+      "part": 2,
+      "directory": "part-02",
+      "sourceQuestionNumbers": [
+        73,
+        85,
+        37
+      ],
+      "count": 3,
+      "durationSeconds": 84,
+      "sha256": "bd1017ae9b14c503de4344cd1902caed89bac7f989cc1ad917c8d6f559e6bd83",
+      "manifest": {
+        "title": "100 NTS-Style Data Interpretation MCQs with Explanations",
+        "sourceTitle": "100 NTS-Style Data Interpretation MCQs with Explanations",
+        "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+        "sourceVerifiedLive": false,
+        "sourceFetchedAt": "2027-01-02T05:43:28.337285+00:00",
+        "sourceContentHash": "718aff3e814714879ac5f75645d8cdfffecde0d0171c4b4288b31def2da5e042",
+        "sourceVerification": "production-deployment",
+        "productionDeployment": {
+          "id": 9018709370,
+          "sha": "155ab30c8db413b43eaa81bd936cdc43d1d36d7a",
+          "environment": "Production",
+          "state": "success",
+          "verifiedAt": "2027-01-02T05:43:28.337285+00:00",
+          "url": "https://mcqs-base-nr31e7jal-as-projects-10921176.vercel.app",
+          "publisherRunId": 53255156876
+        },
+        "status": "local-preview-only",
+        "count": 3,
+        "secondsPerQuestion": 3,
+        "durationSeconds": 84,
+        "width": 1080,
+        "height": 1920,
+        "answersIncluded": true,
+        "narration": true,
+        "voiceName": "Kokoro af_heart",
+        "countdownStartsAfterNarration": true,
+        "seed": "mcqsbase-demo",
+        "questions": [
+          {
+            "question": "A worker packs 84 boxes in 7 hours. At the same rate, how many boxes are packed in 5 hours?",
+            "choices": [
+              "50",
+              "55",
+              "60",
+              "65"
+            ],
+            "correctIndex": 2,
+            "key": "e62c444638dfadcd0c5f168dd700b0e41edb6458a7ebf59f19956f0d1fa722f7",
+            "sourceNumber": 73
+          },
+          {
+            "question": "A class has 25 learners. Twelve chose science, eight chose arts, and the rest chose commerce. How many chose commerce?",
+            "choices": [
+              "3",
+              "5",
+              "7",
+              "9"
+            ],
+            "correctIndex": 1,
+            "key": "de2c3daa80a80a3b78e2c28d58ef2638c73771498f88e3b090aa0fe50c31df3c",
+            "sourceNumber": 85
+          },
+          {
+            "question": "A quantity of 240 is first increased by 10%, then decreased by 10% of its new value. What is the final quantity?",
+            "choices": [
+              "237.6",
+              "240",
+              "242.4",
+              "264"
+            ],
+            "correctIndex": 0,
+            "key": "26c25b9a91569cedd81ff94d30144a9e497c5eb4476238c8260a687429a2b188",
+            "sourceNumber": 37
+          }
+        ],
+        "stages": [
+          {
+            "start": 0,
+            "duration": 17,
+            "stage": "narration",
+            "question": 1,
+            "frame": "0000.png"
+          },
+          {
+            "start": 17,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0001.png"
+          },
+          {
+            "start": 18,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0002.png"
+          },
+          {
+            "start": 19,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 1,
+            "frame": "0003.png"
+          },
+          {
+            "start": 20,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 1,
+            "frame": "0004.png"
+          },
+          {
+            "start": 24,
+            "duration": 17,
+            "stage": "narration",
+            "question": 2,
+            "frame": "0005.png"
+          },
+          {
+            "start": 41,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0006.png"
+          },
+          {
+            "start": 42,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0007.png"
+          },
+          {
+            "start": 43,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 2,
+            "frame": "0008.png"
+          },
+          {
+            "start": 44,
+            "duration": 4,
+            "stage": "reveal",
+            "question": 2,
+            "frame": "0009.png"
+          },
+          {
+            "start": 48,
+            "duration": 23,
+            "stage": "narration",
+            "question": 3,
+            "frame": "0010.png"
+          },
+          {
+            "start": 71,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0011.png"
+          },
+          {
+            "start": 72,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0012.png"
+          },
+          {
+            "start": 73,
+            "duration": 1,
+            "stage": "countdown",
+            "question": 3,
+            "frame": "0013.png"
+          },
+          {
+            "start": 74,
+            "duration": 5,
+            "stage": "reveal",
+            "question": 3,
+            "frame": "0014.png"
+          },
+          {
+            "start": 79,
+            "duration": 5,
+            "stage": "outro",
+            "question": null,
+            "frame": "0015.png"
+          }
+        ],
+        "introIncluded": false,
+        "outroIncluded": true,
+        "requestedCount": 3,
+        "maxDurationSeconds": 89,
+        "branding": {
+          "logo": "eagle",
+          "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+          "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+        },
+        "sequence": {
+          "part": 2,
+          "totalParts": 5,
+          "sourceQuestionNumbers": [
+            73,
+            85,
+            37
+          ]
+        },
+        "hashtags": [
+          "#MCQsBase",
+          "#MCQs",
+          "#NTS",
+          "#EntryTest",
+          "#Shorts"
+        ]
+      },
+      "asset": {
+        "videoUrl": "https://github.com/aftab23822/McqsBase/releases/download/mcqsbase-quiz-media/nts-data-interpretation-part-02-bd1017ae9b14c503.mp4",
+        "videoSha256": "bd1017ae9b14c503de4344cd1902caed89bac7f989cc1ad917c8d6f559e6bd83",
+        "assetId": 987899796
+      },
+      "captions": {
+        "facebook": {
+          "title": "Part 2/5 | Q73, 85, 37 | 100 NTS-Style Data Interpretation MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 73, 85, 37\n100 NTS-Style Data Interpretation MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set and answers in the first comment.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "format": "reel"
+        },
+        "instagram": {
+          "title": "Part 2/5 | Q73, 85, 37 | 100 NTS-Style Data Interpretation MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 73, 85, 37\n100 NTS-Style Data Interpretation MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-data-interpretation\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "format": "reel"
+        },
+        "tiktok": {
+          "title": "Part 2/5 | Q73, 85, 37 | 100 NTS-Style Data Interpretation MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 73, 85, 37\n100 NTS-Style Data Interpretation MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-data-interpretation\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "format": "video"
+        },
+        "youtube": {
+          "title": "Part 2/5 | Q73, 85, 37 | 100 NTS-Style Data Interpretation MCQs with Explanations",
+          "text": "Part 2/5 · Source questions 73, 85, 37\n100 NTS-Style Data Interpretation MCQs with Explanations\n3 questions. Choose A, B, C or D before the timer ends. Share your score!\nFull practice set: https://www.mcqsbase.com/blog/nts-data-interpretation\nVisit mcqsbase.com/blog; look for the test title above.\n#MCQsBase #MCQs #NTS #EntryTest #Shorts",
+          "hashtags": [
+            "#MCQsBase",
+            "#MCQs",
+            "#NTS",
+            "#EntryTest",
+            "#Shorts"
+          ],
+          "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "firstCommentText": "Full practice set and answers: https://www.mcqsbase.com/blog/nts-data-interpretation",
+          "format": "short"
+        }
+      }
     }
   ],
   "thinkingSeconds": 3
