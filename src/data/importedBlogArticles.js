@@ -5,6 +5,16 @@ const readImportedBlogBody = (slug) =>
   readFileSync(path.join(process.cwd(), 'public', 'blog', slug, 'article.md'), 'utf8');
 
 export const importedBlogArticles = {
+  "nts-data-interpretation": {
+    title: "100 NTS-Style Data Interpretation MCQs with Explanations",
+    excerpt:
+      "Practise reading compact tables and numerical summaries, then solve percentage, ratio, average, rate, and comparison questions with worked explanations.",
+    category: "Subject Guide",
+    date: "2027-01-02",
+    readTime: "27 min",
+    content: null,
+    body: readImportedBlogBody("nts-data-interpretation")
+  },
   "paf-spatial-aptitude": {
     title: "100 Spatial Aptitude MCQs for Pakistan Air Force Recruitment Preparation",
     excerpt:
