@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "slug": "nts-data-interpretation",
+  "createdAt": "2027-01-02T05:43:28.650929+00:00",
+  "status": "rendering",
+  "package": {
+    "slug": "nts-data-interpretation",
+    "title": "100 NTS-Style Data Interpretation MCQs with Explanations",
+    "url": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+    "verifiedLive": false,
+    "verification": "production-deployment",
+    "productionDeployment": {
+      "id": 9018709370,
+      "sha": "155ab30c8db413b43eaa81bd936cdc43d1d36d7a",
+      "environment": "Production",
+      "state": "success",
+      "verifiedAt": "2027-01-02T05:43:28.337285+00:00",
+      "url": "https://mcqs-base-nr31e7jal-as-projects-10921176.vercel.app",
+      "publisherRunId": 53255156876
+    },
+    "fetchedAt": "2027-01-02T05:43:28.337285+00:00",
+    "contentHash": "718aff3e814714879ac5f75645d8cdfffecde0d0171c4b4288b31def2da5e042",
+    "questions": [
+      {
+        "question": "A shop sold 120 notebooks on Monday and 150 on Tuesday. How many more notebooks were sold on Tuesday?",
+        "choices": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "key": "46c706151bd7df651f563c6591de2ec461ab911e3ef22e5d4a8498cee16bf1ee",
+        "sourceNumber": 1,
+        "correctIndex": 2
+      },
+      {
+        "question": "A library recorded 240 visitors in the morning and 180 in the afternoon. What was the total number of visitors?",
+        "choices": [
+          "400",
+          "410",
+          "420",
+          "430"
+        ],
+        "key": "61e4b4457a87ddd2b1aac7dd1550c860c2e5e7d65d9e48583e9cad08922ff8af",
+        "sourceNumber": 2,
+        "correctIndex": 2
+      },
+      {
+        "question": "A water tank held 800 litres and lost 125 litres. How much water remained?",
+        "choices": [
+          "625 litres",
+          "675 litres",
+          "685 litres",
+          "725 litres"
+        ],
+        "key": "5d4738de04fbbc917ca4c73af338dc57de1538e0f349d47f35b8965440a93c55",
+        "sourceNumber": 3,
+        "correctIndex": 1
+      },
+      {
+        "question": "A school has 360 students, of whom 198 are girls. How many are boys?",
+        "choices": [
+          "152",
+          "162",
+          "172",
+          "198"
+        ],
+        "key": "67c9d4d78b9307e41bff450a0227cb8961ce5052dd7ce3ad3c9496f4a6d01660",
+        "sourceNumber": 4,
+        "correctIndex": 1
+      },
+      {
+        "question": "A delivery van travelled 85 km in the morning and 67 km in the afternoon. What was its total distance?",
+        "choices": [
+          "142 km",
+          "150 km",
+          "152 km",
+          "162 km"
+        ],
+        "key": "d612e6c88299005412be7b67d597f827bc8332595b395e31d79ff883a681b3b9",
+        "sourceNumber": 5,
+        "correctIndex": 2
+      },
+      {
+        "question": "A store began with 500 kg of rice, received 175 kg, and then sold 230 kg. How much rice remained?",
+        "choices": [
+          "415 kg",
+          "425 kg",
+          "445 kg",
+          "455 kg"
+        ],
+        "key": "e85b82a8b59fe96a89b9d1148e69a02f54f99bc75f0e19b4d5774b751b4ef9e1",
+        "sourceNumber": 6,
+        "correctIndex": 2
+      },
+      {
+        "question": "A monthly bill was Rs 2,450 for electricity and Rs 1,350 for gas. What was the combined bill?",
+        "choices": [
+          "Rs 3,700",
+          "Rs 3,800",
+          "Rs 3,900",
+          "Rs 4,000"
+        ],
+        "key": "a7e868bf67dd4028accd7ded47498a719296fa906c68fb323d3a9c17bb432ca4",
+        "sourceNumber": 7,
+        "correctIndex": 1
+      },
+      {
+        "question": "A test has 80 questions. A candidate answered 56 correctly. How many were not correct?",
+        "choices": [
+          "14",
+          "24",
+          "26",
+          "34"
+        ],
+        "key": "208f00fd7c9aa3db7e68b4815b9ea1e6646c5c9a93ae7e96c332a8ae8b5ab3f5",
+        "sourceNumber": 8,
+        "correctIndex": 1
+      },
+      {
+        "question": "A farmer harvested 1,250 kg of wheat from one field and 975 kg from another. What was the total harvest?",
+        "choices": [
+          "2,125 kg",
+          "2,225 kg",
+          "2,235 kg",
+          "2,325 kg"
+        ],
+        "key": "9cb8608b0dc0c79204bd1d096876231f0e202bbc7318c53f78157593caab1173",
+        "sourceNumber": 9,
+        "correctIndex": 1
+      },
+      {
+        "question": "A bus had 48 passengers. At a stop, 17 got off and 9 got on. How many passengers were then on board?",
+        "choices": [
+          "38",
+          "40",
+          "42",
+          "44"
+        ],
+        "key": "1ddb9a78d3ccec3c23b07a8079cf5d4eecc2200882c53f36c5756c0541b48699",
+        "sourceNumber": 10,
+        "correctIndex": 1
+      },
+      {
+        "question": "A shop's daily sales were Rs 6,200, Rs 5,800, and Rs 7,000 on three days. What were the total sales?",
+        "choices": [
+          "Rs 18,000",
+          "Rs 18,500",
+          "Rs 19,000",
+          "Rs 19,500"
+        ],
+        "key": "f8d07b51d050b61a7f3636e82b2dc31b518e676741e0e33d21ec4a304244ec15",
+        "sourceNumber": 11,
+        "correctIndex": 2
+      },
+      {
+        "question": "A container holds 3.5 litres of juice. If 1.2 litres are poured out, how much remains?",
+        "choices": [
+          "2.1 litres",
+          "2.3 litres",
+          "2.7 litres",
+          "3.3 litres"
+        ],
+        "key": "d5557ac88b925d0aa73bf3bdf5c9a98b580bfbfbf668d5791d2540c553ba6a1c",
+        "sourceNumber": 12,
+        "correctIndex": 1
+      },
+      {
+        "question": "A clinic saw 72 patients on Thursday and 89 on Friday. How many more patients came on Friday?",
+        "choices": [
+          "15",
+          "17",
+          "19",
+          "21"
+        ],
+        "key": "c1dc92f19de64aa2a94f74b1892403bce68f2751ffc9cd82465befd50ed39ebf",
+        "sourceNumber": 13,
+        "correctIndex": 1
+      },
+      {
+        "question": "A warehouse stored 640 boxes in section A and 485 in section B. How many boxes were stored altogether?",
+        "choices": [
+          "1,025",
+          "1,115",
+          "1,125",
+          "1,135"
+        ],
+        "key": "15b2518632ef716a22cb21739e1c8d36977958071e051bd6ddf9a7aafca6fc75",
+        "sourceNumber": 14,
+        "correctIndex": 2
+      },
+      {
+        "question": "A class has 45 learners. If 12 are absent, how many are present?",
+        "choices": [
+          "31",
+          "32",
+          "33",
+          "34"
+        ],
+        "key": "87cecb8c9a94102723831391d2ad4d51b4b5a8ccb9987a13065d2a82c6ccbb47",
+        "sourceNumber": 15,
+        "correctIndex": 2
+      },
+      {
+        "question": "A shop sold 36 pens at Rs 25 each. What was the revenue from these pens?",
+        "choices": [
+          "Rs 800",
+          "Rs 850",
+          "Rs 900",
+          "Rs 950"
+        ],
+        "key": "56fc46d070adf0b00c8684626d6a80bcc824f04f088cfc796789d300846f1c84",
+        "sourceNumber": 16,
+        "correctIndex": 2
+      },
+      {
+        "question": "A 90-page booklet has 38 pages of exercises and 27 pages of examples. How many pages remain for other content?",
+        "choices": [
+          "15",
+          "25",
+          "35",
+          "45"
+        ],
+        "key": "5439d2b473d805c1df8598a936f55192f5dac1082b0cb33b5087d67ad880f3df",
+        "sourceNumber": 17,
+        "correctIndex": 1
+      },
+      {
+        "question": "A water supplier delivered 1,800 litres to three buildings: 650, 575, and 425 litres. How many litres were delivered in total?",
+        "choices": [
+          "1,550 litres",
+          "1,600 litres",
+          "1,650 litres",
+          "1,700 litres"
+        ],
+        "key": "967bb4af15ce99e8a2007087883cfa0f4892d86656c74d22e966a9f98f55154f",
+        "sourceNumber": 18,
+        "correctIndex": 2
+      },
+      {
+        "question": "An office processed 245 forms in the first shift and 198 in the second. How many forms were processed in both shifts?",
+        "choices": [
+          "433",
+          "443",
+          "453",
+          "463"
+        ],
+        "key": "4bfd77c37d031d64480534dc49cbc2580bbaba6bccb9e7af38c51f930eab79be",
+        "sourceNumber": 19,
+        "correctIndex": 1
+      },
+      {
+        "question": "A tank contained 950 litres. After 375 litres were used, another 120 litres were added. How much water was in it then?",
+        "choices": [
+          "575 litres",
+          "675 litres",
+          "695 litres",
+          "705 litres"
+        ],
+        "key": "b9e3d946ef02fab8d7f3597d40fc1137b113c36869d06f4715eb2d33351b71f6",
+        "sourceNumber": 20,
+        "correctIndex": 2
+      },
+      {
+        "question": "A student answered 45 of 60 questions correctly. What percentage were correct?",
+        "choices": [
+          "65%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "key": "5b96adc75ce24eaeab0b5ff8e2af5cfab3cda741b36016247d3cfc7e6d287dcd",
+        "sourceNumber": 21,
+        "correctIndex": 2
+      },
+      {
+        "question": "A price of Rs 800 increases by 10%. What is the new price?",
+        "choices": [
+          "Rs 840",
+          "Rs 860",
+          "Rs 880",
+          "Rs 900"
+        ],
+        "key": "ed37b666245cc5ff43289ff9e7a67d8f0850f9e103bbba9b0de1da6265ee7df4",
+        "sourceNumber": 22,
+        "correctIndex": 2
+      },
+      {
+        "question": "A jacket priced at Rs 2,000 is discounted by 15%. What is its sale price?",
+        "choices": [
+          "Rs 1,600",
+          "Rs 1,650",
+          "Rs 1,700",
+          "Rs 1,750"
+        ],
+        "key": "4a6965312041c1218ffa885dbb3795318c78de7c5073a6c6fa7e42f30013695b",
+        "sourceNumber": 23,
+        "correctIndex": 2
+      },
+      {
+        "question": "A town's population rises from 40,000 to 44,000. What is the percentage increase?",
+        "choices": [
+          "8%",
+          "10%",
+          "11%",
+          "12%"
+        ],
+        "key": "0a9205538007ab744cd85e7ce8371814e70c9d87ac918c312f4c814175ef9392",
+        "sourceNumber": 24,
+        "correctIndex": 1
+      },
+      {
+        "question": "A machine's output falls from 500 units to 425 units. What is the percentage decrease?",
+        "choices": [
+          "12%",
+          "15%",
+          "17%",
+          "20%"
+        ],
+        "key": "981165dc2072af2baffcdd1800b84e9b4b02603c5c2cbcd312b8129bfc7adca5",
+        "sourceNumber": 25,
+        "correctIndex": 1
+      },
+      {
+        "question": "A school has 240 students, and 35% travel by bus. How many students travel by bus?",
+        "choices": [
+          "72",
+          "78",
+          "84",
+          "96"
+        ],
+        "key": "9597e6599c1deba6131ef5c4a701c59d97aabc58c5a862a25473f220b3a4f540",
+        "sourceNumber": 26,
+        "correctIndex": 2
+      },
+      {
+        "question": "A worker saves 20% of a monthly salary of Rs 55,000. How much is saved?",
+        "choices": [
+          "Rs 10,000",
+          "Rs 11,000",
+          "Rs 12,000",
+          "Rs 13,000"
+        ],
+        "key": "5de97a2765bc0d3ff2046ca3b477ea0adb3fb3bc048d3b928045a5e350903227",
+        "sourceNumber": 27,
+        "correctIndex": 1
+      },
+      {
+        "question": "A value of 160 is increased by 25%. What is the resulting value?",
+        "choices": [
+          "180",
+          "190",
+          "200",
+          "210"
+        ],
+        "key": "8690d2bf4d4e492f5bf45109bce1b5878be1082c60ae23d4a94808b7b71d7d5f",
+        "sourceNumber": 28,
+        "correctIndex": 2
+      },
+      {
+        "question": "A bill of Rs 3,600 is reduced by 12.5%. What amount is due after the reduction?",
+        "choices": [
+          "Rs 3,050",
+          "Rs 3,150",
+          "Rs 3,200",
+          "Rs 3,250"
+        ],
+        "key": "c8069765977f9e43f3595c048cfbaa5539525e5765503a79cfadbd924eda0b35",
+        "sourceNumber": 29,
+        "correctIndex": 1
+      },
+      {
+        "question": "A test taker completes 72% of a 250-question practice set. How many questions are completed?",
+        "choices": [
+          "160",
+          "170",
+          "180",
+          "190"
+        ],
+        "key": "0cf0428650c41f8c26b1dfc5959a185c8d265302c1a75e41f334575fa50bfbb4",
+        "sourceNumber": 30,
+        "correctIndex": 2
+      },
+      {
+        "question": "A shop's sales rise from Rs 12,000 to Rs 15,000. What is the percentage increase?",
+        "choices": [
+          "20%",
+          "25%",
+          "30%",
+          "35%"
+        ],
+        "key": "4bf601308e62023caead850fc1fb303de0b54aeeb1fd35c661fa428393b6c6d5",
+        "sourceNumber": 31,
+        "correctIndex": 1
+      },
+      {
+        "question": "A quantity drops from 800 to 680. What percentage of the original quantity was lost?",
+        "choices": [
+          "12%",
+          "15%",
+          "17.5%",
+          "20%"
+        ],
+        "key": "b733ff5b681a18f08c7f39b40fde38806c2db706a4d4825b4d555b5041a3a143",
+        "sourceNumber": 32,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 30% discount reduces a Rs 1,500 item by how many rupees?",
+        "choices": [
+          "Rs 350",
+          "Rs 400",
+          "Rs 450",
+          "Rs 500"
+        ],
+        "key": "ed520087ffc592fce087edbf24b171cbc05798bd0b2ec676dc621ac2d9e7b5af",
+        "sourceNumber": 33,
+        "correctIndex": 2
+      },
+      {
+        "question": "After a 20% increase, a number is 360. What was the original number?",
+        "choices": [
+          "280",
+          "300",
+          "320",
+          "340"
+        ],
+        "key": "82aa4372c94ad5baccd17b8a2cd0746446a2b1d3c72434b542efe1888c146418",
+        "sourceNumber": 34,
+        "correctIndex": 1
+      },
+      {
+        "question": "After a 10% discount, an item costs Rs 720. What was its price before the discount?",
+        "choices": [
+          "Rs 760",
+          "Rs 780",
+          "Rs 800",
+          "Rs 820"
+        ],
+        "key": "47699cd80231f162b7a3ab7df186eee4a726332c9284cb1702abf34e247fb1e3",
+        "sourceNumber": 35,
+        "correctIndex": 2
+      },
+      {
+        "question": "A pass rate is 64% among 150 candidates. How many candidates passed?",
+        "choices": [
+          "86",
+          "90",
+          "96",
+          "104"
+        ],
+        "key": "f5fa4c945dcb6548494a5255be84ecf54789981ff7f7babaad053323f1f9b116",
+        "sourceNumber": 36,
+        "correctIndex": 2
+      },
+      {
+        "question": "A quantity of 240 is first increased by 10%, then decreased by 10% of its new value. What is the final quantity?",
+        "choices": [
+          "237.6",
+          "240",
+          "242.4",
+          "264"
+        ],
+        "key": "26c25b9a91569cedd81ff94d30144a9e497c5eb4476238c8260a687429a2b188",
+        "sourceNumber": 37,
+        "correctIndex": 0
+      },
+      {
+        "question": "A shop's expenses are Rs 18,000 and its revenue is Rs 24,000. What percentage of revenue is profit?",
+        "choices": [
+          "20%",
+          "25%",
+          "30%",
+          "33⅓%"
+        ],
+        "key": "6104586d2c43cf102c16c55b2af95f196daee3c3377f0e4bba206de7bd87bbd0",
+        "sourceNumber": 38,
+        "correctIndex": 1
+      },
+      {
+        "question": "A survey has 500 respondents. If 42% select option A, how many select another option?",
+        "choices": [
+          "210",
+          "250",
+          "290",
+          "310"
+        ],
+        "key": "3a88ecf13646e80989d11b7568930ec8a406b702e6d0e983c283ddb2f58c5ea4",
+        "sourceNumber": 39,
+        "correctIndex": 2
+      },
+      {
+        "question": "The ratio of red to blue files is 3:5. If there are 64 files in total, how many are blue?",
+        "choices": [
+          "24",
+          "32",
+          "40",
+          "48"
+        ],
+        "key": "80ddde4db0bcc3fc47b6fe96561485d797ff58dbdb876c5ea879024878dce2e5",
+        "sourceNumber": 40,
+        "correctIndex": 2
+      },
+      {
+        "question": "The ratio of teachers to students at a small event is 2:15. If there are 6 teachers, how many students are there?",
+        "choices": [
+          "30",
+          "40",
+          "45",
+          "60"
+        ],
+        "key": "6465667fa62ef0bcc69db4cf554731c5ad920e729e2577c94b7e3726e37fe697",
+        "sourceNumber": 41,
+        "correctIndex": 2
+      },
+      {
+        "question": "The ratio of flour to sugar in a mixture is 7:2. If the mixture contains 630 g of flour, how much sugar does it contain?",
+        "choices": [
+          "160 g",
+          "170 g",
+          "180 g",
+          "190 g"
+        ],
+        "key": "7f3a812f04efa4a72eb9c441661f49c39af5d845dbc127ab06d53441a62e3898",
+        "sourceNumber": 42,
+        "correctIndex": 2
+      },
+      {
+        "question": "A sum of Rs 1,200 is divided in the ratio 2:3. What is the larger share?",
+        "choices": [
+          "Rs 480",
+          "Rs 600",
+          "Rs 720",
+          "Rs 800"
+        ],
+        "key": "2404d9974e4b96819b390660de2d0104ced635643b476987054b7d8b1de3cc9d",
+        "sourceNumber": 43,
+        "correctIndex": 2
+      },
+      {
+        "question": "The ratio of boys to girls in a group is 4:5. If there are 81 people, how many are girls?",
+        "choices": [
+          "36",
+          "40",
+          "45",
+          "50"
+        ],
+        "key": "902e45137040aab3c82b50f8b636e5ca9605a1b619c3d5740188cfd6f62a6ab1",
+        "sourceNumber": 44,
+        "correctIndex": 2
+      },
+      {
+        "question": "A map scale is 1 cm to 5 km. What real distance does 7 cm represent?",
+        "choices": [
+          "30 km",
+          "35 km",
+          "40 km",
+          "45 km"
+        ],
+        "key": "19277d942db24a5af7da9f5349a996b4249ec1f9a310d7544d77446310fc6c6c",
+        "sourceNumber": 45,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vehicle uses 12 litres of fuel for 180 km. At the same rate, how many litres are needed for 300 km?",
+        "choices": [
+          "18 litres",
+          "20 litres",
+          "22 litres",
+          "24 litres"
+        ],
+        "key": "bc24192a49a3df0de71bf8d17632db9b9756a41f796b0a5dde0f5e7b4a8e4ddc",
+        "sourceNumber": 46,
+        "correctIndex": 1
+      },
+      {
+        "question": "Two quantities are in the ratio 5:8. If the smaller is 35, what is the larger?",
+        "choices": [
+          "48",
+          "52",
+          "56",
+          "60"
+        ],
+        "key": "6096893796a44cdaf1b6e760d5332d94a858fb9592937c91f06c95771e753598",
+        "sourceNumber": 47,
+        "correctIndex": 2
+      },
+      {
+        "question": "A recipe uses 4 cups of rice for 6 servings. How many cups are needed for 15 servings at the same rate?",
+        "choices": [
+          "8 cups",
+          "9 cups",
+          "10 cups",
+          "12 cups"
+        ],
+        "key": "638715f9d0175aa0abae0b856a03812230d24a747a794d441bd9267b14615161",
+        "sourceNumber": 48,
+        "correctIndex": 2
+      },
+      {
+        "question": "The ratio of adults to children at a visit is 7:3. If there are 42 adults, how many children are there?",
+        "choices": [
+          "16",
+          "18",
+          "20",
+          "24"
+        ],
+        "key": "1eb6b244a1e835b56f8f3b107d6bb0d468dacd67db1511235d4105ec5da423fd",
+        "sourceNumber": 49,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 54-litre solution contains water and concentrate in the ratio 5:1. How many litres are concentrate?",
+        "choices": [
+          "6 litres",
+          "9 litres",
+          "12 litres",
+          "18 litres"
+        ],
+        "key": "52006564ef8734f3498433fa07ed6d40845422d94a57859c94d4aeeeb1e02e4a",
+        "sourceNumber": 50,
+        "correctIndex": 1
+      },
+      {
+        "question": "The ratio of two numbers is 9:4, and their difference is 35. What is the larger number?",
+        "choices": [
+          "45",
+          "54",
+          "63",
+          "72"
+        ],
+        "key": "0417e4b7008f55f6091424cd50651135207b85839f27cd0812118e63f5044868",
+        "sourceNumber": 51,
+        "correctIndex": 2
+      },
+      {
+        "question": "A printer produces 90 black pages and 60 colour pages. What is the ratio of black to colour pages in simplest form?",
+        "choices": [
+          "2:3",
+          "3:2",
+          "3:5",
+          "5:3"
+        ],
+        "key": "a7eee5ab0fd716110b44821760f7ecd3300f2cd0c6ed14846a7a9b056769c55c",
+        "sourceNumber": 52,
+        "correctIndex": 1
+      },
+      {
+        "question": "A group has 18 men and 12 women. What fraction of the group are women, in simplest form?",
+        "choices": [
+          "2/5",
+          "3/5",
+          "2/3",
+          "3/2"
+        ],
+        "key": "fc35441a7d882d09dd879e0ab1bfeff763e2eb1db3ec7eb41bcfd6e4626cf8e8",
+        "sourceNumber": 53,
+        "correctIndex": 0
+      },
+      {
+        "question": "The ratio of A to B is 3:4, and B equals 28. What is A?",
+        "choices": [
+          "18",
+          "21",
+          "24",
+          "32"
+        ],
+        "key": "7a7c31a7b03cbd1cfba313182bc237db0807ee121ba2e724e96e6eb1e69e4fad",
+        "sourceNumber": 54,
+        "correctIndex": 1
+      },
+      {
+        "question": "A sum is shared in the ratio 1:2:3. If the total is Rs 1,800, what is the middle share?",
+        "choices": [
+          "Rs 300",
+          "Rs 450",
+          "Rs 600",
+          "Rs 900"
+        ],
+        "key": "5cbfd83055b0c5108c357709789ac21c66f637f85d061c4102c4dd9d59f87e51",
+        "sourceNumber": 55,
+        "correctIndex": 2
+      },
+      {
+        "question": "A class has 20 students, with 8 studying biology. What is the ratio of biology students to other students?",
+        "choices": [
+          "2:3",
+          "3:2",
+          "2:5",
+          "3:5"
+        ],
+        "key": "e18cf4fb784b50f933ce18edc5315a6a6be0d8fc6afc4133adf1a71b46138cfa",
+        "sourceNumber": 56,
+        "correctIndex": 0
+      },
+      {
+        "question": "The mean of 12, 16, 20, and 24 is what?",
+        "choices": [
+          "16",
+          "17",
+          "18",
+          "20"
+        ],
+        "key": "e2f0f580d056ffb6e4fa905020ddb57a2c2343534eb456937d1fc61d8a6a90f6",
+        "sourceNumber": 57,
+        "correctIndex": 2
+      },
+      {
+        "question": "The average of five numbers is 14. What is their total?",
+        "choices": [
+          "60",
+          "65",
+          "70",
+          "75"
+        ],
+        "key": "ead09c3351e9dd1a04499ac7756dc45ee321755d19bf745e9c644cd709e2310b",
+        "sourceNumber": 58,
+        "correctIndex": 2
+      },
+      {
+        "question": "The average of 8, 10, and 15 is what?",
+        "choices": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "key": "5df8f696b1386c41a018b0c5d858905f85d50e2da2a79584ce74acb067bf88f0",
+        "sourceNumber": 59,
+        "correctIndex": 1
+      },
+      {
+        "question": "Four workers produce 18, 20, 22, and 24 units in one hour. What is their mean output per worker?",
+        "choices": [
+          "20 units",
+          "21 units",
+          "22 units",
+          "23 units"
+        ],
+        "key": "e5566ea56886edfdb351e975ba43bd7d08f563b9f86a72e1fc0ef59461fe54b4",
+        "sourceNumber": 60,
+        "correctIndex": 1
+      },
+      {
+        "question": "The average of six test scores is 70. Five scores total 340. What is the sixth score?",
+        "choices": [
+          "70",
+          "75",
+          "80",
+          "85"
+        ],
+        "key": "122d7d9e3ed8b12e62f5debdf20f34c71c6458bec6066af30b35d1d7702eb88b",
+        "sourceNumber": 61,
+        "correctIndex": 2
+      },
+      {
+        "question": "The average of 10, 14, and x is 16. What is x?",
+        "choices": [
+          "20",
+          "22",
+          "24",
+          "26"
+        ],
+        "key": "d309478e157b66571db854fe02a3ea5826d93471d77fe682f026a286626dbbf3",
+        "sourceNumber": 62,
+        "correctIndex": 2
+      },
+      {
+        "question": "A team scores 6, 8, 7, and 11 points in four rounds. What is its average score per round?",
+        "choices": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "key": "4424c9b6dfbb61aeaa7349660f63fd61d21f56cfd91adc9364b91c025d28a155",
+        "sourceNumber": 63,
+        "correctIndex": 1
+      },
+      {
+        "question": "The mean of 5 measurements is 12. If a sixth measurement of 18 is added, what is the new mean?",
+        "choices": [
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "key": "9b45c85e88cf11571bccbd1e3d5f935bb4d4c22eacdce1c8ecefb201ae2a81f4",
+        "sourceNumber": 64,
+        "correctIndex": 1
+      },
+      {
+        "question": "Group A has 10 people with an average score of 60. Group B has 20 people with an average score of 75. What is the combined average?",
+        "choices": [
+          "67.5",
+          "70",
+          "72.5",
+          "75"
+        ],
+        "key": "7fe2422257fc850661f0a7797dc4421dce8944b83e73cc75d819aa91fb8e6ff6",
+        "sourceNumber": 65,
+        "correctIndex": 1
+      },
+      {
+        "question": "The average of four numbers is 25. If three are 18, 22, and 31, what is the fourth?",
+        "choices": [
+          "27",
+          "29",
+          "31",
+          "33"
+        ],
+        "key": "eb728f8f4dc91fa63eb53a827280a4fb76cc93833c7c59f42c72a7c266cc32c0",
+        "sourceNumber": 66,
+        "correctIndex": 1
+      },
+      {
+        "question": "A vehicle travels 150 km in 3 hours at a constant rate. What is its average speed?",
+        "choices": [
+          "40 km/h",
+          "45 km/h",
+          "50 km/h",
+          "55 km/h"
+        ],
+        "key": "5e4234feca667cb0255bc0d08aef430e09fd17e0a17359f5bfbf62b9d2f3284c",
+        "sourceNumber": 67,
+        "correctIndex": 2
+      },
+      {
+        "question": "A tap fills 24 litres in 6 minutes at a constant rate. How many litres does it fill per minute?",
+        "choices": [
+          "3 litres",
+          "4 litres",
+          "5 litres",
+          "6 litres"
+        ],
+        "key": "9eb575c41635d77962198e3f805aa80a85e8d3595ccb432632d8893238e2d555",
+        "sourceNumber": 68,
+        "correctIndex": 1
+      },
+      {
+        "question": "A machine makes 360 parts in 4 hours. At the same rate, how many parts does it make in 7 hours?",
+        "choices": [
+          "540",
+          "600",
+          "630",
+          "720"
+        ],
+        "key": "86d74ccc120b4d5123eee9d9b726fbaa7fa3169cea78695f2460c0fc048c4f34",
+        "sourceNumber": 69,
+        "correctIndex": 2
+      },
+      {
+        "question": "A cyclist covers 45 km in 1.5 hours at a constant speed. What is the speed?",
+        "choices": [
+          "25 km/h",
+          "30 km/h",
+          "35 km/h",
+          "40 km/h"
+        ],
+        "key": "5f891ad088153ad2ce07eea31d5dce5356c85b8295e802c4c178b8941a6e4f36",
+        "sourceNumber": 70,
+        "correctIndex": 1
+      },
+      {
+        "question": "A printer produces 540 pages in 9 minutes. At the same rate, how long will it take to print 900 pages?",
+        "choices": [
+          "12 minutes",
+          "15 minutes",
+          "18 minutes",
+          "20 minutes"
+        ],
+        "key": "0527a50a210392cabd729af129c8bc2477ca7b00075bb6a7c41df840ae3b2f74",
+        "sourceNumber": 71,
+        "correctIndex": 1
+      },
+      {
+        "question": "A car travels at 72 km/h for 2.5 hours. What distance does it cover?",
+        "choices": [
+          "160 km",
+          "170 km",
+          "180 km",
+          "190 km"
+        ],
+        "key": "00c6256455b368e2621511d05828da6c1e4323bb6a03b6b41bef7dbdbb811193",
+        "sourceNumber": 72,
+        "correctIndex": 2
+      },
+      {
+        "question": "A worker packs 84 boxes in 7 hours. At the same rate, how many boxes are packed in 5 hours?",
+        "choices": [
+          "50",
+          "55",
+          "60",
+          "65"
+        ],
+        "key": "e62c444638dfadcd0c5f168dd700b0e41edb6458a7ebf59f19956f0d1fa722f7",
+        "sourceNumber": 73,
+        "correctIndex": 2
+      },
+      {
+        "question": "A bus covers 210 km using 30 litres of fuel. How many kilometres does it travel per litre?",
+        "choices": [
+          "6 km/litre",
+          "7 km/litre",
+          "8 km/litre",
+          "9 km/litre"
+        ],
+        "key": "38e89f20851aa09a8c12cb3ba1c3e2eaab51802c76d09d62f184f64d7b41092c",
+        "sourceNumber": 74,
+        "correctIndex": 1
+      },
+      {
+        "question": "A worker completes 3/8 of a task in 6 hours at a constant rate. How many hours are needed for the whole task?",
+        "choices": [
+          "12 hours",
+          "14 hours",
+          "16 hours",
+          "18 hours"
+        ],
+        "key": "358535d4eca5142aed98524521b2c158ccc72e9748b070310788985eea3f110f",
+        "sourceNumber": 75,
+        "correctIndex": 2
+      },
+      {
+        "question": "A train travels 240 km in 4 hours and then 120 km in 2 hours. What is its average speed for the entire journey?",
+        "choices": [
+          "50 km/h",
+          "55 km/h",
+          "60 km/h",
+          "65 km/h"
+        ],
+        "key": "b762d56b11a8db4d194bf349698c79984d2d3c3affb67e607ac9cf52a3a61dda",
+        "sourceNumber": 76,
+        "correctIndex": 2
+      },
+      {
+        "question": "A factory produces 1,200 items in 8 hours. How many items does it produce in 30 minutes at the same rate?",
+        "choices": [
+          "60",
+          "75",
+          "80",
+          "90"
+        ],
+        "key": "afc1c7ab751fcaeb53e9cb3c2354a2e8026e2d6e5eb4fcb902017b822c154a16",
+        "sourceNumber": 77,
+        "correctIndex": 1
+      },
+      {
+        "question": "A runner covers 400 metres in 80 seconds. What is the average speed in metres per second?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "8"
+        ],
+        "key": "ba63aa2c282c468937e10f98c60714bafe615b4a8feaa1154be8feb7d4296088",
+        "sourceNumber": 78,
+        "correctIndex": 1
+      },
+      {
+        "question": "A pump moves 900 litres in 15 minutes. At the same rate, how long will it take to move 1,500 litres?",
+        "choices": [
+          "20 minutes",
+          "22 minutes",
+          "25 minutes",
+          "30 minutes"
+        ],
+        "key": "3a869b5394ff160a8708b6c032722d155791277260be1ef91ffd5cdd3d6a8791",
+        "sourceNumber": 79,
+        "correctIndex": 2
+      },
+      {
+        "question": "An office processed 240 applications in April and 300 in May. By what percentage did processing increase from April to May?",
+        "choices": [
+          "20%",
+          "25%",
+          "30%",
+          "60%"
+        ],
+        "key": "0080443faf9bb6250b41d45c4c4fa224c76173ae2aed3ce94df22e6e8ded8424",
+        "sourceNumber": 80,
+        "correctIndex": 1
+      },
+      {
+        "question": "A market recorded 90 sales on Monday and 120 on Tuesday. What is the ratio of Monday sales to Tuesday sales in simplest form?",
+        "choices": [
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3"
+        ],
+        "key": "3597bf8584af1c7bb3e087cd10ce420feb26a410210ca40cf51aa1f58febffd8",
+        "sourceNumber": 81,
+        "correctIndex": 2
+      },
+      {
+        "question": "A student scores 72, 68, and 80 on three tests. What is the student's mean score?",
+        "choices": [
+          "72",
+          "73⅓",
+          "74",
+          "75"
+        ],
+        "key": "3de9af3d170ac5eed8ea9def3414208bd05ce3fd426d202802a8cc88869c77e9",
+        "sourceNumber": 82,
+        "correctIndex": 1
+      },
+      {
+        "question": "A shop sold 40, 55, and 65 items over three days. What percentage of these 160 items were sold on the third day?",
+        "choices": [
+          "35.625%",
+          "37.5%",
+          "40.625%",
+          "45%"
+        ],
+        "key": "54e63fbab131dca7c4886dc9d44ba3da4cf4a2615f3919dbf12c98287c16bf87",
+        "sourceNumber": 83,
+        "correctIndex": 2
+      },
+      {
+        "question": "A vehicle travels 120 km in 2 hours and another 180 km in 3 hours. What is the average speed over the whole trip?",
+        "choices": [
+          "55 km/h",
+          "60 km/h",
+          "65 km/h",
+          "70 km/h"
+        ],
+        "key": "35e8b50b153882d10e933eee0dfe584facf11a68622d4370001ca2912e65bdcd",
+        "sourceNumber": 84,
+        "correctIndex": 1
+      },
+      {
+        "question": "A class has 25 learners. Twelve chose science, eight chose arts, and the rest chose commerce. How many chose commerce?",
+        "choices": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        "key": "de2c3daa80a80a3b78e2c28d58ef2638c73771498f88e3b090aa0fe50c31df3c",
+        "sourceNumber": 85,
+        "correctIndex": 1
+      },
+      {
+        "question": "A monthly target is 800 units. A team produces 920 units. By how many units does it exceed the target?",
+        "choices": [
+          "100",
+          "110",
+          "120",
+          "140"
+        ],
+        "key": "15c84db7f22604052631c4742699d310549d673c3147f94a605a075dfaeb711c",
+        "sourceNumber": 86,
+        "correctIndex": 2
+      },
+      {
+        "question": "A data table shows 48 applications in the morning and 72 in the afternoon. What fraction of the day's 120 applications arrived in the afternoon?",
+        "choices": [
+          "2/5",
+          "3/5",
+          "3/4",
+          "5/8"
+        ],
+        "key": "ce551e65250e2f46393dc64438f365cf19cceda700c61a804049c621c67290b8",
+        "sourceNumber": 87,
+        "correctIndex": 1
+      },
+      {
+        "question": "A shop's weekly revenue is Rs 28,000. If Monday accounts for 1/4 of it, what is Monday's revenue?",
+        "choices": [
+          "Rs 6,000",
+          "Rs 7,000",
+          "Rs 7,500",
+          "Rs 8,000"
+        ],
+        "key": "b11d6ffd49b46f34ff1d306a9082f610d05a3a48908d829b7b8053bf6ff6a71b",
+        "sourceNumber": 88,
+        "correctIndex": 1
+      },
+      {
+        "question": "A department processed 420 files in six equal working days. How many files did it process per day on average?",
+        "choices": [
+          "60",
+          "65",
+          "70",
+          "75"
+        ],
+        "key": "424f16a4c3d18f6e41c94d870769ff314bfd16a43a0123f120d04cd9e76c33ab",
+        "sourceNumber": 89,
+        "correctIndex": 2
+      },
+      {
+        "question": "A delivery route is 18 km long. A driver completes it 5 times. What total distance does the driver cover?",
+        "choices": [
+          "80 km",
+          "90 km",
+          "100 km",
+          "108 km"
+        ],
+        "key": "eaf2d18898510cb77137b9df7c59e5697864af7ebbd308ef8e29f065042f711e",
+        "sourceNumber": 90,
+        "correctIndex": 1
+      },
+      {
+        "question": "A survey found 84 people preferred tea and 56 preferred coffee. What percentage of the 140 respondents preferred tea?",
+        "choices": [
+          "55%",
+          "60%",
+          "65%",
+          "70%"
+        ],
+        "key": "99ebcb44770253b0662f3f403eaf9a8ef7d37ab468e9dbde56d700c6f6ed9c06",
+        "sourceNumber": 91,
+        "correctIndex": 1
+      },
+      {
+        "question": "A business earns Rs 36,000 in a week, with daily earnings over six days averaging Rs 6,000. What were the earnings on the seventh day if the weekly total was Rs 42,500?",
+        "choices": [
+          "Rs 5,500",
+          "Rs 6,000",
+          "Rs 6,500",
+          "Rs 7,000"
+        ],
+        "key": "18ae92cfc77854f4c5301d75bfda97488ebf5b18f5d6738179b22fc9484d9768",
+        "sourceNumber": 92,
+        "correctIndex": 2
+      },
+      {
+        "question": "A stock table shows 320 units at the start of the day, 90 received, and 145 sold. What is the closing stock?",
+        "choices": [
+          "255",
+          "265",
+          "275",
+          "285"
+        ],
+        "key": "5546a37948fbb5e4509f90ea2ec2d7daa3c770997f72cc30d930b2cef8474170",
+        "sourceNumber": 93,
+        "correctIndex": 1
+      },
+      {
+        "question": "A two-part journey covers 80 km at 40 km/h and 80 km at 80 km/h. What is the average speed for the full journey?",
+        "choices": [
+          "50 km/h",
+          "53⅓ km/h",
+          "60 km/h",
+          "64 km/h"
+        ],
+        "key": "747a4936a28ea573af3e74a215475eae603d47685b33badf4dbda0d2005337b6",
+        "sourceNumber": 94,
+        "correctIndex": 1
+      },
+      {
+        "question": "A budget of Rs 50,000 allocates 40% to rent and 25% to salaries. How much remains for other costs?",
+        "choices": [
+          "Rs 15,000",
+          "Rs 17,500",
+          "Rs 20,000",
+          "Rs 25,000"
+        ],
+        "key": "54e5b11284ba2d7c75843f054407506dc9b537a5d3fa2ff72fbbd296cb41f190",
+        "sourceNumber": 95,
+        "correctIndex": 1
+      },
+      {
+        "question": "A school enrolment rises from 640 to 800 over two years. What is the total percentage increase relative to the original enrolment?",
+        "choices": [
+          "20%",
+          "25%",
+          "30%",
+          "35%"
+        ],
+        "key": "1b4eec4f7257b641f8f032db0ab088ee5b76b51207c6734d4cc27687b0c059a2",
+        "sourceNumber": 96,
+        "correctIndex": 1
+      },
+      {
+        "question": "A 240-page report is divided into sections in the ratio 2:3:7. How many pages are in the largest section?",
+        "choices": [
+          "120",
+          "130",
+          "140",
+          "150"
+        ],
+        "key": "bddd906da92fb74c903808274a666073dfbda3f232532d14abbcc39504fc13be",
+        "sourceNumber": 97,
+        "correctIndex": 2
+      },
+      {
+        "question": "A worker's daily output for four days is 24, 30, 27, and 35 units. How many units must be produced on the fifth day for the five-day average to be 30?",
+        "choices": [
+          "30",
+          "32",
+          "34",
+          "36"
+        ],
+        "key": "2edf7df275de5ec12f922fc573b4bc21922662ee2b6298390d323f1e2b8ff660",
+        "sourceNumber": 98,
+        "correctIndex": 2
+      },
+      {
+        "question": "A data summary lists 150 registered applicants, 120 who attended, and 96 who passed. What percentage of those who attended passed?",
+        "choices": [
+          "70%",
+          "75%",
+          "80%",
+          "85%"
+        ],
+        "key": "ee9052c50f97eda4281b7ef345974539f5fa3d96936f1f773446838dd4f1aff4",
+        "sourceNumber": 99,
+        "correctIndex": 2
+      },
+      {
+        "question": "A shop sells 5 kg of rice for Rs 1,250. At the same price per kilogram, what is the cost of 8 kg?",
+        "choices": [
+          "Rs 1,800",
+          "Rs 1,950",
+          "Rs 2,000",
+          "Rs 2,100"
+        ],
+        "key": "9d0e156ac52133e54a4da41fbac093a71b695e8c6137f77f2baea67153c68c6e",
+        "sourceNumber": 100,
+        "correctIndex": 2
+      }
+    ],
+    "invalidQuestionTable": false,
+    "selectionPlan": {
+      "version": 1,
+      "strategy": "stratified-source-position",
+      "seed": "d10a729191de3c4bfd7ca66892749c28598cce25748b54cb1d5db8e05c50243c",
+      "sourceQuestionNumbers": [
+        43,
+        39,
+        19,
+        73,
+        85,
+        37,
+        97,
+        13,
+        42,
+        67,
+        35,
+        1,
+        58,
+        88,
+        78,
+        98,
+        23,
+        61,
+        7,
+        50,
+        25,
+        57,
+        99,
+        72,
+        17,
+        36,
+        62,
+        81,
+        45,
+        4,
+        14,
+        24,
+        48,
+        84,
+        80,
+        8,
+        31,
+        75,
+        51,
+        86,
+        74,
+        16,
+        60,
+        22,
+        89,
+        64,
+        100,
+        33,
+        15,
+        54,
+        6,
+        71,
+        32,
+        87,
+        53,
+        28,
+        11,
+        46,
+        69,
+        93,
+        52,
+        9,
+        77,
+        34,
+        90,
+        94,
+        30,
+        5,
+        49,
+        68,
+        76,
+        92,
+        3,
+        29,
+        56,
+        95,
+        26,
+        10,
+        65,
+        41,
+        27,
+        66,
+        55,
+        91,
+        18,
+        79,
+        83,
+        40,
+        47,
+        2,
+        20,
+        21,
+        70,
+        59,
+        96,
+        44,
+        82,
+        38,
+        12,
+        63
+      ]
+    },
+    "videoBranding": {
+      "logo": "eagle",
+      "sourceSha256": "89c676c8a314e34c4d4380ad47d3718516102899251e6a7b43b33bcb7deb73e6",
+      "imageSha256": "7a9df9d5532eeb005a66fc4e324cf6209eec909c813fbdfe2d9d35e3ba5fdfaf"
+    }
+  },
+  "parts": [],
+  "thinkingSeconds": 3
+}
