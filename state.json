@@ -1920,6 +1920,16 @@
       ],
       "published": 10,
       "verifiedPublications": 9
+    },
+    "nts-data-interpretation": {
+      "status": "rendering",
+      "ledger": "batches/nts-data-interpretation.json",
+      "createdAt": "2027-01-02T05:43:28.650929+00:00",
+      "sourceUrl": "https://www.mcqsbase.com/blog/nts-data-interpretation",
+      "blockedNetworks": [],
+      "scheduledAt": [],
+      "published": 0,
+      "verifiedPublications": 0
     }
   },
   "socialService": {
