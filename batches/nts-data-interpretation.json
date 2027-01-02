@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "nts-data-interpretation",
   "createdAt": "2027-01-02T05:43:28.650929+00:00",
-  "status": "scheduling",
+  "status": "scheduled",
   "package": {
     "slug": "nts-data-interpretation",
     "title": "100 NTS-Style Data Interpretation MCQs with Explanations",
@@ -2932,5 +2932,8 @@
     "2027-01-02T19:15:00+05:00",
     "2027-01-02T21:58:00+05:00"
   ],
-  "provider": "direct"
+  "provider": "direct",
+  "blockedNetworks": {
+    "tiktok": "TikTok public posting awaits TikTok app review."
+  }
 }
